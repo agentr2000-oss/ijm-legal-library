@@ -12,11 +12,11 @@
 
 ## Summary
 
-ECtHR found France in violation of Article 4 for failing to investigate domestic servitude of two Burundian sisters. Court distinguished forced labour from servitude, holding that servitude involves a particularly serious denial of freedom where victims feel their condition is permanent and unlikely to change.
+ECtHR found that France violated Article 4 in respect of the first applicant, one of two Burundian sisters made to work in their aunt's household, by lacking a legal framework to combat servitude and forced labour effectively. It found no violation of the duty to investigate, and no violation in respect of the second applicant.
 
 ## Key Provisions
 
-Paras 88-95 (distinction between forced labour and servitude), paras 96-110 (positive obligation to investigate)
+Paras 88 onwards (classification under Article 4), 110-111 (no procedural violation); operative part, points 2-4
 
 ## Tags
 
@@ -39,17 +39,16 @@ date_issued: 2012-10-11
 status: current
 source_url: "https://hudoc.echr.coe.int/eng?i=001-114032"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  ECtHR found France in violation of Article 4 for failing to investigate domestic servitude
-  of two Burundian sisters. Court distinguished forced labour from servitude, holding that
-  servitude involves a particularly serious denial of freedom where victims feel their
-  condition is permanent and unlikely to change.
+  ECtHR found that France violated Article 4 in respect of the first applicant, one of two
+  Burundian sisters made to work in their aunt's household, by lacking a legal framework
+  to combat servitude and forced labour effectively. It found no violation of the duty to
+  investigate, and no violation in respect of the second applicant.
 
-key_pinpoint: "Paras 88-95 (distinction between forced labour and servitude), paras 96-110 (positive obligation to investigate)"
+key_pinpoint: "Paras 88 onwards (classification under Article 4), 110-111 (no procedural violation); operative part, points 2-4"
 
 tags:
   - element-means
@@ -57,6 +56,6 @@ tags:
   - labour-exploitation-indicators
   - definition-scope
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

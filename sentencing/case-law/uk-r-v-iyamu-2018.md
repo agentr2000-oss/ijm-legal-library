@@ -6,25 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Court of Appeal (Criminal Division) |
-| **Date Issued** | 2018-10-05 |
+| **Date Issued** | 2018-09-20 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Court of Appeal upheld 18-year sentence for conspiracy to arrange travel for sexual exploitation. Iyamu recruited Nigerian women through juju rituals and arranged their transport to Europe. Key sentencing authority on culpability factors in trafficking for sexual exploitation.
+On a reference by the Solicitor General, the Court of Appeal increased a total sentence of 14 years to 18 years (17 years concurrent on five trafficking counts under s.2 Modern Slavery Act 2015, plus one year for perverting the course of justice). Key authority on culpability, harm and deterrence in trafficking for sexual exploitation, decided before the 2021 definitive guideline.
 
 ## Key Provisions
 
-Paras 30-45 (sentencing principles for trafficking offences), paras 46-55 (aggravating factors: juju, multiple victims)
+Paras 4 (original sentence), 46-50 (culpability, harm and mitigation), 51-52 (increase to 18 years)
 
 ## Tags
 
-`sentencing-principles` · `element-act` · `element-means` · `sex-trafficking-indicators`
+`sentencing-principles` · `sentencing-penalty` · `sex-trafficking-indicators`
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2018/2166.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/2166)
 
 ---
 
@@ -35,27 +35,27 @@ jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
-date_issued: 2018-10-05
+date_issued: 2018-09-20
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2018/2166.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/2166"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Court of Appeal upheld 18-year sentence for conspiracy to arrange travel for sexual
-  exploitation. Iyamu recruited Nigerian women through juju rituals and arranged their
-  transport to Europe. Key sentencing authority on culpability factors in trafficking
-  for sexual exploitation.
+  On a reference by the Solicitor General, the Court of Appeal increased a total sentence
+  of 14 years to 18 years (17 years concurrent on five trafficking counts under s.2 Modern
+  Slavery Act 2015, plus one year for perverting the course of justice). Key authority on
+  culpability, harm and deterrence in trafficking for sexual exploitation, decided before
+  the 2021 definitive guideline.
 
-key_pinpoint: "Paras 30-45 (sentencing principles for trafficking offences), paras 46-55 (aggravating factors: juju, multiple victims)"
+key_pinpoint: "Paras 4 (original sentence), 46-50 (culpability, harm and mitigation), 51-52 (increase to 18 years)"
 
 tags:
   - sentencing-principles
-  - element-act
-  - element-means
+  - sentencing-penalty
   - sex-trafficking-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

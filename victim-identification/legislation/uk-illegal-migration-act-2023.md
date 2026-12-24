@@ -12,11 +12,11 @@
 
 ## Summary
 
-Restricts NRM access for persons who entered the UK irregularly, limiting modern slavery protections for certain cohorts by permitting removal before victim identification is complete. Amends the Modern Slavery Act 2015 and narrows support entitlements, creating a significant interface between immigration enforcement and victim identification.
+As enacted, restricted modern slavery protections for people who entered the UK irregularly. The main modern slavery provisions (ss.22-28) were repealed on 2 December 2025 by s.41 of the Border Security, Asylum and Immigration Act 2025. Section 29, which would tighten public order disqualification under s.63 of the Nationality and Borders Act 2022, was not repealed and is shown as prospective (not yet in force) on legislation.gov.uk.
 
 ## Key Provisions
 
-ss. 21–28 (modern slavery provisions, disapplication of NRM protections, exceptions for cooperation with investigations)
+ss.16-28 (repealed 2 December 2025); s.29 (not repealed; prospective when checked on 24 December 2026)
 
 ## Tags
 
@@ -44,12 +44,14 @@ access: public
 local_file: "docs/victim-identification/legislation/uk-illegal-migration-act-2023.html"
 
 summary: >
-  Restricts NRM access for persons who entered the UK irregularly, limiting modern slavery
-  protections for certain cohorts by permitting removal before victim identification is
-  complete. Amends the Modern Slavery Act 2015 and narrows support entitlements, creating
-  a significant interface between immigration enforcement and victim identification.
+  As enacted, restricted modern slavery protections for people who entered the UK
+  irregularly. The main modern slavery provisions (ss.22-28) were repealed on 2 December
+  2025 by s.41 of the Border Security, Asylum and Immigration Act 2025. Section 29, which
+  would tighten public order disqualification under s.63 of the Nationality and Borders
+  Act 2022, was not repealed and is shown as prospective (not yet in force) on
+  legislation.gov.uk.
 
-key_pinpoint: "ss. 21–28 (modern slavery provisions, disapplication of NRM protections, exceptions for cooperation with investigations)"
+key_pinpoint: "ss.16-28 (repealed 2 December 2025); s.29 (not repealed; prospective when checked on 24 December 2026)"
 
 tags:
   - competent-authority-nrm

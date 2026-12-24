@@ -1,4 +1,4 @@
-# Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY, 2001)
+# Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY Appeals Chamber, 2002)
 
 | Field | Value |
 |---|---|
@@ -6,7 +6,7 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | International Criminal Tribunal for the former Yugoslavia |
-| **Date Issued** | 2001-06-12 |
+| **Date Issued** | 2002-06-12 |
 | **Status** | current |
 | **Access** | public |
 
@@ -16,7 +16,7 @@ ICTY Appeals Chamber landmark on enslavement as a crime against humanity. Define
 
 ## Key Provisions
 
-Paras 116-124 (definition of enslavement), paras 125-130 (indicators of enslavement including control of movement, psychological control, forced labour)
+Paras 117 (evolution of the concept of slavery), 119 (indicia of enslavement)
 
 ## Tags
 
@@ -30,12 +30,12 @@ Paras 116-124 (definition of enslavement), paras 125-130 (indicators of enslavem
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY, 2001)"
+title: "Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY Appeals Chamber, 2002)"
 jurisdiction: ICC
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "International Criminal Tribunal for the former Yugoslavia"
-date_issued: 2001-06-12
+date_issued: 2002-06-12
 status: current
 source_url: "https://www.icty.org/x/cases/kunarac/acjug/en/kun-aj020612e.pdf"
 access: public
@@ -45,10 +45,10 @@ docs_url: ""
 summary: >
   ICTY Appeals Chamber landmark on enslavement as a crime against humanity. Defined
   enslavement broadly to include modern forms of slavery — trafficking for sexual
-  exploitation, forced labour, and exercise of powers attaching to right of ownership.
-  Key international law authority on the elements of enslavement.
+  exploitation, forced labour, and exercise of powers attaching to right of ownership. Key
+  international law authority on the elements of enslavement.
 
-key_pinpoint: "Paras 116-124 (definition of enslavement), paras 125-130 (indicators of enslavement including control of movement, psychological control, forced labour)"
+key_pinpoint: "Paras 117 (evolution of the concept of slavery), 119 (indicia of enslavement)"
 
 tags:
   - definition-scope
@@ -56,6 +56,6 @@ tags:
   - element-means
   - element-purpose
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

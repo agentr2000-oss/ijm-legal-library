@@ -1,4 +1,4 @@
-# R v N; R v L [2019] EWCA Crim 984
+# R v N [2019] EWCA Crim 984
 
 | Field | Value |
 |---|---|
@@ -6,55 +6,56 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Court of Appeal (Criminal Division) |
-| **Date Issued** | 2019-06-06 |
+| **Date Issued** | 2019-06-07 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Key authority on the s.45 MSA 2015 defence. Court of Appeal held that the defence requires a nexus between the trafficking and the criminal offence, and that the reasonable person test must account for the victim's circumstances including age, trauma, and control by traffickers.
+Court of Appeal quashed a cannabis production conviction entered on a guilty plea because the case should have been adjourned for an NRM referral under CPS guidance, and a s.45 defence would probably have succeeded. The 'no realistic alternative' test must be applied to a reasonable person in the defendant's situation, including their history at the hands of traffickers.
 
 ## Key Provisions
 
-Paras 35-50 (nexus requirement), paras 51-60 (reasonable person test)
+Paras 40-46 (failure to refer; application of s.45(1)(d); conviction unsafe)
 
 ## Tags
 
-`statutory-defence-s45` · `defences` · `non-punishment-link`
+`statutory-defence-s45` · `non-punishment-link` · `competent-authority-nrm`
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2019/984.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2019/984)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v N; R v L [2019] EWCA Crim 984"
+title: "R v N [2019] EWCA Crim 984"
 jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
-date_issued: 2019-06-06
+date_issued: 2019-06-07
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2019/984.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2019/984"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Key authority on the s.45 MSA 2015 defence. Court of Appeal held that the defence
-  requires a nexus between the trafficking and the criminal offence, and that the
-  reasonable person test must account for the victim's circumstances including age,
-  trauma, and control by traffickers.
+  Court of Appeal quashed a cannabis production conviction entered on a guilty plea
+  because the case should have been adjourned for an NRM referral under CPS guidance, and
+  a s.45 defence would probably have succeeded. The 'no realistic alternative' test must
+  be applied to a reasonable person in the defendant's situation, including their history
+  at the hands of traffickers.
 
-key_pinpoint: "Paras 35-50 (nexus requirement), paras 51-60 (reasonable person test)"
+key_pinpoint: "Paras 40-46 (failure to refer; application of s.45(1)(d); conviction unsafe)"
 
 tags:
   - statutory-defence-s45
-  - defences
   - non-punishment-link
+  - competent-authority-nrm
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -1,4 +1,4 @@
-# Prajwala v Union of India, WP(C) 56/2004 (2015)
+# Prajwala v Union of India, WP(C) 56/2004 (Supreme Court of India, 9 December 2015)
 
 | Field | Value |
 |---|---|
@@ -6,75 +6,56 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Supreme Court of India |
-| **Date Issued** | 2015 |
+| **Date Issued** | 2015-12-09 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Supreme Court issued comprehensive directions on prevention, rescue, and rehabilitation of victims of sex trafficking. Ordered state-level anti-trafficking committees, standard operating procedures for rescue operations, and integration of anti-trafficking units with police.
+Supreme Court of India disposed of a long-running public interest petition on sex trafficking after recording government undertakings to set up an Organized Crime Investigative Agency and a committee to prepare comprehensive trafficking legislation, including a stronger victim protection protocol. The matter was later reopened, leading to the Court's 2026 judgment.
 
 ## Key Provisions
 
-Directions on rescue SOPs, anti-trafficking committees, rehabilitation protocols
+Paras 3-7 (undertakings, committee terms of reference and disposal)
 
 ## Tags
 
-`referral-pathway` · `first-responder-duties` · `sex-trafficking-indicators`
-
-## Access
-
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | national-court-db |
-| **Confidence** | likely-exists-needs-verification |
-
-### Retrieval Notes
-
-Search SCC Online for Prajwala v Union of India WP(C) 56/2004. Directions on sex trafficking victim rescue and rehabilitation.
+`referral-pathway` · `sex-trafficking-indicators` · `assistance-entitlements`
 
 ## Source
 
-[View source document](https://indiankanoon.org/doc/72aborationresource/)
+[View source document](https://indiankanoon.org/doc/90702391/)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Prajwala v Union of India, WP(C) 56/2004 (2015)"
+title: "Prajwala v Union of India, WP(C) 56/2004 (Supreme Court of India, 9 December 2015)"
 jurisdiction: IN
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Supreme Court of India"
-date_issued: 2015
+date_issued: 2015-12-09
 status: current
-source_url: "https://indiankanoon.org/doc/72aborationresource/"
-access: backend-needed
-
+source_url: "https://indiankanoon.org/doc/90702391/"
+access: public
 local_file: ""
 docs_url: ""
 
-backend_source: national-court-db
-backend_confidence: likely-exists-needs-verification
-retrieval_notes: >
-  Search SCC Online for Prajwala v Union of India WP(C) 56/2004. Directions on
-  sex trafficking victim rescue and rehabilitation.
-
 summary: >
-  Supreme Court issued comprehensive directions on prevention, rescue, and rehabilitation
-  of victims of sex trafficking. Ordered state-level anti-trafficking committees, standard
-  operating procedures for rescue operations, and integration of anti-trafficking units
-  with police.
+  Supreme Court of India disposed of a long-running public interest petition on sex
+  trafficking after recording government undertakings to set up an Organized Crime
+  Investigative Agency and a committee to prepare comprehensive trafficking legislation,
+  including a stronger victim protection protocol. The matter was later reopened, leading
+  to the Court's 2026 judgment.
 
-key_pinpoint: "Directions on rescue SOPs, anti-trafficking committees, rehabilitation protocols"
+key_pinpoint: "Paras 3-7 (undertakings, committee terms of reference and disposal)"
 
 tags:
   - referral-pathway
-  - first-responder-duties
   - sex-trafficking-indicators
+  - assistance-entitlements
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

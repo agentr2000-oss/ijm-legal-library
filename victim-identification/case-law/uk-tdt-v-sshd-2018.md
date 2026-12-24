@@ -12,19 +12,19 @@
 
 ## Summary
 
-Court of Appeal reviewed the NRM decision-making process and held that Competent Authority decisions on trafficking status must be made on the balance of probabilities with anxious scrutiny. Clarified procedural safeguards for trafficking victims in the NRM.
+Court of Appeal declared that the Home Secretary breached Article 4 ECHR by releasing a young Vietnamese potential trafficking victim from immigration detention without adequate measures to protect him from being re-trafficked. The protection duty arises once authorities have, or ought to have, a credible suspicion of trafficking, and is analysed separately from NRM guidance.
 
 ## Key Provisions
 
-Paras 25-40 (standard of proof for NRM decisions), paras 41-50 (procedural fairness requirements)
+Paras 17-18 (Article 4 duties and credible suspicion threshold), 31 (relationship with NRM guidance), 85 (children), 86 (declaration)
 
 ## Tags
 
-`competent-authority-nrm` · `referral-pathway` · `indicators-screening`
+`detention-immigration-interface` · `child-victim-identification` · `first-responder-duties` · `competent-authority-nrm`
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Civ/2018/1395.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1395)
 
 ---
 
@@ -37,23 +37,26 @@ document_type: judgment-opinion
 issuing_body: "Court of Appeal (Civil Division)"
 date_issued: 2018-06-19
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Civ/2018/1395.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1395"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Court of Appeal reviewed the NRM decision-making process and held that Competent Authority
-  decisions on trafficking status must be made on the balance of probabilities with anxious
-  scrutiny. Clarified procedural safeguards for trafficking victims in the NRM.
+  Court of Appeal declared that the Home Secretary breached Article 4 ECHR by releasing a
+  young Vietnamese potential trafficking victim from immigration detention without
+  adequate measures to protect him from being re-trafficked. The protection duty arises
+  once authorities have, or ought to have, a credible suspicion of trafficking, and is
+  analysed separately from NRM guidance.
 
-key_pinpoint: "Paras 25-40 (standard of proof for NRM decisions), paras 41-50 (procedural fairness requirements)"
+key_pinpoint: "Paras 17-18 (Article 4 duties and credible suspicion threshold), 31 (relationship with NRM guidance), 85 (children), 86 (declaration)"
 
 tags:
+  - detention-immigration-interface
+  - child-victim-identification
+  - first-responder-duties
   - competent-authority-nrm
-  - referral-pathway
-  - indicators-screening
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

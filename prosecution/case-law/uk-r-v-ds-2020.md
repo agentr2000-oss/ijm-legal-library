@@ -6,25 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Court of Appeal (Criminal Division) |
-| **Date Issued** | 2020-03-13 |
+| **Date Issued** | 2020-02-28 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Court of Appeal examined the application of the s. 45 Modern Slavery Act defence and the relationship between victim identification and non-punishment. Held that early identification of trafficking status is of paramount importance, and that a credible suspicion of trafficking must trigger a qualified assessment before any prosecution decision. The jury, not the judge on abuse of process, determines trafficking facts.
+Court of Appeal held that, since s.45 of the Modern Slavery Act 2015, whether a defendant is a trafficking victim is a question for the jury, and proceedings may be stayed only for abuse of process as conventionally defined. The Court of Appeal in R v AAD [2022] EWCA Crim 106 declined to accept its dictum that prosecuting without a rational basis for departing from a conclusive grounds decision cannot be an abuse.
 
 ## Key Provisions
 
-Paras. on s. 45 defence application, abuse of process arguments, and the nexus between victim identification and non-prosecution
+Paras 40-42 (role of the jury and limits of abuse of process), 47 (conclusion)
 
 ## Tags
 
-`non-punishment-link` · `indicators-screening` · `competent-authority-nrm` · `statutory-defence-s45` · `abuse-of-process`
+`statutory-defence-s45` · `abuse-of-process` · `non-punishment-link`
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2020/285.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2020/285)
 
 **Local copy:** `docs/victim-identification/case-law/uk-r-v-ds-2020.html`
 
@@ -37,27 +37,25 @@ jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
-date_issued: 2020-03-13
+date_issued: 2020-02-28
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2020/285.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2020/285"
 access: public
 local_file: "docs/victim-identification/case-law/uk-r-v-ds-2020.html"
 
 summary: >
-  Court of Appeal examined the application of the s. 45 Modern Slavery Act defence and
-  the relationship between victim identification and non-punishment. Held that early
-  identification of trafficking status is of paramount importance, and that a credible
-  suspicion of trafficking must trigger a qualified assessment before any prosecution
-  decision. The jury, not the judge on abuse of process, determines trafficking facts.
+  Court of Appeal held that, since s.45 of the Modern Slavery Act 2015, whether a
+  defendant is a trafficking victim is a question for the jury, and proceedings may be
+  stayed only for abuse of process as conventionally defined. The Court of Appeal in R v
+  AAD [2022] EWCA Crim 106 declined to accept its dictum that prosecuting without a
+  rational basis for departing from a conclusive grounds decision cannot be an abuse.
 
-key_pinpoint: "Paras. on s. 45 defence application, abuse of process arguments, and the nexus between victim identification and non-prosecution"
+key_pinpoint: "Paras 40-42 (role of the jury and limits of abuse of process), 47 (conclusion)"
 
 tags:
-  - non-punishment-link
-  - indicators-screening
-  - competent-authority-nrm
   - statutory-defence-s45
   - abuse-of-process
+  - non-punishment-link
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

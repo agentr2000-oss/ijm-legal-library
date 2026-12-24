@@ -12,19 +12,19 @@
 
 ## Summary
 
-Court of Appeal considered whether a trafficking victim who committed criminal offences under compulsion could rely on the s.45 Modern Slavery Act 2015 defence. Clarified the relationship between the statutory defence and the common law defence of duress, and the evidential threshold for raising s.45.
+Court of Appeal settled the burden of proof for the s.45 Modern Slavery Act 2015 defence. A defendant bears only an evidential burden on each element; the prosecution must then disprove one or more of them to the criminal standard, including where the defendant's age is in issue.
 
 ## Key Provisions
 
-Paras 20-35 (s.45 defence scope), paras 36-42 (relationship with duress)
+Paras 1 (issue), 40-44 (burden on age), 45 (conclusion on burden of proof)
 
 ## Tags
 
-`statutory-defence-s45` · `defences` · `non-punishment-link`
+`statutory-defence-s45` · `defences` · `evidence-corroboration`
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2018/667.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/667)
 
 ---
 
@@ -37,24 +37,24 @@ document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
 date_issued: 2018-03-28
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2018/667.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/667"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Court of Appeal considered whether a trafficking victim who committed criminal offences
-  under compulsion could rely on the s.45 Modern Slavery Act 2015 defence. Clarified the
-  relationship between the statutory defence and the common law defence of duress, and the
-  evidential threshold for raising s.45.
+  Court of Appeal settled the burden of proof for the s.45 Modern Slavery Act 2015
+  defence. A defendant bears only an evidential burden on each element; the prosecution
+  must then disprove one or more of them to the criminal standard, including where the
+  defendant's age is in issue.
 
-key_pinpoint: "Paras 20-35 (s.45 defence scope), paras 36-42 (relationship with duress)"
+key_pinpoint: "Paras 1 (issue), 40-44 (burden on age), 45 (conclusion on burden of proof)"
 
 tags:
   - statutory-defence-s45
   - defences
-  - non-punishment-link
+  - evidence-corroboration
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

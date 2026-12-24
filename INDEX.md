@@ -1,16 +1,16 @@
 # IJM Legal & Policy Resource Library — Index
 
-*Auto-generated on 2026-03-26 by `scripts/build-index.py`. Do not edit manually.*
+*Auto-generated on 2026-12-24 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 207**
+**Total entries: 205**
 
 | Jurisdiction | Count |
 |---|---|
 | UK | 44 |
 | US | 42 |
-| EU | 21 |
+| EU | 20 |
 | AU | 18 |
-| ECHR | 15 |
+| ECHR | 14 |
 | UNODC | 11 |
 | ILO | 9 |
 | IN | 8 |
@@ -139,7 +139,7 @@
   - Source file: [`docs/victim-identification/legislation/uk-nationality-borders-act-2022-pt5.html`](docs/victim-identification/legislation/uk-nationality-borders-act-2022-pt5.html)
 
 - 🔓 **[Illegal Migration Act 2023 (Modern Slavery Provisions)](https://www.legislation.gov.uk/ukpga/2023/37)** (act-statute, 2023-07-20)
-  - *Restricts NRM access for persons who entered the UK irregularly, limiting modern slavery protections for certain cohorts by permitting removal before victim identification is complete. Amends the Modern Slavery Act 2015 and narrows support entitlements, creating a significant interface between immigration enforcement and victim identification.
+  - *As enacted, restricted modern slavery protections for people who entered the UK irregularly. The main modern slavery provisions (ss.22-28) were repealed on 2 December 2025 by s.41 of the Border Security, Asylum and Immigration Act 2025. Section 29, which would tighten public order disqualification under s.63 of the Nationality and Borders Act 2022, was not repealed and is shown as prospective (not yet in force) on legislation.gov.uk.
 *
   - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/legislation/uk-illegal-migration-act-2023.md`](victim-identification/legislation/uk-illegal-migration-act-2023.md)
@@ -165,14 +165,12 @@
 *
   - Tags: `definition-scope`, `detention-immigration-interface`, `reflection-period-temporary-stay`
   - Entry: [`victim-identification/legislation/us-8-cfr-214-11.md`](victim-identification/legislation/us-8-cfr-214-11.md)
-  - Source file: [`docs/victim-identification/legislation/us-8-cfr-214-11.html`](docs/victim-identification/legislation/us-8-cfr-214-11.html)
 
 - 🔓 **[28 CFR Part 1100 — Trafficking in Persons (DOJ Regulation)](https://www.ecfr.gov/current/title-28/chapter-XI/part-1100)** (regulation-rule, 2002-04-12)
   - *DOJ coordination regulation implementing the TVPA's victim protection mandate. Defines roles and responsibilities of federal law enforcement for victim identification, requires training of personnel in recognising trafficking indicators, and sets procedures for protecting and providing services to victims in federal custody, including continued presence authorisation.
 *
   - Tags: `first-responder-duties`, `indicators-screening`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/legislation/us-28-cfr-1100.md`](victim-identification/legislation/us-28-cfr-1100.md)
-  - Source file: [`docs/victim-identification/legislation/us-28-cfr-1100.html`](docs/victim-identification/legislation/us-28-cfr-1100.html)
 
 - 🔓 **[Trafficking Victims Protection Reauthorization Act of 2003](https://www.congress.gov/bill/108th-congress/house-bill/2620)** (act-statute, 2003-12-19)
   - *First reauthorization of the TVPA. Enhanced victim protections by expanding T visa eligibility, added a civil cause of action allowing trafficking victims to sue their traffickers in federal court, and designated human trafficking as a RICO predicate offence, strengthening identification-to-prosecution pathways.
@@ -273,7 +271,7 @@
   - Source file: [`docs/victim-identification/case-law/echr-le-v-greece-2016.html`](docs/victim-identification/case-law/echr-le-v-greece-2016.html)
 
 - 🔓 **[J and Others v Austria, App. No. 58216/12 (ECtHR, 2017)](https://hudoc.echr.coe.int/eng?i=001-170388)** (judgment-opinion, 2017-01-17)
-  - *ECtHR examined obligations under Article 4 regarding identification and protection of trafficking victims brought to Austria as domestic workers by a diplomat. Court held that Austria had a procedural obligation to investigate credible claims of trafficking, even where the alleged perpetrator enjoyed diplomatic immunity.
+  - *ECtHR found no violation of Article 4 where Austria treated the applicants as potential trafficking victims as soon as they went to the police, but discontinued its investigation. Article 4 does not require States to provide universal jurisdiction over trafficking offences committed abroad.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/case-law/echr-j-v-austria-2017.md`](victim-identification/case-law/echr-j-v-austria-2017.md)
@@ -287,47 +285,40 @@
 
 **EU**
 
-- 🔓 **[CJEU Case C-268/21 — Preliminary Ruling on Trafficking Victim Identification](https://curia.europa.eu/juris/liste.jsf?num=C-268/21)** (judgment-opinion, 2023)
-  - *CJEU preliminary ruling addressing procedural aspects relevant to the identification and treatment of trafficking victims within judicial proceedings. Contributes to the developing body of CJEU case law interpreting EU anti-trafficking obligations under Directive 2011/36/EU.
-*
-  - Tags: `competent-authority-nrm`, `data-protection-confidentiality`
-  - Entry: [`victim-identification/case-law/eu-cjeu-c-268-21-2023.md`](victim-identification/case-law/eu-cjeu-c-268-21-2023.md)
-  - Source file: [`docs/victim-identification/case-law/eu-cjeu-c-268-21-2023.html`](docs/victim-identification/case-law/eu-cjeu-c-268-21-2023.html)
-
-- 🔓 **[CJEU Case C-66/22 — Residence Permits and Reflection Period under Directive 2004/81/EC](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:62021CJ0066)** (judgment-opinion, 2024)
-  - *CJEU judgment interpreting Article 6 of Directive 2004/81/EC on the reflection period granted to third-country national trafficking victims. Clarified that the reflection period must be afforded to suspected trafficking victims to allow recovery and informed decision-making on cooperation, and that expulsion measures — including Dublin transfers — are prohibited during this period.
+- 🔓 **[CJEU Case C-66/21, O.T.E. v Staatssecretaris van Justitie en Veiligheid — Reflection Period under Directive 2004/81/EC](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:62021CJ0066)** (judgment-opinion, 2022-10-20)
+  - *CJEU (Fourth Chamber) held that a Dublin III transfer is an 'expulsion order' under Directive 2004/81/EC and cannot be enforced against a third-country national during the Article 6(1) reflection period. A transfer decision may still be adopted, and preparatory steps taken, provided they do not deprive the reflection period of its effectiveness.
 *
   - Tags: `reflection-period-temporary-stay`, `detention-immigration-interface`, `referral-pathway`
-  - Entry: [`victim-identification/case-law/eu-cjeu-c-66-22-2024.md`](victim-identification/case-law/eu-cjeu-c-66-22-2024.md)
-  - Source file: [`docs/victim-identification/case-law/eu-cjeu-c-66-22-2024.html`](docs/victim-identification/case-law/eu-cjeu-c-66-22-2024.html)
+  - Entry: [`victim-identification/case-law/eu-cjeu-c-66-21-2022.md`](victim-identification/case-law/eu-cjeu-c-66-21-2022.md)
+  - Source file: [`docs/victim-identification/case-law/eu-cjeu-c-66-21-2022.html`](docs/victim-identification/case-law/eu-cjeu-c-66-21-2022.html)
 
 **IN**
 
-- 🔒 **[PUCL v State of Tamil Nadu & Others (2013)](https://indiankanoon.org/doc/135aborationexploitationindex/)** (judgment-opinion, 2013)
-  - *PIL addressing bonded and child labour in brick kilns across Tamil Nadu. Supreme Court directed implementation of the Bonded Labour System (Abolition) Act 1976, ordering surveys of brick kilns, identification and release of bonded labourers, and provision of rehabilitation benefits.
+- 🔓 **[Public Union for Civil Liberties v State of Tamil Nadu, WP(C) 3922/1985 (Supreme Court of India, 15 October 2012)](https://indiankanoon.org/doc/182418340/)** (judgment-opinion, 2012-10-15)
+  - *Supreme Court of India issued nationwide directions on identifying, releasing and rehabilitating bonded labourers under the Bonded Labour System (Abolition) Act 1976, including better survey methods, vigilance committees and duties on District Magistrates. It tasked the National Human Rights Commission with monitoring compliance.
 *
   - Tags: `indicators-screening`, `labour-exploitation-indicators`, `first-responder-duties`
-  - Entry: [`victim-identification/case-law/in-pucl-v-tamil-nadu-2013.md`](victim-identification/case-law/in-pucl-v-tamil-nadu-2013.md)
+  - Entry: [`victim-identification/case-law/in-pucl-v-tamil-nadu-2012.md`](victim-identification/case-law/in-pucl-v-tamil-nadu-2012.md)
 
-- 🔒 **[Prajwala v Union of India, WP(C) 56/2004 (2015)](https://indiankanoon.org/doc/72aborationresource/)** (judgment-opinion, 2015)
-  - *Supreme Court issued comprehensive directions on prevention, rescue, and rehabilitation of victims of sex trafficking. Ordered state-level anti-trafficking committees, standard operating procedures for rescue operations, and integration of anti-trafficking units with police.
+- 🔓 **[Prajwala v Union of India, WP(C) 56/2004 (Supreme Court of India, 9 December 2015)](https://indiankanoon.org/doc/90702391/)** (judgment-opinion, 2015-12-09)
+  - *Supreme Court of India disposed of a long-running public interest petition on sex trafficking after recording government undertakings to set up an Organized Crime Investigative Agency and a committee to prepare comprehensive trafficking legislation, including a stronger victim protection protocol. The matter was later reopened, leading to the Court's 2026 judgment.
 *
-  - Tags: `referral-pathway`, `first-responder-duties`, `sex-trafficking-indicators`
+  - Tags: `referral-pathway`, `sex-trafficking-indicators`, `assistance-entitlements`
   - Entry: [`victim-identification/case-law/in-prajwala-v-india-2015.md`](victim-identification/case-law/in-prajwala-v-india-2015.md)
 
 **UK**
 
-- 🔓 **[R v. N; R v. L [2012] EWCA Crim 189](https://www.bailii.org/ew/cases/EWCA/Crim/2012/189.html)** (judgment-opinion, 2012-02-21)
-  - *Foundational Court of Appeal guidance on the treatment of potential trafficking victims in the criminal justice system. Held that courts must investigate trafficking indicators before convicting potential victims, and that the CPS should apply the Palermo Protocol and ECAT obligations when deciding whether to prosecute. Precursor to the s. 45 statutory defence introduced by the Modern Slavery Act 2015.
+- 🔓 **[R v N; R v LE [2012] EWCA Crim 189](https://caselaw.nationalarchives.gov.uk/ewca/crim/2012/189)** (judgment-opinion, 2012-02-20)
+  - *Court of Appeal considered Article 26 of the Council of Europe Anti-Trafficking Convention in the cases of two young Vietnamese defendants convicted of cannabis cultivation. It dismissed both conviction appeals, finding that the decisions to prosecute were not an abuse of process on the evidence, but reduced both sentences. A pre-s.45 authority on non-punishment.
 *
   - Tags: `non-punishment-link`, `indicators-screening`, `first-responder-duties`
   - Entry: [`victim-identification/case-law/uk-r-v-n-r-v-l-2012.md`](victim-identification/case-law/uk-r-v-n-r-v-l-2012.md)
   - Source file: [`docs/victim-identification/case-law/uk-r-v-n-r-v-l-2012.html`](docs/victim-identification/case-law/uk-r-v-n-r-v-l-2012.html)
 
-- 🔓 **[R (TDT) v Secretary of State for the Home Department [2018] EWCA Civ 1395](https://www.bailii.org/ew/cases/EWCA/Civ/2018/1395.html)** (judgment-opinion, 2018-06-19)
-  - *Court of Appeal reviewed the NRM decision-making process and held that Competent Authority decisions on trafficking status must be made on the balance of probabilities with anxious scrutiny. Clarified procedural safeguards for trafficking victims in the NRM.
+- 🔓 **[R (TDT) v Secretary of State for the Home Department [2018] EWCA Civ 1395](https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1395)** (judgment-opinion, 2018-06-19)
+  - *Court of Appeal declared that the Home Secretary breached Article 4 ECHR by releasing a young Vietnamese potential trafficking victim from immigration detention without adequate measures to protect him from being re-trafficked. The protection duty arises once authorities have, or ought to have, a credible suspicion of trafficking, and is analysed separately from NRM guidance.
 *
-  - Tags: `competent-authority-nrm`, `referral-pathway`, `indicators-screening`
+  - Tags: `detention-immigration-interface`, `child-victim-identification`, `first-responder-duties`, `competent-authority-nrm`
   - Entry: [`victim-identification/case-law/uk-tdt-v-sshd-2018.md`](victim-identification/case-law/uk-tdt-v-sshd-2018.md)
 
 - 🔓 **[MS (Pakistan) v. SSHD [2020] UKSC 9](https://www.supremecourt.uk/cases/uksc-2018-0159)** (judgment-opinion, 2020-03-18)
@@ -337,8 +328,8 @@
   - Entry: [`victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.md`](victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.md)
   - Source file: [`docs/victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.html`](docs/victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.html)
 
-- 🔒 **MN and Others v. SSHD [2020] EWCA Civ 1746 (NRM Decisions)** (judgment-opinion, 2020-12-21)
-  - *Court of Appeal challenge to the NRM decision-making process and the Competent Authority's standard of proof for victim identification. Held that the Competent Authority must properly engage with expert evidence and give adequate reasons when rejecting claims of trafficking, reinforcing procedural fairness standards in conclusive grounds decisions.
+- 🔓 **[MN v SSHD; IXU v SSHD [2020] EWCA Civ 1746 (NRM Decisions)](https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/1746)** (judgment-opinion, 2020-12-21)
+  - *Court of Appeal rejected the argument that deciding conclusive grounds on the balance of probabilities is unlawful, but allowed both appeals on other grounds and quashed the Competent Authority's decisions, including for its wrong approach to expert evidence when assessing credibility. Each application had to be decided afresh by a different decision-maker.
 *
   - Tags: `competent-authority-nrm`, `indicators-screening`, `referral-pathway`
   - Entry: [`victim-identification/case-law/uk-mn-others-v-sshd.md`](victim-identification/case-law/uk-mn-others-v-sshd.md)
@@ -569,7 +560,6 @@
 *
   - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/us-dol-forced-labour-indicators.md`](victim-identification/operational-guidance/us-dol-forced-labour-indicators.md)
-  - Source file: [`docs/victim-identification/operational-guidance/us-dol-forced-labour-indicators.html`](docs/victim-identification/operational-guidance/us-dol-forced-labour-indicators.html)
 
 - 🔓 **[HHS OTIP Adult Human Trafficking Screening Tool and Guide / Look-Beneath-the-Surface](https://www.acf.hhs.gov/otip/toolkit/adult-human-trafficking-screening-tool-and-guide)** (toolkit-manual, 2018)
   - *Survivor-centred, trauma-informed screening tool developed by HHS OTIP for use by healthcare, behavioural health, and social services professionals to assess patients or clients for trafficking victimisation or risk of trafficking. Part of the broader Look-Beneath-the-Surface public awareness campaign providing multilingual outreach materials and hotline information.
@@ -765,7 +755,6 @@
 *
   - Tags: `indicators-screening`, `competent-authority-nrm`, `referral-pathway`
   - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
-  - Source file: [`docs/victim-identification/policy-commentary/us-state-dept-tip-report-methodology.html`](docs/victim-identification/policy-commentary/us-state-dept-tip-report-methodology.html)
 
 - 🔓 **[Shared Hope International — State Report Cards & Legislative Framework](https://sharedhope.org/resources/policy-research-resources/)** (report, unknown)
   - *Annual state-by-state grading (A–F) of US laws protecting child sex trafficking victims. 41-component framework. National State Law Surveys. Seeking Justice Toolkit on eliminating criminal liability of minors. Essential for comparative US state analysis.
@@ -1029,7 +1018,7 @@
 **ECHR**
 
 - 🔓 **[C.N. and V. v France, App. No. 67724/09 (ECtHR, 2012)](https://hudoc.echr.coe.int/eng?i=001-114032)** (judgment-opinion, 2012-10-11)
-  - *ECtHR found France in violation of Article 4 for failing to investigate domestic servitude of two Burundian sisters. Court distinguished forced labour from servitude, holding that servitude involves a particularly serious denial of freedom where victims feel their condition is permanent and unlikely to change.
+  - *ECtHR found that France violated Article 4 in respect of the first applicant, one of two Burundian sisters made to work in their aunt's household, by lacking a legal framework to combat servitude and forced labour effectively. It found no violation of the duty to investigate, and no violation in respect of the second applicant.
 *
   - Tags: `element-means`, `element-purpose`, `labour-exploitation-indicators`, `definition-scope`
   - Entry: [`prosecution/case-law/echr-cn-v-france-2012.md`](prosecution/case-law/echr-cn-v-france-2012.md)
@@ -1047,19 +1036,20 @@
   - Tags: `element-means`, `labour-exploitation-indicators`, `definition-scope`
   - Entry: [`prosecution/case-law/echr-zoletic-v-azerbaijan-2021.md`](prosecution/case-law/echr-zoletic-v-azerbaijan-2021.md)
 
-- 🔓 **[F.M. and Others v Russia, App. No. 46158/19 (ECtHR, 2024)](https://hudoc.echr.coe.int/eng?i=001-230874)** (judgment-opinion, 2024)
-  - *ECtHR found Russia violated Article 4 for failing to investigate labour trafficking of Central Asian migrant workers in construction. Court reiterated the operational duty to identify trafficking situations and the procedural obligation to conduct effective investigations.
+- 🔓 **[F.M. and Others v Russia, App. Nos. 71671/16 and 40190/18 (ECtHR, 2024)](https://hudoc.echr.coe.int/eng?i=001-238319)** (judgment-opinion, 2024-12-10)
+  - *ECtHR found Russia violated Article 4, in its substantive and procedural limbs, and Article 14 taken with Article 4, over the trafficking and servitude of women migrant workers from Kazakhstan and Uzbekistan in Moscow convenience stores. Russia lacked an adequate legal framework, failed to identify and protect the applicants as potential victims, and did not investigate credible allegations.
 *
-  - Tags: `element-means`, `labour-exploitation-indicators`, `definition-scope`
+  - Tags: `definition-scope`, `labour-exploitation-indicators`, `first-responder-duties`, `cross-border-referral-return`
   - Entry: [`prosecution/case-law/echr-fm-v-russia-2024.md`](prosecution/case-law/echr-fm-v-russia-2024.md)
+  - Source file: [`docs/prosecution/case-law/echr-fm-v-russia-2024.html`](docs/prosecution/case-law/echr-fm-v-russia-2024.html)
 
 **ICC**
 
-- 🔓 **[Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY, 2001)](https://www.icty.org/x/cases/kunarac/acjug/en/kun-aj020612e.pdf)** (judgment-opinion, 2001-06-12)
+- 🔓 **[Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY Appeals Chamber, 2002)](https://www.icty.org/x/cases/kunarac/acjug/en/kun-aj020612e.pdf)** (judgment-opinion, 2002-06-12)
   - *ICTY Appeals Chamber landmark on enslavement as a crime against humanity. Defined enslavement broadly to include modern forms of slavery — trafficking for sexual exploitation, forced labour, and exercise of powers attaching to right of ownership. Key international law authority on the elements of enslavement.
 *
   - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
-  - Entry: [`prosecution/case-law/icc-kunarac-2001.md`](prosecution/case-law/icc-kunarac-2001.md)
+  - Entry: [`prosecution/case-law/icc-kunarac-2002.md`](prosecution/case-law/icc-kunarac-2002.md)
 
 - 🔓 **[Prosecutor v Bosco Ntaganda, ICC-01/04-02/06 (ICC, 2019)](https://www.icc-cpi.int/court-record/icc-01/04-02/06-2359)** (judgment-opinion, 2019-07-08)
   - *ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.
@@ -1075,19 +1065,19 @@
 
 **IN**
 
-- 🔓 **[Sanjit Roy v State of Rajasthan, AIR 1983 SC 328](https://indiankanoon.org/doc/1373790/)** (judgment-opinion, 1983)
+- 🔓 **[Sanjit Roy v State of Rajasthan, AIR 1983 SC 328](https://indiankanoon.org/doc/1150530/)** (judgment-opinion, 1983-01-20)
   - *Supreme Court held that paying wages below the minimum wage under famine relief works constitutes 'forced labour' prohibited under Article 23 of the Constitution. Established that economic compulsion can vitiate consent to work, making it forced labour even absent physical coercion.
 *
   - Tags: `element-means`, `consent-irrelevance`, `labour-exploitation-indicators`
   - Entry: [`prosecution/case-law/in-sanjit-roy-1983.md`](prosecution/case-law/in-sanjit-roy-1983.md)
 
-- 🔓 **[Bandhua Mukti Morcha v Union of India, AIR 1984 SC 802](https://indiankanoon.org/doc/595099/)** (judgment-opinion, 1984)
+- 🔓 **[Bandhua Mukti Morcha v Union of India, AIR 1984 SC 802](https://indiankanoon.org/doc/595099/)** (judgment-opinion, 1983-12-16)
   - *LANDMARK Indian SC PIL case. Held: bonded labour includes any forced labour from economic compulsion incl. debt bondage without formal agreements; onus on employer to disprove; State must proactively identify, release, rehabilitate. Expanded Art. 21 to include dignity, minimum wages, shelter.
 *
   - Tags: `definition-scope`, `labour-exploitation-indicators`, `element-means`
   - Entry: [`prosecution/case-law/in-bandhua-mukti-morcha-1984.md`](prosecution/case-law/in-bandhua-mukti-morcha-1984.md)
 
-- 🔓 **[Vishal Jeet v Union of India, AIR 1990 SC 1412](https://indiankanoon.org/doc/1539371/)** (judgment-opinion, 1990)
+- 🔓 **[Vishal Jeet v Union of India, AIR 1990 SC 1412](https://indiankanoon.org/doc/653695/)** (judgment-opinion, 1990-05-02)
   - *PIL petition on the exploitation of women and children in prostitution. Supreme Court issued directions to state governments for rescue and rehabilitation of sex trafficking victims, setting up advisory committees. Early authority recognising state obligations to combat trafficking under Article 23.
 *
   - Tags: `element-purpose`, `sex-trafficking-indicators`, `referral-pathway`
@@ -1095,28 +1085,28 @@
 
 **UK**
 
-- 🔓 **[R v Joseph & Others [2017] EWCA Crim 36](https://www.bailii.org/ew/cases/EWCA/Crim/2017/36.html)** (judgment-opinion, 2017-01-26)
-  - *Landmark appeal on conspiracy to traffic for labour exploitation. Court of Appeal clarified the meaning of 'exploitation' under MSA 2015 s.3, holding that it encompasses a broad range of conduct and the jury must assess whether the arrangement amounted to exploitation in context.
+- 🔓 **[R v Joseph & Others [2017] EWCA Crim 36](https://caselaw.nationalarchives.gov.uk/ewca/crim/2017/36)** (judgment-opinion, 2017-02-09)
+  - *Court of Appeal guidance, in six conjoined cases, on trafficking victims who commit offences and cannot rely on s.45 of the Modern Slavery Act 2015 because it is not retrospective. The court declined to widen the law of duress, and confirmed that the CPS discretion to prosecute and the court's power to stay for abuse of process continue to give effect to the non-punishment obligation in such cases.
 *
-  - Tags: `element-purpose`, `element-act`, `labour-exploitation-indicators`
+  - Tags: `non-punishment-link`, `defences`, `abuse-of-process`, `statutory-defence-s45`
   - Entry: [`prosecution/case-law/uk-r-v-joseph-2017.md`](prosecution/case-law/uk-r-v-joseph-2017.md)
 
-- 🔓 **[MK v R [2018] EWCA Crim 667](https://www.bailii.org/ew/cases/EWCA/Crim/2018/667.html)** (judgment-opinion, 2018-03-28)
-  - *Court of Appeal considered whether a trafficking victim who committed criminal offences under compulsion could rely on the s.45 Modern Slavery Act 2015 defence. Clarified the relationship between the statutory defence and the common law defence of duress, and the evidential threshold for raising s.45.
+- 🔓 **[MK v R [2018] EWCA Crim 667](https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/667)** (judgment-opinion, 2018-03-28)
+  - *Court of Appeal settled the burden of proof for the s.45 Modern Slavery Act 2015 defence. A defendant bears only an evidential burden on each element; the prosecution must then disprove one or more of them to the criminal standard, including where the defendant's age is in issue.
 *
-  - Tags: `statutory-defence-s45`, `defences`, `non-punishment-link`
+  - Tags: `statutory-defence-s45`, `defences`, `evidence-corroboration`
   - Entry: [`prosecution/case-law/uk-mk-v-r-2018.md`](prosecution/case-law/uk-mk-v-r-2018.md)
 
-- 🔓 **[R v N; R v L [2019] EWCA Crim 984](https://www.bailii.org/ew/cases/EWCA/Crim/2019/984.html)** (judgment-opinion, 2019-06-06)
-  - *Key authority on the s.45 MSA 2015 defence. Court of Appeal held that the defence requires a nexus between the trafficking and the criminal offence, and that the reasonable person test must account for the victim's circumstances including age, trauma, and control by traffickers.
+- 🔓 **[R v N [2019] EWCA Crim 984](https://caselaw.nationalarchives.gov.uk/ewca/crim/2019/984)** (judgment-opinion, 2019-06-07)
+  - *Court of Appeal quashed a cannabis production conviction entered on a guilty plea because the case should have been adjourned for an NRM referral under CPS guidance, and a s.45 defence would probably have succeeded. The 'no realistic alternative' test must be applied to a reasonable person in the defendant's situation, including their history at the hands of traffickers.
 *
-  - Tags: `statutory-defence-s45`, `defences`, `non-punishment-link`
+  - Tags: `statutory-defence-s45`, `non-punishment-link`, `competent-authority-nrm`
   - Entry: [`prosecution/case-law/uk-r-v-n-2019.md`](prosecution/case-law/uk-r-v-n-2019.md)
 
-- 🔓 **[R v. DS [2020] EWCA Crim 285](https://www.bailii.org/ew/cases/EWCA/Crim/2020/285.html)** (judgment-opinion, 2020-03-13)
-  - *Court of Appeal examined the application of the s. 45 Modern Slavery Act defence and the relationship between victim identification and non-punishment. Held that early identification of trafficking status is of paramount importance, and that a credible suspicion of trafficking must trigger a qualified assessment before any prosecution decision. The jury, not the judge on abuse of process, determines trafficking facts.
+- 🔓 **[R v. DS [2020] EWCA Crim 285](https://caselaw.nationalarchives.gov.uk/ewca/crim/2020/285)** (judgment-opinion, 2020-02-28)
+  - *Court of Appeal held that, since s.45 of the Modern Slavery Act 2015, whether a defendant is a trafficking victim is a question for the jury, and proceedings may be stayed only for abuse of process as conventionally defined. The Court of Appeal in R v AAD [2022] EWCA Crim 106 declined to accept its dictum that prosecuting without a rational basis for departing from a conclusive grounds decision cannot be an abuse.
 *
-  - Tags: `non-punishment-link`, `indicators-screening`, `competent-authority-nrm`, `statutory-defence-s45`, `abuse-of-process`
+  - Tags: `statutory-defence-s45`, `abuse-of-process`, `non-punishment-link`
   - Entry: [`prosecution/case-law/uk-r-v-ds-2020.md`](prosecution/case-law/uk-r-v-ds-2020.md)
   - Source file: [`docs/victim-identification/case-law/uk-r-v-ds-2020.html`](docs/victim-identification/case-law/uk-r-v-ds-2020.html)
 
@@ -1126,23 +1116,23 @@
   - Tags: `statutory-defence-s45`, `evidence-corroboration`
   - Entry: [`prosecution/case-law/uk-r-v-brecani-2021.md`](prosecution/case-law/uk-r-v-brecani-2021.md)
 
-- 🔓 **[VCL and AN v. United Kingdom [2021] ECHR 77587/12](https://hudoc.echr.coe.int/eng?i=001-208322)** (judgment-opinion, 2021-02-16)
+- 🔓 **[V.C.L. and A.N. v. United Kingdom, App. Nos. 77587/12 and 74603/12 (ECtHR, 2021)](https://hudoc.echr.coe.int/eng?i=001-207927)** (judgment-opinion, 2021-02-16)
   - *The ECtHR held that the UK violated Article 4 ECHR by failing to identify two Vietnamese children as victims of trafficking before prosecuting them for cannabis cultivation offences. Establishes that once authorities are aware of a credible suspicion of trafficking, the individual must be assessed by a qualified person before any prosecution decision is taken.
 *
   - Tags: `child-victim-identification`, `non-punishment-link`, `indicators-screening`, `competent-authority-nrm`, `abuse-of-process`
   - Entry: [`prosecution/case-law/uk-vcl-an-v-uk-2021.md`](prosecution/case-law/uk-vcl-an-v-uk-2021.md)
   - Source file: [`docs/victim-identification/case-law/uk-vcl-an-v-uk-2021.html`](docs/victim-identification/case-law/uk-vcl-an-v-uk-2021.html)
 
-- 🔓 **[R v AAD, AAH, AAI [2022] EWCA Crim 106](https://www.bailii.org/ew/cases/EWCA/Crim/2022/106.html)** (judgment-opinion, 2022)
-  - *Essential CoA guidance. Restores abuse of process jurisdiction (overturning DS). SCA decisions inadmissible before jury (Brecani upheld) BUT admissible on appeal and in abuse of process. Principle of finality does not apply in guilty plea cases where defendant is trafficking victim. Found Art. 4 breaches where no proper investigation occurred.
+- 🔓 **[R v AAD, AAH, AAI [2022] EWCA Crim 106](https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/106)** (judgment-opinion, 2022)
+  - *Court of Appeal guidance confirming that a stay for (limb two) abuse of process remains available in principle in all trafficking-victim cases after the Modern Slavery Act 2015, declining to follow the contrary dictum in R v DS. Conclusive grounds decisions, generally inadmissible at trial under Brecani, can be received on appeal; the court described its comments on abuse of process as obiter but fully argued.
 *
   - Tags: `statutory-defence-s45`, `abuse-of-process`, `non-punishment-link`
   - Entry: [`prosecution/case-law/uk-r-v-aad-2022.md`](prosecution/case-law/uk-r-v-aad-2022.md)
 
-- 🔓 **[Basfar v Wong [2022] UKSC 20](https://www.bailii.org/uk/cases/UKSC/2022/20.html)** (judgment-opinion, 2022-06-01)
-  - *Supreme Court held that a victim of domestic servitude could bring a civil claim against her employer/trafficker under the Modern Slavery Act 2015 s.8, even where the exploitation occurred before the Act came into force. Clarified the definition of servitude and forced labour under Article 4 ECHR as incorporated into domestic law.
+- 🔓 **[Basfar v Wong [2022] UKSC 20](https://caselaw.nationalarchives.gov.uk/uksc/2022/20)** (judgment-opinion, 2022-07-06)
+  - *Supreme Court held, by a majority, that exploiting a domestic worker in circumstances of modern slavery for personal profit is a 'commercial activity' within Article 31(1)(c) of the Vienna Convention on Diplomatic Relations. On the assumed facts a serving diplomat therefore had no immunity from the worker's employment tribunal claim; ordinary employment of a domestic worker is not covered by the exception.
 *
-  - Tags: `element-means`, `element-purpose`, `civil-remedy`, `labour-exploitation-indicators`
+  - Tags: `civil-remedy`, `labour-exploitation-indicators`, `definition-scope`
   - Entry: [`prosecution/case-law/uk-basfar-v-wong-2022.md`](prosecution/case-law/uk-basfar-v-wong-2022.md)
 
 **US**
@@ -1383,17 +1373,12 @@
 
 **ECHR**
 
-- 🔓 **[Krachunova v Bulgaria — Compensation as Article 4 Obligation (ECtHR, 2023)](https://hudoc.echr.coe.int/eng?i=001-225358)** (judgment-opinion, 2023-06-27)
-  - *ECtHR landmark establishing that the positive obligation under Article 4 ECHR includes ensuring trafficking victims have effective access to compensation. Bulgaria failed to provide adequate mechanisms for the applicant to obtain compensation from her traffickers, violating Article 4.
+- 🔓 **[Krachunova v Bulgaria, App. No. 18269/18 (ECtHR, 2023)](https://hudoc.echr.coe.int/eng?i=001-229129)** (judgment-opinion, 2023-11-28)
+  - *ECtHR held for the first time that Article 4 ECHR obliges States to enable trafficking victims to claim compensation from their traffickers for lost earnings. Bulgaria violated Article 4 when its courts dismissed the applicant's claim because the earnings came from prostitution.
 *
-  - Tags: `compensation-fund`, `reparation-order`, `civil-remedy`
-  - Entry: [`victim-compensation/case-law/echr-krachunova-compensation-2023.md`](victim-compensation/case-law/echr-krachunova-compensation-2023.md)
-
-- 🔓 **[Krachunova v Bulgaria, App. No. 18269/18 (ECtHR, 2023)](https://hudoc.echr.coe.int/eng?i=001-225358)** (judgment-opinion, 2023-06-27)
-  - *ECtHR held that Article 4 ECHR entails a positive obligation to provide effective access to compensation for trafficking victims. Bulgaria's failure to enable the applicant to obtain compensation from her traffickers violated her rights. Landmark on the right to compensation as an element of Art. 4 protection.
-*
-  - Tags: `compensation-fund`, `reparation-order`, `civil-remedy`
+  - Tags: `civil-remedy`, `reparation-order`
   - Entry: [`victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.md`](victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.md)
+  - Source file: [`docs/victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html`](docs/victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html)
 
 **UK**
 
@@ -1501,23 +1486,23 @@
 
 **UK**
 
-- 🔒 **R v Iyamu — Sentencing Remarks [2017] (Central Criminal Court)** (judgment-opinion, 2017-12-01)
-  - *Trial judge's sentencing remarks imposing 18 years for conspiracy to arrange travel for sexual exploitation of Nigerian women through juju rituals. Detailed analysis of culpability and harm factors, including exploitation of vulnerability, multiple victims, and sustained offending.
+- 🔒 **R v Iyamu — Sentencing Remarks (Birmingham Crown Court, 4 July 2018)** (judgment-opinion, 2018-07-04)
+  - *Trial judge's remarks imposing a total of 14 years' imprisonment on five counts of arranging or facilitating travel for exploitation (s.2 Modern Slavery Act 2015) and one of perverting the course of justice. The Court of Appeal later found the sentence unduly lenient and increased it to 18 years.
 *
-  - Tags: `sentencing-principles`, `element-means`, `sex-trafficking-indicators`
+  - Tags: `sentencing-principles`, `sex-trafficking-indicators`
   - Entry: [`sentencing/case-law/uk-r-v-iyamu-sentencing-2018.md`](sentencing/case-law/uk-r-v-iyamu-sentencing-2018.md)
 
-- 🔓 **[R v Iyamu [2018] EWCA Crim 2166](https://www.bailii.org/ew/cases/EWCA/Crim/2018/2166.html)** (judgment-opinion, 2018-10-05)
-  - *Court of Appeal upheld 18-year sentence for conspiracy to arrange travel for sexual exploitation. Iyamu recruited Nigerian women through juju rituals and arranged their transport to Europe. Key sentencing authority on culpability factors in trafficking for sexual exploitation.
+- 🔓 **[R v Iyamu [2018] EWCA Crim 2166](https://caselaw.nationalarchives.gov.uk/ewca/crim/2018/2166)** (judgment-opinion, 2018-09-20)
+  - *On a reference by the Solicitor General, the Court of Appeal increased a total sentence of 14 years to 18 years (17 years concurrent on five trafficking counts under s.2 Modern Slavery Act 2015, plus one year for perverting the course of justice). Key authority on culpability, harm and deterrence in trafficking for sexual exploitation, decided before the 2021 definitive guideline.
 *
-  - Tags: `sentencing-principles`, `element-act`, `element-means`, `sex-trafficking-indicators`
+  - Tags: `sentencing-principles`, `sentencing-penalty`, `sex-trafficking-indicators`
   - Entry: [`sentencing/case-law/uk-r-v-iyamu-2018.md`](sentencing/case-law/uk-r-v-iyamu-2018.md)
 
 ### Operational Guidance
 
 **UK**
 
-- 🔓 **[Sentencing Council: Modern Slavery, Human Trafficking and Slavery, Servitude and Forced or Compulsory Labour — Definitive Guideline (2021)](https://www.sentencingcouncil.org.uk/overarching-guides/crown-court/item/modern-slavery/)** (guideline-sop, 2021-10-01)
+- 🔓 **[Sentencing Council: Modern Slavery, Human Trafficking and Slavery, Servitude and Forced or Compulsory Labour — Definitive Guideline (2021)](https://sentencingcouncil.org.uk/guidelines/slavery-servitude-and-forced-or-compulsory-labour-human-trafficking/)** (guideline-sop, 2021-10-01)
   - *Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and starting points. Key resource for prosecutors and judges on sentencing modern slavery offences.
 *
   - Tags: `sentencing-guidelines`, `sentencing-principles`

@@ -1,4 +1,4 @@
-# R v. N; R v. L [2012] EWCA Crim 189
+# R v N; R v LE [2012] EWCA Crim 189
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Court of Appeal (Criminal Division) |
-| **Date Issued** | 2012-02-21 |
+| **Date Issued** | 2012-02-20 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Foundational Court of Appeal guidance on the treatment of potential trafficking victims in the criminal justice system. Held that courts must investigate trafficking indicators before convicting potential victims, and that the CPS should apply the Palermo Protocol and ECAT obligations when deciding whether to prosecute. Precursor to the s. 45 statutory defence introduced by the Modern Slavery Act 2015.
+Court of Appeal considered Article 26 of the Council of Europe Anti-Trafficking Convention in the cases of two young Vietnamese defendants convicted of cannabis cultivation. It dismissed both conviction appeals, finding that the decisions to prosecute were not an abuse of process on the evidence, but reduced both sentences. A pre-s.45 authority on non-punishment.
 
 ## Key Provisions
 
-Paras. 7–13 (duty to investigate trafficking indicators), paras. 20–24 (CPS obligations and Article 26 ECAT)
+Paras 17-18 (principles and Article 26), 91-93 (N), 111-113 (Le)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Paras. 7–13 (duty to investigate trafficking indicators), paras. 20–24 (CPS 
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2012/189.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2012/189)
 
 **Local copy:** `docs/victim-identification/case-law/uk-r-v-n-r-v-l-2012.html`
 
@@ -32,25 +32,25 @@ Paras. 7–13 (duty to investigate trafficking indicators), paras. 20–24 (CPS 
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v. N; R v. L [2012] EWCA Crim 189"
+title: "R v N; R v LE [2012] EWCA Crim 189"
 jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
-date_issued: 2012-02-21
+date_issued: 2012-02-20
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2012/189.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2012/189"
 access: public
 local_file: "docs/victim-identification/case-law/uk-r-v-n-r-v-l-2012.html"
 
 summary: >
-  Foundational Court of Appeal guidance on the treatment of potential trafficking victims
-  in the criminal justice system. Held that courts must investigate trafficking indicators
-  before convicting potential victims, and that the CPS should apply the Palermo Protocol
-  and ECAT obligations when deciding whether to prosecute. Precursor to the s. 45 statutory
-  defence introduced by the Modern Slavery Act 2015.
+  Court of Appeal considered Article 26 of the Council of Europe Anti-Trafficking
+  Convention in the cases of two young Vietnamese defendants convicted of cannabis
+  cultivation. It dismissed both conviction appeals, finding that the decisions to
+  prosecute were not an abuse of process on the evidence, but reduced both sentences. A
+  pre-s.45 authority on non-punishment.
 
-key_pinpoint: "Paras. 7–13 (duty to investigate trafficking indicators), paras. 20–24 (CPS obligations and Article 26 ECAT)"
+key_pinpoint: "Paras 17-18 (principles and Article 26), 91-93 (N), 111-113 (Le)"
 
 tags:
   - non-punishment-link

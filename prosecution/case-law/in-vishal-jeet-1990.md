@@ -6,7 +6,7 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Supreme Court of India |
-| **Date Issued** | 1990 |
+| **Date Issued** | 1990-05-02 |
 | **Status** | current |
 | **Access** | public |
 
@@ -24,7 +24,7 @@ Directions to states (rescue operations, advisory committees, rehabilitation)
 
 ## Source
 
-[View source document](https://indiankanoon.org/doc/1539371/)
+[View source document](https://indiankanoon.org/doc/653695/)
 
 ---
 
@@ -35,11 +35,10 @@ jurisdiction: IN
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Supreme Court of India"
-date_issued: 1990
+date_issued: 1990-05-02
 status: current
-source_url: "https://indiankanoon.org/doc/1539371/"
+source_url: "https://indiankanoon.org/doc/653695/"
 access: public
-
 local_file: ""
 docs_url: ""
 
@@ -56,6 +55,6 @@ tags:
   - sex-trafficking-indicators
   - referral-pathway
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

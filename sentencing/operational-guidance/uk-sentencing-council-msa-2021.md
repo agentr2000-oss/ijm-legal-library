@@ -24,7 +24,7 @@ Step 1 (culpability categories), Step 2 (harm categories and starting points), a
 
 ## Source
 
-[View source document](https://www.sentencingcouncil.org.uk/overarching-guides/crown-court/item/modern-slavery/)
+[View source document](https://sentencingcouncil.org.uk/guidelines/slavery-servitude-and-forced-or-compulsory-labour-human-trafficking/)
 
 ---
 
@@ -37,13 +37,16 @@ document_type: guideline-sop
 issuing_body: "Sentencing Council for England and Wales"
 date_issued: 2021-10-01
 status: current
-source_url: "https://www.sentencingcouncil.org.uk/overarching-guides/crown-court/item/modern-slavery/"
+source_url: "https://sentencingcouncil.org.uk/guidelines/slavery-servitude-and-forced-or-compulsory-labour-human-trafficking/"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and starting points. Key resource for prosecutors and judges on sentencing modern slavery offences.
+  Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out
+  culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and
+  starting points. Key resource for prosecutors and judges on sentencing modern slavery
+  offences.
 
 key_pinpoint: "Step 1 (culpability categories), Step 2 (harm categories and starting points), aggravating factors (vulnerability of victims, financial gain)"
 
@@ -51,6 +54,6 @@ tags:
   - sentencing-guidelines
   - sentencing-principles
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -61,7 +61,7 @@ ijm-legal-library/
 │       └── validate.yml       ← CI: validates on every push/PR
 ├── docs/                      ← downloaded source documents (PDFs, HTML)
 │   └── (mirrors entry folder structure)
-├── victim-identification/     ← Thematic folder 1 (active)
+├── victim-identification/              ← NRM, indicators, first responder duties
 │   ├── legislation/
 │   ├── case-law/
 │   ├── prosecution-procedure/
@@ -69,8 +69,12 @@ ijm-legal-library/
 │   ├── policy-commentary/
 │   ├── journal-articles/
 │   └── global-regional/
-├── elements-defences/         ← Thematic folder 2 (future)
-└── international-cooperation/ ← Thematic folder 3 (future)
+├── prosecution/                        ← Offence elements, defences, evidence
+├── investigations/                     ← Police guidance, financial and digital investigation
+├── sentencing/                         ← Guidelines, case law, confiscation
+├── victim-compensation/                ← Restitution, reparation, civil remedies
+├── trauma-informed-courtroom-practice/ ← Special measures, witness protection
+└── international-cooperation/          ← MLA, extradition, joint investigation teams
 ```
 
 ## How it works
@@ -107,7 +111,7 @@ source_url: "https://www.legislation.gov.uk/ukpga/2015/30/contents/enacted"
 access: public
 summary: >
   Primary UK anti-trafficking and modern slavery statute...
-victim_id_tags:
+tags:
   - definition-scope
   - competent-authority-nrm
   - non-punishment-link
@@ -146,8 +150,15 @@ git add -A && git commit       # commit everything directly
 | # | Theme | Status |
 |---|---|---|
 | 1 | Victim Identification | **Active** |
-| 2 | Elements & Defences (Evidence & Proof) | Planned |
-| 3 | International Cooperation | Planned |
+| 2 | Prosecution | **Active** |
+| 3 | Investigations | **Active** |
+| 4 | Sentencing | **Active** |
+| 5 | Victim Compensation | **Active** |
+| 6 | Trauma-Informed Courtroom Practice | **Active** |
+| 7 | International Cooperation | **Active** |
+| – | Elements & Defences | Reserved for future use |
+
+Entry counts by theme and jurisdiction are in [INDEX.md](INDEX.md).
 
 ### Priority jurisdictions
 

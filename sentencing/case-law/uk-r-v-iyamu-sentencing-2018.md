@@ -1,26 +1,26 @@
-# R v Iyamu — Sentencing Remarks [2017] (Central Criminal Court)
+# R v Iyamu — Sentencing Remarks (Birmingham Crown Court, 4 July 2018)
 
 | Field | Value |
 |---|---|
 | **Jurisdiction** | UK |
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
-| **Issuing Body** | Central Criminal Court (Old Bailey) |
-| **Date Issued** | 2017-12-01 |
+| **Issuing Body** | Crown Court at Birmingham (HHJ Bond) |
+| **Date Issued** | 2018-07-04 |
 | **Status** | current |
 | **Access** | backend-needed |
 
 ## Summary
 
-Trial judge's sentencing remarks imposing 18 years for conspiracy to arrange travel for sexual exploitation of Nigerian women through juju rituals. Detailed analysis of culpability and harm factors, including exploitation of vulnerability, multiple victims, and sustained offending.
+Trial judge's remarks imposing a total of 14 years' imprisonment on five counts of arranging or facilitating travel for exploitation (s.2 Modern Slavery Act 2015) and one of perverting the course of justice. The Court of Appeal later found the sentence unduly lenient and increased it to 18 years.
 
 ## Key Provisions
 
-Culpability assessment (category A — leading role, coercion through juju), harm assessment (multiple vulnerable victims)
+See [2018] EWCA Crim 2166, paras 3-4 and 50
 
 ## Tags
 
-`sentencing-principles` · `element-means` · `sex-trafficking-indicators`
+`sentencing-principles` · `sex-trafficking-indicators`
 
 ## Access
 
@@ -28,48 +28,48 @@ This document requires backend retrieval.
 
 | Field | Value |
 |---|---|
-| **Backend Source** | BAILII |
+| **Backend Source** | other |
 | **Confidence** | likely-exists-needs-verification |
 
 ### Retrieval Notes
 
-Search BAILII/Westlaw for R v Iyamu sentencing remarks 2017. Trial judge's sentencing remarks at the Old Bailey. The appeal is at [2018] EWCA Crim 2166.
+Sentencing remarks of HHJ Bond, Crown Court at Birmingham, 4 July 2018. No published transcript located. The remarks are summarised in the appeal judgment, R v Iyamu [2018] EWCA Crim 2166.
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v Iyamu — Sentencing Remarks [2017] (Central Criminal Court)"
+title: "R v Iyamu — Sentencing Remarks (Birmingham Crown Court, 4 July 2018)"
 jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
-issuing_body: "Central Criminal Court (Old Bailey)"
-date_issued: 2017-12-01
+issuing_body: "Crown Court at Birmingham (HHJ Bond)"
+date_issued: 2018-07-04
 status: current
 source_url: ""
 access: backend-needed
 local_file: ""
 docs_url: ""
-
-backend_source: BAILII
+backend_source: other
 backend_confidence: likely-exists-needs-verification
+
 retrieval_notes: >
-  Search BAILII/Westlaw for R v Iyamu sentencing remarks 2017. Trial judge's
-  sentencing remarks at the Old Bailey. The appeal is at [2018] EWCA Crim 2166.
+  Sentencing remarks of HHJ Bond, Crown Court at Birmingham, 4 July 2018. No published
+  transcript located. The remarks are summarised in the appeal judgment, R v Iyamu [2018]
+  EWCA Crim 2166.
 
 summary: >
-  Trial judge's sentencing remarks imposing 18 years for conspiracy to arrange
-  travel for sexual exploitation of Nigerian women through juju rituals. Detailed
-  analysis of culpability and harm factors, including exploitation of vulnerability,
-  multiple victims, and sustained offending.
+  Trial judge's remarks imposing a total of 14 years' imprisonment on five counts of
+  arranging or facilitating travel for exploitation (s.2 Modern Slavery Act 2015) and one
+  of perverting the course of justice. The Court of Appeal later found the sentence unduly
+  lenient and increased it to 18 years.
 
-key_pinpoint: "Culpability assessment (category A — leading role, coercion through juju), harm assessment (multiple vulnerable victims)"
+key_pinpoint: "See [2018] EWCA Crim 2166, paras 3-4 and 50"
 
 tags:
   - sentencing-principles
-  - element-means
   - sex-trafficking-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -1,4 +1,4 @@
-# F.M. and Others v Russia, App. No. 46158/19 (ECtHR, 2024)
+# F.M. and Others v Russia, App. Nos. 71671/16 and 40190/18 (ECtHR, 2024)
 
 | Field | Value |
 |---|---|
@@ -6,56 +6,59 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | European Court of Human Rights |
-| **Date Issued** | 2024 |
+| **Date Issued** | 2024-12-10 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-ECtHR found Russia violated Article 4 for failing to investigate labour trafficking of Central Asian migrant workers in construction. Court reiterated the operational duty to identify trafficking situations and the procedural obligation to conduct effective investigations.
+ECtHR found Russia violated Article 4, in its substantive and procedural limbs, and Article 14 taken with Article 4, over the trafficking and servitude of women migrant workers from Kazakhstan and Uzbekistan in Moscow convenience stores. Russia lacked an adequate legal framework, failed to identify and protect the applicants as potential victims, and did not investigate credible allegations.
 
 ## Key Provisions
 
-Paras on state failure to identify victims, paras on procedural obligation under Article 4
+Paras 1-4 (facts); operative part (framework, operational and procedural duties; Article 14)
 
 ## Tags
 
-`element-means` · `labour-exploitation-indicators` · `definition-scope`
+`definition-scope` · `labour-exploitation-indicators` · `first-responder-duties` · `cross-border-referral-return`
 
 ## Source
 
-[View source document](https://hudoc.echr.coe.int/eng?i=001-230874)
+[View source document](https://hudoc.echr.coe.int/eng?i=001-238319)
+
+**Local copy:** `docs/prosecution/case-law/echr-fm-v-russia-2024.html`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "F.M. and Others v Russia, App. No. 46158/19 (ECtHR, 2024)"
+title: "F.M. and Others v Russia, App. Nos. 71671/16 and 40190/18 (ECtHR, 2024)"
 jurisdiction: ECHR
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "European Court of Human Rights"
-date_issued: 2024
+date_issued: 2024-12-10
 status: current
-source_url: "https://hudoc.echr.coe.int/eng?i=001-230874"
+source_url: "https://hudoc.echr.coe.int/eng?i=001-238319"
 access: public
-
-local_file: ""
+local_file: "docs/prosecution/case-law/echr-fm-v-russia-2024.html"
 docs_url: ""
 
 summary: >
-  ECtHR found Russia violated Article 4 for failing to investigate labour trafficking of
-  Central Asian migrant workers in construction. Court reiterated the operational duty to
-  identify trafficking situations and the procedural obligation to conduct effective
-  investigations.
+  ECtHR found Russia violated Article 4, in its substantive and procedural limbs, and
+  Article 14 taken with Article 4, over the trafficking and servitude of women migrant
+  workers from Kazakhstan and Uzbekistan in Moscow convenience stores. Russia lacked an
+  adequate legal framework, failed to identify and protect the applicants as potential
+  victims, and did not investigate credible allegations.
 
-key_pinpoint: "Paras on state failure to identify victims, paras on procedural obligation under Article 4"
+key_pinpoint: "Paras 1-4 (facts); operative part (framework, operational and procedural duties; Article 14)"
 
 tags:
-  - element-means
-  - labour-exploitation-indicators
   - definition-scope
+  - labour-exploitation-indicators
+  - first-responder-duties
+  - cross-border-referral-return
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

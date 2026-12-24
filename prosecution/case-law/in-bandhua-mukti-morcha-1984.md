@@ -6,7 +6,7 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Supreme Court of India |
-| **Date Issued** | 1984 |
+| **Date Issued** | 1983-12-16 |
 | **Status** | current |
 | **Access** | public |
 
@@ -35,13 +35,16 @@ jurisdiction: IN
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Supreme Court of India"
-date_issued: 1984
+date_issued: 1983-12-16
 status: current
 source_url: "https://indiankanoon.org/doc/595099/"
 access: public
 
 summary: >
-  LANDMARK Indian SC PIL case. Held: bonded labour includes any forced labour from economic compulsion incl. debt bondage without formal agreements; onus on employer to disprove; State must proactively identify, release, rehabilitate. Expanded Art. 21 to include dignity, minimum wages, shelter.
+  LANDMARK Indian SC PIL case. Held: bonded labour includes any forced labour from
+  economic compulsion incl. debt bondage without formal agreements; onus on employer to
+  disprove; State must proactively identify, release, rehabilitate. Expanded Art. 21 to
+  include dignity, minimum wages, shelter.
 
 key_pinpoint: "Art. 21 includes socioeconomic minima; Art. 23 directly enforceable; State's affirmative duty; PIL standing for NGOs established"
 

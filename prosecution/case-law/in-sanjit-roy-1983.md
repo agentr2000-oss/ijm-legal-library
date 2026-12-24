@@ -6,7 +6,7 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Supreme Court of India |
-| **Date Issued** | 1983 |
+| **Date Issued** | 1983-01-20 |
 | **Status** | current |
 | **Access** | public |
 
@@ -24,7 +24,7 @@ Paras 10-15 (economic compulsion as forced labour), holding on Art. 23
 
 ## Source
 
-[View source document](https://indiankanoon.org/doc/1373790/)
+[View source document](https://indiankanoon.org/doc/1150530/)
 
 ---
 
@@ -35,19 +35,18 @@ jurisdiction: IN
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Supreme Court of India"
-date_issued: 1983
+date_issued: 1983-01-20
 status: current
-source_url: "https://indiankanoon.org/doc/1373790/"
+source_url: "https://indiankanoon.org/doc/1150530/"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
   Supreme Court held that paying wages below the minimum wage under famine relief works
   constitutes 'forced labour' prohibited under Article 23 of the Constitution. Established
-  that economic compulsion can vitiate consent to work, making it forced labour even absent
-  physical coercion.
+  that economic compulsion can vitiate consent to work, making it forced labour even
+  absent physical coercion.
 
 key_pinpoint: "Paras 10-15 (economic compulsion as forced labour), holding on Art. 23"
 
@@ -56,6 +55,6 @@ tags:
   - consent-irrelevance
   - labour-exploitation-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -12,11 +12,11 @@
 
 ## Summary
 
-Essential CoA guidance. Restores abuse of process jurisdiction (overturning DS). SCA decisions inadmissible before jury (Brecani upheld) BUT admissible on appeal and in abuse of process. Principle of finality does not apply in guilty plea cases where defendant is trafficking victim. Found Art. 4 breaches where no proper investigation occurred.
+Court of Appeal guidance confirming that a stay for (limb two) abuse of process remains available in principle in all trafficking-victim cases after the Modern Slavery Act 2015, declining to follow the contrary dictum in R v DS. Conclusive grounds decisions, generally inadmissible at trial under Brecani, can be received on appeal; the court described its comments on abuse of process as obiter but fully argued.
 
 ## Key Provisions
 
-¶86–87 (abuse of process restored); ¶141 (DS was wrong); ¶108 (calling defendant as witness); interplay NRM/CPS/criminal proceedings
+Paras 79-82 (conclusive grounds decisions on appeal), 140-143 (abuse of process jurisdiction), 155 onwards (appeals after guilty pleas)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Essential CoA guidance. Restores abuse of process jurisdiction (overturning DS).
 
 ## Source
 
-[View source document](https://www.bailii.org/ew/cases/EWCA/Crim/2022/106.html)
+[View source document](https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/106)
 
 ---
 
@@ -37,13 +37,17 @@ document_type: judgment-opinion
 issuing_body: "Court of Appeal (Criminal Division)"
 date_issued: 2022
 status: current
-source_url: "https://www.bailii.org/ew/cases/EWCA/Crim/2022/106.html"
+source_url: "https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/106"
 access: public
 
 summary: >
-  Essential CoA guidance. Restores abuse of process jurisdiction (overturning DS). SCA decisions inadmissible before jury (Brecani upheld) BUT admissible on appeal and in abuse of process. Principle of finality does not apply in guilty plea cases where defendant is trafficking victim. Found Art. 4 breaches where no proper investigation occurred.
+  Court of Appeal guidance confirming that a stay for (limb two) abuse of process remains
+  available in principle in all trafficking-victim cases after the Modern Slavery Act
+  2015, declining to follow the contrary dictum in R v DS. Conclusive grounds decisions,
+  generally inadmissible at trial under Brecani, can be received on appeal; the court
+  described its comments on abuse of process as obiter but fully argued.
 
-key_pinpoint: "¶86–87 (abuse of process restored); ¶141 (DS was wrong); ¶108 (calling defendant as witness); interplay NRM/CPS/criminal proceedings"
+key_pinpoint: "Paras 79-82 (conclusive grounds decisions on appeal), 140-143 (abuse of process jurisdiction), 155 onwards (appeals after guilty pleas)"
 
 tags:
   - statutory-defence-s45

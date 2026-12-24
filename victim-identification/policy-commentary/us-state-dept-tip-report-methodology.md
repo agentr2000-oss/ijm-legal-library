@@ -26,8 +26,6 @@ Methodology and tier-ranking criteria; victim identification and referral assess
 
 [View source document](https://www.state.gov/reports/2025-trafficking-in-persons-report/)
 
-**Local copy:** `docs/victim-identification/policy-commentary/us-state-dept-tip-report-methodology.html`
-
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
@@ -41,14 +39,13 @@ date_issued: 2025
 status: current
 source_url: "https://www.state.gov/reports/2025-trafficking-in-persons-report/"
 access: public
-local_file: "docs/victim-identification/policy-commentary/us-state-dept-tip-report-methodology.html"
 
 summary: >
   The annual Trafficking in Persons Report assesses each country's efforts to combat
-  trafficking, with a dedicated methodology section evaluating national victim identification
-  systems. The report's tier-ranking framework measures whether governments employ proactive
-  screening procedures, train front-line responders, and maintain systematic identification
-  and referral mechanisms.
+  trafficking, with a dedicated methodology section evaluating national victim
+  identification systems. The report's tier-ranking framework measures whether governments
+  employ proactive screening procedures, train front-line responders, and maintain
+  systematic identification and referral mechanisms.
 
 key_pinpoint: "Methodology and tier-ranking criteria; victim identification and referral assessment framework"
 
