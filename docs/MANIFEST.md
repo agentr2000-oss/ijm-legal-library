@@ -1,10 +1,16 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-24 10:12:40*
+*Last run: 2026-12-24 10:13:24*
 
 | Entry | File | Size |
 |---|---|---|
+| `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
+| `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
+| `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
+| `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
+| `prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf` | .pdf | 6972 KB |
+| `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
@@ -30,6 +36,7 @@
 | `victim-identification/legislation/eu-directive-2004-81.html` | .html | 57 KB |
 | `victim-identification/legislation/eu-directive-2011-36.html` | .html | 114 KB |
 | `victim-identification/legislation/eu-directive-2012-29.html` | .html | 184 KB |
+| `victim-identification/legislation/eu-forced-labour-regulation-2024-3015.html` | .html | 284 KB |
 | `victim-identification/legislation/eu-framework-decision-2002-629.html` | .html | 16 KB |
 | `victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.html` | .html | 46 KB |
 | `victim-identification/legislation/uk-illegal-migration-act-2023.html` | .html | 223 KB |

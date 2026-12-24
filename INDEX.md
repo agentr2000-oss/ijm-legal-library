@@ -2,19 +2,19 @@
 
 *Auto-generated on 2026-12-24 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 205**
+**Total entries: 220**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 44 |
+| UK | 48 |
 | US | 42 |
-| EU | 20 |
+| EU | 24 |
 | AU | 18 |
 | ECHR | 14 |
 | UNODC | 11 |
+| IN | 10 |
+| ASEAN | 9 |
 | ILO | 9 |
-| IN | 8 |
-| ASEAN | 7 |
 | UN | 6 |
 | CA | 6 |
 | OSCE | 5 |
@@ -23,7 +23,10 @@
 | BR | 2 |
 | PH | 2 |
 | FR | 1 |
+| KH | 1 |
+| MY | 1 |
 | NL | 1 |
+| TH | 1 |
 | ZA | 1 |
 
 ## Victim Identification
@@ -89,6 +92,13 @@
   - Entry: [`victim-identification/legislation/eu-directive-2012-29.md`](victim-identification/legislation/eu-directive-2012-29.md)
   - Source file: [`docs/victim-identification/legislation/eu-directive-2012-29.html`](docs/victim-identification/legislation/eu-directive-2012-29.html)
 
+- 🔓 **[Regulation (EU) 2024/3015 on Prohibiting Products Made with Forced Labour on the Union Market](https://eur-lex.europa.eu/eli/reg/2024/3015/oj/eng)** (regulation-rule, 2024-11-27)
+  - *Bans economic operators from placing or making available on the EU market, or exporting from it, products made with forced labour, defined by reference to ILO Convention No. 29. The Commission leads investigations where the suspected forced labour is outside the EU, and national authorities where it is inside. In force, but most provisions apply only from 14 December 2027.
+*
+  - Tags: `supply-chain-due-diligence`, `labour-exploitation-indicators`, `definition-scope`
+  - Entry: [`victim-identification/legislation/eu-forced-labour-regulation-2024-3015.md`](victim-identification/legislation/eu-forced-labour-regulation-2024-3015.md)
+  - Source file: [`docs/victim-identification/legislation/eu-forced-labour-regulation-2024-3015.html`](docs/victim-identification/legislation/eu-forced-labour-regulation-2024-3015.html)
+
 **IN**
 
 - 🔓 **[Immoral Traffic (Prevention) Act 1956 (India)](https://www.indiacode.nic.in/handle/123456789/1661)** (act-statute, 1956)
@@ -144,6 +154,12 @@
   - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/legislation/uk-illegal-migration-act-2023.md`](victim-identification/legislation/uk-illegal-migration-act-2023.md)
   - Source file: [`docs/victim-identification/legislation/uk-illegal-migration-act-2023.html`](docs/victim-identification/legislation/uk-illegal-migration-act-2023.html)
+
+- 🔓 **[Border Security, Asylum and Immigration Act 2025 (s.41 — Repeal of Illegal Migration Act Provisions)](https://www.legislation.gov.uk/ukpga/2025/31/section/41)** (act-statute, 2025-12-02)
+  - *Section 41 repeals most of the Illegal Migration Act 2023, including the provisions (within ss.16-28) that disapplied modern slavery protections for people who entered irregularly. It does not repeal s.29 of the 2023 Act, on disqualification from modern slavery protection.
+*
+  - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `assistance-entitlements`
+  - Entry: [`victim-identification/legislation/uk-border-security-asylum-immigration-act-2025.md`](victim-identification/legislation/uk-border-security-asylum-immigration-act-2025.md)
 
 **US**
 
@@ -305,6 +321,18 @@
 *
   - Tags: `referral-pathway`, `sex-trafficking-indicators`, `assistance-entitlements`
   - Entry: [`victim-identification/case-law/in-prajwala-v-india-2015.md`](victim-identification/case-law/in-prajwala-v-india-2015.md)
+
+- 🔓 **[Prajwala v Union of India, 2026 INSC 609 (Supreme Court of India, 29 May 2026)](https://indiankanoon.org/doc/78990252/)** (judgment-opinion, 2026-05-29)
+  - *Supreme Court of India held that victims of trafficking for commercial sexual exploitation have a right to rehabilitation under Articles 21 and 23 of the Constitution, and that existing State measures were inadequate. Using its Article 32 and 142 powers, it laid down a binding Victim Protection Plan covering rescue, magistrates' inquiries and protective homes, centred on the victim's consent and non-interference with voluntary adult sex workers.
+*
+  - Tags: `assistance-entitlements`, `sex-trafficking-indicators`, `referral-pathway`, `trauma-informed-approach`, `definition-scope`
+  - Entry: [`victim-identification/case-law/in-prajwala-v-india-2026.md`](victim-identification/case-law/in-prajwala-v-india-2026.md)
+
+- 🔓 **[Prajwala v Union of India, 2026 INSC 1418 (Supreme Court of India, Compliance Order, 14 December 2026)](https://indiankanoon.org/doc/23730203/)** (judgment-opinion, 2026-12-14)
+  - *Follow-up order monitoring compliance with the Victim Protection Plan in 2026 INSC 609. The Court pressed States and Union Territories to implement outstanding directions, and asked the National Judicial Academy to revise its draft guidelines for magistrates so that they give primacy to the victim's own statement and choice.
+*
+  - Tags: `assistance-entitlements`, `sex-trafficking-indicators`, `judicial-directions`
+  - Entry: [`victim-identification/case-law/in-prajwala-v-india-compliance-order-2026.md`](victim-identification/case-law/in-prajwala-v-india-compliance-order-2026.md)
 
 **UK**
 
@@ -939,6 +967,24 @@
   - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
   - Entry: [`prosecution/legislation/fr-code-penal-225-4.md`](prosecution/legislation/fr-code-penal-225-4.md)
 
+**KH**
+
+- 🔓 **[Cambodia: Law on Suppression of Human Trafficking and Sexual Exploitation (Royal Kram NS/RKM/0208/005, 2008)](https://asean.org/wp-content/uploads/2016/05/C3_Law-on-Suppression.pdf)** (act-statute, 2008)
+  - *Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation. It is built around offences of unlawful removal and of selling, buying or exchanging people for exploitation, makes consent irrelevant where improper means are used, and lets exploited people claim damages alongside restitution of unjust enrichment.
+*
+  - Tags: `element-act`, `element-purpose`, `consent-irrelevance`, `civil-remedy`
+  - Entry: [`prosecution/legislation/kh-suppression-human-trafficking-2008.md`](prosecution/legislation/kh-suppression-human-trafficking-2008.md)
+  - Source file: [`docs/prosecution/legislation/kh-suppression-human-trafficking-2008.pdf`](docs/prosecution/legislation/kh-suppression-human-trafficking-2008.pdf)
+
+**MY**
+
+- 🔓 **[Malaysia: Anti-Trafficking in Persons and Anti-Smuggling of Migrants Act 2007 (Act 670)](https://sherloc.unodc.org/cld/uploads/res/anti-trafficking-in-persons-amendment-act-2022_html/Anti-Trafficking_in_Persons_Amendment_Act_2022.pdf)** (act-statute, 2007-07-26)
+  - *Malaysia's main trafficking statute, in the Attorney General's Chambers' unofficial text as at 22 February 2022. It defines trafficking by act, means and purpose, sets aggravated and child trafficking offences, makes the victim's consent irrelevant, and gives trafficked persons immunity from prosecution for illegal entry, unlawful residence and fraudulent travel documents.
+*
+  - Tags: `element-act`, `element-means`, `consent-irrelevance`, `non-punishment-link`
+  - Entry: [`prosecution/legislation/my-atipsom-act-2007.md`](prosecution/legislation/my-atipsom-act-2007.md)
+  - Source file: [`docs/prosecution/legislation/my-atipsom-act-2007.pdf`](docs/prosecution/legislation/my-atipsom-act-2007.pdf)
+
 **NL**
 
 - 🔓 **[Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel)](https://wetten.overheid.nl/BWBR0001854/2024-01-01#BoekTweede_TiteldeelXVIII_Artikel273f)** (act-statute, 2005-01-01)
@@ -960,6 +1006,15 @@
 *
   - Tags: `definition-scope`, `element-purpose`, `mandatory-restitution`, `digital-forensics`
   - Entry: [`prosecution/legislation/ph-ra-10364-2012.md`](prosecution/legislation/ph-ra-10364-2012.md)
+
+**TH**
+
+- 🔓 **[Thailand: Anti-Human Trafficking Act, B.E. 2551 (2008)](https://sherloc.unodc.org/cld/uploads/res/document/anti-human-trafficking-act--b-e--2551-2008_html/Anti-Human_Trafficking_Act_B.E._2551_2008_English.pdf)** (act-statute, 2008)
+  - *Thailand's principal trafficking statute, in an English translation of the 2008 text hosted by UNODC. It criminalises trafficking for exploitation, including sexual exploitation and forced labour, requires no means element for children, and provides for prosecutors to claim compensation on a victim's behalf. Check for later amendments before relying on it.
+*
+  - Tags: `element-act`, `element-means`, `element-purpose`, `compensation-fund`
+  - Entry: [`prosecution/legislation/th-anti-human-trafficking-act-2008.md`](prosecution/legislation/th-anti-human-trafficking-act-2008.md)
+  - Source file: [`docs/prosecution/legislation/th-anti-human-trafficking-act-2008.pdf`](docs/prosecution/legislation/th-anti-human-trafficking-act-2008.pdf)
 
 **US**
 
@@ -1180,6 +1235,15 @@
   - Source file: [`docs/victim-identification/prosecution-procedure/uk-cps-non-prosecution-victims.html`](docs/victim-identification/prosecution-procedure/uk-cps-non-prosecution-victims.html)
 
 ### Operational Guidance
+
+**ASEAN**
+
+- 🔓 **[ASEAN Guideline on the Implementation of the Non-Punishment Principle for Protection of Victims of Trafficking in Persons (2025)](https://asean.org/wp-content/uploads/2025/06/ASEAN-Guideline-on-the-Implementation-of-the-Non-Punishement-Principle-for-Protection-of-Victims-of-Trafficking-in-Persons-adopted-ad-referendum-on-27-May-2025.pdf)** (guideline-sop, 2025-05-27)
+  - *Regional guidance on not punishing trafficking victims for unlawful acts directly related to their trafficking, building on the ASEAN trafficking convention. It compares compulsion and causation models and shows how frontline officials, investigators, prosecutors and courts can apply the principle, up to clearing wrongful convictions.
+*
+  - Tags: `non-punishment-link`, `defences`, `first-responder-duties`, `indicators-screening`
+  - Entry: [`prosecution/operational-guidance/asean-non-punishment-guideline-2025.md`](prosecution/operational-guidance/asean-non-punishment-guideline-2025.md)
+  - Source file: [`docs/prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf`](docs/prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf)
 
 **CA**
 
@@ -1442,6 +1506,23 @@
 
 ## International Cooperation
 
+### Legislation & Regulations
+
+**EU**
+
+- 🔓 **[Council Framework Decision 2002/465/JHA on Joint Investigation Teams](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002F0465)** (framework-decision, 2002-06-13)
+  - *Allows two or more EU Member States to set up a joint investigation team by agreement, for a specific purpose and limited period, where an investigation is demanding and has cross-border links or needs coordinated action. A core legal basis for joint cross-border trafficking investigations.
+*
+  - Tags: `joint-investigation-team`, `multi-agency-cooperation`
+  - Entry: [`international-cooperation/legislation/eu-jit-framework-decision-2002-465.md`](international-cooperation/legislation/eu-jit-framework-decision-2002-465.md)
+  - Source file: [`docs/international-cooperation/legislation/eu-jit-framework-decision-2002-465.html`](docs/international-cooperation/legislation/eu-jit-framework-decision-2002-465.html)
+
+- 🔓 **[Directive 2014/41/EU Regarding the European Investigation Order in Criminal Matters](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0041)** (directive, 2014-04-03)
+  - *Creates a single judicial order by which one Member State can have investigative measures carried out in another to obtain evidence, replacing the corresponding provisions of earlier mutual assistance conventions between participating States from 22 May 2017. Trafficking in human beings is among the listed offence categories in Annex D.
+*
+  - Tags: `mutual-legal-assistance`, `evidence-corroboration`
+  - Entry: [`international-cooperation/legislation/eu-investigation-order-directive-2014-41.md`](international-cooperation/legislation/eu-investigation-order-directive-2014-41.md)
+
 ### Prosecution & Procedure / Statutory Guidance
 
 **EU**
@@ -1470,9 +1551,36 @@
   - Tags: `joint-investigation-team`, `mutual-legal-assistance`
   - Entry: [`international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md`](international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md)
 
+### Global & Regional Instruments
+
+**ASEAN**
+
+- 🔓 **[ASEAN Treaty on Extradition (signed 14 November 2025)](https://asean.org/secretary-general-of-asean-attends-the-signing-ceremony-of-the-asean-treaty-on-extradition/)** (convention-treaty, 2025-11-14)
+  - *Regional extradition treaty signed in Manila on 14 November 2025, intended to strengthen ASEAN cooperation against transnational crime. Relevant to pursuing traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text; confirm ratification and entry into force before relying on it.
+*
+  - Tags: `extradition-transfer`, `mutual-legal-assistance`
+  - Entry: [`international-cooperation/global-regional/asean-extradition-treaty-2025.md`](international-cooperation/global-regional/asean-extradition-treaty-2025.md)
+
 ## Sentencing
 
 ### Legislation & Regulations
+
+**EU**
+
+- 🔓 **[Directive (EU) 2024/1260 on Asset Recovery and Confiscation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1260)** (directive, 2024-04-24)
+  - *Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that victims' claims against a person facing confiscation are taken into account in the proceedings.
+*
+  - Tags: `confiscation-forfeiture`, `financial-investigation`, `compensation-fund`
+  - Entry: [`sentencing/legislation/eu-asset-recovery-directive-2024-1260.md`](sentencing/legislation/eu-asset-recovery-directive-2024-1260.md)
+  - Source file: [`docs/sentencing/legislation/eu-asset-recovery-directive-2024-1260.html`](docs/sentencing/legislation/eu-asset-recovery-directive-2024-1260.html)
+
+**UK**
+
+- 🔓 **[UK MSA 2015 — Confiscation of Assets (s.7)](https://www.legislation.gov.uk/ukpga/2015/30/section/7)** (act-statute, 2015-03-26)
+  - *Adds the slavery, servitude and forced labour offence (s.1) and the human trafficking offence (s.2) to the list of 'criminal lifestyle' offences in Schedule 2 to the Proceeds of Crime Act 2002, for confiscation proceedings in England and Wales. Read with the reparation order provisions in ss.8-10.
+*
+  - Tags: `confiscation-forfeiture`, `financial-investigation`
+  - Entry: [`sentencing/legislation/uk-msa-2015-s7-confiscation.md`](sentencing/legislation/uk-msa-2015-s7-confiscation.md)
 
 **US**
 
@@ -1485,6 +1593,18 @@
 ### Case Law
 
 **UK**
+
+- 🔓 **[Attorney General's References Nos 37, 38 and 65 of 2010 (R v Khan and Others) [2010] EWCA Crim 2880](https://caselaw.nationalarchives.gov.uk/ewca/crim/2010/2880)** (judgment-opinion, 2010-12-09)
+  - *Court of Appeal set out factors for sentencing trafficking for labour exploitation under the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of restaurant workers lured by false promises. It held the three-year sentences unduly lenient and substituted four years for two of the three offenders.
+*
+  - Tags: `sentencing-principles`, `labour-exploitation-indicators`, `sentencing-penalty`
+  - Entry: [`sentencing/case-law/uk-ag-ref-khan-2010.md`](sentencing/case-law/uk-ag-ref-khan-2010.md)
+
+- 🔓 **[Attorney General's Reference (R v Connors and Others) [2013] EWCA Crim 324](https://caselaw.nationalarchives.gov.uk/ewca/crim/2013/324)** (judgment-opinion, 2013-03-26)
+  - *Court of Appeal guidance on sentencing for conspiracy to require forced or compulsory labour, involving vulnerable men exploited by one family. Substantial sentences are required and slavery, servitude and forced labour do not carry a fixed ranking of culpability. The court found two of the sentences lenient but declined to increase them.
+*
+  - Tags: `sentencing-principles`, `labour-exploitation-indicators`, `sentencing-penalty`
+  - Entry: [`sentencing/case-law/uk-ag-ref-connors-2013.md`](sentencing/case-law/uk-ag-ref-connors-2013.md)
 
 - 🔒 **R v Iyamu — Sentencing Remarks (Birmingham Crown Court, 4 July 2018)** (judgment-opinion, 2018-07-04)
   - *Trial judge's remarks imposing a total of 14 years' imprisonment on five counts of arranging or facilitating travel for exploitation (s.2 Modern Slavery Act 2015) and one of perverting the course of justice. The Court of Appeal later found the sentence unduly lenient and increased it to 18 years.
