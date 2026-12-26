@@ -3337,6 +3337,29 @@
     "file": "prosecution/global-regional/unodc-model-law-tip-2009.md"
   },
   {
+    "title": "Brunei Darussalam: Anti-Trafficking in Persons Order, 2019 (now Chapter 230)",
+    "jurisdiction": "BN",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "His Majesty the Sultan and Yang Di-Pertuan of Brunei Darussalam",
+    "date_issued": "2019-07-06",
+    "status": "current",
+    "source_url": "https://aipalync.org/document/view/1857",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/bn-anti-trafficking-order-2019.pdf",
+    "summary": "Brunei's trafficking law, which replaced the 2004 Trafficking and Smuggling of Persons Order. It creates offences of people and child trafficking, sexual trafficking and exploiting a trafficked person, makes consent no defence, and gives victims immunity for immigration and document offences directly resulting from trafficking. ASEAN's 2025 handbook cites it as the Anti-Trafficking in Persons Act, Chapter 230.\n",
+    "key_pinpoint": "s.5 (people trafficking), ss.6-7 (sexual trafficking; exploitation), s.9 (consent), s.47 (immunity), s.50 (repeal of the 2004 Order)",
+    "tags": [
+      "element-act",
+      "element-means",
+      "consent-irrelevance",
+      "non-punishment-link"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/bn-anti-trafficking-order-2019.md"
+  },
+  {
     "title": "Brazil: Lei 13.344/2016 (Lei de Enfrentamento ao Tr\u00e1fico de Pessoas)",
     "jurisdiction": "BR",
     "bucket": "legislation",
@@ -3431,6 +3454,29 @@
     "file": "prosecution/legislation/fr-code-penal-225-4.md"
   },
   {
+    "title": "Indonesia: Law No. 21 of 2007 on the Eradication of the Criminal Act of Trafficking in Persons",
+    "jurisdiction": "ID",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Republic of Indonesia",
+    "date_issued": 2007,
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Indonesia-TIP-Law-2007.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/id-law-21-2007-trafficking.pdf",
+    "summary": "Indonesia's main trafficking law, in an English translation approved by the justice ministry. It sets minimum sentences, protects victims who offend under coercion from criminal charges, and entitles victims to restitution. The new Criminal Code (Law 1 of 2023), in force from 2 January 2026, is reported to replace the core offence in Article 2 with its own Article 455, so check the current position.\n",
+    "key_pinpoint": "Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution)",
+    "tags": [
+      "element-act",
+      "element-means",
+      "non-punishment-link",
+      "mandatory-restitution"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/id-law-21-2007-trafficking.md"
+  },
+  {
     "title": "Cambodia: Law on Suppression of Human Trafficking and Sexual Exploitation (Royal Kram NS/RKM/0208/005, 2008)",
     "jurisdiction": "KH",
     "bucket": "legislation",
@@ -3452,6 +3498,70 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-24",
     "file": "prosecution/legislation/kh-suppression-human-trafficking-2008.md"
+  },
+  {
+    "title": "Lao PDR: Law on Anti-Trafficking in Persons (No. 73/NA, 2015)",
+    "jurisdiction": "LA",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Assembly of the Lao PDR",
+    "date_issued": "2015-12-17",
+    "status": "current",
+    "source_url": "https://data.opendevelopmentmekong.net/dataset/256bfe08-444f-4e9f-aad1-28a2c951d67a/resource/2cee5812-665f-4c1b-a477-55ebd2d6a0b3/download/promulgated-tip-law.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/la-anti-trafficking-law-2015.pdf",
+    "summary": "The Lao PDR's dedicated trafficking law, in English translation. It defines trafficking broadly, including debt bondage and concealed marriage or adoption, and sets penalties from five years up to life imprisonment or death in the gravest cases. Victims are exempt from liability for prostitution and illegal immigration, and can claim civil compensation during criminal proceedings.\n",
+    "key_pinpoint": "Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties)",
+    "tags": [
+      "definition-scope",
+      "non-punishment-link",
+      "civil-remedy",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/la-anti-trafficking-law-2015.md"
+  },
+  {
+    "title": "Myanmar: Anti Trafficking in Persons Law (No. 5/2005)",
+    "jurisdiction": "MM",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "State Peace and Development Council, Myanmar",
+    "date_issued": "2005-09-13",
+    "status": "superseded",
+    "source_url": "https://aipalync.org/document/view/3044",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/mm-anti-trafficking-law-2005.pdf",
+    "summary": "Myanmar's first dedicated trafficking law, in English. It was repealed and replaced in 2022 by the Prevention and Suppression of Trafficking in Persons Law (No. 41/2022), and is kept for reference and for older cases.\n",
+    "key_pinpoint": "s.3(a) (definition of trafficking in persons)",
+    "tags": [
+      "definition-scope",
+      "element-act",
+      "element-means"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/mm-anti-trafficking-law-2005.md"
+  },
+  {
+    "title": "Myanmar: Prevention and Suppression of Trafficking in Persons Law (No. 41/2022)",
+    "jurisdiction": "MM",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "State Administration Council, Myanmar",
+    "date_issued": "2022-06-16",
+    "status": "current",
+    "source_url": "https://asean.org/wp-content/uploads/2025/06/ASEAN-Guideline-on-the-Implementation-of-the-Non-Punishement-Principle-for-Protection-of-Victims-of-Trafficking-in-Persons-adopted-ad-referendum-on-27-May-2025.pdf",
+    "access": "public",
+    "summary": "Partly verified: no full English text was found, so this relies on extracts in ASEAN's 2025 non-punishment guideline. The law replaced Myanmar's 2005 trafficking law. It protects victims from action over the trafficking itself, illegal entry or stay and fraudulent documents, and requires approval from the Central Body before action is taken over other crimes linked to trafficking.\n",
+    "key_pinpoint": "ss.16-17, as quoted in Annex 1 of the ASEAN guideline",
+    "tags": [
+      "non-punishment-link"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/mm-trafficking-law-2022.md"
   },
   {
     "title": "Malaysia: Anti-Trafficking in Persons and Anti-Smuggling of Migrants Act 2007 (Act 670)",
@@ -3511,7 +3621,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Amendments strengthening RA 9208. Expands definition of trafficking to cover online sexual exploitation, adds qualified trafficking offences (involving children, public officials), strengthens penalties, and enhances victim protection including confidentiality provisions and mandatory restitution.\n",
+    "summary": "Amendments strengthening RA 9208. Expands definition of trafficking to cover online sexual exploitation, adds qualified trafficking offences (involving children, public officials), strengthens penalties, and enhances victim protection including confidentiality provisions and mandatory restitution. Further amended in 2022 by Republic Act 11862.\n",
     "key_pinpoint": "Sec. 3 (expanded definitions \u2014 online exploitation), Sec. 4-A (qualified trafficking), Sec. 11-A (mandatory restitution)",
     "tags": [
       "definition-scope",
@@ -3522,6 +3632,28 @@
     "added_by": "claude",
     "date_added": "2026-03-19",
     "file": "prosecution/legislation/ph-ra-10364-2012.md"
+  },
+  {
+    "title": "Philippines: Republic Act 11862, Expanded Anti-Trafficking in Persons Act of 2022",
+    "jurisdiction": "PH",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Congress of the Philippines",
+    "date_issued": "2022-06-23",
+    "status": "current",
+    "source_url": "https://lawphil.net/statutes/repacts/ra2022/ra_11862_2022.html",
+    "access": "public",
+    "summary": "Latest major amendment of the Philippine trafficking law (Republic Act 9208). It targets online exploitation, including online sexual abuse and exploitation of children, penalises internet intermediaries that knowingly or by gross negligence allow their infrastructure to be used to promote trafficking, and sets duties for internet, tourism and other private businesses.\n",
+    "key_pinpoint": "s.3 (definitions), s.5 (acts that promote trafficking), s.8, inserting new s.9 (private sector duties)",
+    "tags": [
+      "definition-scope",
+      "child-victim-identification",
+      "sex-trafficking-indicators",
+      "digital-forensics"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/ph-ra-11862-2022.md"
   },
   {
     "title": "Philippines: Republic Act 9208, Anti-Trafficking in Persons Act of 2003",
@@ -3535,7 +3667,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Philippine primary anti-trafficking legislation. Defines and criminalises trafficking in persons with penalties of 20 years to life imprisonment. Establishes the Inter-Agency Council Against Trafficking (IACAT) and provides for victim protection, recovery, and reintegration programmes.\n",
+    "summary": "Philippine primary anti-trafficking legislation. Defines and criminalises trafficking in persons with penalties of 20 years to life imprisonment. Establishes the Inter-Agency Council Against Trafficking (IACAT) and provides for victim protection, recovery, and reintegration programmes. Amended in 2012 (Republic Act 10364) and 2022 (Republic Act 11862).\n",
     "key_pinpoint": "Sec. 3 (definition of trafficking), Sec. 4 (acts of trafficking), Sec. 10 (penalties), Sec. 20 (IACAT creation)",
     "tags": [
       "definition-scope",
@@ -3545,6 +3677,29 @@
     "added_by": "claude",
     "date_added": "2026-03-19",
     "file": "prosecution/legislation/ph-ra-9208-2003.md"
+  },
+  {
+    "title": "Singapore: Prevention of Human Trafficking Act 2014 (No. 45 of 2014)",
+    "jurisdiction": "SG",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Parliament of Singapore",
+    "date_issued": 2014,
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Singapore-2014-TIP-Act.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf",
+    "summary": "Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines trafficking by act, means and purpose, needs no means element for children, makes consent irrelevant, and provides fines, imprisonment and caning, along with shelter and counselling for victims. The saved copy is the 2015 version; check Singapore Statutes Online for later changes.\n",
+    "key_pinpoint": "s.2 (exploitation), s.3 (offence and consent), s.4 (penalties), s.19 (assistance to victims)",
+    "tags": [
+      "element-act",
+      "element-means",
+      "consent-irrelevance",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/sg-prevention-human-trafficking-act-2014.md"
   },
   {
     "title": "Thailand: Anti-Human Trafficking Act, B.E. 2551 (2008)",
@@ -3557,7 +3712,7 @@
     "source_url": "https://sherloc.unodc.org/cld/uploads/res/document/anti-human-trafficking-act--b-e--2551-2008_html/Anti-Human_Trafficking_Act_B.E._2551_2008_English.pdf",
     "access": "public",
     "local_file": "docs/prosecution/legislation/th-anti-human-trafficking-act-2008.pdf",
-    "summary": "Thailand's principal trafficking statute, in an English translation of the 2008 text hosted by UNODC. It criminalises trafficking for exploitation, including sexual exploitation and forced labour, requires no means element for children, and provides for prosecutors to claim compensation on a victim's behalf. Check for later amendments before relying on it.\n",
+    "summary": "Thailand's principal trafficking statute, in an English translation of the original 2008 text hosted by UNODC. It criminalises trafficking for exploitation, requires no means element for children, and provides for prosecutors to claim compensation on a victim's behalf. It was amended in 2015, 2017 and 2019; the 2019 decree replaced section 6 and added a separate forced labour offence, so read the two together.\n",
     "key_pinpoint": "s.4 (definitions), s.6 (offence), ss.34-35 (compensation), s.52 (penalties)",
     "tags": [
       "element-act",
@@ -3568,6 +3723,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-24",
     "file": "prosecution/legislation/th-anti-human-trafficking-act-2008.md"
+  },
+  {
+    "title": "Thailand: Emergency Decree Amending the Anti-Human Trafficking Act B.E. 2551, B.E. 2562 (2019)",
+    "jurisdiction": "TH",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Kingdom of Thailand",
+    "date_issued": "2019-04-06",
+    "status": "current",
+    "source_url": "https://e-aht.com/SWIResponseFile/downloadFile?fileName=%2FEAHT_INFORMATION_FILES%2F256_00533_1562605200000_B328D421CDFC8829F0224FAEB85E67C3.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf",
+    "summary": "Amends Thailand's 2008 trafficking law by replacing the trafficking offence and adding a separate offence of forced labour or services, which covers threats, force, confiscating identity documents and unlawful debt burdens. Forced labour carries six months to four years' imprisonment or a fine, with heavier penalties for serious injury or death. The text is an unofficial English translation.\n",
+    "key_pinpoint": "s.4 (new s.6, trafficking), s.5 (new ss.6/1 and 6/2, forced labour), s.7 (new s.14/1), s.8 (new s.52/1, penalties)",
+    "tags": [
+      "element-means",
+      "element-purpose",
+      "labour-exploitation-indicators",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/th-emergency-decree-forced-labour-2019.md"
   },
   {
     "title": "Trafficking Survivors Relief Act 2026",
@@ -3587,6 +3765,29 @@
     "added_by": "Claude (import from resources.json)",
     "date_added": "2026-03-18",
     "file": "prosecution/legislation/us-trafficking-survivors-relief-act-2026.md"
+  },
+  {
+    "title": "Viet Nam: Law No. 53/2024/QH15 on Preventing and Combating Human Trafficking",
+    "jurisdiction": "VN",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Assembly of Viet Nam",
+    "date_issued": "2024-11-28",
+    "status": "current",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/138-vbhn-vpqh.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/vn-law-53-2024-trafficking.pdf",
+    "summary": "Viet Nam's current trafficking law, in force since 1 July 2025, in the government's official Vietnamese consolidated text. It defines trafficking, needs no means element for people under 18, and says victims may be spared administrative or criminal liability for unlawful acts that directly result from being trafficked. It also covers victim identification, protection and support.\n",
+    "key_pinpoint": "Art. 2 (definitions), Art. 3 (prohibited acts), Art. 4(5) (non-punishment), Art. 6 (victims' rights), Arts 27-33 (identification), Arts 37-45 (support)",
+    "tags": [
+      "definition-scope",
+      "non-punishment-link",
+      "referral-pathway",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "prosecution/legislation/vn-law-53-2024-trafficking.md"
   },
   {
     "title": "South Africa: Prevention and Combating of Trafficking in Persons Act 7 of 2013 (PACOTIP)",
@@ -4373,7 +4574,7 @@
     "status": "unknown",
     "source_url": "https://asean.org/secretary-general-of-asean-attends-the-signing-ceremony-of-the-asean-treaty-on-extradition/",
     "access": "public",
-    "summary": "Regional extradition treaty signed in Manila on 14 November 2025, intended to strengthen ASEAN cooperation against transnational crime. Relevant to pursuing traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text; confirm ratification and entry into force before relying on it.\n",
+    "summary": "Regional extradition treaty signed in Manila on 14 November 2025, relevant to pursuing traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text. Press reports in December 2026 said it was not yet in force, because six ratifications are needed; confirm the current status before relying on it.\n",
     "key_pinpoint": "ASEAN announcement of 14 November 2025",
     "tags": [
       "extradition-transfer",
@@ -4382,6 +4583,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-24",
     "file": "international-cooperation/global-regional/asean-extradition-treaty-2025.md"
+  },
+  {
+    "title": "Treaty on Mutual Legal Assistance in Criminal Matters (ASEAN, 2004)",
+    "jurisdiction": "ASEAN",
+    "bucket": "global-regional",
+    "document_type": "convention-treaty",
+    "issuing_body": "Governments of the ASEAN Member States",
+    "date_issued": "2004-11-29",
+    "status": "current",
+    "source_url": "https://asean.org/wp-content/uploads/2021/01/20160901074559.pdf",
+    "access": "public",
+    "local_file": "docs/international-cooperation/global-regional/asean-mlat-2004.pdf",
+    "summary": "Regional treaty signed in Kuala Lumpur under which ASEAN countries give each other the widest possible help in criminal investigations and prosecutions, such as taking evidence, search and seizure, and serving documents. It does not cover extradition. It is a key tool for cross-border trafficking cases in Southeast Asia, and takes effect for each country when that country ratifies.\n",
+    "key_pinpoint": "Art. 1 (scope), Art. 2 (exclusions, including extradition), Art. 3 (grounds for refusal)",
+    "tags": [
+      "mutual-legal-assistance",
+      "evidence-corroboration"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "international-cooperation/global-regional/asean-mlat-2004.md"
   },
   {
     "title": "Directive 2014/41/EU Regarding the European Investigation Order in Criminal Matters",
@@ -4423,6 +4645,49 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-24",
     "file": "international-cooperation/legislation/eu-jit-framework-decision-2002-465.md"
+  },
+  {
+    "title": "ASEAN: How to Request Mutual Legal Assistance in Responding to Transnational Human Trafficking (2025)",
+    "jurisdiction": "ASEAN",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "ASEAN",
+    "date_issued": "2025-11-06",
+    "status": "current",
+    "source_url": "https://asean.org/wp-content/uploads/2026/09/03.-How-to-MLA-adopted-ad-referendum-on-06-Nov-2025.pdf",
+    "access": "public",
+    "local_file": "docs/international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf",
+    "summary": "Practical companion to ASEAN's handbook on legal cooperation, setting out how to send mutual legal assistance requests to ASEAN members, including what a request must contain and how the receiving authority handles it.\n",
+    "key_pinpoint": "Country sections (content and handling of requests)",
+    "tags": [
+      "mutual-legal-assistance",
+      "evidence-corroboration"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "international-cooperation/operational-guidance/asean-how-to-mla-2025.md"
+  },
+  {
+    "title": "ASEAN Handbook on International Legal Cooperation in Trafficking in Persons Cases: Country Summaries (2025)",
+    "jurisdiction": "ASEAN",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "ASEAN",
+    "date_issued": "2025-11-12",
+    "status": "current",
+    "source_url": "https://asean.org/wp-content/uploads/2026/09/02.-ASEAN-Handbook-on-ILC-Country-Summaries-adopted-ad-referendum-on-12-Nov-2025.pdf",
+    "access": "public",
+    "local_file": "docs/international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf",
+    "summary": "Country-by-country guide to each ASEAN member's trafficking laws, treaty ratifications, and rules on mutual legal assistance, asset recovery and extradition in trafficking cases. A practical starting point for prosecutors making cross-border requests in the region.\n",
+    "key_pinpoint": "Each country summary: A (trafficking laws and treaties), B (mutual legal assistance), C (recovering proceeds of crime), D (extradition)",
+    "tags": [
+      "mutual-legal-assistance",
+      "extradition-transfer",
+      "country-assessment"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-26",
+    "file": "international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.md"
   },
   {
     "title": "Eurojust \u2014 Joint Investigation Teams in Trafficking Cases",

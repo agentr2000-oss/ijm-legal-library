@@ -1,14 +1,24 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-24 10:13:24*
+*Last run: 2026-12-26 05:54:31*
 
 | Entry | File | Size |
 |---|---|---|
+| `international-cooperation/global-regional/asean-mlat-2004.pdf` | .pdf | 360 KB |
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
+| `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
+| `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
+| `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
+| `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
+| `prosecution/legislation/la-anti-trafficking-law-2015.pdf` | .pdf | 253 KB |
+| `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
+| `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
+| `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
+| `prosecution/legislation/vn-law-53-2024-trafficking.pdf` | .pdf | 1212 KB |
 | `prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf` | .pdf | 6972 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |

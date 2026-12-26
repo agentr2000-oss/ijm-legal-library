@@ -12,7 +12,7 @@
 
 ## Summary
 
-Thailand's principal trafficking statute, in an English translation of the 2008 text hosted by UNODC. It criminalises trafficking for exploitation, including sexual exploitation and forced labour, requires no means element for children, and provides for prosecutors to claim compensation on a victim's behalf. Check for later amendments before relying on it.
+Thailand's principal trafficking statute, in an English translation of the original 2008 text hosted by UNODC. It criminalises trafficking for exploitation, requires no means element for children, and provides for prosecutors to claim compensation on a victim's behalf. It was amended in 2015, 2017 and 2019; the 2019 decree replaced section 6 and added a separate forced labour offence, so read the two together.
 
 ## Key Provisions
 
@@ -44,11 +44,11 @@ access: public
 local_file: "docs/prosecution/legislation/th-anti-human-trafficking-act-2008.pdf"
 
 summary: >
-  Thailand's principal trafficking statute, in an English translation of the 2008 text
-  hosted by UNODC. It criminalises trafficking for exploitation, including sexual
-  exploitation and forced labour, requires no means element for children, and provides for
-  prosecutors to claim compensation on a victim's behalf. Check for later amendments
-  before relying on it.
+  Thailand's principal trafficking statute, in an English translation of the original 2008
+  text hosted by UNODC. It criminalises trafficking for exploitation, requires no means
+  element for children, and provides for prosecutors to claim compensation on a victim's
+  behalf. It was amended in 2015, 2017 and 2019; the 2019 decree replaced section 6 and
+  added a separate forced labour offence, so read the two together.
 
 key_pinpoint: "s.4 (definitions), s.6 (offence), ss.34-35 (compensation), s.52 (penalties)"
 

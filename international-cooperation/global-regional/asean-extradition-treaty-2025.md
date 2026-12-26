@@ -12,7 +12,7 @@
 
 ## Summary
 
-Regional extradition treaty signed in Manila on 14 November 2025, intended to strengthen ASEAN cooperation against transnational crime. Relevant to pursuing traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text; confirm ratification and entry into force before relying on it.
+Regional extradition treaty signed in Manila on 14 November 2025, relevant to pursuing traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text. Press reports in December 2026 said it was not yet in force, because six ratifications are needed; confirm the current status before relying on it.
 
 ## Key Provisions
 
@@ -41,10 +41,10 @@ source_url: "https://asean.org/secretary-general-of-asean-attends-the-signing-ce
 access: public
 
 summary: >
-  Regional extradition treaty signed in Manila on 14 November 2025, intended to strengthen
-  ASEAN cooperation against transnational crime. Relevant to pursuing traffickers across
-  Southeast Asian borders. The link is to ASEAN's announcement, not the treaty text;
-  confirm ratification and entry into force before relying on it.
+  Regional extradition treaty signed in Manila on 14 November 2025, relevant to pursuing
+  traffickers across Southeast Asian borders. The link is to ASEAN's announcement, not the
+  treaty text. Press reports in December 2026 said it was not yet in force, because six
+  ratifications are needed; confirm the current status before relying on it.
 
 key_pinpoint: "ASEAN announcement of 14 November 2025"
 
