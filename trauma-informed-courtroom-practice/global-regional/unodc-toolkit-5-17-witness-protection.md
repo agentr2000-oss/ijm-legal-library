@@ -1,4 +1,4 @@
-# UNODC Anti-Human Trafficking Manual — Module 5.17: Witness Protection Principles
+# UNODC Toolkit to Combat Trafficking in Persons - Tool 5.17: Witness Protection
 
 | Field | Value |
 |---|---|
@@ -6,52 +6,55 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | United Nations Office on Drugs and Crime |
-| **Date Issued** | 2009 |
+| **Date Issued** | 2008 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-UNODC guidance on witness protection principles for trafficking cases. Covers threat assessment, formal witness protection programmes, alternative protection measures, cross-border witness relocation, and the balance between witness safety and fair trial rights of the accused.
+Explains states' duties to protect witnesses under Articles 23 and 24 of the UN Convention against Transnational Organized Crime. It covers physical protection, from simple measures to relocation or a new identity, prosecution of those who threaten witnesses, and the UN model witness protection bill.
 
 ## Key Provisions
 
-Module 5.17 (threat assessment criteria), protection measures hierarchy, cross-border relocation protocols
+Tool 5.17 (principles of protection; model witness protection bill)
 
 ## Tags
 
-`witness-protection` · `trauma-informed-approach`
+`witness-protection`
 
 ## Source
 
-[View source document](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)
+[View source document](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-17.pdf)
+
+**Local copy:** `docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "UNODC Anti-Human Trafficking Manual — Module 5.17: Witness Protection Principles"
+title: "UNODC Toolkit to Combat Trafficking in Persons - Tool 5.17: Witness Protection"
 jurisdiction: UNODC
 bucket: global-regional
 document_type: toolkit-manual
 issuing_body: "United Nations Office on Drugs and Crime"
-date_issued: 2009
+date_issued: 2008
 status: current
-source_url: "https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf"
+source_url: "https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-17.pdf"
 access: public
-
-local_file: ""
+local_file: "docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf"
 docs_url: ""
 
 summary: >
-  UNODC guidance on witness protection principles for trafficking cases. Covers threat assessment, formal witness protection programmes, alternative protection measures, cross-border witness relocation, and the balance between witness safety and fair trial rights of the accused.
+  Explains states' duties to protect witnesses under Articles 23 and 24 of the UN
+  Convention against Transnational Organized Crime. It covers physical protection, from
+  simple measures to relocation or a new identity, prosecution of those who threaten
+  witnesses, and the UN model witness protection bill.
 
-key_pinpoint: "Module 5.17 (threat assessment criteria), protection measures hierarchy, cross-border relocation protocols"
+key_pinpoint: "Tool 5.17 (principles of protection; model witness protection bill)"
 
 tags:
   - witness-protection
-  - trauma-informed-approach
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

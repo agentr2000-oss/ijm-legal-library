@@ -1,4 +1,4 @@
-# AIC Research Reports on Human Trafficking and Modern Slavery in Australia
+# Australian Institute of Criminology: Modern Slavery in Australia (statistical reports)
 
 | Field | Value |
 |---|---|
@@ -6,48 +6,53 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | Australian Institute of Criminology |
-| **Date Issued** | 2023-01-01 |
+| **Date Issued** | 2025 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-The Australian Institute of Criminology publishes a series of research reports on human trafficking and modern slavery, including the Human Trafficking and Modern Slavery National Minimum Dataset (HTMS NMDS) and attrition studies. Key findings include a 73 percent prosecution attrition rate (with attrition greatest at the charging stage), that forced marriage accounts for 31 percent of reports, and that 94 percent of victim-survivors referred to the STPP were female with 44 percent aged under 18. These empirical findings are critical for understanding victim identification gaps and patterns in Australia.
+Partly verified: checked against published extracts only. The Institute's regular statistics on modern slavery. The 2024-25 report (Statistical Report 56) counted 160 offences in 132 reports accepted for police investigation, most often exit trafficking (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues series (no. 640) found that 73 per cent of cases dropped out before prosecution was complete.
 
 ## Key Provisions
 
-AIC Statistical Reports (SR-48); Trends & Issues in Crime and Criminal Justice (TANDI-640, TANDI-464, TANDI-441, TANDI-338)
+Statistical Report 56 (2024-25); Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)
 
 ## Tags
 
-`indicators-screening` · `child-victim-identification` · `definition-scope`
+`labour-exploitation-indicators` · `country-assessment` · `definition-scope`
 
 ## Source
 
-[View source document](https://www.aic.gov.au/subject/human-trafficking-and-slavery)
+[View source document](https://www.aic.gov.au/publications/sr/sr56)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "AIC Research Reports on Human Trafficking and Modern Slavery in Australia"
+title: "Australian Institute of Criminology: Modern Slavery in Australia (statistical reports)"
 jurisdiction: AU
 bucket: policy-commentary
 document_type: report
 issuing_body: "Australian Institute of Criminology"
-date_issued: 2023-01-01
+date_issued: 2025
 status: current
-source_url: "https://www.aic.gov.au/subject/human-trafficking-and-slavery"
+source_url: "https://www.aic.gov.au/publications/sr/sr56"
 access: public
 
 summary: >
-  The Australian Institute of Criminology publishes a series of research reports on human trafficking and modern slavery, including the Human Trafficking and Modern Slavery National Minimum Dataset (HTMS NMDS) and attrition studies. Key findings include a 73 percent prosecution attrition rate (with attrition greatest at the charging stage), that forced marriage accounts for 31 percent of reports, and that 94 percent of victim-survivors referred to the STPP were female with 44 percent aged under 18. These empirical findings are critical for understanding victim identification gaps and patterns in Australia.
+  Partly verified: checked against published extracts only. The Institute's regular
+  statistics on modern slavery. The 2024-25 report (Statistical Report 56) counted 160
+  offences in 132 reports accepted for police investigation, most often exit trafficking
+  (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues
+  series (no. 640) found that 73 per cent of cases dropped out before prosecution was
+  complete.
 
-key_pinpoint: "AIC Statistical Reports (SR-48); Trends & Issues in Crime and Criminal Justice (TANDI-640, TANDI-464, TANDI-441, TANDI-338)"
+key_pinpoint: "Statistical Report 56 (2024-25); Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)"
 
 tags:
-  - indicators-screening
-  - child-victim-identification
+  - labour-exploitation-indicators
+  - country-assessment
   - definition-scope
 
 added_by: "Claude Code (initial build)"

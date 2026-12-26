@@ -1,4 +1,4 @@
-# UNODC Anti-Human Trafficking Manual — Module 5.9: Crime Scene Investigation
+# UNODC Toolkit to Combat Trafficking in Persons - Tool 5.9: Crime Scene Investigations
 
 | Field | Value |
 |---|---|
@@ -6,52 +6,54 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | United Nations Office on Drugs and Crime |
-| **Date Issued** | 2009 |
+| **Date Issued** | 2008 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-UNODC guidance on crime scene investigation in trafficking cases. Covers evidence collection from trafficking premises (brothels, factories, farms), digital evidence, forensic evidence, and chain of custody requirements specific to trafficking investigations.
+Two-page introduction to crime scenes in trafficking cases. It explains what a crime scene is, the principle that every contact leaves a trace, and what can count as evidence, from DNA and fingerprints to fibres.
 
 ## Key Provisions
 
-Module 5.9 (crime scene protocols), digital evidence section, forensic evidence collection guidance
+Tool 5.9 (what is a crime scene; what can constitute evidence)
 
 ## Tags
 
-`crime-scene-evidence` · `digital-forensics`
+`crime-scene-evidence`
 
 ## Source
 
-[View source document](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)
+[View source document](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-9.pdf)
+
+**Local copy:** `docs/investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "UNODC Anti-Human Trafficking Manual — Module 5.9: Crime Scene Investigation"
+title: "UNODC Toolkit to Combat Trafficking in Persons - Tool 5.9: Crime Scene Investigations"
 jurisdiction: UNODC
 bucket: global-regional
 document_type: toolkit-manual
 issuing_body: "United Nations Office on Drugs and Crime"
-date_issued: 2009
+date_issued: 2008
 status: current
-source_url: "https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf"
+source_url: "https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-9.pdf"
 access: public
-
-local_file: ""
+local_file: "docs/investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf"
 docs_url: ""
 
 summary: >
-  UNODC guidance on crime scene investigation in trafficking cases. Covers evidence collection from trafficking premises (brothels, factories, farms), digital evidence, forensic evidence, and chain of custody requirements specific to trafficking investigations.
+  Two-page introduction to crime scenes in trafficking cases. It explains what a crime
+  scene is, the principle that every contact leaves a trace, and what can count as
+  evidence, from DNA and fingerprints to fibres.
 
-key_pinpoint: "Module 5.9 (crime scene protocols), digital evidence section, forensic evidence collection guidance"
+key_pinpoint: "Tool 5.9 (what is a crime scene; what can constitute evidence)"
 
 tags:
   - crime-scene-evidence
-  - digital-forensics
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -12,11 +12,11 @@
 
 ## Summary
 
-Authoritative interpretive guidance on the Convention on the Rights of the Child as applied to unaccompanied and separated children, including trafficking-related provisions addressing identification, guardianship, and non-refoulement. Highlights the particular vulnerability of unaccompanied children to trafficking and requires States to take targeted identification measures, including age-appropriate and gender-sensitive information campaigns.
+UN children's rights guidance on unaccompanied and separated children outside their own country. It covers first assessment, prompt appointment of a guardian, not returning children to danger, and the risk of trafficking and re-trafficking. It says trafficked children should be protected and not punished, although trafficking as such is outside its main scope.
 
 ## Key Provisions
 
-Paras. 50–63 (trafficking-specific provisions); Paras. 31–38 (initial assessment and identification); Paras. 21–23 (guardianship and legal representation)
+Paras 23-24 (risk of trafficking), 31-32 (initial assessment), 33-38 (guardian and legal representative), 50-53 (preventing trafficking and exploitation), 61-63 (detention)
 
 ## Tags
 
@@ -44,10 +44,13 @@ access: public
 local_file: "docs/victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.pdf"
 
 summary: >
-  Authoritative interpretive guidance on the Convention on the Rights of the Child as applied to unaccompanied and separated children, including trafficking-related provisions addressing identification, guardianship, and non-refoulement.
-  Highlights the particular vulnerability of unaccompanied children to trafficking and requires States to take targeted identification measures, including age-appropriate and gender-sensitive information campaigns.
+  UN children's rights guidance on unaccompanied and separated children outside their own
+  country. It covers first assessment, prompt appointment of a guardian, not returning
+  children to danger, and the risk of trafficking and re-trafficking. It says trafficked
+  children should be protected and not punished, although trafficking as such is outside
+  its main scope.
 
-key_pinpoint: "Paras. 50–63 (trafficking-specific provisions); Paras. 31–38 (initial assessment and identification); Paras. 21–23 (guardianship and legal representation)"
+key_pinpoint: "Paras 23-24 (risk of trafficking), 31-32 (initial assessment), 33-38 (guardian and legal representative), 50-53 (preventing trafficking and exploitation), 61-63 (detention)"
 
 tags:
   - child-victim-identification

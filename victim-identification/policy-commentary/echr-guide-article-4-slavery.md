@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | European Court of Human Rights |
-| **Date Issued** | 2024-08-31 |
+| **Date Issued** | 2026-02-28 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-The Court's own comprehensive guide synthesising its Art. 4 case law, covering the definitions of slavery, servitude, forced labour, and human trafficking, as well as the positive and procedural obligations on states to identify, protect, and assist victims. Essential reference for understanding the evolving identification duty standard across all ECHR Art. 4 judgments.
+The Court Registry's guide to all its case law on Article 4, updated on 28 February 2026. It covers the meaning of slavery, servitude, forced labour and trafficking, and states' positive obligations to have proper laws, protect victims and investigate.
 
 ## Key Provisions
 
-Sections on positive obligations; identification of victims; investigative duty
+Part I (general principles), Part II (slavery, servitude, forced labour, trafficking), Part III (positive obligations)
 
 ## Tags
 
@@ -24,9 +24,9 @@ Sections on positive obligations; identification of victims; investigative duty
 
 ## Source
 
-[View source document](https://www.echr.coe.int/documents/d/echr/guide_art_4_eng)
+[View source document](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_4_eng)
 
-**Local copy:** `docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.html`
+**Local copy:** `docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf`
 
 ---
 
@@ -37,20 +37,18 @@ jurisdiction: ECHR
 bucket: policy-commentary
 document_type: toolkit-manual
 issuing_body: "European Court of Human Rights"
-date_issued: 2024-08-31
+date_issued: 2026-02-28
 status: current
-source_url: "https://www.echr.coe.int/documents/d/echr/guide_art_4_eng"
+source_url: "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_4_eng"
 access: public
-local_file: "docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.html"
+local_file: "docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf"
 
 summary: >
-  The Court's own comprehensive guide synthesising its Art. 4 case law, covering the
-  definitions of slavery, servitude, forced labour, and human trafficking, as well as
-  the positive and procedural obligations on states to identify, protect, and assist
-  victims. Essential reference for understanding the evolving identification duty
-  standard across all ECHR Art. 4 judgments.
+  The Court Registry's guide to all its case law on Article 4, updated on 28 February
+  2026. It covers the meaning of slavery, servitude, forced labour and trafficking, and
+  states' positive obligations to have proper laws, protect victims and investigate.
 
-key_pinpoint: "Sections on positive obligations; identification of victims; investigative duty"
+key_pinpoint: "Part I (general principles), Part II (slavery, servitude, forced labour, trafficking), Part III (positive obligations)"
 
 tags:
   - definition-scope

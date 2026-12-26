@@ -1,4 +1,4 @@
-# UNODC Anti-Human Trafficking Manual — Module 5.18: Witness Protection During Trial
+# UNODC Toolkit to Combat Trafficking in Persons - Tool 5.18: Witness Protection During and After the Prosecution and Trial
 
 | Field | Value |
 |---|---|
@@ -6,53 +6,56 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | United Nations Office on Drugs and Crime |
-| **Date Issued** | 2009 |
+| **Date Issued** | 2008 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-UNODC guidance on protecting witnesses during trafficking trials. Covers courtroom protective measures (screens, closed sessions, remote testimony), anonymity orders, prevention of secondary traumatisation, and practical measures for witness comfort and safety during proceedings.
+Covers protecting witnesses in court and afterwards, such as video testimony, closed hearings, concealment and anonymity. It also covers the UN declaration on justice for victims of crime, the role of non-governmental organisations, and examples of good practice from different countries.
 
 ## Key Provisions
 
-Module 5.18 (courtroom measures), anonymity orders, remote testimony procedures, preventing secondary traumatisation
+Tool 5.18 (court witness protection measures; role of NGOs; promising practice)
 
 ## Tags
 
-`witness-protection` · `special-measures` · `judicial-directions`
+`witness-protection` · `special-measures`
 
 ## Source
 
-[View source document](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)
+[View source document](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-18.pdf)
+
+**Local copy:** `docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "UNODC Anti-Human Trafficking Manual — Module 5.18: Witness Protection During Trial"
+title: "UNODC Toolkit to Combat Trafficking in Persons - Tool 5.18: Witness Protection During and After the Prosecution and Trial"
 jurisdiction: UNODC
 bucket: global-regional
 document_type: toolkit-manual
 issuing_body: "United Nations Office on Drugs and Crime"
-date_issued: 2009
+date_issued: 2008
 status: current
-source_url: "https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf"
+source_url: "https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-18.pdf"
 access: public
-
-local_file: ""
+local_file: "docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf"
 docs_url: ""
 
 summary: >
-  UNODC guidance on protecting witnesses during trafficking trials. Covers courtroom protective measures (screens, closed sessions, remote testimony), anonymity orders, prevention of secondary traumatisation, and practical measures for witness comfort and safety during proceedings.
+  Covers protecting witnesses in court and afterwards, such as video testimony, closed
+  hearings, concealment and anonymity. It also covers the UN declaration on justice for
+  victims of crime, the role of non-governmental organisations, and examples of good
+  practice from different countries.
 
-key_pinpoint: "Module 5.18 (courtroom measures), anonymity orders, remote testimony procedures, preventing secondary traumatisation"
+key_pinpoint: "Tool 5.18 (court witness protection measures; role of NGOs; promising practice)"
 
 tags:
   - witness-protection
   - special-measures
-  - judicial-directions
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | International Labour Organization |
-| **Date Issued** | 2022 |
+| **Date Issued** | 2022-09-12 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Joint ILO, Walk Free, and IOM report estimating 50 million people in modern slavery globally on any given day, comprising 27.6 million in forced labour and 22 million in forced marriage. Provides disaggregated prevalence data by region, age, gender, and exploitation type that informs victim-identification priorities and resource allocation for detection efforts.
+Joint report by the ILO, Walk Free and the International Organization for Migration. It estimates that 50 million people were living in modern slavery in 2021, 28 million in forced labour and 22 million in forced marriage, 10 million more than five years earlier.
 
 ## Key Provisions
 
-Key findings (global prevalence); Regional estimates; Methodology (survey-based identification)
+Global and regional estimates; forced labour; forced marriage
 
 ## Tags
 
@@ -37,17 +37,19 @@ jurisdiction: ILO
 bucket: policy-commentary
 document_type: report
 issuing_body: "International Labour Organization"
-date_issued: 2022
+date_issued: 2022-09-12
 status: current
 source_url: "https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage"
 access: public
 local_file: "docs/victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.html"
 
 summary: >
-  Joint ILO, Walk Free, and IOM report estimating 50 million people in modern slavery globally on any given day, comprising 27.6 million in forced labour and 22 million in forced marriage.
-  Provides disaggregated prevalence data by region, age, gender, and exploitation type that informs victim-identification priorities and resource allocation for detection efforts.
+  Joint report by the ILO, Walk Free and the International Organization for Migration. It
+  estimates that 50 million people were living in modern slavery in 2021, 28 million in
+  forced labour and 22 million in forced marriage, 10 million more than five years
+  earlier.
 
-key_pinpoint: "Key findings (global prevalence); Regional estimates; Methodology (survey-based identification)"
+key_pinpoint: "Global and regional estimates; forced labour; forced marriage"
 
 tags:
   - indicators-screening

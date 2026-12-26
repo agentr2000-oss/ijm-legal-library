@@ -6,17 +6,17 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Report |
 | **Issuing Body** | Europol |
-| **Date Issued** | 2025 |
+| **Date Issued** | 2025-12-05 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Annual Europol report on migrant smuggling trends and the overlap with trafficking in human beings. Covers key routes, criminal networks, and the exploitation of migrants in transit and at destination. Relevant to investigations into the trafficking-smuggling nexus.
+Short overview of the work of Europol's European Migrant Smuggling Centre in 2024, with a section on trafficking in human beings and how it differs from smuggling. In March 2026 the centre's work passed to two new Europol centres, so this may be the last report in the series.
 
 ## Key Provisions
 
-Sections on trafficking-smuggling nexus, key routes and criminal networks
+Trafficking in human beings section (page 5)
 
 ## Tags
 
@@ -24,7 +24,9 @@ Sections on trafficking-smuggling nexus, key routes and criminal networks
 
 ## Source
 
-[View source document](https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-emsc-reports)
+[View source document](https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-9th-annual-report-2025)
+
+**Local copy:** `docs/investigations/global-regional/eu-europol-emsc-2025.pdf`
 
 ---
 
@@ -35,23 +37,25 @@ jurisdiction: EU
 bucket: global-regional
 document_type: report
 issuing_body: "Europol"
-date_issued: 2025
+date_issued: 2025-12-05
 status: current
-source_url: "https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-emsc-reports"
+source_url: "https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-9th-annual-report-2025"
 access: public
-
-local_file: ""
+local_file: "docs/investigations/global-regional/eu-europol-emsc-2025.pdf"
 docs_url: ""
 
 summary: >
-  Annual Europol report on migrant smuggling trends and the overlap with trafficking in human beings. Covers key routes, criminal networks, and the exploitation of migrants in transit and at destination. Relevant to investigations into the trafficking-smuggling nexus.
+  Short overview of the work of Europol's European Migrant Smuggling Centre in 2024, with
+  a section on trafficking in human beings and how it differs from smuggling. In March
+  2026 the centre's work passed to two new Europol centres, so this may be the last report
+  in the series.
 
-key_pinpoint: "Sections on trafficking-smuggling nexus, key routes and criminal networks"
+key_pinpoint: "Trafficking in human beings section (page 5)"
 
 tags:
   - threat-assessment
   - multi-agency-cooperation
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

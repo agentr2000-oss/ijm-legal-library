@@ -1,4 +1,4 @@
-# ATLEU Legal Analysis of NRM Reforms
+# ATLEU: 'It Has Destroyed Me' - A Legal Advice System on the Brink (2022)
 
 | Field | Value |
 |---|---|
@@ -12,15 +12,15 @@
 
 ## Summary
 
-Legal analysis by ATLEU examining the impact of Nationality and Borders Act 2022 reforms on NRM victim identification, including the narrowed definition of victim (requiring objective factors rather than the previous "suspects but cannot prove" threshold), systemic decision-making delays averaging 543 days, and the legal aid crisis leaving survivors without representation during the identification process.
+Partly verified: checked against published extracts only. Report by a UK legal charity on trafficking survivors' access to legal advice in England and Wales, based on a survey of 86 support organisations. Nine in ten support workers had struggled to find a legal aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in exploitation. It calls for wider legal aid, including before referral.
 
 ## Key Provisions
 
-Sections on changed reasonable grounds threshold, NRM decision-making delays, legal aid access barriers, and impact on victim identification outcomes
+Survey findings; recommendations on legal aid
 
 ## Tags
 
-`competent-authority-nrm` · `definition-scope` · `assistance-entitlements` · `referral-pathway`
+`assistance-entitlements` · `compensation-fund` · `referral-pathway`
 
 ## Source
 
@@ -30,7 +30,7 @@ Sections on changed reasonable grounds threshold, NRM decision-making delays, le
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "ATLEU Legal Analysis of NRM Reforms"
+title: "ATLEU: 'It Has Destroyed Me' - A Legal Advice System on the Brink (2022)"
 jurisdiction: UK
 bucket: policy-commentary
 document_type: commentary-analysis
@@ -41,18 +41,17 @@ source_url: "https://atleu.org.uk/news/2022/10/17/it-has-destroyed-me-new-report
 access: public
 
 summary: >
-  Legal analysis by ATLEU examining the impact of Nationality and Borders Act 2022 reforms
-  on NRM victim identification, including the narrowed definition of victim (requiring
-  objective factors rather than the previous "suspects but cannot prove" threshold), systemic
-  decision-making delays averaging 543 days, and the legal aid crisis leaving survivors
-  without representation during the identification process.
+  Partly verified: checked against published extracts only. Report by a UK legal charity
+  on trafficking survivors' access to legal advice in England and Wales, based on a survey
+  of 86 support organisations. Nine in ten support workers had struggled to find a legal
+  aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in
+  exploitation. It calls for wider legal aid, including before referral.
 
-key_pinpoint: "Sections on changed reasonable grounds threshold, NRM decision-making delays, legal aid access barriers, and impact on victim identification outcomes"
+key_pinpoint: "Survey findings; recommendations on legal aid"
 
 tags:
-  - competent-authority-nrm
-  - definition-scope
   - assistance-entitlements
+  - compensation-fund
   - referral-pathway
 
 added_by: "Claude Code (initial build)"

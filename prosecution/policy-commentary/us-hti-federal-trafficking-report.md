@@ -1,4 +1,4 @@
-# Human Trafficking Institute — Federal Human Trafficking Report (Annual)
+# Human Trafficking Institute: Federal Human Trafficking Report (2023 edition)
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | Human Trafficking Institute |
-| **Date Issued** | 2000 |
+| **Date Issued** | 2024 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Only exhaustive annual review of every federal criminal trafficking prosecution since 2000. Attorneys review every case via PACER, WestLaw, DOJ. Case-level data on demographics, methods, sentencing, by district. Interactive data at data.traffickinginstitute.org.
+Partly verified: checked against published extracts only. Yearly review of human trafficking prosecutions in US federal courts. The latest edition found covers 2023, when 202 new criminal cases were filed. It covers federal criminal cases only and does not measure how common trafficking is.
 
 ## Key Provisions
 
-Exhaustive case database; interactive visualizations; state-by-state summaries; trends since 2000
+Yearly federal criminal case data; interactive data at https://data.traffickinginstitute.org/
 
 ## Tags
 
@@ -30,20 +30,23 @@ Exhaustive case database; interactive visualizations; state-by-state summaries; 
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Human Trafficking Institute — Federal Human Trafficking Report (Annual)"
+title: "Human Trafficking Institute: Federal Human Trafficking Report (2023 edition)"
 jurisdiction: US
 bucket: policy-commentary
 document_type: report
 issuing_body: "Human Trafficking Institute"
-date_issued: 2000
+date_issued: 2024
 status: current
 source_url: "https://traffickinginstitute.org/federal-human-trafficking-report/"
 access: public
 
 summary: >
-  Only exhaustive annual review of every federal criminal trafficking prosecution since 2000. Attorneys review every case via PACER, WestLaw, DOJ. Case-level data on demographics, methods, sentencing, by district. Interactive data at data.traffickinginstitute.org.
+  Partly verified: checked against published extracts only. Yearly review of human
+  trafficking prosecutions in US federal courts. The latest edition found covers 2023,
+  when 202 new criminal cases were filed. It covers federal criminal cases only and does
+  not measure how common trafficking is.
 
-key_pinpoint: "Exhaustive case database; interactive visualizations; state-by-state summaries; trends since 2000"
+key_pinpoint: "Yearly federal criminal case data; interactive data at https://data.traffickinginstitute.org/"
 
 tags:
   - element-act

@@ -6,17 +6,17 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Office of the High Commissioner for Human Rights |
-| **Date Issued** | 2002 |
+| **Date Issued** | 2002-05-20 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Foundational UN human-rights principles for anti-trafficking responses, establishing that the human rights of trafficked persons must be at the centre of all prevention, protection, and prosecution efforts. Guideline 2 specifically addresses victim identification, requiring States to develop guidelines and procedures for relevant authorities to enable identification and providing that trafficked persons shall not be detained, charged, or prosecuted for trafficking-related offences.
+Foundational UN human rights principles for responses to trafficking, placing the rights of trafficked persons at the centre. Principle 7 says victims should not be detained, charged or prosecuted for illegal entry or stay, or for unlawful acts that are a direct consequence of being trafficked. Guideline 2 covers identification.
 
 ## Key Provisions
 
-Principle 1 (primacy of human rights); Guideline 2 (identification of trafficked persons); Guideline 6 (non-punishment)
+Principle 1 (primacy of human rights), Principle 7 (non-punishment), Guideline 2 (identification), Guideline 4(5) (laws preventing prosecution of victims), Guideline 6 (protection and support), Guideline 8 (children)
 
 ## Tags
 
@@ -35,16 +35,18 @@ jurisdiction: UN
 bucket: global-regional
 document_type: guideline-sop
 issuing_body: "Office of the High Commissioner for Human Rights"
-date_issued: 2002
+date_issued: 2002-05-20
 status: current
 source_url: "https://www.ohchr.org/en/publications/reference-publications/recommended-principles-and-guidelines-human-rights-and-human"
 access: public
 
 summary: >
-  Foundational UN human-rights principles for anti-trafficking responses, establishing that the human rights of trafficked persons must be at the centre of all prevention, protection, and prosecution efforts.
-  Guideline 2 specifically addresses victim identification, requiring States to develop guidelines and procedures for relevant authorities to enable identification and providing that trafficked persons shall not be detained, charged, or prosecuted for trafficking-related offences.
+  Foundational UN human rights principles for responses to trafficking, placing the rights
+  of trafficked persons at the centre. Principle 7 says victims should not be detained,
+  charged or prosecuted for illegal entry or stay, or for unlawful acts that are a direct
+  consequence of being trafficked. Guideline 2 covers identification.
 
-key_pinpoint: "Principle 1 (primacy of human rights); Guideline 2 (identification of trafficked persons); Guideline 6 (non-punishment)"
+key_pinpoint: "Principle 1 (primacy of human rights), Principle 7 (non-punishment), Guideline 2 (identification), Guideline 4(5) (laws preventing prosecution of victims), Guideline 6 (protection and support), Guideline 8 (children)"
 
 tags:
   - definition-scope

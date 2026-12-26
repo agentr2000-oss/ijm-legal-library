@@ -6,17 +6,17 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | COMMIT Process (Coordinated Mekong Ministerial Initiative against Trafficking) |
-| **Date Issued** | 2016-10-26 |
+| **Date Issued** | 2016 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Sub-regional guidelines adopted by the six Greater Mekong Sub-region governments (Cambodia, China, Lao PDR, Myanmar, Thailand, and Vietnam) establishing common indicators and procedures for trafficking victim identification and referral. The guidelines operationalise COMMIT policies at the national level, with a focus on border-area identification and transnational referral mechanisms.
+Partly verified: checked against published extracts only. Common guidelines on identifying and referring trafficking victims, developed in 2016 by the six countries in the COMMIT process: Cambodia, China, Lao PDR, Myanmar, Thailand and Viet Nam. They take a human rights-centred approach with attention to women and children.
 
 ## Key Provisions
 
-Common indicators for victim identification, referral mechanism procedures, border-area guidance
+Common guidelines on victim identification and referral mechanisms
 
 ## Tags
 
@@ -35,19 +35,18 @@ jurisdiction: ASEAN
 bucket: global-regional
 document_type: guideline-sop
 issuing_body: "COMMIT Process (Coordinated Mekong Ministerial Initiative against Trafficking)"
-date_issued: 2016-10-26
+date_issued: 2016
 status: current
 source_url: "https://www.iom.int/coordinated-mekong-ministerial-initiative-against-trafficking-commit-process"
 access: public
 
 summary: >
-  Sub-regional guidelines adopted by the six Greater Mekong Sub-region governments
-  (Cambodia, China, Lao PDR, Myanmar, Thailand, and Vietnam) establishing common
-  indicators and procedures for trafficking victim identification and referral.
-  The guidelines operationalise COMMIT policies at the national level, with a
-  focus on border-area identification and transnational referral mechanisms.
+  Partly verified: checked against published extracts only. Common guidelines on
+  identifying and referring trafficking victims, developed in 2016 by the six countries in
+  the COMMIT process: Cambodia, China, Lao PDR, Myanmar, Thailand and Viet Nam. They take
+  a human rights-centred approach with attention to women and children.
 
-key_pinpoint: "Common indicators for victim identification, referral mechanism procedures, border-area guidance"
+key_pinpoint: "Common guidelines on victim identification and referral mechanisms"
 
 tags:
   - indicators-screening

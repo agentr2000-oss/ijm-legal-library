@@ -6,7 +6,7 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | EU Agency for Fundamental Rights |
-| **Date Issued** | 2014 |
+| **Date Issued** | 2014-06-26 |
 | **Status** | current |
 | **Access** | public |
 
@@ -33,18 +33,18 @@ jurisdiction: EU
 bucket: policy-commentary
 document_type: toolkit-manual
 issuing_body: "EU Agency for Fundamental Rights"
-date_issued: 2014
+date_issued: 2014-06-26
 status: current
 source_url: "https://fra.europa.eu/en/publication/2014/guardianship-children-deprived-parental-care"
 access: public
 local_file: "docs/victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html"
 
 summary: >
-  Joint FRA–European Commission handbook providing guidance to Member States on strengthening
-  guardianship systems for unaccompanied and separated children, with particular attention to
-  the specific needs of child trafficking victims. Sets out core principles, standards for
-  guardians, and procedures for identifying and protecting child victims within guardianship
-  and referral systems.
+  Joint FRA–European Commission handbook providing guidance to Member States on
+  strengthening guardianship systems for unaccompanied and separated children, with
+  particular attention to the specific needs of child trafficking victims. Sets out core
+  principles, standards for guardians, and procedures for identifying and protecting child
+  victims within guardianship and referral systems.
 
 key_pinpoint: ""
 

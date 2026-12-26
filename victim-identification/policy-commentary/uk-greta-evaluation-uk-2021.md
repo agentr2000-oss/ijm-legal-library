@@ -12,15 +12,15 @@
 
 ## Summary
 
-Council of Europe monitoring body evaluation of the UK's implementation of the Anti-Trafficking Convention (ECAT). Urges the UK to speed up victim identification by expanding Competent Authority staffing, ensure timely legal aid and psychological assistance for identified victims, and address the near-quadrupling of child NRM referrals between 2016 and 2020.
+The Council of Europe expert group's third evaluation of the UK, on access to justice and remedies for trafficking victims. It records child referrals rising from 1,279 in 2016 to 4,946 in 2020, largely through forced criminality, and presses the UK on legal aid, compensation and delays. A fourth evaluation was published in May 2026 and has its own entry.
 
 ## Key Provisions
 
-Sections on NRM delays, child victim identification, legal aid access, and recommendations on recovery/reflection period implementation
+Paragraphs 14-15 (referral figures); sections on legal assistance, compensation and non-punishment
 
 ## Tags
 
-`competent-authority-nrm` · `child-victim-identification` · `reflection-period-temporary-stay` · `assistance-entitlements` · `cross-border-referral-return`
+`competent-authority-nrm` · `child-victim-identification` · `assistance-entitlements` · `non-punishment-link`
 
 ## Source
 
@@ -44,19 +44,19 @@ access: public
 local_file: "docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf"
 
 summary: >
-  Council of Europe monitoring body evaluation of the UK's implementation of the Anti-Trafficking
-  Convention (ECAT). Urges the UK to speed up victim identification by expanding Competent
-  Authority staffing, ensure timely legal aid and psychological assistance for identified
-  victims, and address the near-quadrupling of child NRM referrals between 2016 and 2020.
+  The Council of Europe expert group's third evaluation of the UK, on access to justice
+  and remedies for trafficking victims. It records child referrals rising from 1,279 in
+  2016 to 4,946 in 2020, largely through forced criminality, and presses the UK on legal
+  aid, compensation and delays. A fourth evaluation was published in May 2026 and has its
+  own entry.
 
-key_pinpoint: "Sections on NRM delays, child victim identification, legal aid access, and recommendations on recovery/reflection period implementation"
+key_pinpoint: "Paragraphs 14-15 (referral figures); sections on legal assistance, compensation and non-punishment"
 
 tags:
   - competent-authority-nrm
   - child-victim-identification
-  - reflection-period-temporary-stay
   - assistance-entitlements
-  - cross-border-referral-return
+  - non-punishment-link
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

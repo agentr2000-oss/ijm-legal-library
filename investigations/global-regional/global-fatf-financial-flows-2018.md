@@ -1,4 +1,4 @@
-# FATF: Financial Flows from Human Trafficking (2018)
+# FATF and Asia/Pacific Group on Money Laundering: Financial Flows from Human Trafficking (2018)
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Report |
 | **Issuing Body** | Financial Action Task Force |
-| **Date Issued** | 2018-07-01 |
+| **Date Issued** | 2018-07 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-FATF report analysing financial flows associated with human trafficking. Identifies typologies of money laundering linked to trafficking, red flag indicators for financial institutions, and recommendations for strengthening financial investigation in trafficking cases.
+Partly verified: checked against published extracts only. Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to draw out money laundering indicators, sets out good practice, and lists red flags in an annex.
 
 ## Key Provisions
 
-Section 3 (financial flow typologies), Section 4 (red flag indicators), Section 5 (recommendations for financial institutions)
+Part One (scope and proceeds), Part Two (case studies and indicators), Part Three (good practice), Annex B (red flag indicators)
 
 ## Tags
 
@@ -24,34 +24,36 @@ Section 3 (financial flow typologies), Section 4 (red flag indicators), Section 
 
 ## Source
 
-[View source document](https://www.fatf-gafi.org/en/publications/Methodsandtrends/human-trafficking.html)
+[View source document](https://www.fatf-gafi.org/en/publications/Methodsandtrends/Human-trafficking.html)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "FATF: Financial Flows from Human Trafficking (2018)"
+title: "FATF and Asia/Pacific Group on Money Laundering: Financial Flows from Human Trafficking (2018)"
 jurisdiction: Global
 bucket: global-regional
 document_type: report
 issuing_body: "Financial Action Task Force"
-date_issued: 2018-07-01
+date_issued: 2018-07
 status: current
-source_url: "https://www.fatf-gafi.org/en/publications/Methodsandtrends/human-trafficking.html"
+source_url: "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Human-trafficking.html"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  FATF report analysing financial flows associated with human trafficking. Identifies typologies of money laundering linked to trafficking, red flag indicators for financial institutions, and recommendations for strengthening financial investigation in trafficking cases.
+  Partly verified: checked against published extracts only. Report on how money moves in
+  trafficking for forced labour, sexual exploitation and organ removal, updating the human
+  trafficking findings of the 2011 report. It uses case studies to draw out money
+  laundering indicators, sets out good practice, and lists red flags in an annex.
 
-key_pinpoint: "Section 3 (financial flow typologies), Section 4 (red flag indicators), Section 5 (recommendations for financial institutions)"
+key_pinpoint: "Part One (scope and proceeds), Part Two (case studies and indicators), Part Three (good practice), Annex B (red flag indicators)"
 
 tags:
   - financial-investigation
   - proactive-intelligence
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

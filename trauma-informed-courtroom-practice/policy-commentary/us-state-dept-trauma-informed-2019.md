@@ -1,4 +1,4 @@
-# US State Department: Trauma-Informed Approach to Human Trafficking (2019)
+# US State Department: Trauma-Informed Approach (in the Trafficking in Persons Reports)
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | US Department of State, Office to Monitor and Combat Trafficking in Persons |
-| **Date Issued** | 2019 |
+| **Date Issued** | 2018 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-US State Department guidance on applying trauma-informed principles to human trafficking response. Explains how trauma affects trafficking victims' behaviour, memory, and engagement with the justice system, and how practitioners can adapt their approaches accordingly.
+Partly verified: checked against published extracts only. The 2018 Trafficking in Persons Report explains why police, courts and service providers need a trauma-informed approach and includes a practical checklist, such as noticing when a survivor shuts down, offering breaks and giving choices. Later reports keep the same definition. The separate web page this entry used to cite could not be traced.
 
 ## Key Provisions
 
-Section on trauma impacts (memory, behaviour, trust), section on practical adaptations for law enforcement and courts
+Trauma-informed checklist in the 2018 report; definition in later reports
 
 ## Tags
 
@@ -24,34 +24,37 @@ Section on trauma impacts (memory, behaviour, trust), section on practical adapt
 
 ## Source
 
-[View source document](https://www.state.gov/what-is-a-trauma-informed-approach/)
+[View source document](https://2021-2025.state.gov/reports/2018-trafficking-in-persons-report/)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "US State Department: Trauma-Informed Approach to Human Trafficking (2019)"
+title: "US State Department: Trauma-Informed Approach (in the Trafficking in Persons Reports)"
 jurisdiction: US
 bucket: policy-commentary
 document_type: report
 issuing_body: "US Department of State, Office to Monitor and Combat Trafficking in Persons"
-date_issued: 2019
+date_issued: 2018
 status: current
-source_url: "https://www.state.gov/what-is-a-trauma-informed-approach/"
+source_url: "https://2021-2025.state.gov/reports/2018-trafficking-in-persons-report/"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  US State Department guidance on applying trauma-informed principles to human trafficking response. Explains how trauma affects trafficking victims' behaviour, memory, and engagement with the justice system, and how practitioners can adapt their approaches accordingly.
+  Partly verified: checked against published extracts only. The 2018 Trafficking in
+  Persons Report explains why police, courts and service providers need a trauma-informed
+  approach and includes a practical checklist, such as noticing when a survivor shuts
+  down, offering breaks and giving choices. Later reports keep the same definition. The
+  separate web page this entry used to cite could not be traced.
 
-key_pinpoint: "Section on trauma impacts (memory, behaviour, trust), section on practical adaptations for law enforcement and courts"
+key_pinpoint: "Trauma-informed checklist in the 2018 report; definition in later reports"
 
 tags:
   - trauma-informed-approach
   - victim-engagement-interview
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

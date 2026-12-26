@@ -1,4 +1,4 @@
-# Shared Hope International — State Report Cards & Legislative Framework
+# Shared Hope International: State Report Cards on Child and Youth Sex Trafficking
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | Shared Hope International |
-| **Date Issued** | unknown |
+| **Date Issued** | 2025-10-14 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Annual state-by-state grading (A–F) of US laws protecting child sex trafficking victims. 41-component framework. National State Law Surveys. Seeking Justice Toolkit on eliminating criminal liability of minors. Essential for comparative US state analysis.
+Partly verified: checked against published extracts only. Grades each US state on how well its laws protect child sex trafficking victims. The October 2025 'Just Like Me' edition uses 10 key protections and found that 20 states still allow child victims to be prosecuted for prostitution. Only 18 protect them from prosecution for other crimes linked to their trafficking.
 
 ## Key Provisions
 
-State report cards; 41-component framework; non-criminalization of minors; VOI guidance
+State report cards; 10 key protections
 
 ## Tags
 
@@ -24,26 +24,30 @@ State report cards; 41-component framework; non-criminalization of minors; VOI g
 
 ## Source
 
-[View source document](https://sharedhope.org/resources/policy-research-resources/)
+[View source document](https://reportcards.sharedhope.org/)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Shared Hope International — State Report Cards & Legislative Framework"
+title: "Shared Hope International: State Report Cards on Child and Youth Sex Trafficking"
 jurisdiction: US
 bucket: policy-commentary
 document_type: report
 issuing_body: "Shared Hope International"
-date_issued: unknown
+date_issued: 2025-10-14
 status: current
-source_url: "https://sharedhope.org/resources/policy-research-resources/"
+source_url: "https://reportcards.sharedhope.org/"
 access: public
 
 summary: >
-  Annual state-by-state grading (A–F) of US laws protecting child sex trafficking victims. 41-component framework. National State Law Surveys. Seeking Justice Toolkit on eliminating criminal liability of minors. Essential for comparative US state analysis.
+  Partly verified: checked against published extracts only. Grades each US state on how
+  well its laws protect child sex trafficking victims. The October 2025 'Just Like Me'
+  edition uses 10 key protections and found that 20 states still allow child victims to be
+  prosecuted for prostitution. Only 18 protect them from prosecution for other crimes
+  linked to their trafficking.
 
-key_pinpoint: "State report cards; 41-component framework; non-criminalization of minors; VOI guidance"
+key_pinpoint: "State report cards; 10 key protections"
 
 tags:
   - child-victim-identification

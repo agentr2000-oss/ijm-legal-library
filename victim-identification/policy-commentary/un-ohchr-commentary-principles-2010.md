@@ -16,7 +16,7 @@ Detailed commentary elaborating on each of the 2002 OHCHR Recommended Principles
 
 ## Key Provisions
 
-Commentary on Guideline 2 (identification measures); Commentary on Guideline 6 (non-punishment); Commentary on Guideline 8 (special measures for child victims)
+Commentary on Principle 7 (non-punishment), Guideline 2 (identification), Guideline 6 (protection and support), Guideline 8 (children)
 
 ## Tags
 
@@ -41,10 +41,13 @@ source_url: "https://www.ohchr.org/en/publications/reference-publications/recomm
 access: public
 
 summary: >
-  Detailed commentary elaborating on each of the 2002 OHCHR Recommended Principles and Guidelines, providing concrete implementation guidance for human-rights-based victim identification.
-  Explains how identification procedures should be operationalized to avoid re-traumatization and to ensure that victims are not penalized for acts committed as a consequence of their trafficking situation.
+  Detailed commentary elaborating on each of the 2002 OHCHR Recommended Principles and
+  Guidelines, providing concrete implementation guidance for human-rights-based victim
+  identification. Explains how identification procedures should be operationalized to
+  avoid re-traumatization and to ensure that victims are not penalized for acts committed
+  as a consequence of their trafficking situation.
 
-key_pinpoint: "Commentary on Guideline 2 (identification measures); Commentary on Guideline 6 (non-punishment); Commentary on Guideline 8 (special measures for child victims)"
+key_pinpoint: "Commentary on Principle 7 (non-punishment), Guideline 2 (identification), Guideline 6 (protection and support), Guideline 8 (children)"
 
 tags:
   - first-responder-duties

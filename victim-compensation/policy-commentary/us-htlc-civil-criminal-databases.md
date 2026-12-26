@@ -1,4 +1,4 @@
-# Human Trafficking Legal Center — Civil & Criminal Case Databases
+# Human Trafficking Legal Center: Research and Case Data
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Database / Portal |
 | **Issuing Body** | Human Trafficking Legal Center |
-| **Date Issued** | 2003 |
+| **Date Issued** | unknown |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Comprehensive databases of civil and criminal federal trafficking cases. Civil database tracks all §1595 litigation since 2003. Also publishes extraterritorial jurisdiction guides (France, Switzerland). Pro bono lawyer matching for survivors.
+Partly verified: checked against published extracts only. The Center tracks federal civil trafficking lawsuits brought in the United States under 18 USC 1595. By the end of 2024 it had counted 1,212 cases, growing from six filed in 2004 to 280 in 2024.
 
 ## Key Provisions
 
-Civil database (929 cases, >$900M); criminal database; extraterritorial guides; pro bono network
+Data-driven research page; publications page
 
 ## Tags
 
@@ -24,26 +24,28 @@ Civil database (929 cases, >$900M); criminal database; extraterritorial guides; 
 
 ## Source
 
-[View source document](https://htlegalcenter.org/our-work/)
+[View source document](https://htlegalcenter.org/our-work/data-driven-research/)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Human Trafficking Legal Center — Civil & Criminal Case Databases"
+title: "Human Trafficking Legal Center: Research and Case Data"
 jurisdiction: US
 bucket: policy-commentary
 document_type: database-portal
 issuing_body: "Human Trafficking Legal Center"
-date_issued: 2003
+date_issued: unknown
 status: current
-source_url: "https://htlegalcenter.org/our-work/"
+source_url: "https://htlegalcenter.org/our-work/data-driven-research/"
 access: public
 
 summary: >
-  Comprehensive databases of civil and criminal federal trafficking cases. Civil database tracks all §1595 litigation since 2003. Also publishes extraterritorial jurisdiction guides (France, Switzerland). Pro bono lawyer matching for survivors.
+  Partly verified: checked against published extracts only. The Center tracks federal
+  civil trafficking lawsuits brought in the United States under 18 USC 1595. By the end of
+  2024 it had counted 1,212 cases, growing from six filed in 2004 to 280 in 2024.
 
-key_pinpoint: "Civil database (929 cases, >$900M); criminal database; extraterritorial guides; pro bono network"
+key_pinpoint: "Data-driven research page; publications page"
 
 tags:
   - civil-remedy

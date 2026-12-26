@@ -2,11 +2,11 @@
 
 *Auto-generated on 2026-12-26 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 232**
+**Total entries: 233**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 48 |
+| UK | 49 |
 | US | 42 |
 | EU | 24 |
 | AU | 16 |
@@ -609,42 +609,35 @@
 
 **ASEAN**
 
-- 🔓 **[Trafficking Victim Protection in ASEAN](https://www.aseanact.org/wp-content/uploads/2023/03/080223_Victim-Protection-Study_RapidAsia-1.pdf)** (report, 2023-02-08)
-  - *Research study commissioned by ASEAN-ACT (successor to AAPTIP) examining victim identification practices and protection frameworks across seven ASEAN member states. Finds that most countries lack explicit victim identification provisions in their trafficking laws and that the absence of nationally endorsed, consistently applied identification guidelines results in differing interpretations. Recommends increasing screening focal points, especially in remote and border areas, and engaging NGOs in the identification process.
+- 🔓 **[ASEAN-ACT and Rapid Asia: Trafficking Victim Protection in ASEAN](https://www.aseanact.org/resources/trafficking-victim-protection-in-asean/)** (report, 2022)
+  - *Study for ASEAN-ACT on how far seven ASEAN countries have put the ASEAN trafficking convention into practice, dated 2022 and posted in March 2023. It compares law and practice on six victim rights, including identification, information, non-criminalisation, legal help, remedies and support, and finds gaps between what policies say and what happens.
 *
-  - Tags: `indicators-screening`, `competent-authority-nrm`, `referral-pathway`, `detention-immigration-interface`
+  - Tags: `indicators-screening`, `non-punishment-link`, `assistance-entitlements`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/asean-aaptip-victim-id-research.md`](victim-identification/policy-commentary/asean-aaptip-victim-id-research.md)
 
 **AU**
 
 - 🔓 **[Parliamentary Joint Committee on Law Enforcement: An Inquiry into Human Trafficking, Slavery and Slavery-like Practices](https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Law_Enforcement/Humantrafficking45/Report)** (report, 2017-07-18)
-  - *Major parliamentary inquiry report tabled 18 July 2017 containing 20 recommendations for government action on human trafficking, slavery, and slavery-like practices in Australia. The inquiry examined the adequacy of the legislative framework, law enforcement response, victim support mechanisms, and supply chain transparency, contributing directly to the subsequent passage of the Modern Slavery Act 2018. The Australian Government response, coordinated by the Australian Border Force as chair of the Interdepartmental Committee on Human Trafficking and Slavery, was released in October 2020.
+  - *Report of an Australian parliamentary inquiry into human trafficking, slavery and slavery-like practices, published on 18 July 2017. It reviews domestic law and international obligations and makes recommendations to government.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `assistance-entitlements`, `definition-scope`
   - Entry: [`victim-identification/policy-commentary/au-jcle-trafficking-report.md`](victim-identification/policy-commentary/au-jcle-trafficking-report.md)
   - Source file: [`docs/victim-identification/policy-commentary/au-jcle-trafficking-report.html`](docs/victim-identification/policy-commentary/au-jcle-trafficking-report.html)
 
-- 🔓 **[Anti-Slavery Australia: Research on Victim Identification and Support](https://antislavery.org.au/research-advocacy/)** (report, 2022-01-01)
-  - *Anti-Slavery Australia (ASA) at UTS is the only specialist Australian organisation combining direct legal representation for victims of modern slavery with research, advocacy, and training. ASA's research portfolio addresses victim identification, remediation, and reparations, with a particular focus on increasing the identification of children subject to trafficking, slavery, and slavery-like practices. As the primary non-government source of specialist legal representation for victims, ASA's research output informs policy and practice across victim identification, referral pathways, and support entitlements.
+- 🔓 **[Australian Institute of Criminology: Modern Slavery in Australia (statistical reports)](https://www.aic.gov.au/publications/sr/sr56)** (report, 2025)
+  - *Partly verified: checked against published extracts only. The Institute's regular statistics on modern slavery. The 2024-25 report (Statistical Report 56) counted 160 offences in 132 reports accepted for police investigation, most often exit trafficking (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues series (no. 640) found that 73 per cent of cases dropped out before prosecution was complete.
 *
-  - Tags: `child-victim-identification`, `indicators-screening`, `assistance-entitlements`, `referral-pathway`
+  - Tags: `labour-exploitation-indicators`, `country-assessment`, `definition-scope`
+  - Entry: [`victim-identification/policy-commentary/au-aic-trafficking-research-report.md`](victim-identification/policy-commentary/au-aic-trafficking-research-report.md)
+
+- 🔓 **[Anti-Slavery Australia: Research and Advocacy](https://antislavery.org.au/research-advocacy/)** (report, unknown)
+  - *Research page of Anti-Slavery Australia, a specialist legal and research centre at the University of Technology Sydney that works directly with victims. Its projects include helping to identify child victims, survivors' perspectives, and modern slavery reporting.
+*
+  - Tags: `child-victim-identification`, `indicators-screening`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/au-anti-slavery-australia-research.md`](victim-identification/policy-commentary/au-anti-slavery-australia-research.md)
   - Source file: [`docs/victim-identification/policy-commentary/au-anti-slavery-australia-research.html`](docs/victim-identification/policy-commentary/au-anti-slavery-australia-research.html)
 
-- 🔓 **[AIC Research Reports on Human Trafficking and Modern Slavery in Australia](https://www.aic.gov.au/subject/human-trafficking-and-slavery)** (report, 2023-01-01)
-  - *The Australian Institute of Criminology publishes a series of research reports on human trafficking and modern slavery, including the Human Trafficking and Modern Slavery National Minimum Dataset (HTMS NMDS) and attrition studies. Key findings include a 73 percent prosecution attrition rate (with attrition greatest at the charging stage), that forced marriage accounts for 31 percent of reports, and that 94 percent of victim-survivors referred to the STPP were female with 44 percent aged under 18. These empirical findings are critical for understanding victim identification gaps and patterns in Australia.
-*
-  - Tags: `indicators-screening`, `child-victim-identification`, `definition-scope`
-  - Entry: [`victim-identification/policy-commentary/au-aic-trafficking-research-report.md`](victim-identification/policy-commentary/au-aic-trafficking-research-report.md)
-
 **ECHR**
-
-- 🔓 **[ECtHR Guide on Article 4 of the Convention — Prohibition of Slavery and Forced Labour](https://www.echr.coe.int/documents/d/echr/guide_art_4_eng)** (toolkit-manual, 2024-08-31)
-  - *The Court's own comprehensive guide synthesising its Art. 4 case law, covering the definitions of slavery, servitude, forced labour, and human trafficking, as well as the positive and procedural obligations on states to identify, protect, and assist victims. Essential reference for understanding the evolving identification duty standard across all ECHR Art. 4 judgments.
-*
-  - Tags: `definition-scope`, `indicators-screening`, `first-responder-duties`
-  - Entry: [`victim-identification/policy-commentary/echr-guide-article-4-slavery.md`](victim-identification/policy-commentary/echr-guide-article-4-slavery.md)
-  - Source file: [`docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.html`](docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.html)
 
 - 🔓 **[ECtHR Factsheet: Trafficking in Human Beings](https://www.echr.coe.int/documents/d/echr/fs_trafficking_eng)** (factsheet, 2024-10-01)
   - *Official ECtHR press-unit factsheet summarising key trafficking judgments under Article 4, including rulings on victim identification obligations, the scope of trafficking and forced labour, and state responsibility for failing to detect and protect victims. Provides a concise entry point to the Court's principal THB case law.
@@ -653,16 +646,23 @@
   - Entry: [`victim-identification/policy-commentary/echr-factsheet-trafficking-2024.md`](victim-identification/policy-commentary/echr-factsheet-trafficking-2024.md)
   - Source file: [`docs/victim-identification/policy-commentary/echr-factsheet-trafficking-2024.pdf`](docs/victim-identification/policy-commentary/echr-factsheet-trafficking-2024.pdf)
 
+- 🔓 **[ECtHR Guide on Article 4 of the Convention — Prohibition of Slavery and Forced Labour](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_4_eng)** (toolkit-manual, 2026-02-28)
+  - *The Court Registry's guide to all its case law on Article 4, updated on 28 February 2026. It covers the meaning of slavery, servitude, forced labour and trafficking, and states' positive obligations to have proper laws, protect victims and investigate.
+*
+  - Tags: `definition-scope`, `indicators-screening`, `first-responder-duties`
+  - Entry: [`victim-identification/policy-commentary/echr-guide-article-4-slavery.md`](victim-identification/policy-commentary/echr-guide-article-4-slavery.md)
+  - Source file: [`docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf`](docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf)
+
 **EU**
 
-- 🔓 **[FRA Guardianship for Children Deprived of Parental Care: A Handbook to Reinforce Guardianship Systems to Cater for the Specific Needs of Child Victims of Trafficking](https://fra.europa.eu/en/publication/2014/guardianship-children-deprived-parental-care)** (toolkit-manual, 2014)
+- 🔓 **[FRA Guardianship for Children Deprived of Parental Care: A Handbook to Reinforce Guardianship Systems to Cater for the Specific Needs of Child Victims of Trafficking](https://fra.europa.eu/en/publication/2014/guardianship-children-deprived-parental-care)** (toolkit-manual, 2014-06-26)
   - *Joint FRA–European Commission handbook providing guidance to Member States on strengthening guardianship systems for unaccompanied and separated children, with particular attention to the specific needs of child trafficking victims. Sets out core principles, standards for guardians, and procedures for identifying and protecting child victims within guardianship and referral systems.
 *
   - Tags: `child-victim-identification`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.md`](victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.md)
   - Source file: [`docs/victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html`](docs/victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html)
 
-- 🔓 **[GRETA Guidance Note on the Entitlement of Victims of Trafficking, and Persons at Risk of Being Trafficked, to International Protection](https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44)** (guideline-sop, 2020)
+- 🔓 **[GRETA Guidance Note on the Entitlement of Victims of Trafficking, and Persons at Risk of Being Trafficked, to International Protection](https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44)** (guideline-sop, 2020-06)
   - *Guidance from the Group of Experts on Action against Trafficking in Human Beings on the intersection of trafficking victim identification and international protection. Addresses the entitlement of trafficking victims and at-risk persons to asylum, emphasising the need for fair and efficient identification procedures, the non-punishment principle, and specialised support within national referral mechanisms.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `non-punishment-link`, `cross-border-referral-return`
@@ -670,23 +670,30 @@
   - Source file: [`docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf`](docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf)
 
 - 🔓 **[Third Report on the Progress Made in the Fight Against Trafficking in Human Beings (2020) as Required Under Article 20 of Directive 2011/36/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0661)** (report, 2020-10-20)
-  - *Third progress report under Article 20 of Directive 2011/36/EU covering 2017–2018 data across the EU-27. Reports that 72% of identified victims are women and girls, nearly one in four victims is a child, and half are EU citizens. Notes that prosecutions and convictions remain low relative to reported victim numbers, underscoring gaps in identification and referral mechanisms.
+  - *The Commission's third progress report on trafficking, covering 2017 and 2018. It records 14,145 registered victims, nearly three quarters of them women and girls, and nearly half EU citizens, while prosecutions and convictions stayed low. A sixth report came out in October 2026 and has its own entry.
 *
   - Tags: `indicators-screening`, `competent-authority-nrm`, `child-victim-identification`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.md`](victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.md)
   - Source file: [`docs/victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.html`](docs/victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.html)
 
 - 🔓 **[EU Strategy on Combating Trafficking in Human Beings (2021–2025)](https://home-affairs.ec.europa.eu/policies/internal-security/organised-crime/together-against-trafficking-human-beings/eu-strategy-combatting-trafficking-human-beings-2021-2025_en)** (report, 2021-04-14)
-  - *Comprehensive EU policy framework setting out priorities for 2021–2025 on preventing trafficking, protecting and empowering victims, and bringing traffickers to justice. Focuses on breaking the criminal business model of traffickers, addressing online exploitation, and strengthening early identification and referral of victims across Member States.
+  - *The EU's trafficking strategy for 2021 to 2025. It focused on reducing demand, breaking traffickers' business model, including online, protecting and supporting victims, especially women and children, and working with other countries. A renewed strategy was adopted on 16 October 2026 and has its own entry.
 *
   - Tags: `indicators-screening`, `referral-pathway`, `first-responder-duties`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.md`](victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.md)
   - Source file: [`docs/victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html`](docs/victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html)
 
+- 🔓 **[European Commission: Sixth Report on Combating Trafficking in Human Beings and Renewed EU Strategy (COM(2026) 557)](https://home-affairs.ec.europa.eu/document/communication-commission-progress-made-eu-combating-trafficking-human-beings-and-setting-out-renewed_en)** (report, 2026-10-16)
+  - *The current EU strategy on trafficking, published together with the sixth progress report on 16 October 2026. In 2023 and 2024 EU countries registered 20,022 victims, 16.1 per cent more than in the two years before; 63 per cent were women and girls and 15 per cent were children. The strategy has six pillars, including using technology, working with the private sector and disrupting organised crime.
+*
+  - Tags: `indicators-screening`, `referral-pathway`, `supply-chain-due-diligence`, `financial-investigation`
+  - Entry: [`victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.md`](victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.html`](docs/victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.html)
+
 **ILO**
 
-- 🔓 **[ILO, Walk Free, IOM: Global Estimates of Modern Slavery — Forced Labour and Forced Marriage (2022)](https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage)** (report, 2022)
-  - *Joint ILO, Walk Free, and IOM report estimating 50 million people in modern slavery globally on any given day, comprising 27.6 million in forced labour and 22 million in forced marriage. Provides disaggregated prevalence data by region, age, gender, and exploitation type that informs victim-identification priorities and resource allocation for detection efforts.
+- 🔓 **[ILO, Walk Free, IOM: Global Estimates of Modern Slavery — Forced Labour and Forced Marriage (2022)](https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage)** (report, 2022-09-12)
+  - *Joint report by the ILO, Walk Free and the International Organization for Migration. It estimates that 50 million people were living in modern slavery in 2021, 28 million in forced labour and 22 million in forced marriage, 10 million more than five years earlier.
 *
   - Tags: `indicators-screening`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.md`](victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.md)
@@ -694,51 +701,71 @@
 
 **OSCE**
 
-- 🔓 **[OSCE Special Representative and Co-ordinator for Combating Trafficking in Human Beings: Efforts to Address Policy Gaps in Victim Identification (2022)](https://cthb.osce.org/)** (report, 2022)
-  - *Reports and country-visit findings from the OSCE Special Representative identifying persistent policy gaps in victim identification across participating States, including lack of proactive outreach, inadequate identification of labour trafficking victims, and insufficient formal NRM structures. Recommends mapping risk areas, strengthening online-platform monitoring, and adopting social-pathway approaches to identification that operate independently of criminal-justice cooperation requirements.
+- 🔓 **[OSCE: 2021 Survey Report of Efforts to Implement OSCE Commitments and Recommended Actions to Combat Trafficking in Human Beings](https://www.osce.org/cthb/522934)** (report, 2022-07)
+  - *Partly verified: checked against published extracts only. Survey of OSCE states and non-governmental organisations in 2020 and 2021 on how far trafficking commitments are being met, following an earlier survey in 2015. It finds steady progress but says work needs to be scaled up, and adds sections on vulnerability, demand and technology.
 *
-  - Tags: `competent-authority-nrm`, `indicators-screening`, `labour-exploitation-indicators`
-  - Entry: [`victim-identification/policy-commentary/osce-policy-gaps-victim-id-2022.md`](victim-identification/policy-commentary/osce-policy-gaps-victim-id-2022.md)
-
-- 🔓 **[OSCE Survey of National Referral Mechanisms in Participating States](https://www.osce.org/odihr/NRM-handbook)** (report, 2022)
-  - *Survey-based assessment of the status and effectiveness of National Referral Mechanisms across OSCE participating States, documenting variations in NRM design, competent-authority structures, and identification procedures. Provides a comparative overview essential for understanding regional best practices and gaps in multi-agency victim identification systems.
-*
-  - Tags: `competent-authority-nrm`, `referral-pathway`, `cross-border-referral-return`
+  - Tags: `competent-authority-nrm`, `referral-pathway`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/osce-survey-nrm-participating-states.md`](victim-identification/policy-commentary/osce-survey-nrm-participating-states.md)
+
+- 🔓 **[OSCE: Putting Victims First - The 'Social Path' to Identification and Assistance (2023)](https://www.osce.org/files/f/documents/9/c/538452.pdf)** (report, 2023)
+  - *Discussion paper arguing that trafficking victims should be identified and helped whether or not they take part in criminal proceedings. It notes that in many countries only the police can formally identify a victim, and explains how a 'social path' led by other services could work.
+*
+  - Tags: `competent-authority-nrm`, `indicators-screening`, `assistance-entitlements`, `referral-pathway`
+  - Entry: [`victim-identification/policy-commentary/osce-social-path-victim-id-2023.md`](victim-identification/policy-commentary/osce-social-path-victim-id-2023.md)
 
 **UK**
 
-- 🔓 **[GRETA Third Evaluation Report on the United Kingdom (2021)](https://rm.coe.int/greta-third-evalution-report-on-the-united-kingdom/1680a43b36)** (report, 2021-10-20)
-  - *Council of Europe monitoring body evaluation of the UK's implementation of the Anti-Trafficking Convention (ECAT). Urges the UK to speed up victim identification by expanding Competent Authority staffing, ensure timely legal aid and psychological assistance for identified victims, and address the near-quadrupling of child NRM referrals between 2016 and 2020.
+- 🔒 **[ECPAT UK, 'Missing Out: A Study of Child Trafficking in the North-West, North-East and West Midlands' (Beddoe, 2007)](https://www.antislavery.org/reports/missing-out-a-study-of-child-trafficking-in-the-north-west-north-east-and-west-midlands/)** (report, 2007-01)
+  - *Partly verified: checked against published extracts only. Early research on trafficked children in three English regions. It recorded 80 known or suspected cases, and 48 of those children went missing from care and were never found, which exposed serious gaps in child protection.
 *
-  - Tags: `competent-authority-nrm`, `child-victim-identification`, `reflection-period-temporary-stay`, `assistance-entitlements`, `cross-border-referral-return`
+  - Tags: `child-victim-identification`, `indicators-screening`, `first-responder-duties`
+  - Entry: [`victim-identification/policy-commentary/uk-ecpat-missing-out-child-trafficking-2007.md`](victim-identification/policy-commentary/uk-ecpat-missing-out-child-trafficking-2007.md)
+
+- 🔓 **[Haughey, 'The Modern Slavery Act Review' (2016)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/542047/2016_07_31_Haughey_Review_of_Modern_Slavery_Act_-_final_1.0.pdf)** (report, 2016-07-31)
+  - *Review by Caroline Haughey, one year on, of how the Modern Slavery Act 2015 was working in practice. It finds the Act fit for purpose and makes 29 recommendations, mostly on police leadership, training, evidence, prosecution and trial practice. A smaller group covers National Referral Mechanism referrals and victim support.
+*
+  - Tags: `victim-engagement-interview`, `multi-agency-cooperation`, `competent-authority-nrm`, `statutory-defence-s45`
+  - Entry: [`victim-identification/policy-commentary/uk-haughey-modern-slavery-act-review-2016.md`](victim-identification/policy-commentary/uk-haughey-modern-slavery-act-review-2016.md)
+  - Source file: [`docs/victim-identification/policy-commentary/uk-haughey-modern-slavery-act-review-2016.pdf`](docs/victim-identification/policy-commentary/uk-haughey-modern-slavery-act-review-2016.pdf)
+
+- 🔓 **[GRETA Third Evaluation Report on the United Kingdom (2021)](https://rm.coe.int/greta-third-evalution-report-on-the-united-kingdom/1680a43b36)** (report, 2021-10-20)
+  - *The Council of Europe expert group's third evaluation of the UK, on access to justice and remedies for trafficking victims. It records child referrals rising from 1,279 in 2016 to 4,946 in 2020, largely through forced criminality, and presses the UK on legal aid, compensation and delays. A fourth evaluation was published in May 2026 and has its own entry.
+*
+  - Tags: `competent-authority-nrm`, `child-victim-identification`, `assistance-entitlements`, `non-punishment-link`
   - Entry: [`victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.md`](victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.md)
   - Source file: [`docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf`](docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf)
 
-- 🔓 **[Independent Anti-Slavery Commissioner Annual Report 2021–2022](https://www.gov.uk/government/publications/independent-anti-slavery-commissioners-annual-report-2021-to-2022)** (report, 2022-07-22)
-  - *Annual report from the Independent Anti-Slavery Commissioner assessing the UK's progress on modern slavery enforcement, victim identification, and NRM performance. Highlights systemic delays in conclusive grounds decisions, gaps in first responder training, and the impact of legislative reforms on victim access to identification and support services.
+- 🔓 **[ATLEU: 'It Has Destroyed Me' - A Legal Advice System on the Brink (2022)](https://atleu.org.uk/news/2022/10/17/it-has-destroyed-me-new-report)** (commentary-analysis, 2022-10-17)
+  - *Partly verified: checked against published extracts only. Report by a UK legal charity on trafficking survivors' access to legal advice in England and Wales, based on a survey of 86 support organisations. Nine in ten support workers had struggled to find a legal aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in exploitation. It calls for wider legal aid, including before referral.
 *
-  - Tags: `competent-authority-nrm`, `first-responder-duties`, `assistance-entitlements`
-  - Entry: [`victim-identification/policy-commentary/uk-iasc-annual-report-2023.md`](victim-identification/policy-commentary/uk-iasc-annual-report-2023.md)
-  - Source file: [`docs/victim-identification/policy-commentary/uk-iasc-annual-report-2023.html`](docs/victim-identification/policy-commentary/uk-iasc-annual-report-2023.html)
-
-- 🔓 **[ATLEU Legal Analysis of NRM Reforms](https://atleu.org.uk/news/2022/10/17/it-has-destroyed-me-new-report)** (commentary-analysis, 2022-10-17)
-  - *Legal analysis by ATLEU examining the impact of Nationality and Borders Act 2022 reforms on NRM victim identification, including the narrowed definition of victim (requiring objective factors rather than the previous "suspects but cannot prove" threshold), systemic decision-making delays averaging 543 days, and the legal aid crisis leaving survivors without representation during the identification process.
-*
-  - Tags: `competent-authority-nrm`, `definition-scope`, `assistance-entitlements`, `referral-pathway`
+  - Tags: `assistance-entitlements`, `compensation-fund`, `referral-pathway`
   - Entry: [`victim-identification/policy-commentary/uk-atleu-nrm-legal-analysis.md`](victim-identification/policy-commentary/uk-atleu-nrm-legal-analysis.md)
 
-- 🔓 **[Anti-Slavery International Policy Paper on Victim Identification](https://www.antislavery.org/reports-and-resources/research-reports/slavery-uk-reports/)** (report, 2023-01-01)
-  - *Policy paper from the Anti-Trafficking Monitoring Group (convened by Anti-Slavery International) examining the UK's victim identification framework. Critiques the conflation of immigration enforcement with modern slavery identification, documents how increasing numbers of survivors have been barred from NRM access, and recommends that victim identification be treated as a protection rather than an immigration matter.
+- 🔓 **[GRETA Fourth Evaluation Report on the United Kingdom (2026)](https://rm.coe.int/greta-evaluation-report-on-the-implementation-of-the-council-of-europe/48802b944a)** (report, 2026-05-05)
+  - *The Council of Europe expert group's latest review of the UK, on preventing and detecting vulnerability to trafficking. It says the National Referral Mechanism has become increasingly complex, with a high threshold of proof, and is very hard for victims to navigate. It also raises unaccompanied children in unsuitable housing, workers tied to one employer, and fear of reporting among migrants.
 *
-  - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `definition-scope`, `referral-pathway`
+  - Tags: `competent-authority-nrm`, `child-victim-identification`, `detention-immigration-interface`, `assistance-entitlements`, `labour-exploitation-indicators`
+  - Entry: [`victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.md`](victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.pdf`](docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.pdf)
+
+- 🔓 **[Independent Anti-Slavery Commissioner Annual Report 2025-2026](https://www.gov.uk/government/publications/independent-anti-slavery-commissioners-annual-report-2025-to-2026)** (report, 2026-06-17)
+  - *Latest annual report of the UK's Independent Anti-Slavery Commissioner, Eleanor Lyons. It reviews UK policy in 2025-26 and the Commissioner's work on preventing exploitation, identifying and supporting victims through the National Referral Mechanism and beyond, and prosecuting offenders.
+*
+  - Tags: `competent-authority-nrm`, `first-responder-duties`, `assistance-entitlements`
+  - Entry: [`victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.md`](victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.md)
+  - Source file: [`docs/victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.html`](docs/victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.html)
+
+- 🔓 **[Anti-Slavery International and the Anti-Trafficking Monitoring Group: UK Reports and Submissions](https://www.antislavery.org/reports-and-resources/research-reports/slavery-uk-reports/)** (report, unknown)
+  - *Library of UK reports, briefings and submissions. It includes the December 2024 joint submission to the Council of Europe's expert group, GRETA, which says the focus on immigration enforcement has eroded identification and support for survivors. It also has a March 2025 fact sheet on asking for modern slavery decisions to be reconsidered, and training for councils as first responders.
+*
+  - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.md`](victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.md)
   - Source file: [`docs/victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.html`](docs/victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.html)
 
 **UN**
 
 - 🔓 **[CRC General Comment No. 6: Treatment of Unaccompanied and Separated Children Outside their Country of Origin (2005)](https://www2.ohchr.org/english/bodies/crc/docs/GC6.pdf)** (commentary-analysis, 2005)
-  - *Authoritative interpretive guidance on the Convention on the Rights of the Child as applied to unaccompanied and separated children, including trafficking-related provisions addressing identification, guardianship, and non-refoulement. Highlights the particular vulnerability of unaccompanied children to trafficking and requires States to take targeted identification measures, including age-appropriate and gender-sensitive information campaigns.
+  - *UN children's rights guidance on unaccompanied and separated children outside their own country. It covers first assessment, prompt appointment of a guardian, not returning children to danger, and the risk of trafficking and re-trafficking. It says trafficked children should be protected and not punished, although trafficking as such is outside its main scope.
 *
   - Tags: `child-victim-identification`, `first-responder-duties`, `cross-border-referral-return`, `detention-immigration-interface`
   - Entry: [`victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.md`](victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.md)
@@ -752,19 +779,19 @@
 
 **UNODC**
 
-- 🔓 **[UNODC Issue Paper: Abuse of a Position of Vulnerability and Other 'Means' Within the Definition of Trafficking in Persons (2013)](https://www.unodc.org/documents/human-trafficking/2012/UNODC_2012_Issue_Paper_-_Abuse_of_a_Position_of_Vulnerability.pdf)** (issue-paper, 2013)
+- 🔓 **[UNODC Issue Paper: Abuse of a Position of Vulnerability and Other 'Means' Within the Definition of Trafficking in Persons (2013)](https://www.unodc.org/documents/human-trafficking/2012/UNODC_2012_Issue_Paper_-_Abuse_of_a_Position_of_Vulnerability.pdf)** (issue-paper, 2013-04)
   - *Analytical paper examining the 'means' element of the Palermo Protocol trafficking definition, with particular focus on abuse of a position of vulnerability. Distinguishes pre-existing vulnerability (poverty, disability, age, irregular status) from created vulnerability, providing a framework directly applicable to screening and identification of potential trafficking victims.
 *
   - Tags: `definition-scope`, `indicators-screening`
   - Entry: [`victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.md`](victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.md)
   - Source file: [`docs/victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf`](docs/victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf)
 
-- 🔓 **[UNODC Global Report on Trafficking in Persons 2024](https://www.unodc.org/unodc/en/human-trafficking/global-report-on-trafficking-in-persons.html)** (report, 2024)
-  - *Eighth edition of the mandated global report covering data from 156 countries on over 200,000 detected victims between 2020 and 2023. Highlights that children now account for 38 per cent of detected victims, forced labour has become the predominant form of exploitation globally, and provides trend analysis critical for updating victim-identification priorities.
+- 🔓 **[UNODC Global Report on Trafficking in Persons 2026](https://www.unodc.org/documents/data-and-analysis/glotip/2026/Global_Report_Trafficking_in_Persons_2026.pdf)** (report, 2026)
+  - *Latest edition of the UN's main statistical report on trafficking, with data from 152 countries. In 2024, 40 per cent of detected victims were trafficked for sexual exploitation and 38 per cent for forced labour. It highlights the growing use of digital technology and online scam operations, and more detected girls trafficked for sexual exploitation.
 *
   - Tags: `indicators-screening`, `child-victim-identification`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
-  - Entry: [`victim-identification/policy-commentary/unodc-global-report-tip-2024.md`](victim-identification/policy-commentary/unodc-global-report-tip-2024.md)
-  - Source file: [`docs/victim-identification/policy-commentary/unodc-global-report-tip-2024.html`](docs/victim-identification/policy-commentary/unodc-global-report-tip-2024.html)
+  - Entry: [`victim-identification/policy-commentary/unodc-global-report-tip-2026.md`](victim-identification/policy-commentary/unodc-global-report-tip-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf`](docs/victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf)
 
 **US**
 
@@ -782,48 +809,27 @@
   - Entry: [`victim-identification/policy-commentary/us-polaris-typology-2017.md`](victim-identification/policy-commentary/us-polaris-typology-2017.md)
   - Source file: [`docs/victim-identification/policy-commentary/us-polaris-typology-2017.html`](docs/victim-identification/policy-commentary/us-polaris-typology-2017.html)
 
-- 🔓 **[US State Department TIP Report — Victim Identification Methodology](https://www.state.gov/reports/2025-trafficking-in-persons-report/)** (report, 2025)
-  - *The annual Trafficking in Persons Report assesses each country's efforts to combat trafficking, with a dedicated methodology section evaluating national victim identification systems. The report's tier-ranking framework measures whether governments employ proactive screening procedures, train front-line responders, and maintain systematic identification and referral mechanisms.
-*
-  - Tags: `indicators-screening`, `competent-authority-nrm`, `referral-pathway`
-  - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
-
-- 🔓 **[Shared Hope International — State Report Cards & Legislative Framework](https://sharedhope.org/resources/policy-research-resources/)** (report, unknown)
-  - *Annual state-by-state grading (A–F) of US laws protecting child sex trafficking victims. 41-component framework. National State Law Surveys. Seeking Justice Toolkit on eliminating criminal liability of minors. Essential for comparative US state analysis.
+- 🔓 **[Shared Hope International: State Report Cards on Child and Youth Sex Trafficking](https://reportcards.sharedhope.org/)** (report, 2025-10-14)
+  - *Partly verified: checked against published extracts only. Grades each US state on how well its laws protect child sex trafficking victims. The October 2025 'Just Like Me' edition uses 10 key protections and found that 20 states still allow child victims to be prosecuted for prostitution. Only 18 protect them from prosecution for other crimes linked to their trafficking.
 *
   - Tags: `child-victim-identification`, `non-punishment-link`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/policy-commentary/us-shared-hope-state-report-cards.md`](victim-identification/policy-commentary/us-shared-hope-state-report-cards.md)
+
+- 🔓 **[US State Department: Trafficking in Persons Report 2026](https://www.state.gov/reports/2026-trafficking-in-persons-report/)** (report, 2026)
+  - *Partly verified: checked against published extracts only. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by effort against the minimum standards in US law, not by the size of the problem. Whether victims are identified proactively is one of the factors.
+*
+  - Tags: `indicators-screening`, `competent-authority-nrm`, `country-assessment`
+  - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
 
 ### Journal Articles
 
 **EU**
 
-- 🔒 **The European Union's Struggle to Realize a Human Rights-Based Approach to Trafficking in Human Beings: A Call on the EU to Take THB-Sensitive Action in Relevant Areas of Law** (journal-article, 2010)
+- 🔒 **[Rijken and de Volder, 'The European Union's Struggle to Realize a Human Rights-Based Approach to Trafficking in Human Beings' (25 Connecticut Journal of International Law 49)](https://documentation.lastradainternational.org/lsidocs/Call%20on%20the%20EU%20to%20Take%20THB-Sensitive%20Action%20in%20Relevant%20Areas%20of%20Law.pdf)** (journal-article, 2010)
   - *Analyses the extent to which EU law in criminal, labour, and migration domains incorporates a human rights-based approach to trafficking in human beings. Argues that despite rhetorical commitment, the EU has been reluctant to fully implement victim-centred identification and protection, and calls for THB-sensitive reforms across relevant areas of law.
 *
   - Tags: `definition-scope`, `referral-pathway`, `assistance-entitlements`
-  - Entry: [`victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2020.md`](victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2020.md)
-
-- 🔒 **A New Approach to the Identification of Victims of Trafficking in the EU** (journal-article, 2016)
-  - *Proposes a revised framework for identifying trafficking victims within the EU, critiquing existing indicator-based approaches and advocating for improved screening methods that better account for the diverse forms of exploitation and the practical barriers victims face in self-identification.
-*
-  - Tags: `indicators-screening`, `definition-scope`, `competent-authority-nrm`
-  - Entry: [`victim-identification/journal-articles/eu-van-der-linden-indicators-id-2016.md`](victim-identification/journal-articles/eu-van-der-linden-indicators-id-2016.md)
-
-**UK**
-
-- 🔒 **Beddoe, 'Missing Out: A Study of Child Trafficking in the North-West, North-East and West Midlands' (2007)** (report, 2007-01-01)
-  - *Foundational research on identifying child trafficking victims in three English regions, documenting 80 known or suspected child trafficking cases. Found that 60% of identified child victims went missing from care and were never recovered, highlighting critical failures in the child protection system's ability to identify and safeguard trafficked children.
-*
-  - Tags: `child-victim-identification`, `indicators-screening`, `first-responder-duties`
-  - Entry: [`victim-identification/journal-articles/uk-beddoe-child-trafficking-id.md`](victim-identification/journal-articles/uk-beddoe-child-trafficking-id.md)
-
-- 🔓 **[Haughey, 'The Modern Slavery Act Review' (2016)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/542047/2016_07_31_Haughey_Review_of_Modern_Slavery_Act_-_final_1.0.pdf)** (report, 2016-07-31)
-  - *Independent review commissioned by the Home Office examining the effectiveness of the Modern Slavery Act 2015 and the National Referral Mechanism in identifying victims. Assesses inconsistencies in NRM decision-making across regions, first responder awareness gaps, and makes recommendations for improving the speed and quality of victim identification.
-*
-  - Tags: `competent-authority-nrm`, `first-responder-duties`, `indicators-screening`
-  - Entry: [`victim-identification/journal-articles/uk-haughey-nrm-review-2016.md`](victim-identification/journal-articles/uk-haughey-nrm-review-2016.md)
-  - Source file: [`docs/victim-identification/journal-articles/uk-haughey-nrm-review-2016.pdf`](docs/victim-identification/journal-articles/uk-haughey-nrm-review-2016.pdf)
+  - Entry: [`victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2010.md`](victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2010.md)
 
 ### Global & Regional Instruments
 
@@ -843,8 +849,8 @@
   - Entry: [`victim-identification/global-regional/asean-plan-of-action-2015.md`](victim-identification/global-regional/asean-plan-of-action-2015.md)
   - Source file: [`docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf`](docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf)
 
-- 🔓 **[COMMIT Guidelines on Victim Identification and Referral Mechanisms: Common Guidelines for the Greater Mekong Sub-Region](https://www.iom.int/coordinated-mekong-ministerial-initiative-against-trafficking-commit-process)** (guideline-sop, 2016-10-26)
-  - *Sub-regional guidelines adopted by the six Greater Mekong Sub-region governments (Cambodia, China, Lao PDR, Myanmar, Thailand, and Vietnam) establishing common indicators and procedures for trafficking victim identification and referral. The guidelines operationalise COMMIT policies at the national level, with a focus on border-area identification and transnational referral mechanisms.
+- 🔓 **[COMMIT Guidelines on Victim Identification and Referral Mechanisms: Common Guidelines for the Greater Mekong Sub-Region](https://www.iom.int/coordinated-mekong-ministerial-initiative-against-trafficking-commit-process)** (guideline-sop, 2016)
+  - *Partly verified: checked against published extracts only. Common guidelines on identifying and referring trafficking victims, developed in 2016 by the six countries in the COMMIT process: Cambodia, China, Lao PDR, Myanmar, Thailand and Viet Nam. They take a human rights-centred approach with attention to women and children.
 *
   - Tags: `indicators-screening`, `referral-pathway`, `competent-authority-nrm`, `cross-border-referral-return`
   - Entry: [`victim-identification/global-regional/asean-commit-regional-guidelines.md`](victim-identification/global-regional/asean-commit-regional-guidelines.md)
@@ -874,12 +880,12 @@
   - Entry: [`victim-identification/global-regional/global-santa-marta-group-2014.md`](victim-identification/global-regional/global-santa-marta-group-2014.md)
   - Source file: [`docs/victim-identification/global-regional/global-santa-marta-group-2014.pdf`](docs/victim-identification/global-regional/global-santa-marta-group-2014.pdf)
 
-- 🔓 **[Bali Process Policy Guide on Protecting Victims of Trafficking (2nd ed., 2015)](https://www.baliprocess.net/regional-support-office/policy-guides-on-identification-and-protection-of-victims-of-trafficking/)** (guideline-sop, 2015)
-  - *Asia-Pacific regional policy guide providing an overview of international standards for victim identification and protection, with extensive good-practice examples from Bali Process member countries. Covers identification procedures in mixed migration flows, protection and assistance standards, and return and reintegration considerations specific to the region.
+- 🔓 **[Bali Process Policy Guide on Protecting Victims of Trafficking (2015)](https://www.warnathgroup.com/wp-content/uploads/2021/04/Policy-Guides-on-Protection-of-Victims-of-Trafficking-2015.pdf)** (guideline-sop, 2015-05)
+  - *Introductory, non-binding guide for policy makers and practitioners in Bali Process countries. It covers the legal framework for protecting victims, first protection steps, protection through the criminal justice process, lasting solutions, and coordination between agencies. A companion guide covers identifying victims.
 *
-  - Tags: `indicators-screening`, `referral-pathway`, `cross-border-referral-return`, `assistance-entitlements`
+  - Tags: `assistance-entitlements`, `referral-pathway`, `cross-border-referral-return`
   - Entry: [`victim-identification/global-regional/global-bali-process-victim-protection-2015.md`](victim-identification/global-regional/global-bali-process-victim-protection-2015.md)
-  - Source file: [`docs/victim-identification/global-regional/global-bali-process-victim-protection-2015.html`](docs/victim-identification/global-regional/global-bali-process-victim-protection-2015.html)
+  - Source file: [`docs/victim-identification/global-regional/global-bali-process-victim-protection-2015.pdf`](docs/victim-identification/global-regional/global-bali-process-victim-protection-2015.pdf)
 
 **ILO**
 
@@ -925,8 +931,8 @@
   - Entry: [`victim-identification/global-regional/un-untoc-2000.md`](victim-identification/global-regional/un-untoc-2000.md)
   - Source file: [`docs/victim-identification/global-regional/un-untoc-2000.pdf`](docs/victim-identification/global-regional/un-untoc-2000.pdf)
 
-- 🔓 **[OHCHR Recommended Principles and Guidelines on Human Rights and Human Trafficking (2002)](https://www.ohchr.org/en/publications/reference-publications/recommended-principles-and-guidelines-human-rights-and-human)** (guideline-sop, 2002)
-  - *Foundational UN human-rights principles for anti-trafficking responses, establishing that the human rights of trafficked persons must be at the centre of all prevention, protection, and prosecution efforts. Guideline 2 specifically addresses victim identification, requiring States to develop guidelines and procedures for relevant authorities to enable identification and providing that trafficked persons shall not be detained, charged, or prosecuted for trafficking-related offences.
+- 🔓 **[OHCHR Recommended Principles and Guidelines on Human Rights and Human Trafficking (2002)](https://www.ohchr.org/en/publications/reference-publications/recommended-principles-and-guidelines-human-rights-and-human)** (guideline-sop, 2002-05-20)
+  - *Foundational UN human rights principles for responses to trafficking, placing the rights of trafficked persons at the centre. Principle 7 says victims should not be detained, charged or prosecuted for illegal entry or stay, or for unlawful acts that are a direct consequence of being trafficked. Guideline 2 covers identification.
 *
   - Tags: `definition-scope`, `first-responder-duties`, `indicators-screening`, `non-punishment-link`, `assistance-entitlements`
   - Entry: [`victim-identification/global-regional/un-ohchr-principles-thb-2002.md`](victim-identification/global-regional/un-ohchr-principles-thb-2002.md)
@@ -1372,36 +1378,39 @@
 
 **ICC**
 
-- 🔓 **[ICC Office of the Prosecutor: Policy on Slavery Crimes (2024)](https://www.icc-cpi.int/news/otp-policy-slavery-crimes)** (guideline-sop, 2024-09-01)
-  - *ICC OTP policy paper on the investigation and prosecution of slavery crimes under the Rome Statute. Sets out the Office's approach to enslavement, sexual slavery, forced labour, and trafficking as crimes against humanity and war crimes. Addresses the modern forms of slavery doctrine.
+- 🔓 **[ICC Office of the Prosecutor: Policy on Slavery Crimes (2024)](https://www.icc-cpi.int/sites/default/files/2024-12/policy-slavery-web-eng.pdf)** (guideline-sop, 2024-12-02)
+  - *Sets out how the ICC Prosecutor will investigate and prosecute slavery crimes under the Rome Statute, mainly enslavement and sexual slavery. It traces the history of the law, clears up common misconceptions, explains links with trafficking and forced labour, and commits to survivor-centred and trauma-informed practice at every stage.
 *
-  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
+  - Tags: `definition-scope`, `element-act`, `element-purpose`, `trauma-informed-approach`
   - Entry: [`prosecution/policy-commentary/icc-otp-slavery-policy-2024.md`](prosecution/policy-commentary/icc-otp-slavery-policy-2024.md)
+  - Source file: [`docs/prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf`](docs/prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf)
 
 **UK**
 
-- 🔓 **[Modern Slavery PEC: Barriers to Prosecution of Modern Slavery Offences (2024)](https://modernslaverypec.org/resources/barriers-prosecution)** (report, 2024-06-01)
-  - *Research report analysing barriers to effective prosecution of modern slavery offences in England and Wales. Covers: low prosecution rates relative to NRM referrals, evidential challenges, victim engagement difficulties, CPS charging decisions, and recommendations for improving prosecution outcomes.
+- 🔓 **[Independent Anti-Slavery Commissioner: The Modern Slavery Act 2015 Statutory Defence - A Call for Evidence (2020)](https://www.antislaverycommissioner.co.uk/media/tlnpkzlt/the-modern-slavery-act-2015-statutory-defence-a-call-for-evidence.pdf)** (report, 2020-10)
+  - *Report by the then Commissioner, Dame Sara Thornton, based on over 100 responses and about 200 cases on the section 45 defence. It finds the defence is used mostly in drug trafficking cases and is widely misunderstood, that no agency records its use, and that the belief it gives blanket immunity makes victims attractive to gangs as couriers.
 *
-  - Tags: `evidence-corroboration`, `victimless-prosecution`, `victim-engagement-interview`
-  - Entry: [`prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2024.md`](prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2024.md)
+  - Tags: `statutory-defence-s45`, `non-punishment-link`
+  - Entry: [`prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.md`](prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.md)
+  - Source file: [`docs/prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf`](docs/prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf)
 
-- 🔓 **[Modern Slavery PEC — Research & Resources](https://www.modernslaverypec.org/resources)** (resource-collection, 2025)
-  - *UK independent research centre. Key publications include prosecution barriers analysis (Jun 2025: 467 CPS prosecutions, 355 convictions Jul 2023–Jun 2024), NRM data, ethical research guidance. Responds to House of Lords MSA Committee.
+- 🔓 **[Modern Slavery and Human Rights Policy and Evidence Centre: Research and Resources](https://www.modernslaverypec.org/resources)** (resource-collection, 2025)
+  - *Searchable library of research from the UK's Modern Slavery and Human Rights Policy and Evidence Centre. It includes work on prosecutions, the section 45 defence, survivor support and supply chains. Its 2025 report on barriers to prosecution has its own entry.
 *
-  - Tags: `element-act`, `victimless-prosecution`, `evidence-corroboration`
+  - Tags: `victimless-prosecution`, `evidence-corroboration`, `supply-chain-due-diligence`
   - Entry: [`prosecution/policy-commentary/uk-modern-slavery-pec-resources.md`](prosecution/policy-commentary/uk-modern-slavery-pec-resources.md)
 
-- 🔓 **[Independent Anti-Slavery Commissioner (UK) — Section 45 Defence: Call for Evidence](https://www.antislaverycommissioner.co.uk/media/tlnpkzlt/the-modern-slavery-act-2015-statutory-defence-a-call-for-evidence.pdf)** (report, unknown)
-  - *Critical report on practical application of §45 defence. Identifies widespread misunderstanding across law enforcement and CPS. Notes recording systems cannot track where §45 is raised. Highlights risk that misunderstanding creates 'blanket immunity' perception making victims attractive as couriers.
+- 🔓 **[Modern Slavery PEC: Barriers to Prosecutions and Convictions under the Modern Slavery Act 2015 (2025)](https://files.modernslaverypec.org/production/assets/downloads/Barriers-to-prosecutions-full-report.pdf)** (report, 2025-05)
+  - *Research based on 15 in-depth interviews, mostly with practitioners, about why so few modern slavery cases reach conviction. Barriers include survivors' distrust and fear, lack of specialist knowledge and resources, long and complex cases, and lesser charges. In the year to June 2024 the Crown Prosecution Service recorded 467 prosecutions flagged as modern slavery and 355 convictions.
 *
-  - Tags: `statutory-defence-s45`, `non-punishment-link`, `abuse-of-process`
-  - Entry: [`prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.md`](prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.md)
+  - Tags: `evidence-corroboration`, `victimless-prosecution`, `victim-engagement-interview`
+  - Entry: [`prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.md`](prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.md)
+  - Source file: [`docs/prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.pdf`](docs/prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.pdf)
 
 **US**
 
-- 🔓 **[Human Trafficking Institute — Federal Human Trafficking Report (Annual)](https://traffickinginstitute.org/federal-human-trafficking-report/)** (report, 2000)
-  - *Only exhaustive annual review of every federal criminal trafficking prosecution since 2000. Attorneys review every case via PACER, WestLaw, DOJ. Case-level data on demographics, methods, sentencing, by district. Interactive data at data.traffickinginstitute.org.
+- 🔓 **[Human Trafficking Institute: Federal Human Trafficking Report (2023 edition)](https://traffickinginstitute.org/federal-human-trafficking-report/)** (report, 2024)
+  - *Partly verified: checked against published extracts only. Yearly review of human trafficking prosecutions in US federal courts. The latest edition found covers 2023, when 202 new criminal cases were filed. It covers federal criminal cases only and does not measure how common trafficking is.
 *
   - Tags: `element-act`, `sentencing-penalty`, `evidence-corroboration`
   - Entry: [`prosecution/policy-commentary/us-hti-federal-trafficking-report.md`](prosecution/policy-commentary/us-hti-federal-trafficking-report.md)
@@ -1440,49 +1449,51 @@
 
 **UK**
 
-- 🔓 **[NCA Strategic Assessment 2025 — Modern Slavery and Human Trafficking Chapter](https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/modern-slavery-and-human-trafficking)** (report, 2025)
-  - *NCA annual strategic assessment of the modern slavery and human trafficking threat in the UK. Covers threat picture, criminal exploitation, county lines, labour exploitation in key sectors (car washes, nail bars, agriculture), and emerging trends including online facilitation.
+- 🔓 **[NCA National Strategic Assessment 2026: Modern Slavery and Human Trafficking](https://www.nationalcrimeagency.gov.uk/nsa-overview-of-soc-2026/nsa-how-threats-changed-2026)** (report, 2026)
+  - *The National Crime Agency's yearly assessment of serious and organised crime in the UK. It finds no substantial change in the overall threat from modern slavery and human trafficking in 2025 compared with 2024, although harm remains high, and describes it as a highly gendered crime. The 2025 edition has a fuller chapter.
 *
   - Tags: `threat-assessment`, `proactive-intelligence`
-  - Entry: [`investigations/policy-commentary/uk-nca-strategic-assessment-2025.md`](investigations/policy-commentary/uk-nca-strategic-assessment-2025.md)
+  - Entry: [`investigations/policy-commentary/uk-nca-strategic-assessment-2026.md`](investigations/policy-commentary/uk-nca-strategic-assessment-2026.md)
 
 ### Global & Regional Instruments
 
 **EU**
 
-- 🔓 **[Europol European Migrant Smuggling Centre (EMSC) — 9th Annual Report (2025)](https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-emsc-reports)** (report, 2025)
-  - *Annual Europol report on migrant smuggling trends and the overlap with trafficking in human beings. Covers key routes, criminal networks, and the exploitation of migrants in transit and at destination. Relevant to investigations into the trafficking-smuggling nexus.
+- 🔓 **[Europol: EU Serious and Organised Crime Threat Assessment 2025 - The Changing DNA of Serious and Organised Crime](https://www.europol.europa.eu/publication-events/main-reports/changing-dna-of-serious-and-organised-crime)** (report, 2025-03-18)
+  - *Partly verified: checked against published extracts only. Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. It has a chapter on trafficking in human beings, next to one on migrant smuggling.
+*
+  - Tags: `threat-assessment`, `proactive-intelligence`
+  - Entry: [`investigations/global-regional/eu-socta-2025.md`](investigations/global-regional/eu-socta-2025.md)
+
+- 🔓 **[Europol European Migrant Smuggling Centre (EMSC) — 9th Annual Report (2025)](https://www.europol.europa.eu/publications-events/publications/european-migrant-smuggling-centre-9th-annual-report-2025)** (report, 2025-12-05)
+  - *Short overview of the work of Europol's European Migrant Smuggling Centre in 2024, with a section on trafficking in human beings and how it differs from smuggling. In March 2026 the centre's work passed to two new Europol centres, so this may be the last report in the series.
 *
   - Tags: `threat-assessment`, `multi-agency-cooperation`
   - Entry: [`investigations/global-regional/eu-europol-emsc-2025.md`](investigations/global-regional/eu-europol-emsc-2025.md)
-
-- 🔓 **[EU Serious and Organised Crime Threat Assessment (EU-SOCTA) 2025](https://www.europol.europa.eu/activities-services/main-reports/eu-socta-report)** (report, 2025-03-01)
-  - *Europol strategic threat assessment on serious and organised crime in the EU. Trafficking in human beings chapter covers criminal networks, routes, exploitation types, use of technology, and the nexus between trafficking and other crime types.
-*
-  - Tags: `threat-assessment`, `proactive-intelligence`, `digital-forensics`
-  - Entry: [`investigations/global-regional/eu-socta-2025.md`](investigations/global-regional/eu-socta-2025.md)
+  - Source file: [`docs/investigations/global-regional/eu-europol-emsc-2025.pdf`](docs/investigations/global-regional/eu-europol-emsc-2025.pdf)
 
 **Global**
 
-- 🔓 **[FATF: Money Laundering Risks Arising from Trafficking in Human Beings and Smuggling of Migrants (2011)](https://www.fatf-gafi.org/en/publications/Methodsandtrends/ml-risks-of-trafficking-in-human-beings-and-smuggling-of-migrants.html)** (report, 2011-07-01)
-  - *Early FATF report on money laundering risks associated with human trafficking and migrant smuggling. Establishes the foundation for financial investigation approaches in trafficking cases, including use of financial intelligence to identify trafficking networks.
+- 🔓 **[FATF: Money Laundering Risks Arising from Trafficking in Human Beings and Smuggling of Migrants (2011)](https://www.fatf-gafi.org/en/publications/Methodsandtrends/ml-risks-of-trafficking-in-human-beings-and-smuggling-of-migrants.html)** (report, 2011-07)
+  - *Partly verified: checked against published extracts only. Early FATF report on money laundering linked to trafficking and migrant smuggling. Its trafficking findings were updated by the 2018 FATF report, which says the findings on migrant smuggling still stood at that time.
 *
   - Tags: `financial-investigation`, `multi-agency-cooperation`
   - Entry: [`investigations/global-regional/global-fatf-ml-risks-2011.md`](investigations/global-regional/global-fatf-ml-risks-2011.md)
 
-- 🔓 **[FATF: Financial Flows from Human Trafficking (2018)](https://www.fatf-gafi.org/en/publications/Methodsandtrends/human-trafficking.html)** (report, 2018-07-01)
-  - *FATF report analysing financial flows associated with human trafficking. Identifies typologies of money laundering linked to trafficking, red flag indicators for financial institutions, and recommendations for strengthening financial investigation in trafficking cases.
+- 🔓 **[FATF and Asia/Pacific Group on Money Laundering: Financial Flows from Human Trafficking (2018)](https://www.fatf-gafi.org/en/publications/Methodsandtrends/Human-trafficking.html)** (report, 2018-07)
+  - *Partly verified: checked against published extracts only. Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to draw out money laundering indicators, sets out good practice, and lists red flags in an annex.
 *
   - Tags: `financial-investigation`, `proactive-intelligence`
   - Entry: [`investigations/global-regional/global-fatf-financial-flows-2018.md`](investigations/global-regional/global-fatf-financial-flows-2018.md)
 
 **UNODC**
 
-- 🔓 **[UNODC Anti-Human Trafficking Manual — Module 5.9: Crime Scene Investigation](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)** (toolkit-manual, 2009)
-  - *UNODC guidance on crime scene investigation in trafficking cases. Covers evidence collection from trafficking premises (brothels, factories, farms), digital evidence, forensic evidence, and chain of custody requirements specific to trafficking investigations.
+- 🔓 **[UNODC Toolkit to Combat Trafficking in Persons - Tool 5.9: Crime Scene Investigations](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-9.pdf)** (toolkit-manual, 2008)
+  - *Two-page introduction to crime scenes in trafficking cases. It explains what a crime scene is, the principle that every contact leaves a trace, and what can count as evidence, from DNA and fingerprints to fibres.
 *
-  - Tags: `crime-scene-evidence`, `digital-forensics`
+  - Tags: `crime-scene-evidence`
   - Entry: [`investigations/global-regional/unodc-toolkit-5-9-crime-scene.md`](investigations/global-regional/unodc-toolkit-5-9-crime-scene.md)
+  - Source file: [`docs/investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf`](docs/investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf)
 
 ## Victim Compensation
 
@@ -1583,17 +1594,17 @@
 
 **US**
 
-- 🔓 **[Human Trafficking Legal Center — Civil & Criminal Case Databases](https://htlegalcenter.org/our-work/)** (database-portal, 2003)
-  - *Comprehensive databases of civil and criminal federal trafficking cases. Civil database tracks all §1595 litigation since 2003. Also publishes extraterritorial jurisdiction guides (France, Switzerland). Pro bono lawyer matching for survivors.
-*
-  - Tags: `civil-remedy`, `mandatory-restitution`
-  - Entry: [`victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md`](victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md)
-
-- 🔓 **[HTLC — Federal Civil Trafficking Litigation Report (2003–2023)](https://htlegalcenter.org/our-work/publications/)** (report, 2023)
-  - *All federal civil trafficking cases under 18 USC §1595 from 2003–2023. 929 cases, >$900M damages. Tracks geographic reach (48 states), case types (77% include forced labor), outcomes, and damages awards.
+- 🔓 **[Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking (2024 report)](https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf)** (report, 2024)
+  - *Partly verified: checked against published extracts only. Report on federal civil trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of them filed that year, and more than 940 million US dollars in damages and public settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on the Center's publications page.
 *
   - Tags: `civil-remedy`, `mandatory-restitution`
   - Entry: [`victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md`](victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md)
+
+- 🔓 **[Human Trafficking Legal Center: Research and Case Data](https://htlegalcenter.org/our-work/data-driven-research/)** (database-portal, unknown)
+  - *Partly verified: checked against published extracts only. The Center tracks federal civil trafficking lawsuits brought in the United States under 18 USC 1595. By the end of 2024 it had counted 1,212 cases, growing from six filed in 2004 to 280 in 2024.
+*
+  - Tags: `civil-remedy`, `mandatory-restitution`
+  - Entry: [`victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md`](victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md)
 
 ## International Cooperation
 
@@ -1781,30 +1792,33 @@
 
 **US**
 
-- 🔓 **[US State Department: Trauma-Informed Approach to Human Trafficking (2019)](https://www.state.gov/what-is-a-trauma-informed-approach/)** (report, 2019)
-  - *US State Department guidance on applying trauma-informed principles to human trafficking response. Explains how trauma affects trafficking victims' behaviour, memory, and engagement with the justice system, and how practitioners can adapt their approaches accordingly.
+- 🔓 **[US State Department: Trauma-Informed Approach (in the Trafficking in Persons Reports)](https://2021-2025.state.gov/reports/2018-trafficking-in-persons-report/)** (report, 2018)
+  - *Partly verified: checked against published extracts only. The 2018 Trafficking in Persons Report explains why police, courts and service providers need a trauma-informed approach and includes a practical checklist, such as noticing when a survivor shuts down, offering breaks and giving choices. Later reports keep the same definition. The separate web page this entry used to cite could not be traced.
 *
   - Tags: `trauma-informed-approach`, `victim-engagement-interview`
   - Entry: [`trauma-informed-courtroom-practice/policy-commentary/us-state-dept-trauma-informed-2019.md`](trauma-informed-courtroom-practice/policy-commentary/us-state-dept-trauma-informed-2019.md)
 
-- 🔓 **[DOJ National Strategy to Combat Human Trafficking (2022)](https://www.justice.gov/d9/2024-02/national_strategy_to_combat_human_trafficking.pdf)** (report, 2022-01-31)
-  - *DOJ comprehensive strategy addressing victim-centred and trauma-informed approaches to human trafficking prosecution. Includes commitments on training for federal prosecutors and judges, improving courtroom practices for trafficking victims, and expanding victim services coordination.
+- 🔓 **[DOJ National Strategy to Combat Human Trafficking (2022)](https://www.justice.gov/d9/press-releases/attachments/2022/01/31/doj_ht_strategy.pdf)** (report, 2022-01-31)
+  - *US Department of Justice strategy of January 2022 for finding, protecting and supporting trafficking victims and prosecuting traffickers. It plans a victim screening protocol, training for police and prosecutors, better services and closer coordination. No replacement was found, but check whether it still reflects current policy.
 *
-  - Tags: `trauma-informed-approach`, `witness-protection`
+  - Tags: `trauma-informed-approach`, `indicators-screening`, `multi-agency-cooperation`
   - Entry: [`trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.md`](trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.md)
+  - Source file: [`docs/trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf`](docs/trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf)
 
 ### Global & Regional Instruments
 
 **UNODC**
 
-- 🔓 **[UNODC Anti-Human Trafficking Manual — Module 5.17: Witness Protection Principles](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)** (toolkit-manual, 2009)
-  - *UNODC guidance on witness protection principles for trafficking cases. Covers threat assessment, formal witness protection programmes, alternative protection measures, cross-border witness relocation, and the balance between witness safety and fair trial rights of the accused.
+- 🔓 **[UNODC Toolkit to Combat Trafficking in Persons - Tool 5.17: Witness Protection](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-17.pdf)** (toolkit-manual, 2008)
+  - *Explains states' duties to protect witnesses under Articles 23 and 24 of the UN Convention against Transnational Organized Crime. It covers physical protection, from simple measures to relocation or a new identity, prosecution of those who threaten witnesses, and the UN model witness protection bill.
 *
-  - Tags: `witness-protection`, `trauma-informed-approach`
+  - Tags: `witness-protection`
   - Entry: [`trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.md`](trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.md)
+  - Source file: [`docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf`](docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf)
 
-- 🔓 **[UNODC Anti-Human Trafficking Manual — Module 5.18: Witness Protection During Trial](https://www.unodc.org/documents/human-trafficking/TIP_module5_Ebook.pdf)** (toolkit-manual, 2009)
-  - *UNODC guidance on protecting witnesses during trafficking trials. Covers courtroom protective measures (screens, closed sessions, remote testimony), anonymity orders, prevention of secondary traumatisation, and practical measures for witness comfort and safety during proceedings.
+- 🔓 **[UNODC Toolkit to Combat Trafficking in Persons - Tool 5.18: Witness Protection During and After the Prosecution and Trial](https://www.unodc.org/documents/human-trafficking/Toolkit-files/08-58296_tool_5-18.pdf)** (toolkit-manual, 2008)
+  - *Covers protecting witnesses in court and afterwards, such as video testimony, closed hearings, concealment and anonymity. It also covers the UN declaration on justice for victims of crime, the role of non-governmental organisations, and examples of good practice from different countries.
 *
-  - Tags: `witness-protection`, `special-measures`, `judicial-directions`
+  - Tags: `witness-protection`, `special-measures`
   - Entry: [`trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.md`](trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.md)
+  - Source file: [`docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf`](docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf)

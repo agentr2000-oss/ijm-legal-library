@@ -12,11 +12,11 @@
 
 ## Summary
 
-Major parliamentary inquiry report tabled 18 July 2017 containing 20 recommendations for government action on human trafficking, slavery, and slavery-like practices in Australia. The inquiry examined the adequacy of the legislative framework, law enforcement response, victim support mechanisms, and supply chain transparency, contributing directly to the subsequent passage of the Modern Slavery Act 2018. The Australian Government response, coordinated by the Australian Border Force as chair of the Interdepartmental Committee on Human Trafficking and Slavery, was released in October 2020.
+Report of an Australian parliamentary inquiry into human trafficking, slavery and slavery-like practices, published on 18 July 2017. It reviews domestic law and international obligations and makes recommendations to government.
 
 ## Key Provisions
 
-PJCLE Report, 20 recommendations; Australian Government response (October 2020)
+Recommendations; Chapter 1 (introduction and legal framework); Chapters 2-5
 
 ## Tags
 
@@ -44,9 +44,11 @@ access: public
 local_file: "docs/victim-identification/policy-commentary/au-jcle-trafficking-report.html"
 
 summary: >
-  Major parliamentary inquiry report tabled 18 July 2017 containing 20 recommendations for government action on human trafficking, slavery, and slavery-like practices in Australia. The inquiry examined the adequacy of the legislative framework, law enforcement response, victim support mechanisms, and supply chain transparency, contributing directly to the subsequent passage of the Modern Slavery Act 2018. The Australian Government response, coordinated by the Australian Border Force as chair of the Interdepartmental Committee on Human Trafficking and Slavery, was released in October 2020.
+  Report of an Australian parliamentary inquiry into human trafficking, slavery and
+  slavery-like practices, published on 18 July 2017. It reviews domestic law and
+  international obligations and makes recommendations to government.
 
-key_pinpoint: "PJCLE Report, 20 recommendations; Australian Government response (October 2020)"
+key_pinpoint: "Recommendations; Chapter 1 (introduction and legal framework); Chapters 2-5"
 
 tags:
   - competent-authority-nrm

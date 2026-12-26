@@ -7,12 +7,16 @@
 | **Document Type** | Report |
 | **Issuing Body** | European Commission |
 | **Date Issued** | 2020-10-20 |
-| **Status** | current |
+| **Status** | superseded |
 | **Access** | public |
 
 ## Summary
 
-Third progress report under Article 20 of Directive 2011/36/EU covering 2017–2018 data across the EU-27. Reports that 72% of identified victims are women and girls, nearly one in four victims is a child, and half are EU citizens. Notes that prosecutions and convictions remain low relative to reported victim numbers, underscoring gaps in identification and referral mechanisms.
+The Commission's third progress report on trafficking, covering 2017 and 2018. It records 14,145 registered victims, nearly three quarters of them women and girls, and nearly half EU citizens, while prosecutions and convictions stayed low. A sixth report came out in October 2026 and has its own entry.
+
+## Key Provisions
+
+Registered victims in 2017-2018; trends; prosecutions and convictions
 
 ## Tags
 
@@ -34,19 +38,18 @@ bucket: policy-commentary
 document_type: report
 issuing_body: "European Commission"
 date_issued: 2020-10-20
-status: current
+status: superseded
 source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0661"
 access: public
 local_file: "docs/victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.html"
 
 summary: >
-  Third progress report under Article 20 of Directive 2011/36/EU covering 2017–2018 data
-  across the EU-27. Reports that 72% of identified victims are women and girls, nearly one
-  in four victims is a child, and half are EU citizens. Notes that prosecutions and convictions
-  remain low relative to reported victim numbers, underscoring gaps in identification and
-  referral mechanisms.
+  The Commission's third progress report on trafficking, covering 2017 and 2018. It
+  records 14,145 registered victims, nearly three quarters of them women and girls, and
+  nearly half EU citizens, while prosecutions and convictions stayed low. A sixth report
+  came out in October 2026 and has its own entry.
 
-key_pinpoint: ""
+key_pinpoint: "Registered victims in 2017-2018; trends; prosecutions and convictions"
 
 tags:
   - indicators-screening

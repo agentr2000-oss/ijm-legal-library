@@ -1,4 +1,4 @@
-# Modern Slavery PEC — Research & Resources
+# Modern Slavery and Human Rights Policy and Evidence Centre: Research and Resources
 
 | Field | Value |
 |---|---|
@@ -12,15 +12,15 @@
 
 ## Summary
 
-UK independent research centre. Key publications include prosecution barriers analysis (Jun 2025: 467 CPS prosecutions, 355 convictions Jul 2023–Jun 2024), NRM data, ethical research guidance. Responds to House of Lords MSA Committee.
+Searchable library of research from the UK's Modern Slavery and Human Rights Policy and Evidence Centre. It includes work on prosecutions, the section 45 defence, survivor support and supply chains. Its 2025 report on barriers to prosecution has its own entry.
 
 ## Key Provisions
 
-2025 prosecution barriers report; NRM analysis; policy briefs for practitioners
+Resources library
 
 ## Tags
 
-`element-act` · `victimless-prosecution` · `evidence-corroboration`
+`victimless-prosecution` · `evidence-corroboration` · `supply-chain-due-diligence`
 
 ## Source
 
@@ -30,7 +30,7 @@ UK independent research centre. Key publications include prosecution barriers an
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Modern Slavery PEC — Research & Resources"
+title: "Modern Slavery and Human Rights Policy and Evidence Centre: Research and Resources"
 jurisdiction: UK
 bucket: policy-commentary
 document_type: resource-collection
@@ -41,14 +41,16 @@ source_url: "https://www.modernslaverypec.org/resources"
 access: public
 
 summary: >
-  UK independent research centre. Key publications include prosecution barriers analysis (Jun 2025: 467 CPS prosecutions, 355 convictions Jul 2023–Jun 2024), NRM data, ethical research guidance. Responds to House of Lords MSA Committee.
+  Searchable library of research from the UK's Modern Slavery and Human Rights Policy and
+  Evidence Centre. It includes work on prosecutions, the section 45 defence, survivor
+  support and supply chains. Its 2025 report on barriers to prosecution has its own entry.
 
-key_pinpoint: "2025 prosecution barriers report; NRM analysis; policy briefs for practitioners"
+key_pinpoint: "Resources library"
 
 tags:
-  - element-act
   - victimless-prosecution
   - evidence-corroboration
+  - supply-chain-due-diligence
 
 added_by: "Claude (import from resources.json)"
 date_added: 2026-03-18

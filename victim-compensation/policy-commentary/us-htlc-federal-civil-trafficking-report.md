@@ -1,4 +1,4 @@
-# HTLC — Federal Civil Trafficking Litigation Report (2003–2023)
+# Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking (2024 report)
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | Human Trafficking Legal Center |
-| **Date Issued** | 2023 |
+| **Date Issued** | 2024 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-All federal civil trafficking cases under 18 USC §1595 from 2003–2023. 929 cases, >$900M damages. Tracks geographic reach (48 states), case types (77% include forced labor), outcomes, and damages awards.
+Partly verified: checked against published extracts only. Report on federal civil trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of them filed that year, and more than 940 million US dollars in damages and public settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on the Center's publications page.
 
 ## Key Provisions
 
-Case outcome statistics; damages quantum; geographic distribution; forced labour vs sex trafficking breakdown
+Case numbers, damages and settlements, types of case
 
 ## Tags
 
@@ -24,26 +24,30 @@ Case outcome statistics; damages quantum; geographic distribution; forced labour
 
 ## Source
 
-[View source document](https://htlegalcenter.org/our-work/publications/)
+[View source document](https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "HTLC — Federal Civil Trafficking Litigation Report (2003–2023)"
+title: "Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking (2024 report)"
 jurisdiction: US
 bucket: policy-commentary
 document_type: report
 issuing_body: "Human Trafficking Legal Center"
-date_issued: 2023
+date_issued: 2024
 status: current
-source_url: "https://htlegalcenter.org/our-work/publications/"
+source_url: "https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf"
 access: public
 
 summary: >
-  All federal civil trafficking cases under 18 USC §1595 from 2003–2023. 929 cases, >$900M damages. Tracks geographic reach (48 states), case types (77% include forced labor), outcomes, and damages awards.
+  Partly verified: checked against published extracts only. Report on federal civil
+  trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of
+  them filed that year, and more than 940 million US dollars in damages and public
+  settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on
+  the Center's publications page.
 
-key_pinpoint: "Case outcome statistics; damages quantum; geographic distribution; forced labour vs sex trafficking breakdown"
+key_pinpoint: "Case numbers, damages and settlements, types of case"
 
 tags:
   - civil-remedy
