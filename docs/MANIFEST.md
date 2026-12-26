@@ -1,18 +1,23 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 09:18:50*
+*Last run: 2026-12-26 09:39:15*
 
 | Entry | File | Size |
 |---|---|---|
 | `international-cooperation/global-regional/asean-mlat-2004.pdf` | .pdf | 360 KB |
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
 | `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
+| `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
+| `investigations/case-law/ph-people-v-rodriguez-2023.html` | .html | 51 KB |
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
 | `investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf` | .pdf | 59 KB |
 | `investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf` | .pdf | 770 KB |
+| `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
+| `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
+| `prosecution/case-law/ph-people-v-casio-2014.html` | .html | 59 KB |
 | `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
 | `prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf` | .pdf | 370 KB |
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
@@ -25,6 +30,8 @@
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
 | `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
+| `prosecution/legislation/tl-law-3-2017-trafficking.pdf` | .pdf | 684 KB |
+| `prosecution/legislation/uk-crime-and-policing-act-2026-part-4.html` | .html | 135 KB |
 | `prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf` | .pdf | 211 KB |
 | `prosecution/legislation/vn-law-53-2024-trafficking.pdf` | .pdf | 1212 KB |
 | `prosecution/legislation/za-pacotip-2013.pdf` | .pdf | 309 KB |
@@ -35,12 +42,16 @@
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
 | `prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf` | .pdf | 682 KB |
 | `prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.pdf` | .pdf | 826 KB |
+| `prosecution/policy-commentary/un-sr-non-punishment-principle-2021.pdf` | .pdf | 277 KB |
+| `sentencing/case-law/uk-r-v-rooney-2019.html` | .html | 121 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf` | .pdf | 92 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf` | .pdf | 97 KB |
+| `trauma-informed-courtroom-practice/operational-guidance/uk-achieving-best-evidence-2022.pdf` | .pdf | 2363 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
+| `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
 | `victim-identification/case-law/echr-le-v-greece-2016.html` | .html | 129 KB |
@@ -48,6 +59,7 @@
 | `victim-identification/case-law/echr-siliadin-v-france-2005.html` | .html | 167 KB |
 | `victim-identification/case-law/echr-sm-v-croatia-2020.html` | .html | 473 KB |
 | `victim-identification/case-law/eu-cjeu-c-66-21-2022.html` | .html | 115 KB |
+| `victim-identification/case-law/uk-aya-v-sshd-2026.pdf` | .pdf | 822 KB |
 | `victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.html` | .html | 134 KB |
 | `victim-identification/case-law/uk-r-v-ds-2020.html` | .html | 57 KB |
 | `victim-identification/case-law/uk-r-v-n-r-v-l-2012.html` | .html | 103 KB |
@@ -81,6 +93,7 @@
 | `victim-identification/legislation/us-tvpra-2008.html` | .html | 366 KB |
 | `victim-identification/legislation/us-tvpra-2013.html` | .html | 391 KB |
 | `victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf` | .pdf | 1938 KB |
+| `victim-identification/operational-guidance/asean-do-no-harm-guide-2022.pdf` | .pdf | 7640 KB |
 | `victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf` | .pdf | 1751 KB |
 | `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 71 KB |
 | `victim-identification/operational-guidance/au-red-cross-support-guidelines.html` | .html | 44 KB |
@@ -113,6 +126,7 @@
 | `victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.pdf` | .pdf | 812 KB |
 | `victim-identification/policy-commentary/uk-haughey-modern-slavery-act-review-2016.pdf` | .pdf | 499 KB |
 | `victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.html` | .html | 366 KB |
+| `victim-identification/policy-commentary/un-cedaw-general-recommendation-38-2020.pdf` | .pdf | 419 KB |
 | `victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.pdf` | .pdf | 251 KB |
 | `victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf` | .pdf | 9555 KB |
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
