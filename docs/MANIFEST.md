@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 09:39:15*
+*Last run: 2026-12-26 10:04:58*
 
 | Entry | File | Size |
 |---|---|---|
@@ -10,11 +10,17 @@
 | `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
+| `international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf` | .pdf | 11740 KB |
+| `investigations/case-law/echr-as-v-latvia-2026.html` | .html | 148 KB |
+| `investigations/case-law/echr-bb-v-slovakia-2024.html` | .html | 109 KB |
+| `investigations/case-law/echr-tv-v-spain-2024.html` | .html | 200 KB |
 | `investigations/case-law/ph-people-v-rodriguez-2023.html` | .html | 51 KB |
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
 | `investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf` | .pdf | 59 KB |
 | `investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf` | .pdf | 770 KB |
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
+| `investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf` | .pdf | 5379 KB |
+| `investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf` | .pdf | 11084 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
 | `prosecution/case-law/ph-people-v-casio-2014.html` | .html | 59 KB |
@@ -47,6 +53,7 @@
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf` | .pdf | 92 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf` | .pdf | 97 KB |
+| `trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf` | .pdf | 1126 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-achieving-best-evidence-2022.pdf` | .pdf | 2363 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
@@ -71,6 +78,8 @@
 | `victim-identification/global-regional/global-bali-process-victim-protection-2015.pdf` | .pdf | 1929 KB |
 | `victim-identification/global-regional/global-santa-marta-group-2014.pdf` | .pdf | 230 KB |
 | `victim-identification/global-regional/osce-action-plan-thb-2003.pdf` | .pdf | 85 KB |
+| `victim-identification/global-regional/un-slavery-convention-1926.pdf` | .pdf | 92 KB |
+| `victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf` | .pdf | 512 KB |
 | `victim-identification/global-regional/un-untoc-2000.pdf` | .pdf | 399 KB |
 | `victim-identification/global-regional/unodc-model-law-thb-2009.pdf` | .pdf | 598 KB |
 | `victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.pdf` | .pdf | 310 KB |
@@ -114,12 +123,12 @@
 | `victim-identification/policy-commentary/au-anti-slavery-australia-research.html` | .html | 125 KB |
 | `victim-identification/policy-commentary/au-jcle-trafficking-report.html` | .html | 128 KB |
 | `victim-identification/policy-commentary/echr-factsheet-trafficking-2024.pdf` | .pdf | 246 KB |
+| `victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf` | .pdf | 648 KB |
 | `victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf` | .pdf | 822 KB |
 | `victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.html` | .html | 98 KB |
 | `victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.html` | .html | 207 KB |
 | `victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html` | .html | 328 KB |
 | `victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html` | .html | 172 KB |
-| `victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf` | .pdf | 648 KB |
 | `victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.html` | .html | 55 KB |
 | `victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.html` | .html | 71 KB |
 | `victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf` | .pdf | 1753 KB |

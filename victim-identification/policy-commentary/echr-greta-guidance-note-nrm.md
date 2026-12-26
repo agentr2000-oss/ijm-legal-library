@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Jurisdiction** | EU |
+| **Jurisdiction** | ECHR |
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | GRETA (Council of Europe) |
@@ -22,14 +22,14 @@ Guidance from the Group of Experts on Action against Trafficking in Human Beings
 
 [View source document](https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44)
 
-**Local copy:** `docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf`
+**Local copy:** `docs/victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
 title: "GRETA Guidance Note on the Entitlement of Victims of Trafficking, and Persons at Risk of Being Trafficked, to International Protection"
-jurisdiction: EU
+jurisdiction: ECHR
 bucket: policy-commentary
 document_type: guideline-sop
 issuing_body: "GRETA (Council of Europe)"
@@ -37,7 +37,7 @@ date_issued: 2020-06
 status: current
 source_url: "https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44"
 access: public
-local_file: "docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf"
+local_file: "docs/victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf"
 
 summary: >
   Guidance from the Group of Experts on Action against Trafficking in Human Beings on the

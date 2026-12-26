@@ -2,24 +2,24 @@
 
 *Auto-generated on 2026-12-26 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 264**
+**Total entries: 275**
 
 | Jurisdiction | Count |
 |---|---|
 | UK | 56 |
 | US | 45 |
-| EU | 25 |
+| EU | 23 |
+| ECHR | 21 |
 | AU | 18 |
-| ECHR | 16 |
-| ASEAN | 16 |
+| ASEAN | 18 |
+| UNODC | 14 |
 | ILO | 11 |
-| UNODC | 11 |
 | IN | 10 |
+| UN | 9 |
 | OSCE | 7 |
-| UN | 7 |
 | Global | 6 |
 | CA | 6 |
-| PH | 5 |
+| PH | 6 |
 | NL | 4 |
 | ICC | 4 |
 | BR | 2 |
@@ -452,6 +452,12 @@
   - Entry: [`victim-identification/operational-guidance/asean-do-no-harm-guide-2022.md`](victim-identification/operational-guidance/asean-do-no-harm-guide-2022.md)
   - Source file: [`docs/victim-identification/operational-guidance/asean-do-no-harm-guide-2022.pdf`](docs/victim-identification/operational-guidance/asean-do-no-harm-guide-2022.pdf)
 
+- 🔓 **[ASEAN Guidelines for Addressing Child and Forced Marriage within the Context of Trafficking in Persons (2025)](https://asean.org/wp-content/uploads/2025/11/CFM-Guidelines-as-of-28112025-ISBN-PDF.pdf)** (guideline-sop, 2025-11)
+  - *Explains when child and forced marriage can amount to trafficking, and what police, social workers and policymakers in ASEAN countries should do about it. It gives good practice and practical guidance on prevention, laws, identifying and supporting victims, cross-border cooperation, criminal cases and access to remedies.
+*
+  - Tags: `definition-scope`, `child-victim-identification`, `element-purpose`, `assistance-entitlements`
+  - Entry: [`victim-identification/operational-guidance/asean-child-forced-marriage-guidelines-2025.md`](victim-identification/operational-guidance/asean-child-forced-marriage-guidelines-2025.md)
+
 **AU**
 
 - 🔓 **[Australian AG Dept — Modern Slavery Act Guidance & Register](https://www.ag.gov.au/crime/people-smuggling-and-human-trafficking/modern-slavery)** (guideline-sop, 2024)
@@ -654,6 +660,13 @@
 
 **ECHR**
 
+- 🔓 **[GRETA Guidance Note on the Entitlement of Victims of Trafficking, and Persons at Risk of Being Trafficked, to International Protection](https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44)** (guideline-sop, 2020-06)
+  - *Guidance from the Group of Experts on Action against Trafficking in Human Beings on the intersection of trafficking victim identification and international protection. Addresses the entitlement of trafficking victims and at-risk persons to asylum, emphasising the need for fair and efficient identification procedures, the non-punishment principle, and specialised support within national referral mechanisms.
+*
+  - Tags: `competent-authority-nrm`, `referral-pathway`, `non-punishment-link`, `cross-border-referral-return`
+  - Entry: [`victim-identification/policy-commentary/echr-greta-guidance-note-nrm.md`](victim-identification/policy-commentary/echr-greta-guidance-note-nrm.md)
+  - Source file: [`docs/victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf`](docs/victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf)
+
 - 🔓 **[ECtHR Factsheet: Trafficking in Human Beings](https://www.echr.coe.int/documents/d/echr/fs_trafficking_eng)** (factsheet, 2024-10-01)
   - *Official ECtHR press-unit factsheet summarising key trafficking judgments under Article 4, including rulings on victim identification obligations, the scope of trafficking and forced labour, and state responsibility for failing to detect and protect victims. Provides a concise entry point to the Court's principal THB case law.
 *
@@ -676,13 +689,6 @@
   - Tags: `child-victim-identification`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.md`](victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.md)
   - Source file: [`docs/victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html`](docs/victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html)
-
-- 🔓 **[GRETA Guidance Note on the Entitlement of Victims of Trafficking, and Persons at Risk of Being Trafficked, to International Protection](https://rm.coe.int/guidance-note-on-the-entitlement-of-victims-of-trafficking-and-persons/16809ebf44)** (guideline-sop, 2020-06)
-  - *Guidance from the Group of Experts on Action against Trafficking in Human Beings on the intersection of trafficking victim identification and international protection. Addresses the entitlement of trafficking victims and at-risk persons to asylum, emphasising the need for fair and efficient identification procedures, the non-punishment principle, and specialised support within national referral mechanisms.
-*
-  - Tags: `competent-authority-nrm`, `referral-pathway`, `non-punishment-link`, `cross-border-referral-return`
-  - Entry: [`victim-identification/policy-commentary/eu-greta-guidance-note-nrm.md`](victim-identification/policy-commentary/eu-greta-guidance-note-nrm.md)
-  - Source file: [`docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf`](docs/victim-identification/policy-commentary/eu-greta-guidance-note-nrm.pdf)
 
 - 🔓 **[Third Report on the Progress Made in the Fight Against Trafficking in Human Beings (2020) as Required Under Article 20 of Directive 2011/36/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0661)** (report, 2020-10-20)
   - *The Commission's third progress report on trafficking, covering 2017 and 2018. It records 14,145 registered victims, nearly three quarters of them women and girls, and nearly half EU citizens, while prosecutions and convictions stayed low. A sixth report came out in October 2026 and has its own entry.
@@ -971,6 +977,20 @@
   - Source file: [`docs/victim-identification/global-regional/osce-action-plan-thb-2003.pdf`](docs/victim-identification/global-regional/osce-action-plan-thb-2003.pdf)
 
 **UN**
+
+- 🔓 **[Slavery Convention (Geneva, 25 September 1926), as amended by the Protocol of 7 December 1953](https://treaties.un.org/doc/Publication/UNTS/Volume%20212/volume-212-I-2861-English.pdf)** (convention-treaty, 1926-09-25)
+  - *The first international treaty definition of slavery, still used by courts today: the status or condition of a person over whom any or all of the powers attaching to the right of ownership are exercised. States must end slavery and the slave trade, punish them severely, and stop forced labour from turning into conditions like slavery. This is the version in force since 1955, which kept the definition and moved League of Nations tasks to the United Nations.
+*
+  - Tags: `definition-scope`, `element-purpose`
+  - Entry: [`victim-identification/global-regional/un-slavery-convention-1926.md`](victim-identification/global-regional/un-slavery-convention-1926.md)
+  - Source file: [`docs/victim-identification/global-regional/un-slavery-convention-1926.pdf`](docs/victim-identification/global-regional/un-slavery-convention-1926.pdf)
+
+- 🔓 **[Supplementary Convention on the Abolition of Slavery, the Slave Trade, and Institutions and Practices Similar to Slavery (Geneva, 7 September 1956)](https://treaties.un.org/doc/Publication/UNTS/Volume%20266/volume-266-I-3822-English.pdf)** (convention-treaty, 1956-09-07)
+  - *Adds to the 1926 Slavery Convention by defining practices similar to slavery: debt bondage, serfdom, forced or bought marriage, and handing over a child to be exploited. The trafficking definition in the UN Palermo Protocol also refers to 'slavery or practices similar to slavery'. States must abolish these practices and make enslaving someone, or persuading someone into slavery or these conditions, a crime.
+*
+  - Tags: `definition-scope`, `element-purpose`, `child-victim-identification`
+  - Entry: [`victim-identification/global-regional/un-supplementary-slavery-convention-1956.md`](victim-identification/global-regional/un-supplementary-slavery-convention-1956.md)
+  - Source file: [`docs/victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf`](docs/victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf)
 
 - 🔓 **[Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children](https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-prevent-suppress-and-punish-trafficking-persons)** (protocol, 2000-11-15)
   - *Foundational international instrument defining trafficking in persons (Art. 3) through the elements of act, means, and purpose. Article 6 establishes obligations for victim assistance and protection, while the broader framework shapes global victim-identification standards and referral mechanisms.
@@ -1307,6 +1327,12 @@
 
 **PH**
 
+- 🔓 **[People v Lalli, G.R. No. 195419 (Supreme Court of the Philippines, 12 October 2011)](https://lawphil.net/judjuris/juri2011/oct2011/gr_195419_2011.html)** (judgment-opinion, 2011-10-12)
+  - *A woman was promised restaurant work in Malaysia and then made to work as a prostitute in a club. The Court upheld life sentences for both illegal recruitment and trafficking by a syndicate: recruiting someone for prostitution is itself trafficking, and punishing both offences is not double jeopardy. It also raised the damages to PHP 500,000 moral and PHP 100,000 exemplary, amounts followed in later cases such as People v Casio.
+*
+  - Tags: `element-act`, `element-purpose`, `evidence-corroboration`, `sentencing-penalty`
+  - Entry: [`prosecution/case-law/ph-people-v-lalli-2011.md`](prosecution/case-law/ph-people-v-lalli-2011.md)
+
 - 🔓 **[People v Casio, G.R. No. 211465 (Supreme Court of the Philippines, 3 December 2014)](https://lawphil.net/judjuris/juri2014/dec2014/gr_211465_2014.html)** (judgment-opinion, 2014-12-03)
   - *Leading Philippine decision setting out the act, means and purpose elements of trafficking under Republic Act 9208. A victim's consent, or earlier involvement in prostitution, is no defence, and a child's consent is never given freely. The Court accepted the police entrapment operation as valid even without prior surveillance, upheld life imprisonment and raised the damages for each victim.
 *
@@ -1579,6 +1605,29 @@
 
 ### Case Law
 
+**ECHR**
+
+- 🔓 **[T.V. v. Spain, App. No. 22512/21 (ECtHR, 10 October 2024)](https://hudoc.echr.coe.int/eng?i=001-236200)** (judgment-opinion, 2024-10-10)
+  - *A Nigerian woman said she was brought to Spain at 14 and forced into prostitution. The Court found a breach of Article 4 because the authorities did nothing for about two years after her complaint, left clear leads unchecked and closed the case with brief, poorly reasoned decisions. Whether she had agreed to sex work at the start did not decide the matter.
+*
+  - Tags: `victim-engagement-interview`, `evidence-corroboration`, `consent-irrelevance`, `child-victim-identification`
+  - Entry: [`investigations/case-law/echr-tv-v-spain-2024.md`](investigations/case-law/echr-tv-v-spain-2024.md)
+  - Source file: [`docs/investigations/case-law/echr-tv-v-spain-2024.html`](docs/investigations/case-law/echr-tv-v-spain-2024.html)
+
+- 🔓 **[B.B. v. Slovakia, App. No. 48587/21 (ECtHR, 24 October 2024)](https://hudoc.echr.coe.int/eng?i=001-237439)** (judgment-opinion, 2024-10-24)
+  - *A man who arranged for a vulnerable young woman to go to the United Kingdom for prostitution was convicted only of pimping, which carries lighter penalties than trafficking. The Court found a breach of Article 4: where the facts point to trafficking, a conviction for a lesser offence is not enough if the authorities never properly looked into it. They had not tried to question relatives who could have shown that she was vulnerable and that he knew it.
+*
+  - Tags: `element-means`, `evidence-corroboration`, `sex-trafficking-indicators`
+  - Entry: [`investigations/case-law/echr-bb-v-slovakia-2024.md`](investigations/case-law/echr-bb-v-slovakia-2024.md)
+  - Source file: [`docs/investigations/case-law/echr-bb-v-slovakia-2024.html`](docs/investigations/case-law/echr-bb-v-slovakia-2024.html)
+
+- 🔓 **[A.S. v. Latvia, App. No. 9327/23 (ECtHR, 3 September 2026)](https://hudoc.echr.coe.int/eng?i=001-252039)** (judgment-opinion, 2026-09-03)
+  - *A woman said she was kept in servitude or forced labour on a dairy farm, but the farmer was acquitted. The Court found no breach of Article 4: police acted within days, gathered evidence from many sources and treated the case as possible trafficking, and the duty is to investigate properly, not to secure a conviction. The judgment was not yet final when checked in December 2026, as a request to refer it to the Grand Chamber was pending.
+*
+  - Tags: `labour-exploitation-indicators`, `element-means`, `evidence-corroboration`, `victim-engagement-interview`
+  - Entry: [`investigations/case-law/echr-as-v-latvia-2026.md`](investigations/case-law/echr-as-v-latvia-2026.md)
+  - Source file: [`docs/investigations/case-law/echr-as-v-latvia-2026.html`](docs/investigations/case-law/echr-as-v-latvia-2026.html)
+
 **PH**
 
 - 🔓 **[People v Rodriguez, G.R. No. 263603 (Supreme Court of the Philippines, 9 October 2023)](https://lawphil.net/judjuris/juri2023/oct2023/gr_263603_2023.html)** (judgment-opinion, 2023-10-09)
@@ -1625,6 +1674,22 @@
   - Tags: `threat-assessment`, `proactive-intelligence`
   - Entry: [`investigations/policy-commentary/uk-nca-strategic-assessment-2026.md`](investigations/policy-commentary/uk-nca-strategic-assessment-2026.md)
 
+**UNODC**
+
+- 🔓 **[UNODC: Casinos, Cyber Fraud, and Trafficking in Persons for Forced Criminality in Southeast Asia (2023)](https://www.unodc.org/roseap/uploads/documents/Publications/2023/TiP_for_FC_Policy_Report.pdf)** (report, 2023-09)
+  - *Early UN report on people trafficked into scam compounds in Cambodia, Lao PDR, Myanmar and nearby countries, based on published research and interviews from 2023. It describes how victims are recruited and controlled, and finds that they were often fined and deported as criminals while few traffickers were investigated. It calls for non-punishment of victims and better regional cooperation, and includes a list of warning signs.
+*
+  - Tags: `threat-assessment`, `indicators-screening`, `element-purpose`, `non-punishment-link`, `multi-agency-cooperation`
+  - Entry: [`investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.md`](investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.md)
+  - Source file: [`docs/investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf`](docs/investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf)
+
+- 🔓 **[UNODC: Hidden Links - Corruption and Human Trafficking (2025)](https://www.unodc.org/documents/human-trafficking/2025/Publications/Corruption_and_TIP.pdf)** (report, 2025)
+  - *Study of over 120 cases from almost 80 countries showing how corrupt officials and businesses help traffickers at every stage, from issuing false documents to blocking investigations. It finds that trafficking investigations rarely look into the corruption behind them. It suggests ways to detect and prevent this, such as risk assessments, joint work and protection for people who report it.
+*
+  - Tags: `proactive-intelligence`, `threat-assessment`, `financial-investigation`, `multi-agency-cooperation`
+  - Entry: [`investigations/policy-commentary/unodc-corruption-human-trafficking-2025.md`](investigations/policy-commentary/unodc-corruption-human-trafficking-2025.md)
+  - Source file: [`docs/investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf`](docs/investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf)
+
 ### Journal Articles
 
 **ASEAN**
@@ -1646,13 +1711,15 @@
 
 ### Global & Regional Instruments
 
-**EU**
+**ECHR**
 
 - 🔓 **[Council of Europe: Online and Technology-Facilitated Trafficking in Human Beings - Full Report (2022)](https://rm.coe.int/online-and-technology-facilitated-trafficking-in-human-beings-fullrep/1680a73e49)** (report, 2022)
   - *Council of Europe study of how traffickers use the internet and technology to recruit, control and exploit people, based on evidence from member states, NGOs and technology companies. It sets out the main problems for investigators and prosecutors, such as encryption, large amounts of data, slow cross-border requests and electronic evidence, and lists good practices and recommendations. It also covers data protection and the Cybercrime Convention.
 *
   - Tags: `digital-forensics`, `proactive-intelligence`, `mutual-legal-assistance`, `data-protection-confidentiality`
-  - Entry: [`investigations/global-regional/eu-coe-online-technology-trafficking-2022.md`](investigations/global-regional/eu-coe-online-technology-trafficking-2022.md)
+  - Entry: [`investigations/global-regional/echr-coe-online-technology-trafficking-2022.md`](investigations/global-regional/echr-coe-online-technology-trafficking-2022.md)
+
+**EU**
 
 - 🔓 **[Europol: EU Serious and Organised Crime Threat Assessment 2025 - The Changing DNA of Serious and Organised Crime](https://www.europol.europa.eu/publication-events/main-reports/changing-dna-of-serious-and-organised-crime)** (report, 2025-03-18)
   - *Partly verified: checked against published extracts only. Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. It has a chapter on trafficking in human beings, next to one on migrant smuggling.
@@ -1894,6 +1961,17 @@
   - Tags: `joint-investigation-team`, `mutual-legal-assistance`
   - Entry: [`international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md`](international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md)
 
+### Policy Papers & Commentary
+
+**ASEAN**
+
+- 🔓 **[1st ASEAN Regional Trafficking in Persons Report: ASEAN Counter-Trafficking Overall Report (ACTOR) 2024-2025](https://asean.org/wp-content/uploads/2026/12/ASEAN-1st-TIP-Report-V5-FINAL-27.11.pdf)** (report, 2026-10-20)
+  - *ASEAN's first regional trafficking report, on what its eleven member states did in 2024 and 2025 under the 2023-2028 work plan. Country chapters give figures and examples on laws, victims helped, investigations and prosecutions, and a separate section covers online child sexual abuse. Governments report on themselves, so read it alongside independent sources.
+*
+  - Tags: `country-assessment`, `multi-agency-cooperation`, `child-victim-identification`
+  - Entry: [`international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.md`](international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.md)
+  - Source file: [`docs/international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf`](docs/international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf)
+
 ### Global & Regional Instruments
 
 **ASEAN**
@@ -2075,3 +2153,10 @@
   - Tags: `witness-protection`, `special-measures`
   - Entry: [`trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.md`](trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.md)
   - Source file: [`docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf`](docs/trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf)
+
+- 🔓 **[UNODC: Good Practices for the Protection of Witnesses in Criminal Proceedings Involving Organized Crime (2008)](https://www.unodc.org/documents/organized-crime/Witness-protection-manual-Feb08.pdf)** (toolkit-manual, 2008)
+  - *Practical guide to protecting witnesses in organized crime cases, including trafficking victims who testify. It covers support for witnesses, police protection, and court measures such as video link, voice and face distortion and closed hearings, as well as how to set up a full protection programme with relocation and a new identity. It dates from 2008, so check current national law and practice.
+*
+  - Tags: `witness-protection`, `special-measures`
+  - Entry: [`trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.md`](trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.md)
+  - Source file: [`docs/trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf`](docs/trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf)

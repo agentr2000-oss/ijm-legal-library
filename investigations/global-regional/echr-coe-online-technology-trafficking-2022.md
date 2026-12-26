@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Jurisdiction** | EU |
+| **Jurisdiction** | ECHR |
 | **Bucket** | Global & Regional Instrument |
 | **Document Type** | Report |
 | **Issuing Body** | Council of Europe, Group of Experts on Action against Trafficking in Human Beings (GRETA); author Paolo Campana |
@@ -31,7 +31,7 @@ Ch. 2 (challenges; 2.3.2 electronic evidence), Ch. 3 (strategies and good practi
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
 title: "Council of Europe: Online and Technology-Facilitated Trafficking in Human Beings - Full Report (2022)"
-jurisdiction: EU
+jurisdiction: ECHR
 bucket: global-regional
 document_type: report
 issuing_body: "Council of Europe, Group of Experts on Action against Trafficking in Human Beings (GRETA); author Paolo Campana"
