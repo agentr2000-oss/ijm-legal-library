@@ -6,34 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US Court of Appeals for the Ninth Circuit |
-| **Date Issued** | 2011-08-01 |
+| **Date Issued** | 2011-07-22 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Labour trafficking case in which the Ninth Circuit examined the coercion analysis under 18 USC § 1589 (forced labour). The court addressed what constitutes a "scheme, plan, or pattern" intended to cause belief of serious harm, providing guidance on identifying victims of labour trafficking through coercive control indicators.
+Ninth Circuit affirmed convictions for forced labour, document servitude and related offences against an employer who kept a Peruvian nanny unpaid for two years. Evidence that the employer meant the worker to fear financial, reputational and immigration harm if she left was enough to support the forced labour verdict. The court reversed a restitution order that assigned child support arrears to the victim.
 
 ## Key Provisions
 
-652 F.3d at 1168–1174 (coercion and forced labour analysis under § 1589)
+Part on forced labour under 18 U.S.C. § 1589 (financial, reputational and immigration harm); part on restitution
 
 ## Tags
 
-`labour-exploitation-indicators` · `definition-scope`
+`labour-exploitation-indicators` · `element-means` · `mandatory-restitution`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-652 F.3d 1160 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Labour trafficking case involving agricultural workers. Export full opinion.
+[View source document](https://static.case.law/f3d/652/html/1160-01.html)
 
 ---
 
@@ -44,30 +35,24 @@ jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US Court of Appeals for the Ninth Circuit"
-date_issued: 2011-08-01
+date_issued: 2011-07-22
 status: current
-source_url: ""
-access: backend-needed
-
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  652 F.3d 1160 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener
-  for possible free access. Labour trafficking case involving agricultural workers.
-  Export full opinion.
+source_url: "https://static.case.law/f3d/652/html/1160-01.html"
+access: public
 
 summary: >
-  Unverified: not yet checked against the judgment. Labour trafficking case in which the
-  Ninth Circuit examined the coercion analysis under 18 USC § 1589 (forced labour). The
-  court addressed what constitutes a "scheme, plan, or pattern" intended to cause belief
-  of serious harm, providing guidance on identifying victims of labour trafficking through
-  coercive control indicators.
+  Ninth Circuit affirmed convictions for forced labour, document servitude and related
+  offences against an employer who kept a Peruvian nanny unpaid for two years. Evidence
+  that the employer meant the worker to fear financial, reputational and immigration harm
+  if she left was enough to support the forced labour verdict. The court reversed a
+  restitution order that assigned child support arrears to the victim.
 
-key_pinpoint: "652 F.3d at 1168–1174 (coercion and forced labour analysis under § 1589)"
+key_pinpoint: "Part on forced labour under 18 U.S.C. § 1589 (financial, reputational and immigration harm); part on restitution"
 
 tags:
   - labour-exploitation-indicators
-  - definition-scope
+  - element-means
+  - mandatory-restitution
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

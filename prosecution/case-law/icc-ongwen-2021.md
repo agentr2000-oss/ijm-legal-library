@@ -12,11 +12,11 @@
 
 ## Summary
 
-Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced pregnancy as crimes against humanity. Significant for recognising forced marriage as a distinct crime and for extensive findings on psychological coercion in the context of enslavement.
+ICC Trial Chamber IX convicted Dominic Ongwen of crimes including sexual slavery, forced marriage and forced pregnancy committed in northern Uganda. It held that forced marriage, meaning imposing a conjugal union by force or coercion, can be punished as an 'other inhumane act' because its full wrong is not captured by crimes such as rape or sexual slavery.
 
 ## Key Provisions
 
-Paras 2740-2780 (sexual slavery elements), paras 2990-3020 (forced marriage as separate crime), paras on psychological coercion
+Pages 952 (forced pregnancy), 959-963 (forced marriage as an other inhumane act), 1073-1076 (verdict)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Paras 2740-2780 (sexual slavery elements), paras 2990-3020 (forced marriage as s
 
 ## Source
 
-[View source document](https://www.icc-cpi.int/court-record/icc-02/04-01/15-1762-red)
+[View source document](https://www.icc-cpi.int/sites/default/files/CourtRecords/CR2021_01026.PDF)
 
 ---
 
@@ -37,18 +37,19 @@ document_type: judgment-opinion
 issuing_body: "International Criminal Court"
 date_issued: 2021-02-04
 status: current
-source_url: "https://www.icc-cpi.int/court-record/icc-02/04-01/15-1762-red"
+source_url: "https://www.icc-cpi.int/sites/default/files/CourtRecords/CR2021_01026.PDF"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ongwen of
-  sexual slavery, forced marriage, and forced pregnancy as crimes against humanity.
-  Significant for recognising forced marriage as a distinct crime and for extensive
-  findings on psychological coercion in the context of enslavement.
+  ICC Trial Chamber IX convicted Dominic Ongwen of crimes including sexual slavery, forced
+  marriage and forced pregnancy committed in northern Uganda. It held that forced
+  marriage, meaning imposing a conjugal union by force or coercion, can be punished as an
+  'other inhumane act' because its full wrong is not captured by crimes such as rape or
+  sexual slavery.
 
-key_pinpoint: "Paras 2740-2780 (sexual slavery elements), paras 2990-3020 (forced marriage as separate crime), paras on psychological coercion"
+key_pinpoint: "Pages 952 (forced pregnancy), 959-963 (forced marriage as an other inhumane act), 1073-1076 (verdict)"
 
 tags:
   - definition-scope
@@ -56,6 +57,6 @@ tags:
   - element-purpose
   - sex-trafficking-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

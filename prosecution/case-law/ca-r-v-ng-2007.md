@@ -1,75 +1,61 @@
-# R v Ng, [2007] BCJ No 1338
+# R v Ng, 2007 BCPC 204; sentence appeal 2008 BCCA 535
 
 | Field | Value |
 |---|---|
 | **Jurisdiction** | CA |
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
-| **Issuing Body** | British Columbia Provincial Court |
-| **Date Issued** | 2007 |
+| **Issuing Body** | British Columbia Provincial Court; British Columbia Court of Appeal |
+| **Date Issued** | 2007-06-21 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Early Canadian case addressing trafficking-related offences. Defendant convicted in connection with bringing persons into Canada for exploitative purposes. Important early precedent on the application of trafficking provisions in the Criminal Code before the 2012 amendments.
+Early Canadian prosecution under s.118 of the Immigration and Refugee Protection Act in which the trafficking counts were dismissed, because the complainants' evidence did not prove beyond reasonable doubt that they were brought to Canada by fraud or deception. The defendant was convicted of procuring, bawdy house and immigration offences, and the Court of Appeal later raised his total sentence from 15 to 27 months.
 
 ## Key Provisions
 
-Findings on trafficking elements under pre-2012 Criminal Code provisions
+2007 BCPC 204 at [124]-[126] (trafficking counts dismissed), [133] (procuring); 2008 BCCA 535 at [32] (sentence)
 
 ## Tags
 
-`element-act` · `element-means` · `definition-scope`
+`element-means` · `evidence-corroboration` · `sex-trafficking-indicators`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-[2007] BCJ No 1338. Search CanLII/Westlaw for R v Ng trafficking. Early Canadian trafficking-related prosecution.
+[View source document](https://sherloc.unodc.org/cld/uploads/res/case-law/can/2008/r_v__ng_html/R._v._Ng_2007_BCPC.pdf)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v Ng, [2007] BCJ No 1338"
+title: "R v Ng, 2007 BCPC 204; sentence appeal 2008 BCCA 535"
 jurisdiction: CA
 bucket: case-law
 document_type: judgment-opinion
-issuing_body: "British Columbia Provincial Court"
-date_issued: 2007
+issuing_body: "British Columbia Provincial Court; British Columbia Court of Appeal"
+date_issued: 2007-06-21
 status: current
-source_url: ""
-access: backend-needed
+source_url: "https://sherloc.unodc.org/cld/uploads/res/case-law/can/2008/r_v__ng_html/R._v._Ng_2007_BCPC.pdf"
+access: public
 local_file: ""
 docs_url: ""
 
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  [2007] BCJ No 1338. Search CanLII/Westlaw for R v Ng trafficking. Early
-  Canadian trafficking-related prosecution.
-
 summary: >
-  Unverified: not yet checked against the judgment. Early Canadian case addressing
-  trafficking-related offences. Defendant convicted in connection with bringing persons
-  into Canada for exploitative purposes. Important early precedent on the application of
-  trafficking provisions in the Criminal Code before the 2012 amendments.
+  Early Canadian prosecution under s.118 of the Immigration and Refugee Protection Act in
+  which the trafficking counts were dismissed, because the complainants' evidence did not
+  prove beyond reasonable doubt that they were brought to Canada by fraud or deception.
+  The defendant was convicted of procuring, bawdy house and immigration offences, and the
+  Court of Appeal later raised his total sentence from 15 to 27 months.
 
-key_pinpoint: "Findings on trafficking elements under pre-2012 Criminal Code provisions"
+key_pinpoint: "2007 BCPC 204 at [124]-[126] (trafficking counts dismissed), [133] (procuring); 2008 BCCA 535 at [32] (sentence)"
 
 tags:
-  - element-act
   - element-means
-  - definition-scope
+  - evidence-corroboration
+  - sex-trafficking-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

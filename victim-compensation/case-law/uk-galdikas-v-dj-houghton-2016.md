@@ -1,4 +1,4 @@
-# Galdikas & Others v DJ Houghton Catching Services Ltd [2016]
+# Galdikas and Others v DJ Houghton Catching Services Ltd and Others [2016] EWHC 1376 (QB)
 
 | Field | Value |
 |---|---|
@@ -6,67 +6,54 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | High Court (Queen's Bench Division) |
-| **Date Issued** | 2016-03-10 |
+| **Date Issued** | 2016-06-10 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. High Court civil claim by Lithuanian agricultural workers subjected to forced labour conditions in poultry catching. Established that civil remedies are available for trafficking victims under common law (breach of contract, false imprisonment) alongside statutory MSA remedies.
+High Court gave judgment, with damages to be assessed, for six Lithuanian workers confirmed as trafficking victims, over unpaid agricultural wages and breaches of gangmaster licensing rules on fees, deductions and basic facilities. Other claims, including negligence, assault and harassment, were not decided at this stage.
 
 ## Key Provisions
 
-Judgment on liability (forced labour conditions), quantum of damages
+Paras 1-6 (claims and applications), 25 (wages), 26 onwards (licensing rules), 74-75 (conclusions)
 
 ## Tags
 
-`civil-remedy` · `labour-exploitation-indicators` · `mandatory-restitution`
+`civil-remedy` · `labour-exploitation-indicators`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | BAILII |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-Search BAILII/Westlaw for Galdikas v DJ Houghton Catching Services Ltd [2016] EWHC (QB). Civil claim by Lithuanian workers for forced labour in poultry catching.
+[View source document](https://caselaw.nationalarchives.gov.uk/ewhc/qb/2016/1376)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Galdikas & Others v DJ Houghton Catching Services Ltd [2016]"
+title: "Galdikas and Others v DJ Houghton Catching Services Ltd and Others [2016] EWHC 1376 (QB)"
 jurisdiction: UK
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "High Court (Queen's Bench Division)"
-date_issued: 2016-03-10
+date_issued: 2016-06-10
 status: current
-source_url: ""
-access: backend-needed
+source_url: "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2016/1376"
+access: public
 local_file: ""
 docs_url: ""
-backend_source: BAILII
-backend_confidence: confirmed-paywalled
-retrieval_notes: "Search BAILII/Westlaw for Galdikas v DJ Houghton Catching Services Ltd [2016] EWHC (QB). Civil claim by Lithuanian workers for forced labour in poultry catching."
 
 summary: >
-  Unverified: not yet checked against the judgment. High Court civil claim by Lithuanian
-  agricultural workers subjected to forced labour conditions in poultry catching.
-  Established that civil remedies are available for trafficking victims under common law
-  (breach of contract, false imprisonment) alongside statutory MSA remedies.
+  High Court gave judgment, with damages to be assessed, for six Lithuanian workers
+  confirmed as trafficking victims, over unpaid agricultural wages and breaches of
+  gangmaster licensing rules on fees, deductions and basic facilities. Other claims,
+  including negligence, assault and harassment, were not decided at this stage.
 
-key_pinpoint: "Judgment on liability (forced labour conditions), quantum of damages"
+key_pinpoint: "Paras 1-6 (claims and applications), 25 (wages), 26 onwards (licensing rules), 74-75 (conclusions)"
 
 tags:
   - civil-remedy
   - labour-exploitation-indicators
-  - mandatory-restitution
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

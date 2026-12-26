@@ -1,4 +1,4 @@
-# David v. Signal International LLC, No. 08-1220 (E.D. La. 2015)
+# David v. Signal International, LLC, No. 08-1220 (E.D. La. 2015)
 
 | Field | Value |
 |---|---|
@@ -12,15 +12,15 @@
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Landmark civil TVPA case. Indian guest workers recruited through fraud and held in labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established that recruitment fraud in the home country constitutes trafficking under the TVPA.
+Partly verified: the verdict itself has not been checked. Civil trafficking case by Indian workers recruited for Signal's facilities in Pascagoula, Mississippi after Hurricane Katrina, who alleged false promises of permanent residence and deplorable living conditions. A first jury trial for five workers took place in early 2015; the award was widely reported as about $14 million.
 
 ## Key Provisions
 
-Jury verdict (TVPA civil liability for recruitment fraud), damages award under 18 USC 1595
+Order and Reasons of 2 December 2015 (R. Doc. 2603), pp. 2-3 (background) and discussion of the first trial
 
 ## Tags
 
-`civil-remedy` · `element-act` · `element-means` · `labour-exploitation-indicators`
+`civil-remedy` · `labour-exploitation-indicators`
 
 ## Access
 
@@ -33,45 +33,48 @@ This document requires backend retrieval.
 
 ### Retrieval Notes
 
-Case No. 1:08-cv-01220 (E.D. La.). Search PACER for David v. Signal International. Landmark TVPA civil remedy case — Indian H-2B guest workers.
+Case No. 2:08-cv-01220 (E.D. La.). Verdict and judgment from the first trial (February 2015) not retrieved; search PACER. The linked order of 2 December 2015 (R. Doc. 2603) describes the background and the first trial.
+
+## Source
+
+[View source document](https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_08-cv-01220/pdf/USCOURTS-laed-2_08-cv-01220-40.pdf)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "David v. Signal International LLC, No. 08-1220 (E.D. La. 2015)"
+title: "David v. Signal International, LLC, No. 08-1220 (E.D. La. 2015)"
 jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US District Court, Eastern District of Louisiana"
 date_issued: 2015-02-18
 status: current
-source_url: ""
+source_url: "https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_08-cv-01220/pdf/USCOURTS-laed-2_08-cv-01220-40.pdf"
 access: backend-needed
-
 local_file: ""
 docs_url: ""
-
 backend_source: PACER
 backend_confidence: confirmed-paywalled
+
 retrieval_notes: >
-  Case No. 1:08-cv-01220 (E.D. La.). Search PACER for David v. Signal International.
-  Landmark TVPA civil remedy case — Indian H-2B guest workers.
+  Case No. 2:08-cv-01220 (E.D. La.). Verdict and judgment from the first trial (February
+  2015) not retrieved; search PACER. The linked order of 2 December 2015 (R. Doc. 2603)
+  describes the background and the first trial.
 
 summary: >
-  Unverified: not yet checked against the judgment. Landmark civil TVPA case. Indian guest
-  workers recruited through fraud and held in labour trafficking conditions on oil rigs
-  after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established
-  that recruitment fraud in the home country constitutes trafficking under the TVPA.
+  Partly verified: the verdict itself has not been checked. Civil trafficking case by
+  Indian workers recruited for Signal's facilities in Pascagoula, Mississippi after
+  Hurricane Katrina, who alleged false promises of permanent residence and deplorable
+  living conditions. A first jury trial for five workers took place in early 2015; the
+  award was widely reported as about $14 million.
 
-key_pinpoint: "Jury verdict (TVPA civil liability for recruitment fraud), damages award under 18 USC 1595"
+key_pinpoint: "Order and Reasons of 2 December 2015 (R. Doc. 2603), pp. 2-3 (background) and discussion of the first trial"
 
 tags:
   - civil-remedy
-  - element-act
-  - element-means
   - labour-exploitation-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

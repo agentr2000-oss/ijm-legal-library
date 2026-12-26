@@ -1,4 +1,4 @@
-# R v Domotor, 2012 ONSC 3628
+# R v Domotor and Others (Ontario Superior Court of Justice)
 
 | Field | Value |
 |---|---|
@@ -6,21 +6,21 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Ontario Superior Court of Justice |
-| **Date Issued** | 2012 |
+| **Date Issued** | 2011 |
 | **Status** | current |
 | **Access** | backend-needed |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. First major human trafficking conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for forced labour. Established key precedents on the meaning of exploitation under Criminal Code s.279.04 and the use of vulnerability of victims as a means of control.
+Partly verified: based on UNODC's case summary, which covers a bail ruling of 26 January 2011, not the convictions. A Hungarian family group was charged with trafficking 19 Hungarian men of Roma background for unpaid construction work in Ontario, taking their documents and social assistance and threatening them. UNODC describes it as Canada's first successful conviction for trafficking for forced labour.
 
 ## Key Provisions
 
-Paras on definition of exploitation under s.279.04, findings on vulnerability as means
+UNODC SHERLOC case page (facts and bail ruling)
 
 ## Tags
 
-`element-means` · `element-purpose` · `labour-exploitation-indicators`
+`element-act` · `element-means` · `labour-exploitation-indicators`
 
 ## Access
 
@@ -29,47 +29,52 @@ This document requires backend retrieval.
 | Field | Value |
 |---|---|
 | **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
+| **Confidence** | likely-exists-needs-verification |
 
 ### Retrieval Notes
 
-2012 ONSC 3628. Search CanLII/Westlaw for R v Domotor. First major human trafficking conviction in Canada — Hungarian Roma victims.
+The earlier citation, 2012 ONSC 3628, has not been confirmed. Search CanLII or Westlaw for R v Domotor sentencing and trial rulings (Hamilton, Ontario, 2011-2012).
+
+## Source
+
+[View source document](https://sherloc.unodc.org/cld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v Domotor, 2012 ONSC 3628"
+title: "R v Domotor and Others (Ontario Superior Court of Justice)"
 jurisdiction: CA
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Ontario Superior Court of Justice"
-date_issued: 2012
+date_issued: 2011
 status: current
-source_url: ""
+source_url: "https://sherloc.unodc.org/cld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en"
 access: backend-needed
 local_file: ""
 docs_url: ""
-
 backend_source: Westlaw
-backend_confidence: confirmed-paywalled
+backend_confidence: likely-exists-needs-verification
+
 retrieval_notes: >
-  2012 ONSC 3628. Search CanLII/Westlaw for R v Domotor. First major human
-  trafficking conviction in Canada — Hungarian Roma victims.
+  The earlier citation, 2012 ONSC 3628, has not been confirmed. Search CanLII or Westlaw
+  for R v Domotor sentencing and trial rulings (Hamilton, Ontario, 2011-2012).
 
 summary: >
-  Unverified: not yet checked against the judgment. First major human trafficking
-  conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for
-  forced labour. Established key precedents on the meaning of exploitation under Criminal
-  Code s.279.04 and the use of vulnerability of victims as a means of control.
+  Partly verified: based on UNODC's case summary, which covers a bail ruling of 26 January
+  2011, not the convictions. A Hungarian family group was charged with trafficking 19
+  Hungarian men of Roma background for unpaid construction work in Ontario, taking their
+  documents and social assistance and threatening them. UNODC describes it as Canada's
+  first successful conviction for trafficking for forced labour.
 
-key_pinpoint: "Paras on definition of exploitation under s.279.04, findings on vulnerability as means"
+key_pinpoint: "UNODC SHERLOC case page (facts and bail ruling)"
 
 tags:
+  - element-act
   - element-means
-  - element-purpose
   - labour-exploitation-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

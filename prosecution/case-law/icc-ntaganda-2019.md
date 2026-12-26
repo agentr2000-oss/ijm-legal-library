@@ -12,11 +12,11 @@
 
 ## Summary
 
-Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.
+ICC Trial Chamber VI convicted Bosco Ntaganda of sexual slavery as a crime against humanity and a war crime, among other offences, including against children under 15 in his armed group. It held that there is no exhaustive list of ways a power of ownership can be exercised, and that control of movement, psychological control and measures to prevent escape are relevant factors.
 
 ## Key Provisions
 
-Paras 950-975 (elements of sexual slavery), paras 976-990 (forced marriage as other inhumane act)
+Paras 950-952 (elements of sexual slavery and powers of ownership); verdict, Counts 7-9 (p. 536)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Paras 950-975 (elements of sexual slavery), paras 976-990 (forced marriage as ot
 
 ## Source
 
-[View source document](https://www.icc-cpi.int/court-record/icc-01/04-02/06-2359)
+[View source document](https://www.icc-cpi.int/sites/default/files/CourtRecords/CR2019_03568.PDF)
 
 ---
 
@@ -37,24 +37,25 @@ document_type: judgment-opinion
 issuing_body: "International Criminal Court"
 date_issued: 2019-07-08
 status: current
-source_url: "https://www.icc-cpi.int/court-record/icc-01/04-02/06-2359"
+source_url: "https://www.icc-cpi.int/sites/default/files/CourtRecords/CR2019_03568.PDF"
 access: public
 local_file: ""
 docs_url: ""
 
 summary: >
-  Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ntaganda
-  of sexual slavery and forced marriage as crimes against humanity and war crimes. Held
-  that sexual slavery constitutes a form of enslavement involving sexual violence, and
-  that the perpetrator need not have legal ownership over the victim.
+  ICC Trial Chamber VI convicted Bosco Ntaganda of sexual slavery as a crime against
+  humanity and a war crime, among other offences, including against children under 15 in
+  his armed group. It held that there is no exhaustive list of ways a power of ownership
+  can be exercised, and that control of movement, psychological control and measures to
+  prevent escape are relevant factors.
 
-key_pinpoint: "Paras 950-975 (elements of sexual slavery), paras 976-990 (forced marriage as other inhumane act)"
+key_pinpoint: "Paras 950-952 (elements of sexual slavery and powers of ownership); verdict, Counts 7-9 (p. 536)"
 
 tags:
   - definition-scope
   - element-purpose
   - sex-trafficking-indicators
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -6,34 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US Court of Appeals for the Sixth Circuit |
-| **Date Issued** | 2015-09-09 |
+| **Date Issued** | 2015-09-08 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Sex trafficking case in which the Sixth Circuit examined the meaning of "force, fraud, or coercion" under 18 USC § 1591. The court's analysis of what conduct satisfies each element provides practical guidance for first responders and investigators seeking to identify victims of sex trafficking.
+Sixth Circuit affirmed forced labour convictions under 18 U.S.C. § 1589 of a couple who held a young woman with a developmental disability and her child in their home, using locked rooms, violence and threats to make her do domestic work. The court treated the statute as protecting 'a person' broadly, and distinguished ordinary household chores and child abuse from forced labour.
 
 ## Key Provisions
 
-801 F.3d at 616–622 (definition of force, fraud, or coercion under § 1591)
+Background, Part I (facts); analysis of the scope of 18 U.S.C. § 1589
 
 ## Tags
 
-`sex-trafficking-indicators` · `definition-scope` · `indicators-screening`
+`labour-exploitation-indicators` · `element-means` · `definition-scope` · `indicators-screening`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-801 F.3d 606 (6th Cir. 2015). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Sex trafficking case with detailed coercion analysis. Export full opinion.
+[View source document](https://static.case.law/f3d/801/html/0606-01.html)
 
 ---
 
@@ -44,28 +35,23 @@ jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US Court of Appeals for the Sixth Circuit"
-date_issued: 2015-09-09
+date_issued: 2015-09-08
 status: current
-source_url: ""
-access: backend-needed
-
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  801 F.3d 606 (6th Cir. 2015). Available on Westlaw and LexisNexis. Check CourtListener
-  for possible free access. Sex trafficking case with detailed coercion analysis.
-  Export full opinion.
+source_url: "https://static.case.law/f3d/801/html/0606-01.html"
+access: public
 
 summary: >
-  Unverified: not yet checked against the judgment. Sex trafficking case in which the
-  Sixth Circuit examined the meaning of "force, fraud, or coercion" under 18 USC § 1591.
-  The court's analysis of what conduct satisfies each element provides practical guidance
-  for first responders and investigators seeking to identify victims of sex trafficking.
+  Sixth Circuit affirmed forced labour convictions under 18 U.S.C. § 1589 of a couple who
+  held a young woman with a developmental disability and her child in their home, using
+  locked rooms, violence and threats to make her do domestic work. The court treated the
+  statute as protecting 'a person' broadly, and distinguished ordinary household chores
+  and child abuse from forced labour.
 
-key_pinpoint: "801 F.3d at 616–622 (definition of force, fraud, or coercion under § 1591)"
+key_pinpoint: "Background, Part I (facts); analysis of the scope of 18 U.S.C. § 1589"
 
 tags:
-  - sex-trafficking-indicators
+  - labour-exploitation-indicators
+  - element-means
   - definition-scope
   - indicators-screening
 

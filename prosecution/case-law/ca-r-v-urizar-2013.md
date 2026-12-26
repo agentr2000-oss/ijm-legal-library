@@ -1,26 +1,26 @@
-# R v Urizar, 2013 QCCS 4549
+# Urizar c R, 2013 QCCA 46
 
 | Field | Value |
 |---|---|
 | **Jurisdiction** | CA |
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
-| **Issuing Body** | Quebec Superior Court |
+| **Issuing Body** | Quebec Court of Appeal |
 | **Date Issued** | 2013 |
 | **Status** | current |
 | **Access** | backend-needed |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Quebec prosecution for trafficking in persons for sexual exploitation. Court convicted defendant of trafficking under Criminal Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.
+Partly verified: based on the Justice Canada trafficking handbook, not the judgment. Quebec Court of Appeal decision confirming convictions for trafficking in persons and related offences. It is cited for a broad reading of 'exercises control, direction or influence over the movements of a person' in s.279.01 of the Criminal Code, which generally points to a series of acts rather than an isolated one.
 
 ## Key Provisions
 
-Paras on 'exercise control' under s.279.01, interpretation of material benefit under s.279.02
+Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2
 
 ## Tags
 
-`element-act` · `element-purpose` · `sex-trafficking-indicators`
+`element-act` · `definition-scope`
 
 ## Access
 
@@ -28,48 +28,52 @@ This document requires backend retrieval.
 
 | Field | Value |
 |---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
+| **Backend Source** | national-court-db |
+| **Confidence** | likely-exists-needs-verification |
 
 ### Retrieval Notes
 
-2013 QCCS 4549. Search CanLII/Westlaw for R v Urizar. Sex trafficking prosecution in Quebec.
+2013 QCCA 46 (Quebec Court of Appeal), on appeal from 2010 QCCQ 4475. Free on CanLII or SOQUIJ; French-language judgment.
+
+## Source
+
+[View source document](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/p2.html)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v Urizar, 2013 QCCS 4549"
+title: "Urizar c R, 2013 QCCA 46"
 jurisdiction: CA
 bucket: case-law
 document_type: judgment-opinion
-issuing_body: "Quebec Superior Court"
+issuing_body: "Quebec Court of Appeal"
 date_issued: 2013
 status: current
-source_url: ""
+source_url: "https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/p2.html"
 access: backend-needed
 local_file: ""
 docs_url: ""
+backend_source: national-court-db
+backend_confidence: likely-exists-needs-verification
 
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
 retrieval_notes: >
-  2013 QCCS 4549. Search CanLII/Westlaw for R v Urizar. Sex trafficking
-  prosecution in Quebec.
+  2013 QCCA 46 (Quebec Court of Appeal), on appeal from 2010 QCCQ 4475. Free on CanLII or
+  SOQUIJ; French-language judgment.
 
 summary: >
-  Unverified: not yet checked against the judgment. Quebec prosecution for trafficking in
-  persons for sexual exploitation. Court convicted defendant of trafficking under Criminal
-  Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed
-  the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.
+  Partly verified: based on the Justice Canada trafficking handbook, not the judgment.
+  Quebec Court of Appeal decision confirming convictions for trafficking in persons and
+  related offences. It is cited for a broad reading of 'exercises control, direction or
+  influence over the movements of a person' in s.279.01 of the Criminal Code, which
+  generally points to a series of acts rather than an isolated one.
 
-key_pinpoint: "Paras on 'exercise control' under s.279.01, interpretation of material benefit under s.279.02"
+key_pinpoint: "Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2"
 
 tags:
   - element-act
-  - element-purpose
-  - sex-trafficking-indicators
+  - definition-scope
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

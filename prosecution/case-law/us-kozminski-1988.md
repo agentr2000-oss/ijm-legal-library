@@ -8,32 +8,23 @@
 | **Issuing Body** | Supreme Court of the United States |
 | **Date Issued** | 1988-06-29 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. US Supreme Court case defining "involuntary servitude" under 18 USC § 1584, narrowing it to compulsion through physical or legal coercion. Key to understanding the threshold for identifying victims of forced labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning of coercion for victim identification purposes.
+US Supreme Court held that 'involuntary servitude' under 18 U.S.C. §§ 241 and 1584 means forcing a person to work by using or threatening physical restraint, physical injury or legal coercion, not by psychological pressure alone. The victim's vulnerability is still relevant to whether such coercion was enough. The case predates the wider forced labour offence in 18 U.S.C. § 1589.
 
 ## Key Provisions
 
-487 U.S. at 944–952 (definition of involuntary servitude and coercion)
+Part III of the opinion of the Court (definition of involuntary servitude)
 
 ## Tags
 
 `definition-scope` · `labour-exploitation-indicators` · `element-means`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-487 U.S. 931 (1988). Available on Westlaw and LexisNexis. Also check CourtListener (Free Law Project) — older SCOTUS opinions are sometimes available. Export full opinion.
+[View source document](https://static.case.law/us/487/html/0931-01.html)
 
 ---
 
@@ -46,23 +37,17 @@ document_type: judgment-opinion
 issuing_body: "Supreme Court of the United States"
 date_issued: 1988-06-29
 status: current
-source_url: ""
-access: backend-needed
-
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  487 U.S. 931 (1988). Available on Westlaw and LexisNexis. Also check CourtListener
-  (Free Law Project) — older SCOTUS opinions are sometimes available. Export full opinion.
+source_url: "https://static.case.law/us/487/html/0931-01.html"
+access: public
 
 summary: >
-  Unverified: not yet checked against the judgment. US Supreme Court case defining
-  "involuntary servitude" under 18 USC § 1584, narrowing it to compulsion through physical
-  or legal coercion. Key to understanding the threshold for identifying victims of forced
-  labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning
-  of coercion for victim identification purposes.
+  US Supreme Court held that 'involuntary servitude' under 18 U.S.C. §§ 241 and 1584 means
+  forcing a person to work by using or threatening physical restraint, physical injury or
+  legal coercion, not by psychological pressure alone. The victim's vulnerability is still
+  relevant to whether such coercion was enough. The case predates the wider forced labour
+  offence in 18 U.S.C. § 1589.
 
-key_pinpoint: "487 U.S. at 944–952 (definition of involuntary servitude and coercion)"
+key_pinpoint: "Part III of the opinion of the Court (definition of involuntary servitude)"
 
 tags:
   - definition-scope

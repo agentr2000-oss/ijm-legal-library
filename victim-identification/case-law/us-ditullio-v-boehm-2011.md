@@ -6,34 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US Court of Appeals for the Ninth Circuit |
-| **Date Issued** | 2011-11-18 |
+| **Date Issued** | 2011-11-07 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial application of the trafficking statute's civil remedy provision. The court's analysis of forced labour indicators in an international context informs how victim identification frameworks apply across borders and in civil enforcement settings.
+In a civil claim by an alleged victim of child sex trafficking in Alaska, the Ninth Circuit held that punitive damages are available under the Trafficking Victims Protection Act's civil remedy (18 U.S.C. § 1595), because the claim sounds in tort. It also held that § 1595 does not apply to conduct before it took effect on 19 December 2003.
 
 ## Key Provisions
 
-662 F.3d at 1097–1102 (extraterritorial application, forced labour indicators in civil TVPA claims)
+Holdings on punitive damages and on retroactivity of 18 U.S.C. § 1595
 
 ## Tags
 
-`labour-exploitation-indicators` · `cross-border-referral-return`
+`civil-remedy` · `child-victim-identification` · `sex-trafficking-indicators`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-662 F.3d 1091 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Civil TVPA action with extraterritorial application analysis. Export full opinion.
+[View source document](https://static.case.law/f3d/662/html/1091-01.html)
 
 ---
 
@@ -44,30 +35,24 @@ jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US Court of Appeals for the Ninth Circuit"
-date_issued: 2011-11-18
+date_issued: 2011-11-07
 status: current
-source_url: ""
-access: backend-needed
-
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  662 F.3d 1091 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener
-  for possible free access. Civil TVPA action with extraterritorial application analysis.
-  Export full opinion.
+source_url: "https://static.case.law/f3d/662/html/1091-01.html"
+access: public
 
 summary: >
-  Unverified: not yet checked against the judgment. Civil action under the TVPA in which
-  the Ninth Circuit addressed the extraterritorial application of the trafficking
-  statute's civil remedy provision. The court's analysis of forced labour indicators in an
-  international context informs how victim identification frameworks apply across borders
-  and in civil enforcement settings.
+  In a civil claim by an alleged victim of child sex trafficking in Alaska, the Ninth
+  Circuit held that punitive damages are available under the Trafficking Victims
+  Protection Act's civil remedy (18 U.S.C. § 1595), because the claim sounds in tort. It
+  also held that § 1595 does not apply to conduct before it took effect on 19 December
+  2003.
 
-key_pinpoint: "662 F.3d at 1097–1102 (extraterritorial application, forced labour indicators in civil TVPA claims)"
+key_pinpoint: "Holdings on punitive damages and on retroactivity of 18 U.S.C. § 1595"
 
 tags:
-  - labour-exploitation-indicators
-  - cross-border-referral-return
+  - civil-remedy
+  - child-victim-identification
+  - sex-trafficking-indicators
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

@@ -6,34 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US Court of Appeals, Seventh Circuit |
-| **Date Issued** | 2008-08-14 |
+| **Date Issued** | 2008-08-15 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Seventh Circuit affirmed convictions for forced labour and document servitude of a Filipino domestic worker held in servitude for over 19 years by a couple who confiscated her passport and threatened deportation. Important precedent on psychological coercion as a means of maintaining forced labour.
+Seventh Circuit affirmed the forced labour and harbouring convictions of two physicians who kept a Filipino housekeeper in their home for about 19 years, with her passport taken and her isolated and warned about her immigration status. It rejected arguments that the forced labour statute (18 U.S.C. § 1589) is vague or overbroad, and sent the case back for resentencing.
 
 ## Key Provisions
 
-Pages 710-715 (psychological coercion as means), pages 716-720 (document servitude)
+Part I.A (vagueness and overbreadth of 18 U.S.C. § 1589); final part (convictions affirmed, sentences vacated)
 
 ## Tags
 
-`element-means` · `labour-exploitation-indicators` · `consent-irrelevance`
+`element-means` · `labour-exploitation-indicators` · `definition-scope`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-538 F.3d 706 (7th Cir. 2008). Search Westlaw for US v. Calimlim. Domestic servitude case — Filipino domestic worker.
+[View source document](https://static.case.law/f3d/538/html/0706-01.html)
 
 ---
 
@@ -44,33 +35,27 @@ jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US Court of Appeals, Seventh Circuit"
-date_issued: 2008-08-14
+date_issued: 2008-08-15
 status: current
-source_url: ""
-access: backend-needed
-
+source_url: "https://static.case.law/f3d/538/html/0706-01.html"
+access: public
 local_file: ""
 docs_url: ""
 
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  538 F.3d 706 (7th Cir. 2008). Search Westlaw for US v. Calimlim. Domestic servitude
-  case — Filipino domestic worker.
-
 summary: >
-  Unverified: not yet checked against the judgment. Seventh Circuit affirmed convictions
-  for forced labour and document servitude of a Filipino domestic worker held in servitude
-  for over 19 years by a couple who confiscated her passport and threatened deportation.
-  Important precedent on psychological coercion as a means of maintaining forced labour.
+  Seventh Circuit affirmed the forced labour and harbouring convictions of two physicians
+  who kept a Filipino housekeeper in their home for about 19 years, with her passport
+  taken and her isolated and warned about her immigration status. It rejected arguments
+  that the forced labour statute (18 U.S.C. § 1589) is vague or overbroad, and sent the
+  case back for resentencing.
 
-key_pinpoint: "Pages 710-715 (psychological coercion as means), pages 716-720 (document servitude)"
+key_pinpoint: "Part I.A (vagueness and overbreadth of 18 U.S.C. § 1589); final part (convictions affirmed, sentences vacated)"
 
 tags:
   - element-means
   - labour-exploitation-indicators
-  - consent-irrelevance
+  - definition-scope
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

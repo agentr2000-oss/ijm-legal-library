@@ -12,19 +12,19 @@
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.
+Queensland Court of Appeal set aside a couple's convictions for possessing and using a slave and ordered a retrial, because the jury was misdirected on the elements of slavery in light of R v Tang. The case concerned a woman brought from the Philippines through an arranged marriage to work in the couple's shop and home.
 
 ## Key Provisions
 
-De Jersey CJ, Muir and Fraser JJA; appeals allowed and retrials ordered on evidentiary grounds; reported at [2009] 2 Qd R 51
+Orders 1-3; Muir JA at [14]-[16] and [22]-[23] (misdirection on the elements and fault element), [39]-[41] (jury unanimity)
 
 ## Tags
 
-`labour-exploitation-indicators` · `sex-trafficking-indicators` · `indicators-screening` · `detention-immigration-interface`
+`definition-scope` · `labour-exploitation-indicators` · `element-purpose`
 
 ## Source
 
-[View source document](https://archive.sclqld.org.au/qjudgment/2008/QCA08-417.pdf)
+[View source document](https://www.queenslandjudgments.com.au/caselaw/qca/2008/417)
 
 ---
 
@@ -37,26 +37,21 @@ document_type: judgment-opinion
 issuing_body: "Supreme Court of Queensland — Court of Appeal"
 date_issued: 2008-12-23
 status: current
-source_url: "https://archive.sclqld.org.au/qjudgment/2008/QCA08-417.pdf"
+source_url: "https://www.queenslandjudgments.com.au/caselaw/qca/2008/417"
 access: public
 
 summary: >
-  Unverified: not yet checked against the judgment. Queensland Court of Appeal decision
-  involving the first successful trafficking prosecution outside the sex industry in
-  Australia. The case concerned a Filipino woman brought to Australia through a sham
-  marriage who was subjected to domestic servitude and repeated sexual assault. The
-  decision expanded the application of slavery and trafficking offences to forms of
-  exploitation beyond the commercial sex industry, establishing important precedent for
-  identifying victims of domestic servitude and forced labour facilitated through
-  immigration fraud.
+  Queensland Court of Appeal set aside a couple's convictions for possessing and using a
+  slave and ordered a retrial, because the jury was misdirected on the elements of slavery
+  in light of R v Tang. The case concerned a woman brought from the Philippines through an
+  arranged marriage to work in the couple's shop and home.
 
-key_pinpoint: "De Jersey CJ, Muir and Fraser JJA; appeals allowed and retrials ordered on evidentiary grounds; reported at [2009] 2 Qd R 51"
+key_pinpoint: "Orders 1-3; Muir JA at [14]-[16] and [22]-[23] (misdirection on the elements and fault element), [39]-[41] (jury unanimity)"
 
 tags:
+  - definition-scope
   - labour-exploitation-indicators
-  - sex-trafficking-indicators
-  - indicators-screening
-  - detention-immigration-interface
+  - element-purpose
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

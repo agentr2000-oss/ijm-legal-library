@@ -6,34 +6,25 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US Court of Appeals, Ninth Circuit |
-| **Date Issued** | 2006-12-28 |
+| **Date Issued** | 2006-12-27 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on the distinction between forced labour and voluntary employment under coercive conditions.
+Ninth Circuit held that the owner of an American Samoa garment factory could be tried in the federal court in Hawaii for holding workers from Vietnam and China in involuntary servitude, and affirmed his convictions. The ruling is mainly about jurisdiction and venue; its facts record confinement, food deprivation, deportation threats and beatings.
 
 ## Key Provisions
 
-Section III (elements of forced labour under 18 USC 1589), Section IV (sufficiency of evidence for involuntary servitude)
+Part I (facts); analysis under 18 U.S.C. §§ 3231 and 3238 (jurisdiction and venue)
 
 ## Tags
 
-`element-means` · `element-purpose` · `labour-exploitation-indicators`
+`labour-exploitation-indicators` · `element-means`
 
-## Access
+## Source
 
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | Westlaw |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-472 F.3d 638 (9th Cir. 2006). Search Westlaw for US v. Kil Soo Lee. Major forced labour case — Samoan garment factory.
+[View source document](https://static.case.law/f3d/472/html/0638-01.html)
 
 ---
 
@@ -44,34 +35,25 @@ jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US Court of Appeals, Ninth Circuit"
-date_issued: 2006-12-28
+date_issued: 2006-12-27
 status: current
-source_url: ""
-access: backend-needed
-
+source_url: "https://static.case.law/f3d/472/html/0638-01.html"
+access: public
 local_file: ""
 docs_url: ""
 
-backend_source: Westlaw
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  472 F.3d 638 (9th Cir. 2006). Search Westlaw for US v. Kil Soo Lee. Major forced
-  labour case — Samoan garment factory.
-
 summary: >
-  Unverified: not yet checked against the judgment. Ninth Circuit affirmed convictions for
-  involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a
-  Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on
-  the distinction between forced labour and voluntary employment under coercive
-  conditions.
+  Ninth Circuit held that the owner of an American Samoa garment factory could be tried in
+  the federal court in Hawaii for holding workers from Vietnam and China in involuntary
+  servitude, and affirmed his convictions. The ruling is mainly about jurisdiction and
+  venue; its facts record confinement, food deprivation, deportation threats and beatings.
 
-key_pinpoint: "Section III (elements of forced labour under 18 USC 1589), Section IV (sufficiency of evidence for involuntary servitude)"
+key_pinpoint: "Part I (facts); analysis under 18 U.S.C. §§ 3231 and 3238 (jurisdiction and venue)"
 
 tags:
-  - element-means
-  - element-purpose
   - labour-exploitation-indicators
+  - element-means
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```
