@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | ILO |
-| **Date Issued** | 2025 |
+| **Date Issued** | 2025-11-26 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Third edition (Nov 2025). Uses ILO 11 indicators to help businesses identify forced labour risks. Covers due diligence, remediation, multi-stakeholder collaboration. For management, HR, procurement, legal, compliance.
+Third edition of the ILO and International Organisation of Employers handbook, helping companies find, prevent and reduce forced labour risks in their operations and supply chains. It offers due diligence tools built on the ILO's 11 indicators of forced labour.
 
 ## Key Provisions
 
-Risk assessment using 11 indicators; remediation framework; grievance mechanism design
+Due diligence tools based on the 11 indicators of forced labour
 
 ## Tags
 
@@ -35,15 +35,17 @@ jurisdiction: ILO
 bucket: operational-guidance
 document_type: toolkit-manual
 issuing_body: "ILO"
-date_issued: 2025
+date_issued: 2025-11-26
 status: current
 source_url: "https://www.ilo.org/publications/combating-forced-labour-handbook-employers-and-business-1"
 access: public
 
 summary: >
-  Third edition (Nov 2025). Uses ILO 11 indicators to help businesses identify forced labour risks. Covers due diligence, remediation, multi-stakeholder collaboration. For management, HR, procurement, legal, compliance.
+  Third edition of the ILO and International Organisation of Employers handbook, helping
+  companies find, prevent and reduce forced labour risks in their operations and supply
+  chains. It offers due diligence tools built on the ILO's 11 indicators of forced labour.
 
-key_pinpoint: "Risk assessment using 11 indicators; remediation framework; grievance mechanism design"
+key_pinpoint: "Due diligence tools based on the 11 indicators of forced labour"
 
 tags:
   - supply-chain-due-diligence

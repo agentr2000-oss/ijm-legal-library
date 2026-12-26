@@ -16,7 +16,7 @@ Comprehensive practitioner toolkit covering the full spectrum of anti-traffickin
 
 ## Key Provisions
 
-Tool 6.1 (Victim identification); Tool 8.1 (Indicators for front-line responders)
+Tool 6.1 (non-criminalization of victims), Tools 6.3-6.4 (identification guidelines and indicators), Tools 6.5-6.7 (interviews and checklists), Tools 6.10-6.11 (law enforcement), Tool 7.1 (reflection period), Chapter 8 (assistance)
 
 ## Tags
 
@@ -44,10 +44,12 @@ access: public
 local_file: "docs/victim-identification/operational-guidance/unodc-toolkit-combating-tip-2008.pdf"
 
 summary: >
-  Comprehensive practitioner toolkit covering the full spectrum of anti-trafficking responses, including victim identification, screening, and referral tools.
-  Provides practical resources for law enforcement, social workers, and other front-line responders to identify and assist trafficking victims across exploitation types.
+  Comprehensive practitioner toolkit covering the full spectrum of anti-trafficking
+  responses, including victim identification, screening, and referral tools. Provides
+  practical resources for law enforcement, social workers, and other front-line responders
+  to identify and assist trafficking victims across exploitation types.
 
-key_pinpoint: "Tool 6.1 (Victim identification); Tool 8.1 (Indicators for front-line responders)"
+key_pinpoint: "Tool 6.1 (non-criminalization of victims), Tools 6.3-6.4 (identification guidelines and indicators), Tools 6.5-6.7 (interviews and checklists), Tools 6.10-6.11 (law enforcement), Tool 7.1 (reflection period), Chapter 8 (assistance)"
 
 tags:
   - indicators-screening

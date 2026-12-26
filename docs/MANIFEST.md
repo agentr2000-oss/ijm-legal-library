@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 06:58:34*
+*Last run: 2026-12-26 07:13:01*
 
 | Entry | File | Size |
 |---|---|---|
@@ -8,6 +8,7 @@
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
 | `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
+| `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
@@ -22,7 +23,11 @@
 | `prosecution/legislation/vn-law-53-2024-trafficking.pdf` | .pdf | 1212 KB |
 | `prosecution/legislation/za-pacotip-2013.pdf` | .pdf | 309 KB |
 | `prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf` | .pdf | 6972 KB |
+| `prosecution/operational-guidance/ca-doj-handbook-tip.pdf` | .pdf | 2100 KB |
+| `prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf` | .pdf | 1852 KB |
+| `prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf` | .pdf | 2589 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
+| `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
@@ -64,16 +69,22 @@
 | `victim-identification/legislation/us-tvpra-2013.html` | .html | 391 KB |
 | `victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf` | .pdf | 1938 KB |
 | `victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf` | .pdf | 1751 KB |
-| `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 69 KB |
+| `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 71 KB |
 | `victim-identification/operational-guidance/au-red-cross-support-guidelines.html` | .html | 44 KB |
-| `victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html` | .html | 59 KB |
+| `victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.pdf` | .pdf | 1748 KB |
+| `victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html` | .html | 107 KB |
 | `victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html` | .html | 49 KB |
 | `victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.html` | .html | 52 KB |
-| `victim-identification/operational-guidance/uk-glaa-labour-exploitation-indicators.html` | .html | 59 KB |
+| `victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.html` | .html | 49 KB |
+| `victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf` | .pdf | 492 KB |
+| `victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf` | .pdf | 574 KB |
+| `victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.html` | .html | 72 KB |
+| `victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.pdf` | .pdf | 1699 KB |
 | `victim-identification/operational-guidance/uk-nrm-first-responder-guidance.html` | .html | 94 KB |
+| `victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf` | .pdf | 263 KB |
 | `victim-identification/operational-guidance/unodc-manual-investigators-2009.html` | .html | 37 KB |
 | `victim-identification/operational-guidance/unodc-toolkit-combating-tip-2008.pdf` | .pdf | 4334 KB |
-| `victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html` | .html | 286 KB |
+| `victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html` | .html | 104 KB |
 | `victim-identification/policy-commentary/au-anti-slavery-australia-research.html` | .html | 125 KB |
 | `victim-identification/policy-commentary/au-jcle-trafficking-report.html` | .html | 128 KB |
 | `victim-identification/policy-commentary/echr-factsheet-trafficking-2024.pdf` | .pdf | 246 KB |
@@ -89,10 +100,8 @@
 | `victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.pdf` | .pdf | 251 KB |
 | `victim-identification/policy-commentary/unodc-global-report-tip-2024.html` | .html | 32 KB |
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
+| `victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.pdf` | .pdf | 2152 KB |
 | `victim-identification/policy-commentary/us-polaris-typology-2017.html` | .html | 112 KB |
 | `victim-identification/prosecution-procedure/eu-eurojust-prosecution-guidance.html` | .html | 148 KB |
-| `victim-identification/prosecution-procedure/eu-eurojust-thb-casework-report.html` | .html | 161 KB |
 | `victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html` | .html | 114 KB |
-| `victim-identification/prosecution-procedure/uk-cps-non-prosecution-victims.html` | .html | 114 KB |
-| `victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-ch10.pdf` | .pdf | 935 KB |
-| `victim-identification/prosecution-procedure/us-doj-trafficking-prosecution-guide.pdf` | .pdf | 2152 KB |
+| `victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.pdf` | .pdf | 935 KB |

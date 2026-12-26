@@ -1,4 +1,4 @@
-# CDPP Victims of Crime Policy and Witness Assistance Service Practice Direction
+# CDPP Victims of Crime Policy and Witness Assistance Service Referral Guidelines
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Prosecution & Procedure |
 | **Document Type** | Practice Direction |
 | **Issuing Body** | Commonwealth Director of Public Prosecutions |
-| **Date Issued** | 2019-01-01 |
+| **Date Issued** | 2021 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-The CDPP Victims of Crime Policy and associated Witness Assistance Service practice direction establish the framework for victim engagement throughout trafficking and slavery prosecutions. The policy requires CDPP staff to treat victims with courtesy, compassion, cultural sensitivity, and respect for their dignity, and mandates continuity of CDPP staff for vulnerable victims. All victims of slavery and sexual servitude offences must be referred to the Witness Assistance Service under a National Legal Direction, ensuring appropriate information and trauma-informed support throughout the prosecution process.
+Partly verified: checked against published extracts only. The Commonwealth prosecutor's Witness Assistance Service Referral Guidelines, a National Legal Direction updated in July 2021, set out which victims prosecutors must refer for support, including victims of slavery and sexual servitude. The service is a small team of social workers who give information, a point of contact and court support.
 
 ## Key Provisions
 
-CDPP Victims of Crime Policy; National Legal Direction on Witness Assistance Service Referral Guidelines
+Referral process; priority categories of victims; services provided
 
 ## Tags
 
@@ -24,26 +24,30 @@ CDPP Victims of Crime Policy; National Legal Direction on Witness Assistance Ser
 
 ## Source
 
-[View source document](https://www.cdpp.gov.au/publications/cdpp-victims-crime-policy)
+[View source document](https://victimsandwitnesses.cdpp.gov.au/system/files/2024-05/2021%20WAS-Referral-Guidelines.pdf)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "CDPP Victims of Crime Policy and Witness Assistance Service Practice Direction"
+title: "CDPP Victims of Crime Policy and Witness Assistance Service Referral Guidelines"
 jurisdiction: AU
 bucket: prosecution-procedure
 document_type: practice-direction
 issuing_body: "Commonwealth Director of Public Prosecutions"
-date_issued: 2019-01-01
+date_issued: 2021
 status: current
-source_url: "https://www.cdpp.gov.au/publications/cdpp-victims-crime-policy"
+source_url: "https://victimsandwitnesses.cdpp.gov.au/system/files/2024-05/2021%20WAS-Referral-Guidelines.pdf"
 access: public
 
 summary: >
-  The CDPP Victims of Crime Policy and associated Witness Assistance Service practice direction establish the framework for victim engagement throughout trafficking and slavery prosecutions. The policy requires CDPP staff to treat victims with courtesy, compassion, cultural sensitivity, and respect for their dignity, and mandates continuity of CDPP staff for vulnerable victims. All victims of slavery and sexual servitude offences must be referred to the Witness Assistance Service under a National Legal Direction, ensuring appropriate information and trauma-informed support throughout the prosecution process.
+  Partly verified: checked against published extracts only. The Commonwealth prosecutor's
+  Witness Assistance Service Referral Guidelines, a National Legal Direction updated in
+  July 2021, set out which victims prosecutors must refer for support, including victims
+  of slavery and sexual servitude. The service is a small team of social workers who give
+  information, a point of contact and court support.
 
-key_pinpoint: "CDPP Victims of Crime Policy; National Legal Direction on Witness Assistance Service Referral Guidelines"
+key_pinpoint: "Referral process; priority categories of victims; services provided"
 
 tags:
   - interviewing-trauma-informed

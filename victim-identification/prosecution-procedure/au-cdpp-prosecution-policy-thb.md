@@ -1,4 +1,4 @@
-# CDPP Prosecution Policy: Human Trafficking and Slavery Offences
+# CDPP: Human Trafficking and Slavery (Crimes We Prosecute)
 
 | Field | Value |
 |---|---|
@@ -6,21 +6,21 @@
 | **Bucket** | Prosecution & Procedure |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Commonwealth Director of Public Prosecutions |
-| **Date Issued** | 2021-07-19 |
+| **Date Issued** | unknown |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-The CDPP applies the Prosecution Policy of the Commonwealth to all slavery and trafficking prosecutions under Divisions 270 and 271 of the Criminal Code. The policy establishes that all victims of slavery and sexual servitude offences must be referred to the CDPP Witness Assistance Service. The CDPP participates in the Operational Working Group and Labour Exploitation Working Group, contributing to the whole-of-government response to trafficking. This policy is relevant to victim identification as it sets out the evidentiary thresholds and victim-engagement standards that shape how identified victims are treated within the prosecution process.
+Partly verified: checked against published summaries, because the prosecutor's site could not be reached. The Commonwealth prosecutor's page on offences under Divisions 270 and 271 of the Criminal Code. It says victims of slavery and sexual servitude offences must be referred to the Witness Assistance Service so that they get information and support through the prosecution.
 
 ## Key Provisions
 
-Prosecution Policy of the Commonwealth (updated 19 July 2021); CDPP Human Trafficking and Slavery prosecution guidance; Witness Assistance Service Referral Guidelines (National Legal Direction)
+Offences prosecuted; Witness Assistance Service referral
 
 ## Tags
 
-`referral-pathway` · `competent-authority-nrm` · `interviewing-trauma-informed`
+`referral-pathway` · `definition-scope`
 
 ## Source
 
@@ -30,25 +30,28 @@ Prosecution Policy of the Commonwealth (updated 19 July 2021); CDPP Human Traffi
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "CDPP Prosecution Policy: Human Trafficking and Slavery Offences"
+title: "CDPP: Human Trafficking and Slavery (Crimes We Prosecute)"
 jurisdiction: AU
 bucket: prosecution-procedure
 document_type: guideline-sop
 issuing_body: "Commonwealth Director of Public Prosecutions"
-date_issued: 2021-07-19
+date_issued: unknown
 status: current
 source_url: "https://www.cdpp.gov.au/crimes-we-prosecute/human-trafficking-and-slavery"
 access: public
 
 summary: >
-  The CDPP applies the Prosecution Policy of the Commonwealth to all slavery and trafficking prosecutions under Divisions 270 and 271 of the Criminal Code. The policy establishes that all victims of slavery and sexual servitude offences must be referred to the CDPP Witness Assistance Service. The CDPP participates in the Operational Working Group and Labour Exploitation Working Group, contributing to the whole-of-government response to trafficking. This policy is relevant to victim identification as it sets out the evidentiary thresholds and victim-engagement standards that shape how identified victims are treated within the prosecution process.
+  Partly verified: checked against published summaries, because the prosecutor's site
+  could not be reached. The Commonwealth prosecutor's page on offences under Divisions 270
+  and 271 of the Criminal Code. It says victims of slavery and sexual servitude offences
+  must be referred to the Witness Assistance Service so that they get information and
+  support through the prosecution.
 
-key_pinpoint: "Prosecution Policy of the Commonwealth (updated 19 July 2021); CDPP Human Trafficking and Slavery prosecution guidance; Witness Assistance Service Referral Guidelines (National Legal Direction)"
+key_pinpoint: "Offences prosecuted; Witness Assistance Service referral"
 
 tags:
   - referral-pathway
-  - competent-authority-nrm
-  - interviewing-trauma-informed
+  - definition-scope
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

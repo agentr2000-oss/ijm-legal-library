@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Attorney-General's Department |
-| **Date Issued** | 2023 |
+| **Date Issued** | 2024 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Official guidance for reporting entities. Includes the publicly searchable Modern Slavery Statements Register, mandatory criteria guidance, the 2023 statutory review report, and 2024 government response (agreed to 25 of 30 recommendations incl. civil penalties).
+Partly verified: checked against secondary sources, because the department's site could not be reached. The Attorney-General's Department runs the Modern Slavery Act guidance and the public Modern Slavery Statements Register. In December 2024 the government agreed, fully or in principle, to 25 of the 30 recommendations of the statutory review, and in July 2026 it announced plans for tougher penalties.
 
 ## Key Provisions
 
-Review recommendations; reporting criteria checklist; register at modernslaveryregister.gov.au
+Guidance for reporting entities; Modern Slavery Statements Register; government response to the statutory review
 
 ## Tags
 
@@ -35,15 +35,19 @@ jurisdiction: AU
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Attorney-General's Department"
-date_issued: 2023
+date_issued: 2024
 status: current
 source_url: "https://www.ag.gov.au/crime/people-smuggling-and-human-trafficking/modern-slavery"
 access: public
 
 summary: >
-  Official guidance for reporting entities. Includes the publicly searchable Modern Slavery Statements Register, mandatory criteria guidance, the 2023 statutory review report, and 2024 government response (agreed to 25 of 30 recommendations incl. civil penalties).
+  Partly verified: checked against secondary sources, because the department's site could
+  not be reached. The Attorney-General's Department runs the Modern Slavery Act guidance
+  and the public Modern Slavery Statements Register. In December 2024 the government
+  agreed, fully or in principle, to 25 of the 30 recommendations of the statutory review,
+  and in July 2026 it announced plans for tougher penalties.
 
-key_pinpoint: "Review recommendations; reporting criteria checklist; register at modernslaveryregister.gov.au"
+key_pinpoint: "Guidance for reporting entities; Modern Slavery Statements Register; government response to the statutory review"
 
 tags:
   - supply-chain-due-diligence

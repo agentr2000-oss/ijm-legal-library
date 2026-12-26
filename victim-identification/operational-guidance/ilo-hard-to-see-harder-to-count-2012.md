@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | International Labour Organization |
-| **Date Issued** | 2012 |
+| **Date Issued** | 2012-06-01 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Provides the first comprehensive operational methodology for forced-labour prevalence surveys, including sampling techniques, an operational definition of forced labour for survey purposes, and a minimum question set for assessing forced-labour situations. Directly relevant to victim identification as it establishes the survey-based methods that underpin global estimates and guide proactive identification of hidden forced-labour populations.
+ILO guidelines on running national surveys of forced labour of adults and children. They give an operational definition, indicators, survey steps and sampling methods. An updated handbook, covering surveys of adults, was published in February 2024: Hard to See, Harder to Count: Handbook on Forced Labour Surveys.
 
 ## Key Provisions
 
-Chapters on operational definition, sampling strategies, and minimum question sets
+Operational definition and indicators; survey steps and sampling; considerations specific to children
 
 ## Tags
 
@@ -37,17 +37,19 @@ jurisdiction: ILO
 bucket: operational-guidance
 document_type: toolkit-manual
 issuing_body: "International Labour Organization"
-date_issued: 2012
+date_issued: 2012-06-01
 status: current
 source_url: "https://www.ilo.org/publications/hard-see-harder-count-survey-guidelines-estimate-forced-labour-adults-and-0"
 access: public
 local_file: "docs/victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html"
 
 summary: >
-  Provides the first comprehensive operational methodology for forced-labour prevalence surveys, including sampling techniques, an operational definition of forced labour for survey purposes, and a minimum question set for assessing forced-labour situations.
-  Directly relevant to victim identification as it establishes the survey-based methods that underpin global estimates and guide proactive identification of hidden forced-labour populations.
+  ILO guidelines on running national surveys of forced labour of adults and children. They
+  give an operational definition, indicators, survey steps and sampling methods. An
+  updated handbook, covering surveys of adults, was published in February 2024: Hard to
+  See, Harder to Count: Handbook on Forced Labour Surveys.
 
-key_pinpoint: "Chapters on operational definition, sampling strategies, and minimum question sets"
+key_pinpoint: "Operational definition and indicators; survey steps and sampling; considerations specific to children"
 
 tags:
   - indicators-screening

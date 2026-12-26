@@ -16,7 +16,7 @@ Comprehensive analysis of Eurojust's casework on trafficking in human beings bet
 
 ## Key Provisions
 
-Recommendations 1–18; Part II on victims' rights
+Section 3 (coordination; 3.4 joint investigation teams; 3.5 conflicts of jurisdiction), Section 4 (victims; 4.3 evidence from victims), and the 18 recommendations throughout
 
 ## Tags
 
@@ -26,7 +26,7 @@ Recommendations 1–18; Part II on victims' rights
 
 [View source document](https://www.eurojust.europa.eu/publication/eurojust-report-trafficking-human-beings)
 
-**Local copy:** `docs/victim-identification/prosecution-procedure/eu-eurojust-thb-casework-report.html`
+**Local copy:** `docs/international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf`
 
 ---
 
@@ -41,7 +41,7 @@ date_issued: 2021
 status: current
 source_url: "https://www.eurojust.europa.eu/publication/eurojust-report-trafficking-human-beings"
 access: public
-local_file: "docs/victim-identification/prosecution-procedure/eu-eurojust-thb-casework-report.html"
+local_file: "docs/international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf"
 
 summary: >
   Comprehensive analysis of Eurojust's casework on trafficking in human beings between
@@ -50,7 +50,7 @@ summary: >
   victim identification across borders, and the importance of early identification in
   cross-border investigations.
 
-key_pinpoint: "Recommendations 1–18; Part II on victims' rights"
+key_pinpoint: "Section 3 (coordination; 3.4 joint investigation teams; 3.5 conflicts of jurisdiction), Section 4 (victims; 4.3 evidence from victims), and the 18 recommendations throughout"
 
 tags:
   - cross-border-referral-return

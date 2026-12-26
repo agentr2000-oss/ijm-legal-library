@@ -6,7 +6,7 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Factsheet |
 | **Issuing Body** | US Department of Homeland Security |
-| **Date Issued** | 2020 |
+| **Date Issued** | 2025-11-18 |
 | **Status** | current |
 | **Access** | public |
 
@@ -16,7 +16,7 @@ DHS Blue Campaign indicator resource listing common signs of human trafficking f
 
 ## Key Provisions
 
-Indicator lists for sex trafficking and labour trafficking; reporting guidance
+Identifying human trafficking (questions to ask yourself); how to report
 
 ## Tags
 
@@ -37,7 +37,7 @@ jurisdiction: US
 bucket: operational-guidance
 document_type: factsheet
 issuing_body: "US Department of Homeland Security"
-date_issued: 2020
+date_issued: 2025-11-18
 status: current
 source_url: "https://www.dhs.gov/blue-campaign/indicators-human-trafficking"
 access: public
@@ -47,10 +47,10 @@ summary: >
   DHS Blue Campaign indicator resource listing common signs of human trafficking for use
   by law enforcement, first responders, and the general public. Covers behavioural,
   physical, and situational indicators for both sex and labour trafficking, along with
-  guidance on appropriate response and reporting pathways (federal law enforcement and
-  the National Human Trafficking Hotline).
+  guidance on appropriate response and reporting pathways (federal law enforcement and the
+  National Human Trafficking Hotline).
 
-key_pinpoint: "Indicator lists for sex trafficking and labour trafficking; reporting guidance"
+key_pinpoint: "Identifying human trafficking (questions to ask yourself); how to report"
 
 tags:
   - indicators-screening

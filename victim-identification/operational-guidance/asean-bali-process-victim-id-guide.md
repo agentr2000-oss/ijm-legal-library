@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Bali Process |
-| **Date Issued** | 2015-05-06 |
+| **Date Issued** | 2015 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Multi-country policy guide endorsed by the Bali Process providing an overview of international and regional standards for the identification of trafficking victims. Draws on good practices from Bali Process member countries and is designed as a practical, non-binding reference tool for government agencies, law enforcement, and frontline responders. Available in fifteen languages including Thai, Khmer, Burmese, and Tagalog.
+Non-binding introductory guide from the Bali Process for policy makers and practitioners on identifying trafficking victims. It explains who is a victim, why victims may not come forward, who can identify them, the basic steps, and indicators of trafficking.
 
 ## Key Provisions
 
-Sections on indicators of trafficking, screening procedures, and referral to services
+Section 1 (who is a victim), Section 2.2 (why victims may not identify themselves), Section 3.2 (basic processes), Section 3.3 (indicators), Section 4 (tips)
 
 ## Tags
 
@@ -37,21 +37,18 @@ jurisdiction: ASEAN
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Bali Process"
-date_issued: 2015-05-06
+date_issued: 2015
 status: current
 source_url: "https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/19143615/Policy-Guide-on-Identifying-VIctims-of-Trafficking.pdf"
 access: public
 local_file: "docs/victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf"
 
 summary: >
-  Multi-country policy guide endorsed by the Bali Process providing an overview of
-  international and regional standards for the identification of trafficking
-  victims. Draws on good practices from Bali Process member countries and is
-  designed as a practical, non-binding reference tool for government agencies,
-  law enforcement, and frontline responders. Available in fifteen languages
-  including Thai, Khmer, Burmese, and Tagalog.
+  Non-binding introductory guide from the Bali Process for policy makers and practitioners
+  on identifying trafficking victims. It explains who is a victim, why victims may not
+  come forward, who can identify them, the basic steps, and indicators of trafficking.
 
-key_pinpoint: "Sections on indicators of trafficking, screening procedures, and referral to services"
+key_pinpoint: "Section 1 (who is a victim), Section 2.2 (why victims may not identify themselves), Section 3.2 (basic processes), Section 3.3 (indicators), Section 4 (tips)"
 
 tags:
   - indicators-screening

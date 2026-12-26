@@ -7,16 +7,16 @@
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | OSCE/ODIHR |
 | **Date Issued** | 2004 |
-| **Status** | current |
+| **Status** | superseded |
 | **Access** | public |
 
 ## Summary
 
-Foundational handbook on designing and implementing National Referral Mechanisms, defining the concept, structures, and roles of governmental and civil-society actors in a multi-agency identification and referral framework. Establishes the NRM model now adopted across the OSCE region and beyond, covering identification procedures, referral pathways, and minimum standards for victim assistance.
+The first edition of the handbook that set out the National Referral Mechanism model: what it is, why it matters, and how to build and run one. It was updated by a second edition in 2022, which has its own entry, but is still widely cited.
 
 ## Key Provisions
 
-Chapter 1 (NRM concept and principles); Chapter 3 (identification and referral procedures); Chapter 4 (protection and assistance standards)
+Chapter I (definition), Chapter III (implementation), Chapter IV.1 (identification), Chapter IV.3 (support and protection), Chapter IV.5 (specific legal provisions)
 
 ## Tags
 
@@ -24,7 +24,9 @@ Chapter 1 (NRM concept and principles); Chapter 3 (identification and referral p
 
 ## Source
 
-[View source document](https://www.osce.org/odihr/13967)
+[View source document](https://www.osce.org/files/f/documents/0/4/13967.pdf)
+
+**Local copy:** `docs/victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf`
 
 ---
 
@@ -36,15 +38,17 @@ bucket: operational-guidance
 document_type: toolkit-manual
 issuing_body: "OSCE/ODIHR"
 date_issued: 2004
-status: current
-source_url: "https://www.osce.org/odihr/13967"
+status: superseded
+source_url: "https://www.osce.org/files/f/documents/0/4/13967.pdf"
 access: public
+local_file: "docs/victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf"
 
 summary: >
-  Foundational handbook on designing and implementing National Referral Mechanisms, defining the concept, structures, and roles of governmental and civil-society actors in a multi-agency identification and referral framework.
-  Establishes the NRM model now adopted across the OSCE region and beyond, covering identification procedures, referral pathways, and minimum standards for victim assistance.
+  The first edition of the handbook that set out the National Referral Mechanism model:
+  what it is, why it matters, and how to build and run one. It was updated by a second
+  edition in 2022, which has its own entry, but is still widely cited.
 
-key_pinpoint: "Chapter 1 (NRM concept and principles); Chapter 3 (identification and referral procedures); Chapter 4 (protection and assistance standards)"
+key_pinpoint: "Chapter I (definition), Chapter III (implementation), Chapter IV.1 (identification), Chapter IV.3 (support and protection), Chapter IV.5 (specific legal provisions)"
 
 tags:
   - competent-authority-nrm

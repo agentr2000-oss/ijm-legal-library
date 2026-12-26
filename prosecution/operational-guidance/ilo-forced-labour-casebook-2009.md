@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | ILO |
-| **Date Issued** | 2009 |
-| **Status** | current |
+| **Date Issued** | 2009-06-22 |
+| **Status** | superseded |
 | **Access** | public |
 
 ## Summary
 
-120-page training manual for judges, prosecutors, legal practitioners. Examines forced labour and trafficking cases across international courts, regional courts, South Asia, Europe, Americas. Comparative law training resource.
+First edition of the ILO casebook for judges, prosecutors and legal practitioners. It shows how courts in developing and industrialised countries have dealt with forced labour, bonded labour and trafficking, and used the ILO forced labour conventions. A second edition was published in 2026 and has its own entry.
 
 ## Key Provisions
 
-Cases by region; comparative offence elements; judicial reasoning on forced labour across jurisdictions
+Court decisions on forced and bonded labour, and use of the ILO conventions
 
 ## Tags
 
@@ -35,15 +35,18 @@ jurisdiction: ILO
 bucket: operational-guidance
 document_type: toolkit-manual
 issuing_body: "ILO"
-date_issued: 2009
-status: current
+date_issued: 2009-06-22
+status: superseded
 source_url: "https://www.ilo.org/publications/forced-labour-and-human-trafficking-casebook-court-decisions"
 access: public
 
 summary: >
-  120-page training manual for judges, prosecutors, legal practitioners. Examines forced labour and trafficking cases across international courts, regional courts, South Asia, Europe, Americas. Comparative law training resource.
+  First edition of the ILO casebook for judges, prosecutors and legal practitioners. It
+  shows how courts in developing and industrialised countries have dealt with forced
+  labour, bonded labour and trafficking, and used the ILO forced labour conventions. A
+  second edition was published in 2026 and has its own entry.
 
-key_pinpoint: "Cases by region; comparative offence elements; judicial reasoning on forced labour across jurisdictions"
+key_pinpoint: "Court decisions on forced and bonded labour, and use of the ILO conventions"
 
 tags:
   - element-act

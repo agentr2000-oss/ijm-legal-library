@@ -16,7 +16,7 @@ Modular training manual for criminal justice practitioners covering victim ident
 
 ## Key Provisions
 
-Module 1 (definitions); Module 4 (control methods); Modules 8–9 (interviewing victims and child victims)
+Module 2 (indicators), Module 3 (psychological reactions), Module 4 (control methods), Module 7 (crime scene), Modules 8-9 (interviewing adults and children), Module 13 (compensation), Module 14 (sentencing)
 
 ## Tags
 
@@ -44,10 +44,12 @@ access: public
 local_file: "docs/victim-identification/operational-guidance/unodc-manual-investigators-2009.html"
 
 summary: >
-  Modular training manual for criminal justice practitioners covering victim identification, interviewing of trafficking victims and child witnesses, and evidence collection.
-  Includes dedicated modules on identification indicators, trauma-informed interviewing, and special considerations for child victims.
+  Modular training manual for criminal justice practitioners covering victim
+  identification, interviewing of trafficking victims and child witnesses, and evidence
+  collection. Includes dedicated modules on identification indicators, trauma-informed
+  interviewing, and special considerations for child victims.
 
-key_pinpoint: "Module 1 (definitions); Module 4 (control methods); Modules 8–9 (interviewing victims and child victims)"
+key_pinpoint: "Module 2 (indicators), Module 3 (psychological reactions), Module 4 (control methods), Module 7 (crime scene), Modules 8-9 (interviewing adults and children), Module 13 (compensation), Module 14 (sentencing)"
 
 tags:
   - indicators-screening

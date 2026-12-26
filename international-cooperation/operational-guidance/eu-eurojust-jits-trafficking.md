@@ -1,4 +1,4 @@
-# Eurojust — Joint Investigation Teams in Trafficking Cases
+# Eurojust: Trafficking in Human Beings (Role and Casework Page)
 
 | Field | Value |
 |---|---|
@@ -12,11 +12,11 @@
 
 ## Summary
 
-Eurojust facilitates judicial cooperation in cross-border trafficking: JIT formation, funding, European Arrest Warrants, European Investigation Orders. Practical model from UK-Slovakia cannabis/labour exploitation case.
+Eurojust's page on how it supports cross-border trafficking cases. It helps national authorities coordinate parallel investigations in the countries where victims are recruited, moved and exploited, supports joint investigation teams, and links to its trafficking report and focus group.
 
 ## Key Provisions
 
-JIT formation; EAW and EIO execution; coordination centre model; evidence sharing
+Challenges; Eurojust's role; Supporting the victims; Protecting children
 
 ## Tags
 
@@ -24,26 +24,29 @@ JIT formation; EAW and EIO execution; coordination centre model; evidence sharin
 
 ## Source
 
-[View source document](https://www.eurojust.europa.eu/crime-types/trafficking-human-beings)
+[View source document](https://www.eurojust.europa.eu/crime-types-and-cases/crime-types/trafficking-human-beings)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Eurojust — Joint Investigation Teams in Trafficking Cases"
+title: "Eurojust: Trafficking in Human Beings (Role and Casework Page)"
 jurisdiction: EU
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Eurojust"
 date_issued: unknown
 status: current
-source_url: "https://www.eurojust.europa.eu/crime-types/trafficking-human-beings"
+source_url: "https://www.eurojust.europa.eu/crime-types-and-cases/crime-types/trafficking-human-beings"
 access: public
 
 summary: >
-  Eurojust facilitates judicial cooperation in cross-border trafficking: JIT formation, funding, European Arrest Warrants, European Investigation Orders. Practical model from UK-Slovakia cannabis/labour exploitation case.
+  Eurojust's page on how it supports cross-border trafficking cases. It helps national
+  authorities coordinate parallel investigations in the countries where victims are
+  recruited, moved and exploited, supports joint investigation teams, and links to its
+  trafficking report and focus group.
 
-key_pinpoint: "JIT formation; EAW and EIO execution; coordination centre model; evidence sharing"
+key_pinpoint: "Challenges; Eurojust's role; Supporting the victims; Protecting children"
 
 tags:
   - joint-investigation-team

@@ -1,4 +1,4 @@
-# CPS Guidance on Modern Slavery, Human Trafficking and Smuggling
+# CPS Guidance: Modern Slavery and Human Trafficking - Offences and Defences, Including the Section 45 Defence
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Prosecution & Procedure |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Crown Prosecution Service |
-| **Date Issued** | 2024-01-01 |
+| **Date Issued** | 2025-07-22 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Comprehensive CPS prosecution guidance covering modern slavery and trafficking offences, the s. 45 statutory defence for victims, and prosecutorial obligations to identify potential trafficking victims before charging. Requires early investigative advice in all modern slavery cases and sets out the framework for distinguishing smuggling from trafficking.
+The Crown Prosecution Service's main guidance on modern slavery cases, last updated on 22 July 2025. Part 1 covers the offences, case strategy, supporting victims and choosing charges. Part 2 covers suspects who may themselves be victims, the National Referral Mechanism, the section 45 defence, duress and abuse of process.
 
 ## Key Provisions
 
-Sections on s. 45 defence, duty to obtain early investigative advice, victim identification indicators, and NRM referral obligations
+Part 1 (offences, case strategy, evidence, victims, charging); Part 2 (non-prosecution principles, section 45 defence)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Sections on s. 45 defence, duty to obtain early investigative advice, victim ide
 
 ## Source
 
-[View source document](https://www.cps.gov.uk/legal-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section-45)
+[View source document](https://www.cps.gov.uk/prosecution-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section)
 
 **Local copy:** `docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html`
 
@@ -32,24 +32,24 @@ Sections on s. 45 defence, duty to obtain early investigative advice, victim ide
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "CPS Guidance on Modern Slavery, Human Trafficking and Smuggling"
+title: "CPS Guidance: Modern Slavery and Human Trafficking - Offences and Defences, Including the Section 45 Defence"
 jurisdiction: UK
 bucket: prosecution-procedure
 document_type: guideline-sop
 issuing_body: "Crown Prosecution Service"
-date_issued: 2024-01-01
+date_issued: 2025-07-22
 status: current
-source_url: "https://www.cps.gov.uk/legal-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section-45"
+source_url: "https://www.cps.gov.uk/prosecution-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section"
 access: public
 local_file: "docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html"
 
 summary: >
-  Comprehensive CPS prosecution guidance covering modern slavery and trafficking offences,
-  the s. 45 statutory defence for victims, and prosecutorial obligations to identify potential
-  trafficking victims before charging. Requires early investigative advice in all modern
-  slavery cases and sets out the framework for distinguishing smuggling from trafficking.
+  The Crown Prosecution Service's main guidance on modern slavery cases, last updated on
+  22 July 2025. Part 1 covers the offences, case strategy, supporting victims and choosing
+  charges. Part 2 covers suspects who may themselves be victims, the National Referral
+  Mechanism, the section 45 defence, duress and abuse of process.
 
-key_pinpoint: "Sections on s. 45 defence, duty to obtain early investigative advice, victim identification indicators, and NRM referral obligations"
+key_pinpoint: "Part 1 (offences, case strategy, evidence, victims, charging); Part 2 (non-prosecution principles, section 45 defence)"
 
 tags:
   - non-punishment-link

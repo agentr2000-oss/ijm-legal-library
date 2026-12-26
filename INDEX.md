@@ -2,7 +2,7 @@
 
 *Auto-generated on 2026-12-26 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 230**
+**Total entries: 232**
 
 | Jurisdiction | Count |
 |---|---|
@@ -12,12 +12,12 @@
 | AU | 16 |
 | ECHR | 14 |
 | ASEAN | 12 |
+| ILO | 11 |
 | UNODC | 11 |
 | IN | 10 |
-| ILO | 9 |
-| UN | 6 |
+| OSCE | 6 |
 | CA | 6 |
-| OSCE | 5 |
+| UN | 5 |
 | Global | 4 |
 | ICC | 4 |
 | PH | 3 |
@@ -398,47 +398,40 @@
 
 **AU**
 
-- 🔓 **[CDPP Victims of Crime Policy and Witness Assistance Service Practice Direction](https://www.cdpp.gov.au/publications/cdpp-victims-crime-policy)** (practice-direction, 2019-01-01)
-  - *The CDPP Victims of Crime Policy and associated Witness Assistance Service practice direction establish the framework for victim engagement throughout trafficking and slavery prosecutions. The policy requires CDPP staff to treat victims with courtesy, compassion, cultural sensitivity, and respect for their dignity, and mandates continuity of CDPP staff for vulnerable victims. All victims of slavery and sexual servitude offences must be referred to the Witness Assistance Service under a National Legal Direction, ensuring appropriate information and trauma-informed support throughout the prosecution process.
+- 🔓 **[CDPP Victims of Crime Policy and Witness Assistance Service Referral Guidelines](https://victimsandwitnesses.cdpp.gov.au/system/files/2024-05/2021%20WAS-Referral-Guidelines.pdf)** (practice-direction, 2021)
+  - *Partly verified: checked against published extracts only. The Commonwealth prosecutor's Witness Assistance Service Referral Guidelines, a National Legal Direction updated in July 2021, set out which victims prosecutors must refer for support, including victims of slavery and sexual servitude. The service is a small team of social workers who give information, a point of contact and court support.
 *
   - Tags: `interviewing-trauma-informed`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/prosecution-procedure/au-cdpp-victim-engagement-practice.md`](victim-identification/prosecution-procedure/au-cdpp-victim-engagement-practice.md)
 
-- 🔓 **[CDPP Prosecution Policy: Human Trafficking and Slavery Offences](https://www.cdpp.gov.au/crimes-we-prosecute/human-trafficking-and-slavery)** (guideline-sop, 2021-07-19)
-  - *The CDPP applies the Prosecution Policy of the Commonwealth to all slavery and trafficking prosecutions under Divisions 270 and 271 of the Criminal Code. The policy establishes that all victims of slavery and sexual servitude offences must be referred to the CDPP Witness Assistance Service. The CDPP participates in the Operational Working Group and Labour Exploitation Working Group, contributing to the whole-of-government response to trafficking. This policy is relevant to victim identification as it sets out the evidentiary thresholds and victim-engagement standards that shape how identified victims are treated within the prosecution process.
+- 🔓 **[CDPP: Human Trafficking and Slavery (Crimes We Prosecute)](https://www.cdpp.gov.au/crimes-we-prosecute/human-trafficking-and-slavery)** (guideline-sop, unknown)
+  - *Partly verified: checked against published summaries, because the prosecutor's site could not be reached. The Commonwealth prosecutor's page on offences under Divisions 270 and 271 of the Criminal Code. It says victims of slavery and sexual servitude offences must be referred to the Witness Assistance Service so that they get information and support through the prosecution.
 *
-  - Tags: `referral-pathway`, `competent-authority-nrm`, `interviewing-trauma-informed`
+  - Tags: `referral-pathway`, `definition-scope`
   - Entry: [`victim-identification/prosecution-procedure/au-cdpp-prosecution-policy-thb.md`](victim-identification/prosecution-procedure/au-cdpp-prosecution-policy-thb.md)
 
 **US**
 
-- 🔓 **[DOJ Human Trafficking Prosecution Guide](https://www.justice.gov/humantrafficking/page/file/948601/download)** (guideline-sop, 2017)
-  - *DOJ prosecution guidance for federal human trafficking cases, issued by the Human Trafficking Prosecution Unit (HTPU) within the Civil Rights Division. Includes victim identification procedures to be followed during investigation and prosecution, guidance on applying force/fraud/coercion elements, and coordination protocols with victim service providers.
-*
-  - Tags: `indicators-screening`, `first-responder-duties`, `referral-pathway`
-  - Entry: [`victim-identification/prosecution-procedure/us-doj-trafficking-prosecution-guide.md`](victim-identification/prosecution-procedure/us-doj-trafficking-prosecution-guide.md)
-  - Source file: [`docs/victim-identification/prosecution-procedure/us-doj-trafficking-prosecution-guide.pdf`](docs/victim-identification/prosecution-procedure/us-doj-trafficking-prosecution-guide.pdf)
-
-- 🔓 **[Attorney General Guidelines for Victim and Witness Assistance (Chapter 10 — Trafficking)](https://www.justice.gov/d9/pages/attachments/2022/10/21/new_ag_guidlines_for_vwa.pdf)** (guideline-sop, 2022)
-  - *The AG Guidelines (2022 edition, effective March 2023) establish mandatory obligations for DOJ personnel in the treatment of crime victims and witnesses. The trafficking chapter addresses identification of trafficking victims encountered during federal investigations, referral to services, and coordination between law enforcement and victim assistance specialists.
+- 🔓 **[Attorney General Guidelines for Victim and Witness Assistance (2022 edition)](https://www.justice.gov/d9/pages/attachments/2022/10/21/new_ag_guidlines_for_vwa.pdf)** (guideline-sop, 2022)
+  - *Mandatory rules for US Department of Justice staff on the rights of, and services for, crime victims and witnesses, in force since 31 March 2023. There is no separate trafficking chapter, but the commentary says trafficking victims can count as victims even where they face liability for related offences. A 2026 edition replaces these guidelines from 1 April 2027: https://www.justice.gov/ag/media/1465246/dl?inline=
 *
   - Tags: `first-responder-duties`, `referral-pathway`, `assistance-entitlements`
-  - Entry: [`victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-ch10.md`](victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-ch10.md)
-  - Source file: [`docs/victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-ch10.pdf`](docs/victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-ch10.pdf)
+  - Entry: [`victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.md`](victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.md)
+  - Source file: [`docs/victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.pdf`](docs/victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.pdf)
 
 ### Operational Guidance
 
 **ASEAN**
 
-- 🔓 **[Bali Process Policy Guide on Identifying Victims of Trafficking](https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/19143615/Policy-Guide-on-Identifying-VIctims-of-Trafficking.pdf)** (guideline-sop, 2015-05-06)
-  - *Multi-country policy guide endorsed by the Bali Process providing an overview of international and regional standards for the identification of trafficking victims. Draws on good practices from Bali Process member countries and is designed as a practical, non-binding reference tool for government agencies, law enforcement, and frontline responders. Available in fifteen languages including Thai, Khmer, Burmese, and Tagalog.
+- 🔓 **[Bali Process Policy Guide on Identifying Victims of Trafficking](https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/19143615/Policy-Guide-on-Identifying-VIctims-of-Trafficking.pdf)** (guideline-sop, 2015)
+  - *Non-binding introductory guide from the Bali Process for policy makers and practitioners on identifying trafficking victims. It explains who is a victim, why victims may not come forward, who can identify them, the basic steps, and indicators of trafficking.
 *
   - Tags: `indicators-screening`, `referral-pathway`, `first-responder-duties`, `cross-border-referral-return`
   - Entry: [`victim-identification/operational-guidance/asean-bali-process-victim-id-guide.md`](victim-identification/operational-guidance/asean-bali-process-victim-id-guide.md)
   - Source file: [`docs/victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf`](docs/victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf)
 
-- 🔓 **[Trafficking Victim Identification: A Practitioner Guide](https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/22165510/PG-1-Trafficking-Victim-Identification-1.pdf)** (guideline-sop, 2021-05-01)
-  - *Practitioner-level guide offering detailed, actionable guidance on the identification of adult and child trafficking victims. Covers reactive and proactive identification approaches, common barriers, and good practices drawn from Bali Process member states. Designed for police, prosecutors, immigration officers, labour inspectors, healthcare workers, and social workers engaged in frontline victim identification and referral.
+- 🔓 **[Trafficking Victim Identification: A Practitioner Guide](https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/22165510/PG-1-Trafficking-Victim-Identification-1.pdf)** (guideline-sop, 2021)
+  - *Practitioner guide by the NEXUS Institute and the Bali Process Regional Support Office on why trafficking victims are, and are not, identified. It draws on victims' own experiences and covers fear, trauma, language, bias, weak screening tools and practical barriers, with suggestions for better practice.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `interviewing-trauma-informed`, `child-victim-identification`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.md`](victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.md)
@@ -446,112 +439,121 @@
 
 **AU**
 
-- 🔓 **[AFP Guide: Indicators of Human Trafficking and Slavery](https://www.afp.gov.au/crimes/human-trafficking-and-people-smuggling/human-trafficking-and-slavery)** (guideline-sop, 2020-01-01)
-  - *The AFP's operational guidance on indicators of human trafficking and slavery, including the "Look a Little Deeper" awareness program designed to train law enforcement and front-line responders. The guide sets out general indicators (violence or threats, confiscation of identity documents, restricted movement, limited contact with family) and specific indicators for forced labour (no labour contract, no access to earnings, excessive work hours, unsuitable living conditions, inability to leave premises without escort). No single indicator is determinative; each case must be assessed holistically.
+- 🔓 **[Australian AG Dept — Modern Slavery Act Guidance & Register](https://www.ag.gov.au/crime/people-smuggling-and-human-trafficking/modern-slavery)** (guideline-sop, 2024)
+  - *Partly verified: checked against secondary sources, because the department's site could not be reached. The Attorney-General's Department runs the Modern Slavery Act guidance and the public Modern Slavery Statements Register. In December 2024 the government agreed, fully or in principle, to 25 of the 30 recommendations of the statutory review, and in July 2026 it announced plans for tougher penalties.
+*
+  - Tags: `supply-chain-due-diligence`, `transparency-reporting`
+  - Entry: [`victim-identification/operational-guidance/au-ag-modern-slavery-guidance.md`](victim-identification/operational-guidance/au-ag-modern-slavery-guidance.md)
+
+- 🔓 **[Australian Red Cross: Support for Trafficked People Program (STPP)](https://www.redcross.org.au/migration/support-for-trafficked-people/)** (guideline-sop, 2025)
+  - *Red Cross page on the government-funded support program it runs for people who have experienced modern slavery in Australia. Support lasts up to 120 days: 90 days of intensive support plus a 20-working-day transition, or longer during a criminal case. People can be referred by the Australian Federal Police or through the Additional Referral Pathway led by The Salvation Army. Forced marriage is now handled by a separate program.
+*
+  - Tags: `assistance-entitlements`, `referral-pathway`
+  - Entry: [`victim-identification/operational-guidance/au-red-cross-support-guidelines.md`](victim-identification/operational-guidance/au-red-cross-support-guidelines.md)
+  - Source file: [`docs/victim-identification/operational-guidance/au-red-cross-support-guidelines.html`](docs/victim-identification/operational-guidance/au-red-cross-support-guidelines.html)
+
+- 🔓 **[Department of Social Services: Support for Trafficked People Program (STPP)](https://www.dss.gov.au/human-trafficking-and-slavery/support-trafficked-people-program)** (guideline-sop, 2026)
+  - *Partly verified: checked against the Red Cross page and a 2026 evaluation summary, because the department's site could not be reached. The program gives 90 days of intensive support and a 20-working-day transition period, whether or not the person helps the police. The Additional Referral Pathway allows access without police contact. Forced marriage support moved to a separate specialist program.
+*
+  - Tags: `assistance-entitlements`, `referral-pathway`, `reflection-period-temporary-stay`
+  - Entry: [`victim-identification/operational-guidance/au-dss-support-trafficked-people.md`](victim-identification/operational-guidance/au-dss-support-trafficked-people.md)
+
+- 🔓 **[AFP: Human Trafficking and Slavery - Indicators and Reporting](https://www.afp.gov.au/crimes/human-trafficking-and-people-smuggling/human-trafficking-and-slavery)** (guideline-sop, unknown)
+  - *Australian Federal Police page on human trafficking and slavery, with indicators developed by the UN Office on Drugs and Crime to help people spot and report suspicious activity. It lists general signs and signs for particular kinds of exploitation, and explains how to report and get support.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/operational-guidance/au-afp-trafficking-indicators.md`](victim-identification/operational-guidance/au-afp-trafficking-indicators.md)
   - Source file: [`docs/victim-identification/operational-guidance/au-afp-trafficking-indicators.html`](docs/victim-identification/operational-guidance/au-afp-trafficking-indicators.html)
 
-- 🔓 **[DSS Support for Trafficked People Program (STPP) Guidelines](https://www.dss.gov.au/human-trafficking-and-slavery/support-trafficked-people-program)** (guideline-sop, 2020-01-01)
-  - *Program guidelines for the Support for Trafficked People Program (STPP), a key component of Australia's National Action Plan to Combat Modern Slavery 2020-25, administered by DSS and delivered by the Australian Red Cross. The STPP provides multiple support streams: the Intensive Support Stream (90 days, regardless of law enforcement cooperation), the Forced Marriage Support Stream (up to 200 days), and a Transition Stream (20 working days). Since July 2024, a pilot assessment and referral pathway allows victims to access support without engaging with law enforcement. These guidelines are essential for understanding post-identification victim support and entitlements.
-*
-  - Tags: `assistance-entitlements`, `referral-pathway`, `reflection-period-temporary-stay`
-  - Entry: [`victim-identification/operational-guidance/au-dss-support-trafficked-people.md`](victim-identification/operational-guidance/au-dss-support-trafficked-people.md)
-
-- 🔓 **[Australian Red Cross: Support for Trafficked People Program — Casework and Service Delivery Guidelines](https://www.redcross.org.au/migration/support-for-trafficked-people/)** (guideline-sop, 2020-01-01)
-  - *Operational guidelines for the Australian Red Cross's delivery of the Support for Trafficked People Program (STPP), funded by the Department of Social Services. The Red Cross provides person-centred, individual case management through a dedicated caseworker, including assistance with accommodation, medical treatment, counselling, legal and migration advice referrals, skills development, and social support. Dependent children of trafficked persons may receive assistance with childcare, schooling, and medical support. The guidelines reflect a trauma-informed approach to post-identification victim support delivery.
-*
-  - Tags: `assistance-entitlements`, `referral-pathway`, `child-victim-identification`
-  - Entry: [`victim-identification/operational-guidance/au-red-cross-support-guidelines.md`](victim-identification/operational-guidance/au-red-cross-support-guidelines.md)
-  - Source file: [`docs/victim-identification/operational-guidance/au-red-cross-support-guidelines.html`](docs/victim-identification/operational-guidance/au-red-cross-support-guidelines.html)
-
-- 🔓 **[Australian AG Dept — Modern Slavery Act Guidance & Register](https://www.ag.gov.au/crime/people-smuggling-and-human-trafficking/modern-slavery)** (guideline-sop, 2023)
-  - *Official guidance for reporting entities. Includes the publicly searchable Modern Slavery Statements Register, mandatory criteria guidance, the 2023 statutory review report, and 2024 government response (agreed to 25 of 30 recommendations incl. civil penalties).
-*
-  - Tags: `supply-chain-due-diligence`, `transparency-reporting`
-  - Entry: [`victim-identification/operational-guidance/au-ag-modern-slavery-guidance.md`](victim-identification/operational-guidance/au-ag-modern-slavery-guidance.md)
-
 **EU**
 
 - 🔓 **[European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards](https://ec.europa.eu/anti-trafficking/eu-policy/guidelines-identification-victims_en)** (guideline-sop, 2013)
-  - *Reference document providing indicative guidelines, checklists, and indicators to help border guards and consular staff identify potential trafficking victims at points of entry. Designed to improve early identification and ensure appropriate referral, drawing on existing handbooks and indicator-based screening methods developed under the EU anti-trafficking strategy.
+  - *Partly verified: checked against published extracts only. Reference document from the European Commission to help border guards and consular staff identify possible trafficking victims. It covers identification, interviewing, referral and data collection.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md`](victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md)
 
 - 🔓 **[Severe Labour Exploitation: Workers Moving Within or Into the European Union — States' Obligations and Victims' Rights](https://fra.europa.eu/en/publication/2015/severe-labour-exploitation-workers-moving-within-or-european-union)** (report, 2015)
-  - *First comprehensive EU-wide study into criminal forms of severe labour exploitation, based on interviews with 237 exploited workers across 21 Member States. Identifies key barriers to victim identification — including fear of deportation, lack of rights awareness, and fear of retaliation — and highlights indicators of exploitation in agriculture, construction, domestic work, and manufacturing sectors.
+  - *EU-wide study of severe labour exploitation, based on 616 expert interviews in 21 Member States. It looks at the forms and frequency of exploitation, risk factors, and why victims often go unidentified and without justice, and gives opinions for governments. A 2019 follow-up report interviewed 237 exploited workers in eight Member States.
 *
   - Tags: `labour-exploitation-indicators`, `indicators-screening`, `detention-immigration-interface`
   - Entry: [`victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.md`](victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.md)
+  - Source file: [`docs/victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.pdf`](docs/victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.pdf)
 
 **ILO**
 
-- 🔓 **[ILO: Hard to See, Harder to Count — Survey Guidelines to Estimate Forced Labour of Adults and Children (2012)](https://www.ilo.org/publications/hard-see-harder-count-survey-guidelines-estimate-forced-labour-adults-and-0)** (toolkit-manual, 2012)
-  - *Provides the first comprehensive operational methodology for forced-labour prevalence surveys, including sampling techniques, an operational definition of forced labour for survey purposes, and a minimum question set for assessing forced-labour situations. Directly relevant to victim identification as it establishes the survey-based methods that underpin global estimates and guide proactive identification of hidden forced-labour populations.
+- 🔓 **[ILO: Hard to See, Harder to Count — Survey Guidelines to Estimate Forced Labour of Adults and Children (2012)](https://www.ilo.org/publications/hard-see-harder-count-survey-guidelines-estimate-forced-labour-adults-and-0)** (toolkit-manual, 2012-06-01)
+  - *ILO guidelines on running national surveys of forced labour of adults and children. They give an operational definition, indicators, survey steps and sampling methods. An updated handbook, covering surveys of adults, was published in February 2024: Hard to See, Harder to Count: Handbook on Forced Labour Surveys.
 *
   - Tags: `indicators-screening`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.md`](victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.md)
   - Source file: [`docs/victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html`](docs/victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html)
 
-- 🔓 **[ILO Indicators of Forced Labour (2012)](https://www.ilo.org/publications/ilo-indicators-forced-labour)** (guideline-sop, 2012)
-  - *Establishes eleven operational indicators of forced labour derived from the ILO Convention No. 29 definition, covering abuse of vulnerability, deception, restriction of movement, isolation, physical and sexual violence, intimidation and threats, retention of identity documents, withholding of wages, debt bondage, abusive working and living conditions, and excessive overtime. These indicators form the basis of most national and international forced-labour screening tools used for front-line victim identification.
+- 🔓 **[ILO Indicators of Forced Labour (2012)](https://www.ilo.org/publications/ilo-indicators-forced-labour)** (guideline-sop, 2012-10-01)
+  - *First edition of the ILO's eleven indicators of forced labour: abuse of vulnerability, deception, restriction of movement, isolation, physical and sexual violence, intimidation and threats, retention of identity documents, withholding of wages, debt bondage, abusive working and living conditions, and excessive overtime. A revised edition came out in November 2025 and has its own entry, but courts and guidance still cite this one.
 *
   - Tags: `indicators-screening`, `labour-exploitation-indicators`, `first-responder-duties`
   - Entry: [`victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.md`](victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.md)
   - Source file: [`docs/victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.html`](docs/victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.html)
 
-- 🔓 **[ILO General Principles and Operational Guidelines for Fair Recruitment and Definition of Recruitment Fees and Related Costs](https://www.ilo.org/topics-and-sectors/fair-recruitment/fair-recruitment-initiative)** (guideline-sop, 2019)
-  - *Establishes principles and operational indicators for fair recruitment practices, defining prohibited recruitment fees and related costs that serve as red flags for trafficking and forced labour. Provides a framework for identifying exploitation at the recruitment stage, enabling earlier victim identification before exploitation is fully entrenched.
+- 🔓 **[ILO General Principles and Operational Guidelines for Fair Recruitment and Definition of Recruitment Fees and Related Costs](https://www.ilo.org/publications/general-principles-and-operational-guidelines-fair-recruitment-and)** (guideline-sop, 2019-05-22)
+  - *ILO principles and guidelines on fair recruitment, together with an agreed definition of recruitment fees. The core rule is that workers should not be charged, directly or indirectly, for their recruitment. Breaches can be a warning sign of debt bondage and forced labour.
 *
   - Tags: `indicators-screening`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/operational-guidance/ilo-fair-recruitment-indicators.md`](victim-identification/operational-guidance/ilo-fair-recruitment-indicators.md)
   - Source file: [`docs/victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html`](docs/victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html)
 
+- 🔓 **[ILO Indicators of Forced Labour (2025 revised edition)](https://www.ilo.org/publications/ilo-indicators-forced-labour-1)** (guideline-sop, 2025-11-18)
+  - *Revised edition of the ILO's indicators of forced labour, the current version for frontline use. It explains the most common signs of coercion and lack of consent with real cases, and is meant to support detection, referral, formal identification, prosecution and data collection.
+*
+  - Tags: `indicators-screening`, `labour-exploitation-indicators`, `first-responder-duties`
+  - Entry: [`victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.md`](victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.md)
+  - Source file: [`docs/victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.html`](docs/victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.html)
+
 **OSCE**
 
-- 🔓 **[OSCE/ODIHR National Referral Mechanisms: Joining Efforts to Protect the Rights of Trafficked Persons — A Practical Handbook (2004)](https://www.osce.org/odihr/13967)** (toolkit-manual, 2004)
-  - *Foundational handbook on designing and implementing National Referral Mechanisms, defining the concept, structures, and roles of governmental and civil-society actors in a multi-agency identification and referral framework. Establishes the NRM model now adopted across the OSCE region and beyond, covering identification procedures, referral pathways, and minimum standards for victim assistance.
+- 🔓 **[OSCE/ODIHR National Referral Mechanisms: Joining Efforts to Protect the Rights of Trafficked Persons — A Practical Handbook (2004)](https://www.osce.org/files/f/documents/0/4/13967.pdf)** (toolkit-manual, 2004)
+  - *The first edition of the handbook that set out the National Referral Mechanism model: what it is, why it matters, and how to build and run one. It was updated by a second edition in 2022, which has its own entry, but is still widely cited.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `first-responder-duties`, `assistance-entitlements`
   - Entry: [`victim-identification/operational-guidance/osce-nrm-handbook-2004.md`](victim-identification/operational-guidance/osce-nrm-handbook-2004.md)
+  - Source file: [`docs/victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf`](docs/victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf)
 
-- 🔓 **[OSCE Guide for Frontline Law Enforcement on Identification of Victims of Trafficking](https://www.osce.org/spmu/78845)** (guideline-sop, 2011)
-  - *Practical identification guide for front-line police officers, enhancing skills to recognize victims of trafficking beyond sexual exploitation to include domestic servitude, labour exploitation in construction, agriculture, and garment industries. Integrates community policing approaches with anti-trafficking expertise to support proactive identification and appropriate initial response to potential trafficking victims encountered during routine policing.
+- 🔓 **[OSCE: Trafficking in Human Beings - Identification of Potential and Presumed Victims. A Community Policing Approach (2011)](https://www.osce.org/files/f/documents/4/e/78849.pdf)** (guideline-sop, 2011)
+  - *Police guide to identifying trafficking victims through community policing, published by the OSCE's Strategic Police Matters Unit in June 2011. It sets out identification principles and gives separate indicators for recruitment, exploitation and the period after exploitation ends.
 *
-  - Tags: `first-responder-duties`, `indicators-screening`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
+  - Tags: `first-responder-duties`, `indicators-screening`, `labour-exploitation-indicators`, `data-protection-confidentiality`
   - Entry: [`victim-identification/operational-guidance/osce-frontline-responders-guide-2011.md`](victim-identification/operational-guidance/osce-frontline-responders-guide-2011.md)
+  - Source file: [`docs/victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf`](docs/victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf)
+
+- 🔓 **[ODIHR National Referral Mechanisms: Joining Efforts to Protect the Rights of Trafficked Persons - A Practical Handbook (2nd ed., 2022)](https://www.osce.org/odihr/510551)** (toolkit-manual, 2022)
+  - *Second edition of the handbook on National Referral Mechanisms. It sets out a full system for identifying, protecting and supporting every adult and child trafficking victim, whether or not they cooperate with the police. It adds a role for survivor leaders, material on children and healthcare, and a set of recommended standards.
+*
+  - Tags: `competent-authority-nrm`, `referral-pathway`, `assistance-entitlements`, `child-victim-identification`
+  - Entry: [`victim-identification/operational-guidance/osce-nrm-handbook-2022.md`](victim-identification/operational-guidance/osce-nrm-handbook-2022.md)
 
 **UK**
 
-- 🔓 **[GLAA Spotting the Signs: Labour Exploitation Indicators](https://www.gla.gov.uk/publications/resources)** (factsheet, 2023-01-01)
-  - *Practical indicator guide for enforcement officers and frontline professionals to identify labour exploitation and modern slavery in the workplace. Organises indicators across six categories — restricted freedom, behaviour, working conditions, accommodation, finances, and physical appearance — enabling rapid screening of potential victims.
+- 🔓 **[Report Modern Slavery as a First Responder (National Referral Mechanism and Duty to Notify)](https://www.gov.uk/guidance/report-modern-slavery-as-a-first-responder)** (guideline-sop, 2024-06-03)
+  - *Short Home Office guide for first responders on using the online referral form for the National Referral Mechanism. It explains what to do when a potential victim agrees to be referred, and the duty to notify the Home Office when they do not. It does not list indicators or name every first responder body; the statutory guidance does that.
 *
-  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`
-  - Entry: [`victim-identification/operational-guidance/uk-glaa-labour-exploitation-indicators.md`](victim-identification/operational-guidance/uk-glaa-labour-exploitation-indicators.md)
-  - Source file: [`docs/victim-identification/operational-guidance/uk-glaa-labour-exploitation-indicators.html`](docs/victim-identification/operational-guidance/uk-glaa-labour-exploitation-indicators.html)
-
-- 🔓 **[NRM: Guidance for First Responders (Duty to Notify)](https://www.gov.uk/guidance/report-modern-slavery-as-a-first-responder)** (guideline-sop, 2024-01-01)
-  - *Home Office guidance on the statutory duty to notify under s. 52 of the Modern Slavery Act 2015. Sets out how designated first responder organisations (police, local authorities, NCA, GLAA and others) should identify potential victims and make NRM referrals, including the reasonable grounds indicators to look for and the online referral process.
-*
-  - Tags: `first-responder-duties`, `referral-pathway`, `indicators-screening`, `competent-authority-nrm`
+  - Tags: `first-responder-duties`, `referral-pathway`, `competent-authority-nrm`
   - Entry: [`victim-identification/operational-guidance/uk-nrm-first-responder-guidance.md`](victim-identification/operational-guidance/uk-nrm-first-responder-guidance.md)
   - Source file: [`docs/victim-identification/operational-guidance/uk-nrm-first-responder-guidance.html`](docs/victim-identification/operational-guidance/uk-nrm-first-responder-guidance.html)
 
-- 🔓 **[Modern Slavery: Statutory Guidance for England and Wales](https://www.gov.uk/government/publications/modern-slavery-how-to-identify-and-support-victims/modern-slavery-statutory-guidance-for-england-and-wales-accessible-version)** (guideline-sop, 2024-11-01)
-  - *Comprehensive statutory guidance under s. 49 Modern Slavery Act 2015, covering the National Referral Mechanism (NRM) in detail. Sets out the duties of first responders, the reasonable-grounds and conclusive-grounds decision stages, victim identification indicators, referral pathways, and the reflection/recovery period. The primary operational document for anyone involved in identifying and referring potential victims in England/Wales.
+- 🔓 **[Fair Work Agency: Spot the Signs of Labour Exploitation](https://www.gov.uk/government/publications/spot-the-signs-of-labour-exploitation/spot-the-signs-of-labour-exploitation)** (factsheet, 2026-10-15)
+  - *Practical list of signs of labour exploitation and modern slavery at work, under six headings: appearance, restricted freedom, working conditions, finances, behaviour and accommodation. It advises contacting the Fair Work Agency before approaching a potential victim. It replaces the guide from the Gangmasters and Labour Abuse Authority, whose work passed to the Fair Work Agency in April 2026.
+*
+  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`
+  - Entry: [`victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.md`](victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.md)
+  - Source file: [`docs/victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.html`](docs/victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.html)
+
+- 🔓 **[Modern Slavery: Statutory Guidance for England and Wales, and Non-Statutory Guidance for Scotland and Northern Ireland (v4.9)](https://www.gov.uk/government/publications/modern-slavery-how-to-identify-and-support-victims)** (guideline-sop, 2026-10-15)
+  - *The main UK guidance on identifying and supporting victims, issued under section 49 of the Modern Slavery Act 2015. It covers indicators, first responders, referral, reasonable and conclusive grounds decisions, the recovery period of at least 30 days, and support. Decisions disqualifying people on public order grounds have been paused since 23 December 2025. It is updated often, so check for a newer version.
 *
   - Tags: `competent-authority-nrm`, `first-responder-duties`, `indicators-screening`, `referral-pathway`, `reflection-period-temporary-stay`
-  - Entry: [`victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance-2024.md`](victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance-2024.md)
-
-**UN**
-
-- 🔓 **[OHCHR Human Rights Indicators for Measuring Trafficking Responses (2014)](https://www.ohchr.org/en/instruments-and-mechanisms/human-rights-indicators)** (toolkit-manual, 2014)
-  - *Framework of structural, process, and outcome indicators for assessing the quality and human-rights compliance of national anti-trafficking responses. Includes specific indicators for measuring whether victim identification systems are accessible, non-discriminatory, and effective, enabling States to benchmark and improve their identification mechanisms.
-*
-  - Tags: `competent-authority-nrm`, `indicators-screening`, `assistance-entitlements`
-  - Entry: [`victim-identification/operational-guidance/un-ohchr-hr-indicators-trafficking-2014.md`](victim-identification/operational-guidance/un-ohchr-hr-indicators-trafficking-2014.md)
+  - Entry: [`victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.md`](victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.md)
+  - Source file: [`docs/victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.pdf`](docs/victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.pdf)
 
 **UNODC**
 
@@ -569,38 +571,39 @@
   - Entry: [`victim-identification/operational-guidance/unodc-manual-investigators-2009.md`](victim-identification/operational-guidance/unodc-manual-investigators-2009.md)
   - Source file: [`docs/victim-identification/operational-guidance/unodc-manual-investigators-2009.html`](docs/victim-identification/operational-guidance/unodc-manual-investigators-2009.html)
 
-- 🔓 **[UNODC First Aid Kit for Law Enforcement First Responders](https://www.unodc.org/unodc/en/human-trafficking/publications.html)** (toolkit-manual, unknown)
-  - *Pocket guide for frontline officers. Initial indicators, interview dos/don'ts, immediate victim safety, referral pathways. Designed for non-specialist officers.
+- 🔓 **[UNODC First Aid Kit for Use by Law Enforcement First Responders in Addressing Human Trafficking](https://www.unodc.org/documents/human-trafficking/First-Aid-Kit/First_Aid_Kit_-_Booklet_eng.pdf)** (toolkit-manual, 2011)
+  - *Pocket guide for frontline officers who may meet trafficking cases before specialists are involved. It covers spotting clues, crime scenes, first investigative steps, how victims may react, child victims, and what to do and avoid. It is not a substitute for specialist training.
 *
-  - Tags: `first-responder-duties`, `indicators-screening`, `interviewing-trauma-informed`
+  - Tags: `first-responder-duties`, `indicators-screening`, `interviewing-trauma-informed`, `crime-scene-evidence`, `child-victim-identification`
   - Entry: [`victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.md`](victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.md)
+  - Source file: [`docs/victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf`](docs/victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf)
 
 **US**
 
-- 🔓 **[DOL Wage and Hour Division Guidance on Identifying Trafficking in Labor Cases](https://www.dol.gov/agencies/oasp/resources/trafficking/whd)** (guideline-sop, 2015)
-  - *Guidance from the DOL Wage and Hour Division on identifying human trafficking during routine workplace investigations. WHD investigators are often the first federal agency to contact vulnerable workers; the guidance addresses labour trafficking indicators in high-risk industries, protocols for referring suspected trafficking victims, and the division's role in certifying U visa requests for qualifying criminal activities including forced labour and fraud in foreign labour contracting.
+- 🔓 **[Shared Hope International — Intervene Practitioner Guide and Intake Tool](https://store.sharedhope.org/product/intervene-identifying-and-responding-to-americas-prostituted-youth/)** (toolkit-manual, 2010)
+  - *Partly verified: checked against published extracts only. Practitioner guide and tiered intake tool for identifying children and young people exploited in sex trafficking, for police, child welfare, juvenile justice and service providers. First published in 2010 and since updated, it is sold by Shared Hope and not free to download.
 *
-  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`, `referral-pathway`
-  - Entry: [`victim-identification/operational-guidance/us-dol-forced-labour-indicators.md`](victim-identification/operational-guidance/us-dol-forced-labour-indicators.md)
+  - Tags: `indicators-screening`, `child-victim-identification`, `sex-trafficking-indicators`
+  - Entry: [`victim-identification/operational-guidance/us-shared-hope-intervene-tool.md`](victim-identification/operational-guidance/us-shared-hope-intervene-tool.md)
 
 - 🔓 **[HHS OTIP Adult Human Trafficking Screening Tool and Guide / Look-Beneath-the-Surface](https://www.acf.hhs.gov/otip/toolkit/adult-human-trafficking-screening-tool-and-guide)** (toolkit-manual, 2018)
-  - *Survivor-centred, trauma-informed screening tool developed by HHS OTIP for use by healthcare, behavioural health, and social services professionals to assess patients or clients for trafficking victimisation or risk of trafficking. Part of the broader Look-Beneath-the-Surface public awareness campaign providing multilingual outreach materials and hotline information.
+  - *Partly verified: checked against published extracts only. Survivor-centred, trauma-informed tool and guide from the Office on Trafficking in Persons, for health, behavioural health and social work staff to screen adults for trafficking or the risk of it.
 *
   - Tags: `indicators-screening`, `interviewing-trauma-informed`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/us-hhs-otip-screening-tool.md`](victim-identification/operational-guidance/us-hhs-otip-screening-tool.md)
 
-- 🔓 **[DHS Blue Campaign: Human Trafficking Indicators](https://www.dhs.gov/blue-campaign/indicators-human-trafficking)** (factsheet, 2020)
+- 🔓 **[DHS Blue Campaign: Human Trafficking Indicators](https://www.dhs.gov/blue-campaign/indicators-human-trafficking)** (factsheet, 2025-11-18)
   - *DHS Blue Campaign indicator resource listing common signs of human trafficking for use by law enforcement, first responders, and the general public. Covers behavioural, physical, and situational indicators for both sex and labour trafficking, along with guidance on appropriate response and reporting pathways (federal law enforcement and the National Human Trafficking Hotline).
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `sex-trafficking-indicators`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.md`](victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.md)
   - Source file: [`docs/victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html`](docs/victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html)
 
-- 🔓 **[Shared Hope International — Intervene Practitioner Guide and Intake Tool](https://sharedhope.org/resources/)** (toolkit-manual, unknown)
-  - *Structured intake screening tool and practitioner guidance for improving identification and response to sex trafficking victims. For law enforcement, child welfare, juvenile justice, service providers.
+- 🔓 **[DOL Wage and Hour Division Guidance on Identifying Trafficking in Labor Cases](https://www.dol.gov/agencies/oasp/resources/trafficking/whd)** (guideline-sop, unknown)
+  - *Partly verified: checked against published extracts only. The Wage and Hour Division has no power to investigate trafficking itself, but its workplace inspectors are often the first federal officials to meet vulnerable workers and can spot and refer possible cases. It can also certify requests for U visas and, since 2015, T visas.
 *
-  - Tags: `indicators-screening`, `child-victim-identification`, `sex-trafficking-indicators`
-  - Entry: [`victim-identification/operational-guidance/us-shared-hope-intervene-tool.md`](victim-identification/operational-guidance/us-shared-hope-intervene-tool.md)
+  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`, `referral-pathway`
+  - Entry: [`victim-identification/operational-guidance/us-dol-forced-labour-indicators.md`](victim-identification/operational-guidance/us-dol-forced-labour-indicators.md)
 
 ### Policy Papers & Commentary
 
@@ -764,6 +767,13 @@
   - Source file: [`docs/victim-identification/policy-commentary/unodc-global-report-tip-2024.html`](docs/victim-identification/policy-commentary/unodc-global-report-tip-2024.html)
 
 **US**
+
+- 🔓 **[US Attorney General's Annual Report to Congress on Government Activities to Combat Trafficking in Persons, Fiscal Year 2015](https://www.justice.gov/humantrafficking/page/file/948601/download)** (report, 2016)
+  - *Annual report to Congress on what US federal agencies did against trafficking in fiscal year 2015, including benefits and services for victims, immigration relief, investigations, prosecutions and training. It is a historical record and does not give prosecutors guidance.
+*
+  - Tags: `transparency-reporting`, `assistance-entitlements`, `country-assessment`
+  - Entry: [`victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.md`](victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.md)
+  - Source file: [`docs/victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.pdf`](docs/victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.pdf)
 
 - 🔓 **[Polaris Project: The Typology of Modern Slavery (2017)](https://polarisproject.org/the-typology-of-modern-slavery/)** (report, 2017-03-29)
   - *Analysis of over 32,000 cases documented through the National Human Trafficking Hotline (2007–2016), defining 25 distinct types of human trafficking in the United States. Each type includes specific trafficker profiles, recruitment tactics, victim profiles, and methods of control, providing a granular identification framework that moves beyond broad sex/labour trafficking categories.
@@ -1292,19 +1302,19 @@
 
 **UK**
 
-- 🔓 **[CPS Guidance on Modern Slavery, Human Trafficking and Smuggling](https://www.cps.gov.uk/legal-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section-45)** (guideline-sop, 2024-01-01)
-  - *Comprehensive CPS prosecution guidance covering modern slavery and trafficking offences, the s. 45 statutory defence for victims, and prosecutorial obligations to identify potential trafficking victims before charging. Requires early investigative advice in all modern slavery cases and sets out the framework for distinguishing smuggling from trafficking.
+- 🔓 **[CPS Guidance: Modern Slavery and Human Trafficking - Offences and Defences, Including the Section 45 Defence](https://www.cps.gov.uk/prosecution-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section)** (guideline-sop, 2025-07-22)
+  - *The Crown Prosecution Service's main guidance on modern slavery cases, last updated on 22 July 2025. Part 1 covers the offences, case strategy, supporting victims and choosing charges. Part 2 covers suspects who may themselves be victims, the National Referral Mechanism, the section 45 defence, duress and abuse of process.
 *
   - Tags: `non-punishment-link`, `indicators-screening`, `first-responder-duties`, `referral-pathway`, `statutory-defence-s45`
   - Entry: [`prosecution/prosecution-procedure/uk-cps-modern-slavery-guidance.md`](prosecution/prosecution-procedure/uk-cps-modern-slavery-guidance.md)
   - Source file: [`docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html`](docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html)
 
-- 🔓 **[CPS Legal Guidance: Non-Prosecution of Victims of Trafficking](https://www.cps.gov.uk/legal-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section-45)** (practice-direction, 2024-01-01)
-  - *CPS practice guidance implementing the non-punishment principle for trafficking victims. Directs prosecutors to identify potential trafficking victims before making prosecution decisions, applying public interest considerations and the s. 45 defence. Requires that where a credible defence of trafficking-compelled offending exists, the case should not be charged or should be discontinued.
+- 🔓 **[CPS Guidance: Non-Prosecution of Victims (Part 2 of the Modern Slavery Guidance)](https://www.cps.gov.uk/prosecution-guidance/modern-slavery-and-human-trafficking-offences-and-defences-including-section)** (practice-direction, 2025-07-22)
+  - *Part 2 of the CPS modern slavery guidance, on suspects who may be victims. Prosecutors follow a four-stage approach covering whether the person is a victim, whether they have a defence such as duress or section 45, and whether a prosecution is in the public interest. The Crime and Policing Act 2026 has since added to the list of offences excluded from section 45, so check Schedule 4 to the 2015 Act.
 *
-  - Tags: `non-punishment-link`, `indicators-screening`, `interviewing-trauma-informed`, `statutory-defence-s45`, `victimless-prosecution`
+  - Tags: `non-punishment-link`, `statutory-defence-s45`, `abuse-of-process`, `indicators-screening`
   - Entry: [`prosecution/prosecution-procedure/uk-cps-non-prosecution-victims.md`](prosecution/prosecution-procedure/uk-cps-non-prosecution-victims.md)
-  - Source file: [`docs/victim-identification/prosecution-procedure/uk-cps-non-prosecution-victims.html`](docs/victim-identification/prosecution-procedure/uk-cps-non-prosecution-victims.html)
+  - Source file: [`docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html`](docs/victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html)
 
 ### Operational Guidance
 
@@ -1319,34 +1329,43 @@
 
 **CA**
 
-- 🔓 **[Canada Department of Justice: Handbook for Criminal Justice Practitioners on Trafficking in Persons](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp-gdpjmtp/index.html)** (guideline-sop, 2015)
-  - *Canadian DOJ handbook for prosecutors, law enforcement, and other criminal justice practitioners on trafficking in persons. Covers the legal framework (Criminal Code and IRPA provisions), investigation techniques, prosecution strategies, victim considerations, and available sentences.
+- 🔓 **[Canada Department of Justice: Handbook for Criminal Justice Practitioners on Trafficking in Persons](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/index.html)** (guideline-sop, 2024)
+  - *Canadian handbook for police and prosecutors on trafficking cases, January 2024 edition, which replaces the archived 2015 version. It explains the offences element by element and gives guidance on interviewing victims, investigation, bail, testimonial aids, sentencing and victim services.
 *
-  - Tags: `element-act`, `element-means`, `victim-engagement-interview`
+  - Tags: `element-act`, `element-means`, `victim-engagement-interview`, `sentencing-principles`
   - Entry: [`prosecution/operational-guidance/ca-doj-handbook-tip.md`](prosecution/operational-guidance/ca-doj-handbook-tip.md)
+  - Source file: [`docs/prosecution/operational-guidance/ca-doj-handbook-tip.pdf`](docs/prosecution/operational-guidance/ca-doj-handbook-tip.pdf)
 
 **ILO**
 
-- 🔓 **[ILO Forced Labour and Human Trafficking: Casebook of Court Decisions (2009)](https://www.ilo.org/publications/forced-labour-and-human-trafficking-casebook-court-decisions)** (toolkit-manual, 2009)
-  - *120-page training manual for judges, prosecutors, legal practitioners. Examines forced labour and trafficking cases across international courts, regional courts, South Asia, Europe, Americas. Comparative law training resource.
+- 🔓 **[ILO Forced Labour and Human Trafficking: Casebook of Court Decisions (2009)](https://www.ilo.org/publications/forced-labour-and-human-trafficking-casebook-court-decisions)** (toolkit-manual, 2009-06-22)
+  - *First edition of the ILO casebook for judges, prosecutors and legal practitioners. It shows how courts in developing and industrialised countries have dealt with forced labour, bonded labour and trafficking, and used the ILO forced labour conventions. A second edition was published in 2026 and has its own entry.
 *
   - Tags: `element-act`, `element-means`, `element-purpose`, `evidence-corroboration`, `labour-exploitation-indicators`
   - Entry: [`prosecution/operational-guidance/ilo-forced-labour-casebook-2009.md`](prosecution/operational-guidance/ilo-forced-labour-casebook-2009.md)
 
+- 🔓 **[ILO Casebook of Court Decisions on Forced Labour (2nd ed., 2026)](https://www.ilo.org/sites/default/files/2026-10/Casebook_Court_of_Decision_on_Forced_Labour.pdf)** (toolkit-manual, 2026)
+  - *Second edition of the ILO casebook, built around 50 main cases from different regions and sectors. It explains the legal definition of forced labour, how courts use the ILO indicators, state responsibility, state-imposed forced labour, and newer laws such as import bans and supply chain duties.
+*
+  - Tags: `definition-scope`, `element-purpose`, `labour-exploitation-indicators`, `evidence-corroboration`, `supply-chain-due-diligence`
+  - Entry: [`prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md`](prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md)
+  - Source file: [`docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf`](docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf)
+
 **UNODC**
 
-- 🔓 **[UNODC Case Digest: Evidential Issues in Trafficking Cases](https://www.unodc.org/unodc/en/human-trafficking/publications.html)** (toolkit-manual, unknown)
-  - *Analysis of evidential issues from 135 cases across 31 jurisdictions. Covers: proving means element, establishing exploitation purpose, consent irrelevance, corroborating testimony, financial evidence, expert evidence on trauma.
+- 🔓 **[UNODC Case Digest: Evidential Issues in Trafficking in Persons Cases (2017)](https://www.unodc.org/documents/human-trafficking/2017/Case_Digest_Evidential_Issues_in_Trafficking.pdf)** (toolkit-manual, 2017)
+  - *Analysis of 135 cases from 31 jurisdictions on proving trafficking. It covers victim testimony and corroboration, cases with little or no victim testimony, other kinds of evidence, circumstances that strengthen or weaken a case, and hard issues such as consent and exploitation that never took place.
 *
   - Tags: `evidence-corroboration`, `element-means`, `element-purpose`, `consent-irrelevance`, `victimless-prosecution`
   - Entry: [`prosecution/operational-guidance/unodc-case-digest-evidential-issues.md`](prosecution/operational-guidance/unodc-case-digest-evidential-issues.md)
+  - Source file: [`docs/prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf`](docs/prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf)
 
 **US**
 
-- 🔓 **[DOJ Human Trafficking Prosecution Unit (HTPU) Resources](https://www.justice.gov/humantrafficking)** (guideline-sop, unknown)
-  - *DOJ's HTPU within the Civil Rights Division provides federal prosecution guidance, coordinates multi-district investigations, and publishes best practices. Works with FBI, HSI, and US Attorneys' offices.
+- 🔓 **[US Department of Justice: Human Trafficking Prosecution Unit (HTPU)](https://www.justice.gov/crt/human-trafficking-prosecution-unit-htpu)** (guideline-sop, unknown)
+  - *Partly verified: checked against published extracts only. This specialist unit was set up in 2007 in the Justice Department's Civil Rights Division and handles forced labour, transnational sex trafficking and sex trafficking of adults. It helps US Attorneys' Offices with charging, trials and victim support, while child sex trafficking within the United States goes to a different section.
 *
-  - Tags: `element-act`, `sentencing-penalty`, `evidence-corroboration`
+  - Tags: `multi-agency-cooperation`, `evidence-corroboration`
   - Entry: [`prosecution/operational-guidance/us-doj-htpu-resources.md`](prosecution/operational-guidance/us-doj-htpu-resources.md)
 
 ### Policy Papers & Commentary
@@ -1403,18 +1422,18 @@
 
 **ILO**
 
-- 🔓 **[ILO-IOE Combating Forced Labour: Handbook for Employers (3rd Ed, 2025)](https://www.ilo.org/publications/combating-forced-labour-handbook-employers-and-business-1)** (toolkit-manual, 2025)
-  - *Third edition (Nov 2025). Uses ILO 11 indicators to help businesses identify forced labour risks. Covers due diligence, remediation, multi-stakeholder collaboration. For management, HR, procurement, legal, compliance.
+- 🔓 **[ILO-IOE Combating Forced Labour: Handbook for Employers (3rd Ed, 2025)](https://www.ilo.org/publications/combating-forced-labour-handbook-employers-and-business-1)** (toolkit-manual, 2025-11-26)
+  - *Third edition of the ILO and International Organisation of Employers handbook, helping companies find, prevent and reduce forced labour risks in their operations and supply chains. It offers due diligence tools built on the ILO's 11 indicators of forced labour.
 *
   - Tags: `supply-chain-due-diligence`, `labour-exploitation-indicators`, `indicators-screening`
   - Entry: [`investigations/operational-guidance/ilo-ioe-employers-handbook-3rd-ed-2025.md`](investigations/operational-guidance/ilo-ioe-employers-handbook-3rd-ed-2025.md)
 
 **UK**
 
-- 🔓 **[College of Policing: Modern Slavery Investigation Guidance](https://www.college.police.uk/guidance/modern-slavery)** (guideline-sop, unknown)
-  - *Operational guidance for UK police. Covers initial response, victim engagement, evidence gathering, financial investigation, organised crime approaches, and international cooperation.
+- 🔓 **[College of Policing: Modern Slavery and Human Trafficking (Authorised Professional Practice)](https://www.college.police.uk/app/major-investigation-and-public-protection/modern-slavery/modern-slavery-investigation)** (guideline-sop, 2026-02-11)
+  - *Partly verified: checked against the College's published page summaries, because its site blocks automated reading. National police guidance on modern slavery, updated on 11 February 2026. It covers the legal framework, identifying victims, keeping them safe, investigation and supervision, partnership working, and workforce, with separate pages for frontline officers, investigators and senior leaders.
 *
-  - Tags: `proactive-intelligence`, `financial-investigation`, `victim-engagement-interview`, `multi-agency-cooperation`
+  - Tags: `victim-engagement-interview`, `multi-agency-cooperation`, `first-responder-duties`
   - Entry: [`investigations/operational-guidance/uk-college-of-policing-modern-slavery.md`](investigations/operational-guidance/uk-college-of-policing-modern-slavery.md)
 
 ### Policy Papers & Commentary
@@ -1554,8 +1573,8 @@
 
 **UK**
 
-- 🔓 **[Criminal Injuries Compensation Authority (CICA) — Application Guidance for Trafficking Victims](https://www.gov.uk/guidance/criminal-injuries-compensation-a-guide)** (guideline-sop, 2019)
-  - *Guidance on how victims of modern slavery and trafficking can apply to the CICA scheme. Covers eligibility criteria (crime of violence requirement), time limits, evidence needed, and how trafficking-specific factors (e.g., delayed reporting, immigration status) are treated in claims.
+- 🔓 **[Criminal Injuries Compensation: A Guide (CICA)](https://www.gov.uk/guidance/criminal-injuries-compensation-a-guide)** (guideline-sop, 2026-11-04)
+  - *The Criminal Injuries Compensation Authority's general guide to claiming under its scheme. It does not mention trafficking, so victims must meet the ordinary rules: a crime of violence, reported to the police, with a claim normally made within two years unless exceptional circumstances apply. The Home Office modern slavery statutory guidance (paragraphs 15.163 onwards) explains the scheme for trafficking victims.
 *
   - Tags: `compensation-fund`, `assistance-entitlements`
   - Entry: [`victim-compensation/operational-guidance/uk-cica-trafficking-victims.md`](victim-compensation/operational-guidance/uk-cica-trafficking-victims.md)
@@ -1599,7 +1618,7 @@
 
 **EU**
 
-- 🔓 **[Eurojust Report on Prosecuting THB for the Purpose of Labour Exploitation](https://www.eurojust.europa.eu/publication/prosecuting-thb-purpose-labour-exploitation)** (guideline-sop, 2015)
+- 🔓 **[Eurojust Report on Prosecuting THB for the Purpose of Labour Exploitation](https://www.eurojust.europa.eu/publication/prosecuting-thb-purpose-labour-exploitation)** (guideline-sop, 2015-12-01)
   - *Practical guidance for prosecutors and judicial authorities on investigating and prosecuting trafficking for labour exploitation. Analyses judgments and Eurojust casework to identify challenges in proving the labour exploitation element, and provides recommendations on victim identification, evidence gathering, and cross-border cooperation through Joint Investigation Teams.
 *
   - Tags: `labour-exploitation-indicators`, `cross-border-referral-return`, `indicators-screening`, `mutual-legal-assistance`, `joint-investigation-team`
@@ -1611,7 +1630,7 @@
 *
   - Tags: `cross-border-referral-return`, `indicators-screening`, `referral-pathway`, `mutual-legal-assistance`, `joint-investigation-team`
   - Entry: [`international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.md`](international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.md)
-  - Source file: [`docs/victim-identification/prosecution-procedure/eu-eurojust-thb-casework-report.html`](docs/victim-identification/prosecution-procedure/eu-eurojust-thb-casework-report.html)
+  - Source file: [`docs/international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf`](docs/international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf)
 
 ### Operational Guidance
 
@@ -1633,8 +1652,8 @@
 
 **EU**
 
-- 🔓 **[Eurojust — Joint Investigation Teams in Trafficking Cases](https://www.eurojust.europa.eu/crime-types/trafficking-human-beings)** (guideline-sop, unknown)
-  - *Eurojust facilitates judicial cooperation in cross-border trafficking: JIT formation, funding, European Arrest Warrants, European Investigation Orders. Practical model from UK-Slovakia cannabis/labour exploitation case.
+- 🔓 **[Eurojust: Trafficking in Human Beings (Role and Casework Page)](https://www.eurojust.europa.eu/crime-types-and-cases/crime-types/trafficking-human-beings)** (guideline-sop, unknown)
+  - *Eurojust's page on how it supports cross-border trafficking cases. It helps national authorities coordinate parallel investigations in the countries where victims are recruited, moved and exploited, supports joint investigation teams, and links to its trafficking report and focus group.
 *
   - Tags: `joint-investigation-team`, `mutual-legal-assistance`
   - Entry: [`international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md`](international-cooperation/operational-guidance/eu-eurojust-jits-trafficking.md)
@@ -1718,7 +1737,7 @@
 **UK**
 
 - 🔓 **[Sentencing Council: Modern Slavery, Human Trafficking and Slavery, Servitude and Forced or Compulsory Labour — Definitive Guideline (2021)](https://sentencingcouncil.org.uk/guidelines/slavery-servitude-and-forced-or-compulsory-labour-human-trafficking/)** (guideline-sop, 2021-10-01)
-  - *Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and starting points. Key resource for prosecutors and judges on sentencing modern slavery offences.
+  - *Definitive sentencing guideline for sections 1 and 2 of the Modern Slavery Act 2015 in England and Wales, in force since 1 October 2021. It sets culpability levels A to C and harm categories 1 to 4, with starting points of up to 14 years, and lists aggravating and mitigating factors. The Council last updated the page on 5 October 2026.
 *
   - Tags: `sentencing-guidelines`, `sentencing-principles`
   - Entry: [`sentencing/operational-guidance/uk-sentencing-council-msa-2021.md`](sentencing/operational-guidance/uk-sentencing-council-msa-2021.md)
@@ -1739,23 +1758,24 @@
 
 **UK**
 
-- 🔓 **[CPS Guidance on Special Measures](https://www.cps.gov.uk/legal-guidance/special-measures)** (guideline-sop, 2023)
-  - *CPS guidance for prosecutors on identifying eligible witnesses and applying for special measures under the YJCEA 1999. Covers assessment of vulnerability and intimidation, available measures, application procedure, and specific considerations for trafficking victims.
-*
-  - Tags: `special-measures`, `trauma-informed-approach`
-  - Entry: [`trauma-informed-courtroom-practice/operational-guidance/uk-cps-special-measures.md`](trauma-informed-courtroom-practice/operational-guidance/uk-cps-special-measures.md)
-
-- 🔓 **[Criminal Practice Directions 2023, Division 18E — Pre-Recorded Cross-Examination (Section 28)](https://www.judiciary.uk/guidance-and-resources/criminal-practice-directions/)** (practice-direction, 2023)
-  - *Practice directions governing the operation of s.28 YJCEA 1999 pre-recorded cross-examination for vulnerable witnesses. Sets out eligibility, procedure for ground rules hearings, recording requirements, and restrictions on questioning. Now rolled out to all Crown Courts.
-*
-  - Tags: `special-measures`, `judicial-directions`
-  - Entry: [`trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-18e.md`](trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-18e.md)
-
-- 🔓 **[Equal Treatment Bench Book (Judicial College)](https://www.judiciary.uk/guidance-and-resources/equal-treatment-bench-book/)** (guideline-sop, 2023-04-01)
-  - *Comprehensive guide for judges on ensuring fair treatment in court for persons with protected characteristics and vulnerabilities. Chapter on trafficking and modern slavery covers trauma responses, cultural factors, and practical adjustments. Chapter on vulnerable witnesses covers communication needs and intermediaries.
+- 🔓 **[Equal Treatment Bench Book (Judicial College)](https://www.judiciary.uk/about-the-judiciary/diversity/equal-treatment-bench-book/)** (guideline-sop, 2026)
+  - *Guide for judges on fair treatment in court. Chapter 7 is on modern slavery and explains legal protection for victims and why they are likely to be vulnerable witnesses. Chapter 2 covers children and vulnerable adults, including special measures and intermediaries. The current version is July 2024 with a February 2026 update.
 *
   - Tags: `judicial-directions`, `trauma-informed-approach`, `special-measures`
   - Entry: [`trauma-informed-courtroom-practice/operational-guidance/uk-equal-treatment-bench-book.md`](trauma-informed-courtroom-practice/operational-guidance/uk-equal-treatment-bench-book.md)
+
+- 🔓 **[Criminal Practice Directions 2023, Section 6.3 - Pre-Recorded Cross-Examination (Section 28)](https://www.gov.uk/guidance/criminal-procedure-rules-2025-and-criminal-practice-directions-2023)** (practice-direction, 2026-10-01)
+  - *Practice direction on pre-recorded cross-examination of vulnerable and intimidated witnesses under section 28 of the Youth Justice and Criminal Evidence Act 1999. It covers early identification of eligible witnesses, timetabling, ground rules hearings and recording. Section 6.1 covers vulnerable people in court and section 6.2 covers intermediaries. The saved copy is the October 2026 version.
+*
+  - Tags: `special-measures`, `judicial-directions`
+  - Entry: [`trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.md`](trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.md)
+  - Source file: [`docs/trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf`](docs/trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf)
+
+- 🔓 **[CPS Guidance on Special Measures](https://www.cps.gov.uk/legal-guidance/special-measures)** (guideline-sop, 2026-12-22)
+  - *CPS guidance on applying for special measures under the Youth Justice and Criminal Evidence Act 1999, last updated on 22 December 2026. Victims of an offence under section 1 or 2 of the Modern Slavery Act are eligible unless they choose otherwise, and pre-recorded cross-examination is available to them in all Crown Courts in England and Wales.
+*
+  - Tags: `special-measures`, `trauma-informed-approach`
+  - Entry: [`trauma-informed-courtroom-practice/operational-guidance/uk-cps-special-measures.md`](trauma-informed-courtroom-practice/operational-guidance/uk-cps-special-measures.md)
 
 ### Policy Papers & Commentary
 

@@ -1,4 +1,4 @@
-# OSCE Guide for Frontline Law Enforcement on Identification of Victims of Trafficking
+# OSCE: Trafficking in Human Beings - Identification of Potential and Presumed Victims. A Community Policing Approach (2011)
 
 | Field | Value |
 |---|---|
@@ -12,45 +12,50 @@
 
 ## Summary
 
-Practical identification guide for front-line police officers, enhancing skills to recognize victims of trafficking beyond sexual exploitation to include domestic servitude, labour exploitation in construction, agriculture, and garment industries. Integrates community policing approaches with anti-trafficking expertise to support proactive identification and appropriate initial response to potential trafficking victims encountered during routine policing.
+Police guide to identifying trafficking victims through community policing, published by the OSCE's Strategic Police Matters Unit in June 2011. It sets out identification principles and gives separate indicators for recruitment, exploitation and the period after exploitation ends.
 
 ## Key Provisions
 
-Identification indicators by exploitation type; Initial response procedures; Community policing integration
+Chapter II (principles), Chapter III (community policing approach), indicators for each phase (pages 55-83), Annexes I-II
 
 ## Tags
 
-`first-responder-duties` · `indicators-screening` · `labour-exploitation-indicators` · `sex-trafficking-indicators`
+`first-responder-duties` · `indicators-screening` · `labour-exploitation-indicators` · `data-protection-confidentiality`
 
 ## Source
 
-[View source document](https://www.osce.org/spmu/78845)
+[View source document](https://www.osce.org/files/f/documents/4/e/78849.pdf)
+
+**Local copy:** `docs/victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "OSCE Guide for Frontline Law Enforcement on Identification of Victims of Trafficking"
+title: "OSCE: Trafficking in Human Beings - Identification of Potential and Presumed Victims. A Community Policing Approach (2011)"
 jurisdiction: OSCE
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "OSCE"
 date_issued: 2011
 status: current
-source_url: "https://www.osce.org/spmu/78845"
+source_url: "https://www.osce.org/files/f/documents/4/e/78849.pdf"
 access: public
+local_file: "docs/victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf"
 
 summary: >
-  Practical identification guide for front-line police officers, enhancing skills to recognize victims of trafficking beyond sexual exploitation to include domestic servitude, labour exploitation in construction, agriculture, and garment industries.
-  Integrates community policing approaches with anti-trafficking expertise to support proactive identification and appropriate initial response to potential trafficking victims encountered during routine policing.
+  Police guide to identifying trafficking victims through community policing, published by
+  the OSCE's Strategic Police Matters Unit in June 2011. It sets out identification
+  principles and gives separate indicators for recruitment, exploitation and the period
+  after exploitation ends.
 
-key_pinpoint: "Identification indicators by exploitation type; Initial response procedures; Community policing integration"
+key_pinpoint: "Chapter II (principles), Chapter III (community policing approach), indicators for each phase (pages 55-83), Annexes I-II"
 
 tags:
   - first-responder-duties
   - indicators-screening
   - labour-exploitation-indicators
-  - sex-trafficking-indicators
+  - data-protection-confidentiality
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

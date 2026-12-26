@@ -6,7 +6,7 @@
 | **Bucket** | Prosecution & Procedure |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Eurojust |
-| **Date Issued** | 2015 |
+| **Date Issued** | 2015-12-01 |
 | **Status** | current |
 | **Access** | public |
 
@@ -33,7 +33,7 @@ jurisdiction: EU
 bucket: prosecution-procedure
 document_type: guideline-sop
 issuing_body: "Eurojust"
-date_issued: 2015
+date_issued: 2015-12-01
 status: current
 source_url: "https://www.eurojust.europa.eu/publication/prosecuting-thb-purpose-labour-exploitation"
 access: public
@@ -41,10 +41,10 @@ local_file: "docs/victim-identification/prosecution-procedure/eu-eurojust-prosec
 
 summary: >
   Practical guidance for prosecutors and judicial authorities on investigating and
-  prosecuting trafficking for labour exploitation. Analyses judgments and Eurojust casework
-  to identify challenges in proving the labour exploitation element, and provides
-  recommendations on victim identification, evidence gathering, and cross-border cooperation
-  through Joint Investigation Teams.
+  prosecuting trafficking for labour exploitation. Analyses judgments and Eurojust
+  casework to identify challenges in proving the labour exploitation element, and provides
+  recommendations on victim identification, evidence gathering, and cross-border
+  cooperation through Joint Investigation Teams.
 
 key_pinpoint: ""
 

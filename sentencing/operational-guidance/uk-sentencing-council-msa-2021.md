@@ -12,11 +12,11 @@
 
 ## Summary
 
-Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and starting points. Key resource for prosecutors and judges on sentencing modern slavery offences.
+Definitive sentencing guideline for sections 1 and 2 of the Modern Slavery Act 2015 in England and Wales, in force since 1 October 2021. It sets culpability levels A to C and harm categories 1 to 4, with starting points of up to 14 years, and lists aggravating and mitigating factors. The Council last updated the page on 5 October 2026.
 
 ## Key Provisions
 
-Step 1 (culpability categories), Step 2 (harm categories and starting points), aggravating factors (vulnerability of victims, financial gain)
+Step 1 (culpability A-C, harm categories 1-4), Step 2 (starting points, category ranges, aggravating and mitigating factors)
 
 ## Tags
 
@@ -43,12 +43,12 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  Definitive sentencing guideline for MSA 2015 offences in England and Wales. Sets out
-  culpability factors (A-C), harm categories (1-3), aggravating/mitigating factors, and
-  starting points. Key resource for prosecutors and judges on sentencing modern slavery
-  offences.
+  Definitive sentencing guideline for sections 1 and 2 of the Modern Slavery Act 2015 in
+  England and Wales, in force since 1 October 2021. It sets culpability levels A to C and
+  harm categories 1 to 4, with starting points of up to 14 years, and lists aggravating
+  and mitigating factors. The Council last updated the page on 5 October 2026.
 
-key_pinpoint: "Step 1 (culpability categories), Step 2 (harm categories and starting points), aggravating factors (vulnerability of victims, financial gain)"
+key_pinpoint: "Step 1 (culpability A-C, harm categories 1-4), Step 2 (starting points, category ranges, aggravating and mitigating factors)"
 
 tags:
   - sentencing-guidelines

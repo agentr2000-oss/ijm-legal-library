@@ -12,11 +12,11 @@
 
 ## Summary
 
-Survivor-centred, trauma-informed screening tool developed by HHS OTIP for use by healthcare, behavioural health, and social services professionals to assess patients or clients for trafficking victimisation or risk of trafficking. Part of the broader Look-Beneath-the-Surface public awareness campaign providing multilingual outreach materials and hotline information.
+Partly verified: checked against published extracts only. Survivor-centred, trauma-informed tool and guide from the Office on Trafficking in Persons, for health, behavioural health and social work staff to screen adults for trafficking or the risk of it.
 
 ## Key Provisions
 
-Screening questions and risk assessment framework; Look-Beneath-the-Surface outreach materials
+Screening tool; guidance on trauma-informed screening; considerations for agencies
 
 ## Tags
 
@@ -41,13 +41,12 @@ source_url: "https://www.acf.hhs.gov/otip/toolkit/adult-human-trafficking-screen
 access: public
 
 summary: >
-  Survivor-centred, trauma-informed screening tool developed by HHS OTIP for use by
-  healthcare, behavioural health, and social services professionals to assess patients or
-  clients for trafficking victimisation or risk of trafficking. Part of the broader
-  Look-Beneath-the-Surface public awareness campaign providing multilingual outreach
-  materials and hotline information.
+  Partly verified: checked against published extracts only. Survivor-centred,
+  trauma-informed tool and guide from the Office on Trafficking in Persons, for health,
+  behavioural health and social work staff to screen adults for trafficking or the risk of
+  it.
 
-key_pinpoint: "Screening questions and risk assessment framework; Look-Beneath-the-Surface outreach materials"
+key_pinpoint: "Screening tool; guidance on trauma-informed screening; considerations for agencies"
 
 tags:
   - indicators-screening

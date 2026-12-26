@@ -12,7 +12,11 @@
 
 ## Summary
 
-Reference document providing indicative guidelines, checklists, and indicators to help border guards and consular staff identify potential trafficking victims at points of entry. Designed to improve early identification and ensure appropriate referral, drawing on existing handbooks and indicator-based screening methods developed under the EU anti-trafficking strategy.
+Partly verified: checked against published extracts only. Reference document from the European Commission to help border guards and consular staff identify possible trafficking victims. It covers identification, interviewing, referral and data collection.
+
+## Key Provisions
+
+Basic provisions on identification, interviewing, referral and data collection
 
 ## Tags
 
@@ -37,13 +41,12 @@ source_url: "https://ec.europa.eu/anti-trafficking/eu-policy/guidelines-identifi
 access: public
 
 summary: >
-  Reference document providing indicative guidelines, checklists, and indicators to help
-  border guards and consular staff identify potential trafficking victims at points of entry.
-  Designed to improve early identification and ensure appropriate referral, drawing on existing
-  handbooks and indicator-based screening methods developed under the EU anti-trafficking
-  strategy.
+  Partly verified: checked against published extracts only. Reference document from the
+  European Commission to help border guards and consular staff identify possible
+  trafficking victims. It covers identification, interviewing, referral and data
+  collection.
 
-key_pinpoint: ""
+key_pinpoint: "Basic provisions on identification, interviewing, referral and data collection"
 
 tags:
   - indicators-screening

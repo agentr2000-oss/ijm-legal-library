@@ -1,4 +1,4 @@
-# DOJ Human Trafficking Prosecution Unit (HTPU) Resources
+# US Department of Justice: Human Trafficking Prosecution Unit (HTPU)
 
 | Field | Value |
 |---|---|
@@ -12,42 +12,45 @@
 
 ## Summary
 
-DOJ's HTPU within the Civil Rights Division provides federal prosecution guidance, coordinates multi-district investigations, and publishes best practices. Works with FBI, HSI, and US Attorneys' offices.
+Partly verified: checked against published extracts only. This specialist unit was set up in 2007 in the Justice Department's Civil Rights Division and handles forced labour, transnational sex trafficking and sex trafficking of adults. It helps US Attorneys' Offices with charging, trials and victim support, while child sex trafficking within the United States goes to a different section.
 
 ## Key Provisions
 
-Prosecution of 18 USC §§1589–1592; coordination with FBI/HSI; restitution under §1593
+Role of the unit; Anti-Trafficking Coordination Team (ACTeam) initiative
 
 ## Tags
 
-`element-act` · `sentencing-penalty` · `evidence-corroboration`
+`multi-agency-cooperation` · `evidence-corroboration`
 
 ## Source
 
-[View source document](https://www.justice.gov/humantrafficking)
+[View source document](https://www.justice.gov/crt/human-trafficking-prosecution-unit-htpu)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "DOJ Human Trafficking Prosecution Unit (HTPU) Resources"
+title: "US Department of Justice: Human Trafficking Prosecution Unit (HTPU)"
 jurisdiction: US
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "US Department of Justice"
 date_issued: unknown
 status: current
-source_url: "https://www.justice.gov/humantrafficking"
+source_url: "https://www.justice.gov/crt/human-trafficking-prosecution-unit-htpu"
 access: public
 
 summary: >
-  DOJ's HTPU within the Civil Rights Division provides federal prosecution guidance, coordinates multi-district investigations, and publishes best practices. Works with FBI, HSI, and US Attorneys' offices.
+  Partly verified: checked against published extracts only. This specialist unit was set
+  up in 2007 in the Justice Department's Civil Rights Division and handles forced labour,
+  transnational sex trafficking and sex trafficking of adults. It helps US Attorneys'
+  Offices with charging, trials and victim support, while child sex trafficking within the
+  United States goes to a different section.
 
-key_pinpoint: "Prosecution of 18 USC §§1589–1592; coordination with FBI/HSI; restitution under §1593"
+key_pinpoint: "Role of the unit; Anti-Trafficking Coordination Team (ACTeam) initiative"
 
 tags:
-  - element-act
-  - sentencing-penalty
+  - multi-agency-cooperation
   - evidence-corroboration
 
 added_by: "Claude (import from resources.json)"

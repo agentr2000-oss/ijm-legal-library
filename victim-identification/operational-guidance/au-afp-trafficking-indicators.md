@@ -1,4 +1,4 @@
-# AFP Guide: Indicators of Human Trafficking and Slavery
+# AFP: Human Trafficking and Slavery - Indicators and Reporting
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Australian Federal Police |
-| **Date Issued** | 2020-01-01 |
+| **Date Issued** | unknown |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-The AFP's operational guidance on indicators of human trafficking and slavery, including the "Look a Little Deeper" awareness program designed to train law enforcement and front-line responders. The guide sets out general indicators (violence or threats, confiscation of identity documents, restricted movement, limited contact with family) and specific indicators for forced labour (no labour contract, no access to earnings, excessive work hours, unsuitable living conditions, inability to leave premises without escort). No single indicator is determinative; each case must be assessed holistically.
+Australian Federal Police page on human trafficking and slavery, with indicators developed by the UN Office on Drugs and Crime to help people spot and report suspicious activity. It lists general signs and signs for particular kinds of exploitation, and explains how to report and get support.
 
 ## Key Provisions
 
-AFP trafficking indicators checklist; Look a Little Deeper program materials
+Indicators of trafficking (general and by type of exploitation); reporting
 
 ## Tags
 
@@ -32,21 +32,24 @@ AFP trafficking indicators checklist; Look a Little Deeper program materials
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "AFP Guide: Indicators of Human Trafficking and Slavery"
+title: "AFP: Human Trafficking and Slavery - Indicators and Reporting"
 jurisdiction: AU
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Australian Federal Police"
-date_issued: 2020-01-01
+date_issued: unknown
 status: current
 source_url: "https://www.afp.gov.au/crimes/human-trafficking-and-people-smuggling/human-trafficking-and-slavery"
 access: public
 local_file: "docs/victim-identification/operational-guidance/au-afp-trafficking-indicators.html"
 
 summary: >
-  The AFP's operational guidance on indicators of human trafficking and slavery, including the "Look a Little Deeper" awareness program designed to train law enforcement and front-line responders. The guide sets out general indicators (violence or threats, confiscation of identity documents, restricted movement, limited contact with family) and specific indicators for forced labour (no labour contract, no access to earnings, excessive work hours, unsuitable living conditions, inability to leave premises without escort). No single indicator is determinative; each case must be assessed holistically.
+  Australian Federal Police page on human trafficking and slavery, with indicators
+  developed by the UN Office on Drugs and Crime to help people spot and report suspicious
+  activity. It lists general signs and signs for particular kinds of exploitation, and
+  explains how to report and get support.
 
-key_pinpoint: "AFP trafficking indicators checklist; Look a Little Deeper program materials"
+key_pinpoint: "Indicators of trafficking (general and by type of exploitation); reporting"
 
 tags:
   - indicators-screening

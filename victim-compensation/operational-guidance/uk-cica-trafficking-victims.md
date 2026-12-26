@@ -1,4 +1,4 @@
-# Criminal Injuries Compensation Authority (CICA) — Application Guidance for Trafficking Victims
+# Criminal Injuries Compensation: A Guide (CICA)
 
 | Field | Value |
 |---|---|
@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Criminal Injuries Compensation Authority |
-| **Date Issued** | 2019 |
+| **Date Issued** | 2026-11-04 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Guidance on how victims of modern slavery and trafficking can apply to the CICA scheme. Covers eligibility criteria (crime of violence requirement), time limits, evidence needed, and how trafficking-specific factors (e.g., delayed reporting, immigration status) are treated in claims.
+The Criminal Injuries Compensation Authority's general guide to claiming under its scheme. It does not mention trafficking, so victims must meet the ordinary rules: a crime of violence, reported to the police, with a claim normally made within two years unless exceptional circumstances apply. The Home Office modern slavery statutory guidance (paragraphs 15.163 onwards) explains the scheme for trafficking victims.
 
 ## Key Provisions
 
-Eligibility criteria for trafficking victims, time limit exceptions, evidence requirements
+Eligibility (crime of violence, reporting to the police), time limits for applying, applying on behalf of children
 
 ## Tags
 
@@ -30,31 +30,31 @@ Eligibility criteria for trafficking victims, time limit exceptions, evidence re
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Criminal Injuries Compensation Authority (CICA) — Application Guidance for Trafficking Victims"
+title: "Criminal Injuries Compensation: A Guide (CICA)"
 jurisdiction: UK
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Criminal Injuries Compensation Authority"
-date_issued: 2019
+date_issued: 2026-11-04
 status: current
 source_url: "https://www.gov.uk/guidance/criminal-injuries-compensation-a-guide"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  Guidance on how victims of modern slavery and trafficking can apply to the CICA scheme.
-  Covers eligibility criteria (crime of violence requirement), time limits, evidence needed,
-  and how trafficking-specific factors (e.g., delayed reporting, immigration status) are
-  treated in claims.
+  The Criminal Injuries Compensation Authority's general guide to claiming under its
+  scheme. It does not mention trafficking, so victims must meet the ordinary rules: a
+  crime of violence, reported to the police, with a claim normally made within two years
+  unless exceptional circumstances apply. The Home Office modern slavery statutory
+  guidance (paragraphs 15.163 onwards) explains the scheme for trafficking victims.
 
-key_pinpoint: "Eligibility criteria for trafficking victims, time limit exceptions, evidence requirements"
+key_pinpoint: "Eligibility (crime of violence, reporting to the police), time limits for applying, applying on behalf of children"
 
 tags:
   - compensation-fund
   - assistance-entitlements
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

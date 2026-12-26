@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Regional Support Office of the Bali Process (RSO) and NEXUS Institute |
-| **Date Issued** | 2021-05-01 |
+| **Date Issued** | 2021 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Practitioner-level guide offering detailed, actionable guidance on the identification of adult and child trafficking victims. Covers reactive and proactive identification approaches, common barriers, and good practices drawn from Bali Process member states. Designed for police, prosecutors, immigration officers, labour inspectors, healthcare workers, and social workers engaged in frontline victim identification and referral.
+Practitioner guide by the NEXUS Institute and the Bali Process Regional Support Office on why trafficking victims are, and are not, identified. It draws on victims' own experiences and covers fear, trauma, language, bias, weak screening tools and practical barriers, with suggestions for better practice.
 
 ## Key Provisions
 
-Chapters on proactive identification, reactive identification, barriers to identification, and child-specific considerations
+Legal obligations; trafficking victim experiences of identification; structural and institutional challenges of victim identification
 
 ## Tags
 
@@ -37,21 +37,19 @@ jurisdiction: ASEAN
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Regional Support Office of the Bali Process (RSO) and NEXUS Institute"
-date_issued: 2021-05-01
+date_issued: 2021
 status: current
 source_url: "https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2023/09/22165510/PG-1-Trafficking-Victim-Identification-1.pdf"
 access: public
 local_file: "docs/victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf"
 
 summary: >
-  Practitioner-level guide offering detailed, actionable guidance on the
-  identification of adult and child trafficking victims. Covers reactive and
-  proactive identification approaches, common barriers, and good practices drawn
-  from Bali Process member states. Designed for police, prosecutors, immigration
-  officers, labour inspectors, healthcare workers, and social workers engaged in
-  frontline victim identification and referral.
+  Practitioner guide by the NEXUS Institute and the Bali Process Regional Support Office
+  on why trafficking victims are, and are not, identified. It draws on victims' own
+  experiences and covers fear, trauma, language, bias, weak screening tools and practical
+  barriers, with suggestions for better practice.
 
-key_pinpoint: "Chapters on proactive identification, reactive identification, barriers to identification, and child-specific considerations"
+key_pinpoint: "Legal obligations; trafficking victim experiences of identification; structural and institutional challenges of victim identification"
 
 tags:
   - indicators-screening

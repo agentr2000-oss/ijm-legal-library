@@ -1,4 +1,4 @@
-# Australian Red Cross: Support for Trafficked People Program — Casework and Service Delivery Guidelines
+# Australian Red Cross: Support for Trafficked People Program (STPP)
 
 | Field | Value |
 |---|---|
@@ -6,21 +6,21 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Guideline / SOP |
 | **Issuing Body** | Australian Red Cross |
-| **Date Issued** | 2020-01-01 |
+| **Date Issued** | 2025 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Operational guidelines for the Australian Red Cross's delivery of the Support for Trafficked People Program (STPP), funded by the Department of Social Services. The Red Cross provides person-centred, individual case management through a dedicated caseworker, including assistance with accommodation, medical treatment, counselling, legal and migration advice referrals, skills development, and social support. Dependent children of trafficked persons may receive assistance with childcare, schooling, and medical support. The guidelines reflect a trauma-informed approach to post-identification victim support delivery.
+Red Cross page on the government-funded support program it runs for people who have experienced modern slavery in Australia. Support lasts up to 120 days: 90 days of intensive support plus a 20-working-day transition, or longer during a criminal case. People can be referred by the Australian Federal Police or through the Additional Referral Pathway led by The Salvation Army. Forced marriage is now handled by a separate program.
 
 ## Key Provisions
 
-STPP casework guidelines; individual case management framework; contact: 1800 113 015 / national_stpp@redcross.org.au
+How we can help (length and type of support); Who can access the STPP (two referral routes)
 
 ## Tags
 
-`assistance-entitlements` · `referral-pathway` · `child-victim-identification`
+`assistance-entitlements` · `referral-pathway`
 
 ## Source
 
@@ -32,26 +32,30 @@ STPP casework guidelines; individual case management framework; contact: 1800 11
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Australian Red Cross: Support for Trafficked People Program — Casework and Service Delivery Guidelines"
+title: "Australian Red Cross: Support for Trafficked People Program (STPP)"
 jurisdiction: AU
 bucket: operational-guidance
 document_type: guideline-sop
 issuing_body: "Australian Red Cross"
-date_issued: 2020-01-01
+date_issued: 2025
 status: current
 source_url: "https://www.redcross.org.au/migration/support-for-trafficked-people/"
 access: public
 local_file: "docs/victim-identification/operational-guidance/au-red-cross-support-guidelines.html"
 
 summary: >
-  Operational guidelines for the Australian Red Cross's delivery of the Support for Trafficked People Program (STPP), funded by the Department of Social Services. The Red Cross provides person-centred, individual case management through a dedicated caseworker, including assistance with accommodation, medical treatment, counselling, legal and migration advice referrals, skills development, and social support. Dependent children of trafficked persons may receive assistance with childcare, schooling, and medical support. The guidelines reflect a trauma-informed approach to post-identification victim support delivery.
+  Red Cross page on the government-funded support program it runs for people who have
+  experienced modern slavery in Australia. Support lasts up to 120 days: 90 days of
+  intensive support plus a 20-working-day transition, or longer during a criminal case.
+  People can be referred by the Australian Federal Police or through the Additional
+  Referral Pathway led by The Salvation Army. Forced marriage is now handled by a separate
+  program.
 
-key_pinpoint: "STPP casework guidelines; individual case management framework; contact: 1800 113 015 / national_stpp@redcross.org.au"
+key_pinpoint: "How we can help (length and type of support); Who can access the STPP (two referral routes)"
 
 tags:
   - assistance-entitlements
   - referral-pathway
-  - child-victim-identification
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

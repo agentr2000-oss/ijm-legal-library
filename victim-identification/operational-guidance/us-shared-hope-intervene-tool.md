@@ -6,17 +6,17 @@
 | **Bucket** | Operational Guidance |
 | **Document Type** | Toolkit / Manual |
 | **Issuing Body** | Shared Hope International |
-| **Date Issued** | unknown |
+| **Date Issued** | 2010 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Structured intake screening tool and practitioner guidance for improving identification and response to sex trafficking victims. For law enforcement, child welfare, juvenile justice, service providers.
+Partly verified: checked against published extracts only. Practitioner guide and tiered intake tool for identifying children and young people exploited in sex trafficking, for police, child welfare, juvenile justice and service providers. First published in 2010 and since updated, it is sold by Shared Hope and not free to download.
 
 ## Key Provisions
 
-Screening questions; red flag indicators for DMST; response protocols
+Practitioner guide; tiered intake tool
 
 ## Tags
 
@@ -24,7 +24,7 @@ Screening questions; red flag indicators for DMST; response protocols
 
 ## Source
 
-[View source document](https://sharedhope.org/resources/)
+[View source document](https://store.sharedhope.org/product/intervene-identifying-and-responding-to-americas-prostituted-youth/)
 
 ---
 
@@ -35,15 +35,18 @@ jurisdiction: US
 bucket: operational-guidance
 document_type: toolkit-manual
 issuing_body: "Shared Hope International"
-date_issued: unknown
+date_issued: 2010
 status: current
-source_url: "https://sharedhope.org/resources/"
+source_url: "https://store.sharedhope.org/product/intervene-identifying-and-responding-to-americas-prostituted-youth/"
 access: public
 
 summary: >
-  Structured intake screening tool and practitioner guidance for improving identification and response to sex trafficking victims. For law enforcement, child welfare, juvenile justice, service providers.
+  Partly verified: checked against published extracts only. Practitioner guide and tiered
+  intake tool for identifying children and young people exploited in sex trafficking, for
+  police, child welfare, juvenile justice and service providers. First published in 2010
+  and since updated, it is sold by Shared Hope and not free to download.
 
-key_pinpoint: "Screening questions; red flag indicators for DMST; response protocols"
+key_pinpoint: "Practitioner guide; tiered intake tool"
 
 tags:
   - indicators-screening
