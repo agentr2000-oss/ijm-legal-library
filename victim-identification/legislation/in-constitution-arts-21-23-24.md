@@ -6,7 +6,7 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | Parliament of India |
-| **Date Issued** | unknown |
+| **Date Issued** | 1950-01-26 |
 | **Status** | current |
 | **Access** | public |
 
@@ -35,13 +35,15 @@ jurisdiction: IN
 bucket: legislation
 document_type: act-statute
 issuing_body: "Parliament of India"
-date_issued: unknown
+date_issued: 1950-01-26
 status: current
 source_url: "https://www.constitutionofindia.net/articles/article-23/"
 access: public
 
 summary: >
-  Article 23 directly prohibits trafficking in human beings and forced labour. Article 21 (right to life) interpreted expansively to include right to live with dignity. Article 24 prohibits child labour in hazardous occupations. Justiciable under Article 32.
+  Article 23 directly prohibits trafficking in human beings and forced labour. Article 21
+  (right to life) interpreted expansively to include right to live with dignity. Article
+  24 prohibits child labour in hazardous occupations. Justiciable under Article 32.
 
 key_pinpoint: "Art. 23(1): 'Traffic in human beings and begar and other similar forms of forced labour are prohibited'; Art. 21: right to minimum wages, shelter, clean water (Bandhua Mukti Morcha)"
 

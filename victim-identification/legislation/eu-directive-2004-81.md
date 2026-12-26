@@ -16,7 +16,7 @@ Establishes the conditions under which third-country national trafficking victim
 
 ## Key Provisions
 
-Art. 5 (informing the victim), Art. 6 (reflection period), Arts. 7–8 (residence permit conditions), Art. 9 (treatment pending issuance), Arts. 10–12 (access to assistance, medical treatment, education, employment)
+Art. 5 (informing the victim), Art. 6 (reflection period), Art. 7 (treatment before the permit), Art. 8 (issue and renewal of the permit), Art. 9 (treatment after the permit), Art. 10 (minors), Art. 11 (work and education), Art. 12 (programmes)
 
 ## Tags
 
@@ -45,12 +45,12 @@ local_file: "docs/victim-identification/legislation/eu-directive-2004-81.html"
 
 summary: >
   Establishes the conditions under which third-country national trafficking victims may be
-  granted a reflection period and a residence permit of limited duration. The reflection period
-  allows victims to recover and decide whether to cooperate with competent authorities.
-  Central to victim identification as it links immigration status to the identification and
-  protection process.
+  granted a reflection period and a residence permit of limited duration. The reflection
+  period allows victims to recover and decide whether to cooperate with competent
+  authorities. Central to victim identification as it links immigration status to the
+  identification and protection process.
 
-key_pinpoint: "Art. 5 (informing the victim), Art. 6 (reflection period), Arts. 7–8 (residence permit conditions), Art. 9 (treatment pending issuance), Arts. 10–12 (access to assistance, medical treatment, education, employment)"
+key_pinpoint: "Art. 5 (informing the victim), Art. 6 (reflection period), Art. 7 (treatment before the permit), Art. 8 (issue and renewal of the permit), Art. 9 (treatment after the permit), Art. 10 (minors), Art. 11 (work and education), Art. 12 (programmes)"
 
 tags:
   - reflection-period-temporary-stay

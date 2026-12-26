@@ -12,7 +12,7 @@
 
 ## Summary
 
-The Migration Act 1958 and associated Migration Regulations 1994 establish the Bridging Visa F (Class WF, Subclass 060) as the visa pathway for persons identified as victims of trafficking, slavery, or slavery-like practices. The visa enables identified victims who are unlawful non-citizens to remain lawfully in Australia while they access the Support for Trafficked People Program and, where applicable, assist with criminal investigations and prosecutions. This visa category is a critical interface between immigration enforcement and victim identification.
+The Migration Act 1958 and the Migration Regulations 1994 provide the Bridging F visa (Subclass 060), which lets people identified as suspected victims of trafficking, slavery or slavery-like practices stay lawfully in Australia for a set period. The visa depends on a police assessment that the person is a suspected victim and on suitable arrangements for their care and safety, so it links immigration control to victim identification.
 
 ## Key Provisions
 
@@ -44,7 +44,12 @@ access: public
 local_file: "docs/victim-identification/legislation/au-migration-act-bridging-visa-f.html"
 
 summary: >
-  The Migration Act 1958 and associated Migration Regulations 1994 establish the Bridging Visa F (Class WF, Subclass 060) as the visa pathway for persons identified as victims of trafficking, slavery, or slavery-like practices. The visa enables identified victims who are unlawful non-citizens to remain lawfully in Australia while they access the Support for Trafficked People Program and, where applicable, assist with criminal investigations and prosecutions. This visa category is a critical interface between immigration enforcement and victim identification.
+  The Migration Act 1958 and the Migration Regulations 1994 provide the Bridging F visa
+  (Subclass 060), which lets people identified as suspected victims of trafficking,
+  slavery or slavery-like practices stay lawfully in Australia for a set period. The visa
+  depends on a police assessment that the person is a suspected victim and on suitable
+  arrangements for their care and safety, so it links immigration control to victim
+  identification.
 
 key_pinpoint: "Migration Act 1958, s 73; Migration Regulations 1994, Schedule 1 Item 1306 (Class WF), Schedule 2 Subclass 060"
 

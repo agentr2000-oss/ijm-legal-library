@@ -1,4 +1,4 @@
-# ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children (2015-2020)
+# ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children
 
 | Field | Value |
 |---|---|
@@ -16,7 +16,7 @@ Regional action plan adopted alongside the ACTIP, setting out concrete measures 
 
 ## Key Provisions
 
-Section II (Protection of Victims), paras on victim identification and referral
+Section IV.B (Protection of Victims); also IV.A (prevention), IV.C (law enforcement), IV.D (cooperation)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Section II (Protection of Victims), paras on victim identification and referral
 
 ## Source
 
-[View source document](https://asean.org/wp-content/uploads/2021/01/ASEAN-Convention-Against-Trafficking-in-Persons-Especially-Women-and-Children-Plan.pdf)
+[View source document](https://asean.org/wp-content/uploads/2021/01/APA-FINAL.pdf)
 
 **Local copy:** `docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf`
 
@@ -32,26 +32,25 @@ Section II (Protection of Victims), paras on victim identification and referral
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children (2015-2020)"
+title: "ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children"
 jurisdiction: ASEAN
 bucket: global-regional
 document_type: declaration
 issuing_body: "ASEAN"
 date_issued: 2015-11-21
 status: current
-source_url: "https://asean.org/wp-content/uploads/2021/01/ASEAN-Convention-Against-Trafficking-in-Persons-Especially-Women-and-Children-Plan.pdf"
+source_url: "https://asean.org/wp-content/uploads/2021/01/APA-FINAL.pdf"
 access: public
 local_file: "docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf"
 
 summary: >
-  Regional action plan adopted alongside the ACTIP, setting out concrete measures
-  across four pillars: prevention, protection, law enforcement/prosecution, and
-  regional cooperation. Victim identification is a priority area under the
-  protection pillar, requiring member states to develop screening procedures,
-  train front-line responders, and establish referral mechanisms for identified
-  and presumed victims.
+  Regional action plan adopted alongside the ACTIP, setting out concrete measures across
+  four pillars: prevention, protection, law enforcement/prosecution, and regional
+  cooperation. Victim identification is a priority area under the protection pillar,
+  requiring member states to develop screening procedures, train front-line responders,
+  and establish referral mechanisms for identified and presumed victims.
 
-key_pinpoint: "Section II (Protection of Victims), paras on victim identification and referral"
+key_pinpoint: "Section IV.B (Protection of Victims); also IV.A (prevention), IV.C (law enforcement), IV.D (cooperation)"
 
 tags:
   - indicators-screening

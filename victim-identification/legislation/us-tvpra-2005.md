@@ -12,11 +12,11 @@
 
 ## Summary
 
-Added grant programs for state and local law enforcement training on victim identification and expanded extraterritorial jurisdiction over trafficking offences committed abroad by federal employees or contractors. Established pilot programme for services to juvenile trafficking victims.
+Extends US jurisdiction to trafficking offences committed abroad by people employed by or accompanying the federal government. It also creates a pilot programme of residential treatment facilities for juvenile victims in the United States, and grants for state and local police to investigate and prosecute trafficking.
 
 ## Key Provisions
 
-Pub. L. 109-164, §§ 102–204 (grant programs, extraterritorial jurisdiction, juvenile victims)
+Pub. L. 109-164, § 103 (jurisdiction over offences abroad), § 203 (juvenile victims), § 204 (state and local law enforcement grants)
 
 ## Tags
 
@@ -44,12 +44,12 @@ access: public
 local_file: "docs/victim-identification/legislation/us-tvpra-2005.html"
 
 summary: >
-  Added grant programs for state and local law enforcement training on victim identification
-  and expanded extraterritorial jurisdiction over trafficking offences committed abroad by
-  federal employees or contractors. Established pilot programme for services to juvenile
-  trafficking victims.
+  Extends US jurisdiction to trafficking offences committed abroad by people employed by
+  or accompanying the federal government. It also creates a pilot programme of residential
+  treatment facilities for juvenile victims in the United States, and grants for state and
+  local police to investigate and prosecute trafficking.
 
-key_pinpoint: "Pub. L. 109-164, §§ 102–204 (grant programs, extraterritorial jurisdiction, juvenile victims)"
+key_pinpoint: "Pub. L. 109-164, § 103 (jurisdiction over offences abroad), § 203 (juvenile victims), § 204 (state and local law enforcement grants)"
 
 tags:
   - first-responder-duties

@@ -12,15 +12,15 @@
 
 ## Summary
 
-Title XII of VAWA 2013 reauthorized the TVPA with expanded trafficking definitions, added an emergency victim assistance fund, and strengthened grant purpose areas to include sex trafficking. Clarified that victim services extend to trafficking victims who also experience domestic violence, sexual assault, or stalking.
+Title XII reauthorised the Trafficking Victims Protection Act. It made it an offence to take or hold another person's immigration documents in connection with certain offences (18 USC 1597), added fraud in foreign labour contracting to the RICO list, extended civil claims for child victims, and set up grants for child sex trafficking victims.
 
 ## Key Provisions
 
-Pub. L. 113-4, Title XII, §§ 1201–1252 (trafficking definitions, emergency assistance, grant programs)
+Pub. L. 113-4, § 1211 (criminal offences), § 1212 (civil remedies), § 1222 (foreign labour contracting fraud), § 1241 (child sex trafficking victims), §§ 1261-1263 (unaccompanied children)
 
 ## Tags
 
-`definition-scope` · `assistance-entitlements` · `sex-trafficking-indicators`
+`definition-scope` · `assistance-entitlements` · `sex-trafficking-indicators` · `civil-remedy`
 
 ## Source
 
@@ -44,17 +44,18 @@ access: public
 local_file: "docs/victim-identification/legislation/us-tvpra-2013.html"
 
 summary: >
-  Title XII of VAWA 2013 reauthorized the TVPA with expanded trafficking definitions, added
-  an emergency victim assistance fund, and strengthened grant purpose areas to include sex
-  trafficking. Clarified that victim services extend to trafficking victims who also experience
-  domestic violence, sexual assault, or stalking.
+  Title XII reauthorised the Trafficking Victims Protection Act. It made it an offence to
+  take or hold another person's immigration documents in connection with certain offences
+  (18 USC 1597), added fraud in foreign labour contracting to the RICO list, extended
+  civil claims for child victims, and set up grants for child sex trafficking victims.
 
-key_pinpoint: "Pub. L. 113-4, Title XII, §§ 1201–1252 (trafficking definitions, emergency assistance, grant programs)"
+key_pinpoint: "Pub. L. 113-4, § 1211 (criminal offences), § 1212 (civil remedies), § 1222 (foreign labour contracting fraud), § 1241 (child sex trafficking victims), §§ 1261-1263 (unaccompanied children)"
 
 tags:
   - definition-scope
   - assistance-entitlements
   - sex-trafficking-indicators
+  - civil-remedy
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

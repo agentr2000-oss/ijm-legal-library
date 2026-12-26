@@ -12,11 +12,11 @@
 
 ## Summary
 
-Core federal criminal provisions criminalising slavery, servitude, forced labour, deceptive recruiting, and trafficking in persons. Division 270 defines slavery and slavery-like offences including servitude and forced labour, while Division 271 addresses trafficking in persons, debt bondage, and organ trafficking. These provisions, significantly amended by the Crimes Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act 2013, establish the offence framework against which victim identification occurs in Australia.
+Core federal offences on slavery and trafficking. Division 270 covers slavery, servitude, forced labour, deceptive recruiting, forced marriage and debt bondage. Division 271 covers trafficking in persons, trafficking in children, organ trafficking and harbouring a victim. The Divisions were significantly amended by the Crimes Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act 2013.
 
 ## Key Provisions
 
-Criminal Code Act 1995, Schedule — The Criminal Code, Chapter 8, Part 7.4, Divisions 270–271
+s. 270.1 (slavery), s. 270.5 (servitude), s. 270.6A (forced labour), s. 270.7B (forced marriage), s. 270.7C (debt bondage), ss. 271.2-271.7 (trafficking), s. 271.7F (harbouring a victim)
 
 ## Tags
 
@@ -44,9 +44,14 @@ access: public
 local_file: "docs/victim-identification/legislation/au-criminal-code-div-270-271.html"
 
 summary: >
-  Core federal criminal provisions criminalising slavery, servitude, forced labour, deceptive recruiting, and trafficking in persons. Division 270 defines slavery and slavery-like offences including servitude and forced labour, while Division 271 addresses trafficking in persons, debt bondage, and organ trafficking. These provisions, significantly amended by the Crimes Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act 2013, establish the offence framework against which victim identification occurs in Australia.
+  Core federal offences on slavery and trafficking. Division 270 covers slavery,
+  servitude, forced labour, deceptive recruiting, forced marriage and debt bondage.
+  Division 271 covers trafficking in persons, trafficking in children, organ trafficking
+  and harbouring a victim. The Divisions were significantly amended by the Crimes
+  Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act
+  2013.
 
-key_pinpoint: "Criminal Code Act 1995, Schedule — The Criminal Code, Chapter 8, Part 7.4, Divisions 270–271"
+key_pinpoint: "s. 270.1 (slavery), s. 270.5 (servitude), s. 270.6A (forced labour), s. 270.7B (forced marriage), s. 270.7C (debt bondage), ss. 271.2-271.7 (trafficking), s. 271.7F (harbouring a victim)"
 
 tags:
   - definition-scope

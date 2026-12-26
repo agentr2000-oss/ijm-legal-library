@@ -12,11 +12,11 @@
 
 ## Summary
 
-Reforms the National Referral Mechanism process by introducing trafficking and slavery information notices, statutory time limits for conclusive grounds decisions, and a revised definition of victim status. Part 5 reshapes victim identification procedures, including the reasonable grounds threshold and disqualification criteria for certain individuals.
+Part 5 puts key parts of the National Referral Mechanism on a statutory footing: information notices with consequences for late disclosure, decisions on the balance of probabilities at the conclusive grounds stage, and a recovery period of 30 days or until the conclusive grounds decision, whichever is later. It also allows protection to be refused on public order or bad faith grounds, and sets when confirmed victims get support and leave to remain.
 
 ## Key Provisions
 
-ss. 57–62 (trafficking information notices, identification of potential victims, recovery periods, disqualification from protection)
+ss. 58-59 (information notices, late compliance), s. 60 (identification standard), ss. 61-62 (recovery period), s. 63 (disqualification), s. 64 (support), s. 65 (leave to remain), s. 68 (EU Trafficking Directive disapplied)
 
 ## Tags
 
@@ -44,12 +44,14 @@ access: public
 local_file: "docs/victim-identification/legislation/uk-nationality-borders-act-2022-pt5.html"
 
 summary: >
-  Reforms the National Referral Mechanism process by introducing trafficking and slavery
-  information notices, statutory time limits for conclusive grounds decisions, and a revised
-  definition of victim status. Part 5 reshapes victim identification procedures, including
-  the reasonable grounds threshold and disqualification criteria for certain individuals.
+  Part 5 puts key parts of the National Referral Mechanism on a statutory footing:
+  information notices with consequences for late disclosure, decisions on the balance of
+  probabilities at the conclusive grounds stage, and a recovery period of 30 days or until
+  the conclusive grounds decision, whichever is later. It also allows protection to be
+  refused on public order or bad faith grounds, and sets when confirmed victims get
+  support and leave to remain.
 
-key_pinpoint: "ss. 57–62 (trafficking information notices, identification of potential victims, recovery periods, disqualification from protection)"
+key_pinpoint: "ss. 58-59 (information notices, late compliance), s. 60 (identification standard), ss. 61-62 (recovery period), s. 63 (disqualification), s. 64 (support), s. 65 (leave to remain), s. 68 (EU Trafficking Directive disapplied)"
 
 tags:
   - competent-authority-nrm

@@ -16,7 +16,7 @@ The foundational Council of Europe treaty on combating human trafficking, establ
 
 ## Key Provisions
 
-Arts. 10–16 (identification, NRM, reflection period, assistance); Art. 26 (non-punishment)
+Art. 4 (definitions), Art. 10 (identification), Art. 12 (assistance), Art. 13 (recovery and reflection period), Art. 14 (residence permit), Art. 15 (compensation), Art. 16 (return), Art. 26 (non-punishment), Art. 28 (witness protection)
 
 ## Tags
 
@@ -24,9 +24,9 @@ Arts. 10–16 (identification, NRM, reflection period, assistance); Art. 26 (non
 
 ## Source
 
-[View source document](https://www.coe.int/en/web/conventions/full-list/-/conventions/treaty/197)
+[View source document](https://rm.coe.int/168008371d)
 
-**Local copy:** `docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.html`
+**Local copy:** `docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.pdf`
 
 ---
 
@@ -39,18 +39,19 @@ document_type: convention-treaty
 issuing_body: "Council of Europe"
 date_issued: 2005-05-16
 status: current
-source_url: "https://www.coe.int/en/web/conventions/full-list/-/conventions/treaty/197"
+source_url: "https://rm.coe.int/168008371d"
 access: public
-local_file: "docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.html"
+local_file: "docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.pdf"
 
 summary: >
   The foundational Council of Europe treaty on combating human trafficking, establishing
   the framework for victim identification (Art. 10), the National Referral Mechanism model
   (Art. 10), a minimum 30-day recovery and reflection period (Art. 13), residence permits
-  for victims (Art. 14), and the non-punishment principle (Art. 26). Articles 10-16 set out
-  detailed obligations on identification, assistance, and protection of trafficking victims.
+  for victims (Art. 14), and the non-punishment principle (Art. 26). Articles 10-16 set
+  out detailed obligations on identification, assistance, and protection of trafficking
+  victims.
 
-key_pinpoint: "Arts. 10–16 (identification, NRM, reflection period, assistance); Art. 26 (non-punishment)"
+key_pinpoint: "Art. 4 (definitions), Art. 10 (identification), Art. 12 (assistance), Art. 13 (recovery and reflection period), Art. 14 (residence permit), Art. 15 (compensation), Art. 16 (return), Art. 26 (non-punishment), Art. 28 (witness protection)"
 
 tags:
   - competent-authority-nrm

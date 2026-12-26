@@ -12,15 +12,15 @@
 
 ## Summary
 
-EU directive requiring Member States to ensure that compensation is available to victims of violent intentional crime committed in their territory, including trafficking victims. Establishes a system of cooperation between Member States for cross-border compensation claims.
+Requires every Member State to have a national scheme giving fair and appropriate compensation to victims of violent intentional crime committed in its territory. A victim from another Member State can apply through an authority in the country where they live, and the state where the crime happened pays.
 
 ## Key Provisions
 
-Art. 1 (right to compensation), Art. 12 (cross-border cooperation), Art. 2 (national compensation schemes)
+Art. 1 (right to apply in the Member State of residence), Art. 2 (which state pays), Art. 12 (national compensation schemes)
 
 ## Tags
 
-`compensation-fund` · `civil-remedy`
+`compensation-fund`
 
 ## Source
 
@@ -39,21 +39,20 @@ date_issued: 2004-04-29
 status: current
 source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32004L0080"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  EU directive requiring Member States to ensure that compensation is available to victims of
-  violent intentional crime committed in their territory, including trafficking victims.
-  Establishes a system of cooperation between Member States for cross-border compensation claims.
+  Requires every Member State to have a national scheme giving fair and appropriate
+  compensation to victims of violent intentional crime committed in its territory. A
+  victim from another Member State can apply through an authority in the country where
+  they live, and the state where the crime happened pays.
 
-key_pinpoint: "Art. 1 (right to compensation), Art. 12 (cross-border cooperation), Art. 2 (national compensation schemes)"
+key_pinpoint: "Art. 1 (right to apply in the Member State of residence), Art. 2 (which state pays), Art. 12 (national compensation schemes)"
 
 tags:
   - compensation-fund
-  - civil-remedy
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

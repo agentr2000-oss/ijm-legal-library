@@ -6,17 +6,17 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | US Congress |
-| **Date Issued** | 2015 |
+| **Date Issued** | 2015-05-29 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Adds 'patronizes' and 'solicits' to §1591(a) to target buyers of sex trafficking victims. Creates the Domestic Trafficking Victims' Fund. Amends CAPTA to include trafficking as child abuse. Clarifies that no proof of knowledge of minority needed when reckless disregard shown.
+Adds 'patronizes' and 'solicits' to 18 USC 1591 so that buyers of sex from trafficking victims are covered, and lets reckless disregard of a victim's age be enough. It also creates the Domestic Trafficking Victims' Fund, requires states to identify child sex trafficking victims in their child protection systems, and gives child victims longer to bring civil claims.
 
 ## Key Provisions
 
-Pub. L. 114-22 — Sections on buyer accountability and victim fund creation
+Pub. L. 114-22, § 101 (victims' fund), § 108 (buyers), § 120 (time limit for child victims' civil claims), § 802 (child protection systems)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Pub. L. 114-22 — Sections on buyer accountability and victim fund creation
 
 ## Source
 
-[View source document](https://www.congress.gov/bill/114th-congress/senate-bill/178)
+[View source document](https://www.govinfo.gov/content/pkg/PLAW-114publ22/html/PLAW-114publ22.htm)
 
 ---
 
@@ -35,15 +35,19 @@ jurisdiction: US
 bucket: legislation
 document_type: act-statute
 issuing_body: "US Congress"
-date_issued: 2015
+date_issued: 2015-05-29
 status: current
-source_url: "https://www.congress.gov/bill/114th-congress/senate-bill/178"
+source_url: "https://www.govinfo.gov/content/pkg/PLAW-114publ22/html/PLAW-114publ22.htm"
 access: public
 
 summary: >
-  Adds 'patronizes' and 'solicits' to §1591(a) to target buyers of sex trafficking victims. Creates the Domestic Trafficking Victims' Fund. Amends CAPTA to include trafficking as child abuse. Clarifies that no proof of knowledge of minority needed when reckless disregard shown.
+  Adds 'patronizes' and 'solicits' to 18 USC 1591 so that buyers of sex from trafficking
+  victims are covered, and lets reckless disregard of a victim's age be enough. It also
+  creates the Domestic Trafficking Victims' Fund, requires states to identify child sex
+  trafficking victims in their child protection systems, and gives child victims longer to
+  bring civil claims.
 
-key_pinpoint: "Pub. L. 114-22 — Sections on buyer accountability and victim fund creation"
+key_pinpoint: "Pub. L. 114-22, § 101 (victims' fund), § 108 (buyers), § 120 (time limit for child victims' civil claims), § 802 (child protection systems)"
 
 tags:
   - definition-scope

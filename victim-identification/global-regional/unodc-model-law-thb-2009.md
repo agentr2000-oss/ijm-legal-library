@@ -16,7 +16,7 @@ Model legislative provisions designed to assist States in drafting or amending n
 
 ## Key Provisions
 
-Chapter IV (Assistance and protection for victims); Chapter V (Immigration status and repatriation)
+Chapter V, Art. 10 (non-punishment of victims); Chapter VII, Arts. 18-29 (identification, assistance, protection and compensation); Chapter VIII, Arts. 30-34 (recovery period, residence, return)
 
 ## Tags
 
@@ -44,10 +44,12 @@ access: public
 local_file: "docs/victim-identification/global-regional/unodc-model-law-thb-2009.pdf"
 
 summary: >
-  Model legislative provisions designed to assist States in drafting or amending national trafficking laws consistent with the Palermo Protocol.
-  Includes detailed model provisions for victim identification procedures, assistance and protection of victims, and establishment of competent identification authorities.
+  Model legislative provisions designed to assist States in drafting or amending national
+  trafficking laws consistent with the Palermo Protocol. Includes detailed model
+  provisions for victim identification procedures, assistance and protection of victims,
+  and establishment of competent identification authorities.
 
-key_pinpoint: "Chapter IV (Assistance and protection for victims); Chapter V (Immigration status and repatriation)"
+key_pinpoint: "Chapter V, Art. 10 (non-punishment of victims); Chapter VII, Arts. 18-29 (identification, assistance, protection and compensation); Chapter VIII, Arts. 30-34 (recovery period, residence, return)"
 
 tags:
   - definition-scope

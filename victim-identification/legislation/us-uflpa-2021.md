@@ -6,17 +6,17 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | US Congress |
-| **Date Issued** | 2021 |
+| **Date Issued** | 2021-12-23 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Creates a rebuttable presumption that goods from Xinjiang are made with forced labor and barred under the Tariff Act §307. Requires importers to prove goods were not produced with forced labor to clear customs. CBP operational guidance published June 2022.
+Presumes that goods made wholly or partly in Xinjiang, or by a listed entity, involve forced labour and cannot be imported into the United States under section 307 of the Tariff Act of 1930. An importer can overcome this only with clear and convincing evidence. The presumption has applied since 21 June 2022, and CBP published guidance for importers on 13 June 2022.
 
 ## Key Provisions
 
-§3 (rebuttable presumption); CBP Operational Guidance for Importers (Pub. No. 1793-0522)
+Pub. L. 117-78, § 3 (presumption), § 3(b) (exceptions); CBP Operational Guidance for Importers (Pub. No. 1793-0522)
 
 ## Tags
 
@@ -35,15 +35,19 @@ jurisdiction: US
 bucket: legislation
 document_type: act-statute
 issuing_body: "US Congress"
-date_issued: 2021
+date_issued: 2021-12-23
 status: current
 source_url: "https://www.cbp.gov/trade/forced-labor/UFLPA"
 access: public
 
 summary: >
-  Creates a rebuttable presumption that goods from Xinjiang are made with forced labor and barred under the Tariff Act §307. Requires importers to prove goods were not produced with forced labor to clear customs. CBP operational guidance published June 2022.
+  Presumes that goods made wholly or partly in Xinjiang, or by a listed entity, involve
+  forced labour and cannot be imported into the United States under section 307 of the
+  Tariff Act of 1930. An importer can overcome this only with clear and convincing
+  evidence. The presumption has applied since 21 June 2022, and CBP published guidance for
+  importers on 13 June 2022.
 
-key_pinpoint: "§3 (rebuttable presumption); CBP Operational Guidance for Importers (Pub. No. 1793-0522)"
+key_pinpoint: "Pub. L. 117-78, § 3 (presumption), § 3(b) (exceptions); CBP Operational Guidance for Importers (Pub. No. 1793-0522)"
 
 tags:
   - supply-chain-due-diligence

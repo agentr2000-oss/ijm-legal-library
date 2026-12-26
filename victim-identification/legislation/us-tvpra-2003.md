@@ -16,7 +16,7 @@ First reauthorization of the TVPA. Enhanced victim protections by expanding T vi
 
 ## Key Provisions
 
-Pub. L. 108-193, §§ 4–6 (civil action, T visa expansion, RICO predicate)
+Pub. L. 108-193, § 4(a)(4) (civil action, 18 USC 1595), § 4(b) (T visa changes), § 5(b) (RICO)
 
 ## Tags
 
@@ -46,10 +46,10 @@ local_file: "docs/victim-identification/legislation/us-tvpra-2003.html"
 summary: >
   First reauthorization of the TVPA. Enhanced victim protections by expanding T visa
   eligibility, added a civil cause of action allowing trafficking victims to sue their
-  traffickers in federal court, and designated human trafficking as a RICO predicate offence,
-  strengthening identification-to-prosecution pathways.
+  traffickers in federal court, and designated human trafficking as a RICO predicate
+  offence, strengthening identification-to-prosecution pathways.
 
-key_pinpoint: "Pub. L. 108-193, §§ 4–6 (civil action, T visa expansion, RICO predicate)"
+key_pinpoint: "Pub. L. 108-193, § 4(a)(4) (civil action, 18 USC 1595), § 4(b) (T visa changes), § 5(b) (RICO)"
 
 tags:
   - definition-scope

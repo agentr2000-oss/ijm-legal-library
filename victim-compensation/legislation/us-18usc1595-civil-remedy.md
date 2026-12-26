@@ -6,25 +6,25 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | US Congress |
-| **Date Issued** | 2003 |
+| **Date Issued** | 2003-12-19 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Federal civil remedy provision allowing trafficking victims to bring civil actions against their traffickers and any person or entity that knowingly benefited from trafficking. Provides for actual damages, punitive damages, and attorneys' fees. Also permits state attorneys general to bring civil actions.
+Lets trafficking victims sue their traffickers, and anyone who knowingly benefits from a venture they knew or should have known involved trafficking, for damages and reasonable attorneys' fees. Victims have 10 years to sue, or until 10 years after turning 18 if they were children at the time. State attorneys general can also sue over sex trafficking under section 1591.
 
 ## Key Provisions
 
-§ 1595(a) (private right of action), § 1595(d) (statute of limitations — 10 years), § 1595(a) (beneficiary liability standard)
+§ 1595(a) (right to sue, including those who benefit), § 1595(b) (civil case paused during criminal case), § 1595(c) (10-year limitation period), § 1595(d) (state attorneys general)
 
 ## Tags
 
-`civil-remedy` · `mandatory-restitution`
+`civil-remedy`
 
 ## Source
 
-[View source document](https://www.law.cornell.edu/uscode/text/18/1595)
+[View source document](https://www.govinfo.gov/content/pkg/USCODE-2023-title18/pdf/USCODE-2023-title18-partI-chap77-sec1595.pdf)
 
 ---
 
@@ -35,26 +35,25 @@ jurisdiction: US
 bucket: legislation
 document_type: act-statute
 issuing_body: "US Congress"
-date_issued: 2003
+date_issued: 2003-12-19
 status: current
-source_url: "https://www.law.cornell.edu/uscode/text/18/1595"
+source_url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/pdf/USCODE-2023-title18-partI-chap77-sec1595.pdf"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  Federal civil remedy provision allowing trafficking victims to bring civil actions against
-  their traffickers and any person or entity that knowingly benefited from trafficking.
-  Provides for actual damages, punitive damages, and attorneys' fees. Also permits state
-  attorneys general to bring civil actions.
+  Lets trafficking victims sue their traffickers, and anyone who knowingly benefits from a
+  venture they knew or should have known involved trafficking, for damages and reasonable
+  attorneys' fees. Victims have 10 years to sue, or until 10 years after turning 18 if
+  they were children at the time. State attorneys general can also sue over sex
+  trafficking under section 1591.
 
-key_pinpoint: "§ 1595(a) (private right of action), § 1595(d) (statute of limitations — 10 years), § 1595(a) (beneficiary liability standard)"
+key_pinpoint: "§ 1595(a) (right to sue, including those who benefit), § 1595(b) (civil case paused during criminal case), § 1595(c) (10-year limitation period), § 1595(d) (state attorneys general)"
 
 tags:
   - civil-remedy
-  - mandatory-restitution
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

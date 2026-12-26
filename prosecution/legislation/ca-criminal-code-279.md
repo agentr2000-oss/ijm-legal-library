@@ -12,19 +12,19 @@
 
 ## Summary
 
-Canadian criminal code provisions on trafficking in persons. S.279.01 criminalises trafficking (recruiting, transporting, harbouring, exercising control for exploitation) with maximum life imprisonment. S.279.04 defines exploitation as causing a person to provide labour or services through fear, deception, or abuse of power.
+Canada's Criminal Code trafficking offences. Trafficking carries up to life imprisonment where it involves kidnapping, aggravated assault, aggravated sexual assault or death, and up to 14 years otherwise. Exploitation means causing someone to provide labour or a service through conduct that could reasonably be expected to make them fear for their own safety or that of someone they know. A victim's consent is no defence.
 
 ## Key Provisions
 
-s.279.01 (trafficking offence), s.279.011 (trafficking of person under 18), s.279.02 (material benefit), s.279.04 (exploitation defined)
+s. 279.01 (trafficking), s. 279.011 (person under 18), s. 279.02 (material benefit), s. 279.03 (withholding documents), s. 279.04 (exploitation)
 
 ## Tags
 
-`definition-scope` · `element-act` · `element-means` · `element-purpose`
+`definition-scope` · `element-act` · `element-means` · `element-purpose` · `consent-irrelevance`
 
 ## Source
 
-[View source document](https://laws-lois.justice.gc.ca/eng/acts/c-46/page-65.html)
+[View source document](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.01.html)
 
 ---
 
@@ -37,23 +37,27 @@ document_type: act-statute
 issuing_body: "Parliament of Canada"
 date_issued: 2005-11-25
 status: current
-source_url: "https://laws-lois.justice.gc.ca/eng/acts/c-46/page-65.html"
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.01.html"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  Canadian criminal code provisions on trafficking in persons. S.279.01 criminalises trafficking (recruiting, transporting, harbouring, exercising control for exploitation) with maximum life imprisonment. S.279.04 defines exploitation as causing a person to provide labour or services through fear, deception, or abuse of power.
+  Canada's Criminal Code trafficking offences. Trafficking carries up to life imprisonment
+  where it involves kidnapping, aggravated assault, aggravated sexual assault or death,
+  and up to 14 years otherwise. Exploitation means causing someone to provide labour or a
+  service through conduct that could reasonably be expected to make them fear for their
+  own safety or that of someone they know. A victim's consent is no defence.
 
-key_pinpoint: "s.279.01 (trafficking offence), s.279.011 (trafficking of person under 18), s.279.02 (material benefit), s.279.04 (exploitation defined)"
+key_pinpoint: "s. 279.01 (trafficking), s. 279.011 (person under 18), s. 279.02 (material benefit), s. 279.03 (withholding documents), s. 279.04 (exploitation)"
 
 tags:
   - definition-scope
   - element-act
   - element-means
   - element-purpose
+  - consent-irrelevance
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

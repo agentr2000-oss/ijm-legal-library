@@ -12,7 +12,7 @@
 
 ## Summary
 
-Establishes minimum standards on the rights, support, and protection of victims of crime, including trafficking victims. Requires an individual assessment of victims to identify specific protection needs, and provides for the right to information, interpretation, support services, and participation in criminal proceedings. Particularly relevant for trafficking victims given their heightened vulnerability.
+Sets minimum standards on the rights, support and protection of victims of crime, including trafficking victims. It requires an individual assessment of each victim's protection needs and gives rights to information, interpretation, support and participation. It was amended by Directive (EU) 2026/1472 of 17 June 2026, which Member States must mostly put into national law by 2 July 2028.
 
 ## Key Provisions
 
@@ -44,11 +44,11 @@ access: public
 local_file: "docs/victim-identification/legislation/eu-directive-2012-29.html"
 
 summary: >
-  Establishes minimum standards on the rights, support, and protection of victims of crime,
-  including trafficking victims. Requires an individual assessment of victims to identify
-  specific protection needs, and provides for the right to information, interpretation, support
-  services, and participation in criminal proceedings. Particularly relevant for trafficking
-  victims given their heightened vulnerability.
+  Sets minimum standards on the rights, support and protection of victims of crime,
+  including trafficking victims. It requires an individual assessment of each victim's
+  protection needs and gives rights to information, interpretation, support and
+  participation. It was amended by Directive (EU) 2026/1472 of 17 June 2026, which Member
+  States must mostly put into national law by 2 July 2028.
 
 key_pinpoint: "Arts. 3–7 (right to information and interpretation), Art. 8 (right to access victim support services), Art. 22 (individual assessment to identify specific protection needs), Art. 23 (right to protection during criminal proceedings), Art. 24 (child victims)"
 

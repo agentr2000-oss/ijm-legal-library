@@ -12,11 +12,11 @@
 
 ## Summary
 
-Strengthened protections for child trafficking victims, including mandatory screening of unaccompanied children at the border for trafficking indicators. Required HHS custody and care for unaccompanied alien children and expanded protections against retaliation for domestic workers reporting trafficking.
+Strengthens protection for child victims: unaccompanied children from neighbouring countries must be screened for trafficking within 48 hours, and care of unaccompanied children sits with the Department of Health and Human Services. It also adds safeguards for domestic workers on A-3 and G-5 visas and requires an information pamphlet on workers' rights.
 
 ## Key Provisions
 
-Pub. L. 110-457, §§ 212–235 (child screening, unaccompanied minors, domestic worker protections)
+Pub. L. 110-457, §§ 202-203 (domestic workers), § 212 (interim assistance for children), § 222 (penalties and offences), § 235 (screening and care of unaccompanied children)
 
 ## Tags
 
@@ -44,12 +44,13 @@ access: public
 local_file: "docs/victim-identification/legislation/us-tvpra-2008.html"
 
 summary: >
-  Strengthened protections for child trafficking victims, including mandatory screening of
-  unaccompanied children at the border for trafficking indicators. Required HHS custody and
-  care for unaccompanied alien children and expanded protections against retaliation for
-  domestic workers reporting trafficking.
+  Strengthens protection for child victims: unaccompanied children from neighbouring
+  countries must be screened for trafficking within 48 hours, and care of unaccompanied
+  children sits with the Department of Health and Human Services. It also adds safeguards
+  for domestic workers on A-3 and G-5 visas and requires an information pamphlet on
+  workers' rights.
 
-key_pinpoint: "Pub. L. 110-457, §§ 212–235 (child screening, unaccompanied minors, domestic worker protections)"
+key_pinpoint: "Pub. L. 110-457, §§ 202-203 (domestic workers), § 212 (interim assistance for children), § 222 (penalties and offences), § 235 (screening and care of unaccompanied children)"
 
 tags:
   - child-victim-identification

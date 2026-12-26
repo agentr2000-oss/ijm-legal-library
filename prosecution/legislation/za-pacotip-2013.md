@@ -12,19 +12,21 @@
 
 ## Summary
 
-South Africa's comprehensive anti-trafficking legislation. Criminalises trafficking in persons with penalties up to life imprisonment. Addresses all forms of exploitation including forced labour, sexual exploitation, servitude, and organ removal. Includes provisions for victim identification, protection, and the role of social workers.
+South Africa's comprehensive anti-trafficking law, in force since 9 August 2015. Trafficking carries a fine of up to R100 million, up to life imprisonment, or both. The Act also covers debt bondage and the use of victims' services, sets procedures for reporting and identifying victims, restricts the prosecution of victims for offences committed as a direct result of being trafficked, and lets courts order compensation.
 
 ## Key Provisions
 
-s.4 (offence of trafficking), s.1 (definitions — exploitation), s.18-23 (victim identification and protection), s.13 (penalties)
+s. 1 (definitions), s. 4 (offence), s. 13 (penalties), ss. 18-19 (reporting and identifying victims), s. 22 (prosecution of victims), s. 29 (compensation)
 
 ## Tags
 
-`definition-scope` · `element-act` · `element-means` · `element-purpose`
+`element-act` · `element-means` · `element-purpose` · `non-punishment-link` · `assistance-entitlements`
 
 ## Source
 
 [View source document](https://www.gov.za/documents/prevention-and-combating-trafficking-persons-act)
+
+**Local copy:** `docs/prosecution/legislation/za-pacotip-2013.pdf`
 
 ---
 
@@ -39,21 +41,25 @@ date_issued: 2013-07-29
 status: current
 source_url: "https://www.gov.za/documents/prevention-and-combating-trafficking-persons-act"
 access: public
-
-local_file: ""
+local_file: "docs/prosecution/legislation/za-pacotip-2013.pdf"
 docs_url: ""
 
 summary: >
-  South Africa's comprehensive anti-trafficking legislation. Criminalises trafficking in persons with penalties up to life imprisonment. Addresses all forms of exploitation including forced labour, sexual exploitation, servitude, and organ removal. Includes provisions for victim identification, protection, and the role of social workers.
+  South Africa's comprehensive anti-trafficking law, in force since 9 August 2015.
+  Trafficking carries a fine of up to R100 million, up to life imprisonment, or both. The
+  Act also covers debt bondage and the use of victims' services, sets procedures for
+  reporting and identifying victims, restricts the prosecution of victims for offences
+  committed as a direct result of being trafficked, and lets courts order compensation.
 
-key_pinpoint: "s.4 (offence of trafficking), s.1 (definitions — exploitation), s.18-23 (victim identification and protection), s.13 (penalties)"
+key_pinpoint: "s. 1 (definitions), s. 4 (offence), s. 13 (penalties), ss. 18-19 (reporting and identifying victims), s. 22 (prosecution of victims), s. 29 (compensation)"
 
 tags:
-  - definition-scope
   - element-act
   - element-means
   - element-purpose
+  - non-punishment-link
+  - assistance-entitlements
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

@@ -12,19 +12,19 @@
 
 ## Summary
 
-Establishes mandatory modern slavery reporting obligations for entities with annual consolidated revenue exceeding AUD 100 million, requiring them to report on risks of modern slavery in their operations and supply chains and actions to address those risks. The Act defines modern slavery by reference to the Criminal Code divisions on slavery, trafficking, and slavery-like practices, providing a statutory identification framework. It also establishes the role of the Australian Anti-Slavery Commissioner and the Modern Slavery Statements Register as a public repository.
+Requires entities based or operating in Australia with annual consolidated revenue of more than 100 million Australian dollars to report each year on modern slavery risks in their operations and supply chains. It defines modern slavery by reference to the Criminal Code, the UN Trafficking Protocol and the worst forms of child labour. A 2024 amendment, in force in November 2024, created the Australian Anti-Slavery Commissioner.
 
 ## Key Provisions
 
-Sections 4 (definitions of modern slavery), 11–16 (reporting requirements), Part 3 (Anti-Slavery Commissioner)
+s. 4 (modern slavery), s. 5 (reporting entity), ss. 12-16 (statements), ss. 18-20 (public register), Part 3A, ss. 20A-20Y (Anti-Slavery Commissioner)
 
 ## Tags
 
-`definition-scope` · `labour-exploitation-indicators`
+`definition-scope` · `supply-chain-due-diligence` · `transparency-reporting`
 
 ## Source
 
-[View source document](https://www.legislation.gov.au/Details/C2018A00153)
+[View source document](https://www.legislation.gov.au/C2018A00153/latest/text)
 
 **Local copy:** `docs/victim-identification/legislation/au-modern-slavery-act-2018.html`
 
@@ -39,18 +39,23 @@ document_type: act-statute
 issuing_body: "Australian Parliament"
 date_issued: 2018-12-10
 status: current
-source_url: "https://www.legislation.gov.au/Details/C2018A00153"
+source_url: "https://www.legislation.gov.au/C2018A00153/latest/text"
 access: public
 local_file: "docs/victim-identification/legislation/au-modern-slavery-act-2018.html"
 
 summary: >
-  Establishes mandatory modern slavery reporting obligations for entities with annual consolidated revenue exceeding AUD 100 million, requiring them to report on risks of modern slavery in their operations and supply chains and actions to address those risks. The Act defines modern slavery by reference to the Criminal Code divisions on slavery, trafficking, and slavery-like practices, providing a statutory identification framework. It also establishes the role of the Australian Anti-Slavery Commissioner and the Modern Slavery Statements Register as a public repository.
+  Requires entities based or operating in Australia with annual consolidated revenue of
+  more than 100 million Australian dollars to report each year on modern slavery risks in
+  their operations and supply chains. It defines modern slavery by reference to the
+  Criminal Code, the UN Trafficking Protocol and the worst forms of child labour. A 2024
+  amendment, in force in November 2024, created the Australian Anti-Slavery Commissioner.
 
-key_pinpoint: "Sections 4 (definitions of modern slavery), 11–16 (reporting requirements), Part 3 (Anti-Slavery Commissioner)"
+key_pinpoint: "s. 4 (modern slavery), s. 5 (reporting entity), ss. 12-16 (statements), ss. 18-20 (public register), Part 3A, ss. 20A-20Y (Anti-Slavery Commissioner)"
 
 tags:
   - definition-scope
-  - labour-exploitation-indicators
+  - supply-chain-due-diligence
+  - transparency-reporting
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

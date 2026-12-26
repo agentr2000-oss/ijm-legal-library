@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 05:54:31*
+*Last run: 2026-12-26 06:58:34*
 
 | Entry | File | Size |
 |---|---|---|
@@ -18,7 +18,9 @@
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
 | `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
+| `prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf` | .pdf | 211 KB |
 | `prosecution/legislation/vn-law-53-2024-trafficking.pdf` | .pdf | 1212 KB |
+| `prosecution/legislation/za-pacotip-2013.pdf` | .pdf | 309 KB |
 | `prosecution/operational-guidance/asean-non-punishment-guideline-2025.pdf` | .pdf | 6972 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
@@ -33,16 +35,19 @@
 | `victim-identification/case-law/uk-r-v-ds-2020.html` | .html | 57 KB |
 | `victim-identification/case-law/uk-r-v-n-r-v-l-2012.html` | .html | 103 KB |
 | `victim-identification/case-law/uk-vcl-an-v-uk-2021.html` | .html | 280 KB |
+| `victim-identification/global-regional/asean-actip-2015.pdf` | .pdf | 928 KB |
+| `victim-identification/global-regional/asean-multi-sectoral-work-plan-tip-2023-2028.pdf` | .pdf | 686 KB |
 | `victim-identification/global-regional/asean-plan-of-action-2015.pdf` | .pdf | 76 KB |
-| `victim-identification/global-regional/echr-coe-convention-trafficking-2005.html` | .html | 85 KB |
+| `victim-identification/global-regional/echr-coe-convention-trafficking-2005.pdf` | .pdf | 196 KB |
 | `victim-identification/global-regional/global-bali-process-victim-protection-2015.html` | .html | 134 KB |
-| `victim-identification/global-regional/global-santa-marta-group-2014.html` | .html | 119 KB |
-| `victim-identification/global-regional/un-untoc-2000.html` | .html | 39 KB |
+| `victim-identification/global-regional/global-santa-marta-group-2014.pdf` | .pdf | 230 KB |
+| `victim-identification/global-regional/osce-action-plan-thb-2003.pdf` | .pdf | 85 KB |
+| `victim-identification/global-regional/un-untoc-2000.pdf` | .pdf | 399 KB |
 | `victim-identification/global-regional/unodc-model-law-thb-2009.pdf` | .pdf | 598 KB |
 | `victim-identification/journal-articles/uk-haughey-nrm-review-2016.pdf` | .pdf | 499 KB |
 | `victim-identification/legislation/au-criminal-code-div-270-271.html` | .html | 772 KB |
 | `victim-identification/legislation/au-migration-act-bridging-visa-f.html` | .html | 564 KB |
-| `victim-identification/legislation/au-modern-slavery-act-2018.html` | .html | 98 KB |
+| `victim-identification/legislation/au-modern-slavery-act-2018.html` | .html | 183 KB |
 | `victim-identification/legislation/eu-directive-2004-81.html` | .html | 57 KB |
 | `victim-identification/legislation/eu-directive-2011-36.html` | .html | 114 KB |
 | `victim-identification/legislation/eu-directive-2012-29.html` | .html | 184 KB |
@@ -52,7 +57,7 @@
 | `victim-identification/legislation/uk-illegal-migration-act-2023.html` | .html | 223 KB |
 | `victim-identification/legislation/uk-modern-slavery-act-2015.html` | .html | 78 KB |
 | `victim-identification/legislation/uk-nationality-borders-act-2022-pt5.html` | .html | 114 KB |
-| `victim-identification/legislation/us-18-usc-1589-1592.html` | .html | 32 KB |
+| `victim-identification/legislation/us-18-usc-1589-1592.pdf` | .pdf | 163 KB |
 | `victim-identification/legislation/us-tvpra-2003.html` | .html | 359 KB |
 | `victim-identification/legislation/us-tvpra-2005.html` | .html | 356 KB |
 | `victim-identification/legislation/us-tvpra-2008.html` | .html | 366 KB |

@@ -12,15 +12,15 @@
 
 ## Summary
 
-Amending directive strengthening the EU anti-trafficking framework. Adds forced marriage, illegal adoption, and forced surrogacy as forms of exploitation. Strengthens compensation provisions by requiring Member States to ensure trafficking victims have effective access to compensation, including from state funds.
+Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, makes it an offence to use services knowing they come from a trafficking victim, and requires formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026.
 
 ## Key Provisions
 
-Art. 1(7) (new Art. 17 — compensation), Art. 1(3) (expanded exploitation definitions), Art. 1(5) (demand reduction)
+Art. 1(1) (forms of exploitation), Art. 1(6) (non-punishment, Art. 8), Art. 1(9) (identification and referral, Art. 11), Art. 1(14) (compensation and prevention, Arts. 17-18), Art. 1(15) (knowing use of services, Art. 18a)
 
 ## Tags
 
-`compensation-fund` · `definition-scope` · `reparation-order`
+`definition-scope` · `compensation-fund` · `non-punishment-link` · `referral-pathway`
 
 ## Source
 
@@ -39,23 +39,24 @@ date_issued: 2024-06-13
 status: current
 source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L1712"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  Amending directive strengthening the EU anti-trafficking framework. Adds forced marriage,
-  illegal adoption, and forced surrogacy as forms of exploitation. Strengthens compensation
-  provisions by requiring Member States to ensure trafficking victims have effective access
-  to compensation, including from state funds.
+  Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and
+  illegal adoption to the forms of exploitation, makes it an offence to use services
+  knowing they come from a trafficking victim, and requires formal referral mechanisms.
+  Victims must have access to existing state compensation schemes, and Member States may
+  set up a victims fund. National laws were due by 15 July 2026.
 
-key_pinpoint: "Art. 1(7) (new Art. 17 — compensation), Art. 1(3) (expanded exploitation definitions), Art. 1(5) (demand reduction)"
+key_pinpoint: "Art. 1(1) (forms of exploitation), Art. 1(6) (non-punishment, Art. 8), Art. 1(9) (identification and referral, Art. 11), Art. 1(14) (compensation and prevention, Arts. 17-18), Art. 1(15) (knowing use of services, Art. 18a)"
 
 tags:
-  - compensation-fund
   - definition-scope
-  - reparation-order
+  - compensation-fund
+  - non-punishment-link
+  - referral-pathway
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```

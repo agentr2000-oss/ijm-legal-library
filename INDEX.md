@@ -42,29 +42,29 @@
 **AU**
 
 - 🔓 **[Migration Act 1958 (Cth) — Bridging Visa F (Subclass 060, Trafficking Victim)](https://www.legislation.gov.au/C1958A00062/latest/text)** (act-statute, 1958-10-01)
-  - *The Migration Act 1958 and associated Migration Regulations 1994 establish the Bridging Visa F (Class WF, Subclass 060) as the visa pathway for persons identified as victims of trafficking, slavery, or slavery-like practices. The visa enables identified victims who are unlawful non-citizens to remain lawfully in Australia while they access the Support for Trafficked People Program and, where applicable, assist with criminal investigations and prosecutions. This visa category is a critical interface between immigration enforcement and victim identification.
+  - *The Migration Act 1958 and the Migration Regulations 1994 provide the Bridging F visa (Subclass 060), which lets people identified as suspected victims of trafficking, slavery or slavery-like practices stay lawfully in Australia for a set period. The visa depends on a police assessment that the person is a suspected victim and on suitable arrangements for their care and safety, so it links immigration control to victim identification.
 *
   - Tags: `detention-immigration-interface`, `reflection-period-temporary-stay`, `assistance-entitlements`, `referral-pathway`
   - Entry: [`victim-identification/legislation/au-migration-act-bridging-visa-f.md`](victim-identification/legislation/au-migration-act-bridging-visa-f.md)
   - Source file: [`docs/victim-identification/legislation/au-migration-act-bridging-visa-f.html`](docs/victim-identification/legislation/au-migration-act-bridging-visa-f.html)
 
 - 🔓 **[Criminal Code Act 1995 (Cth) — Division 270 (Slavery) & Division 271 (Trafficking in Persons)](https://www.legislation.gov.au/C2004A04868/latest/text)** (act-statute, 1995-03-15)
-  - *Core federal criminal provisions criminalising slavery, servitude, forced labour, deceptive recruiting, and trafficking in persons. Division 270 defines slavery and slavery-like offences including servitude and forced labour, while Division 271 addresses trafficking in persons, debt bondage, and organ trafficking. These provisions, significantly amended by the Crimes Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act 2013, establish the offence framework against which victim identification occurs in Australia.
+  - *Core federal offences on slavery and trafficking. Division 270 covers slavery, servitude, forced labour, deceptive recruiting, forced marriage and debt bondage. Division 271 covers trafficking in persons, trafficking in children, organ trafficking and harbouring a victim. The Divisions were significantly amended by the Crimes Legislation Amendment (Slavery, Slavery-like Conditions and People Trafficking) Act 2013.
 *
   - Tags: `definition-scope`, `labour-exploitation-indicators`, `sex-trafficking-indicators`, `first-responder-duties`
   - Entry: [`victim-identification/legislation/au-criminal-code-div-270-271.md`](victim-identification/legislation/au-criminal-code-div-270-271.md)
   - Source file: [`docs/victim-identification/legislation/au-criminal-code-div-270-271.html`](docs/victim-identification/legislation/au-criminal-code-div-270-271.html)
 
 - 🔓 **[Modern Slavery Act 2018 (NSW)](https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2018-030)** (act-statute, 2018)
-  - *NSW state-level Act applying to government agencies, local councils and state-owned corporations. Establishes the NSW Anti-Slavery Commissioner (Dr James Cockayne appointed 2022). Creates the Modern Slavery Committee of Parliament.
+  - *Partly verified: checked against NSW official sources, not the Act's text. This state Act creates the NSW Anti-slavery Commissioner (Dr James Cockayne was the first, appointed in 2022) and a parliamentary Modern Slavery Committee. Government agencies must take steps to avoid buying goods and services made with modern slavery and report on them. State owned corporations and local councils also have reporting duties.
 *
   - Tags: `supply-chain-due-diligence`, `transparency-reporting`
   - Entry: [`victim-identification/legislation/au-modern-slavery-act-2018-nsw.md`](victim-identification/legislation/au-modern-slavery-act-2018-nsw.md)
 
-- 🔓 **[Modern Slavery Act 2018 (Cth)](https://www.legislation.gov.au/Details/C2018A00153)** (act-statute, 2018-12-10)
-  - *Establishes mandatory modern slavery reporting obligations for entities with annual consolidated revenue exceeding AUD 100 million, requiring them to report on risks of modern slavery in their operations and supply chains and actions to address those risks. The Act defines modern slavery by reference to the Criminal Code divisions on slavery, trafficking, and slavery-like practices, providing a statutory identification framework. It also establishes the role of the Australian Anti-Slavery Commissioner and the Modern Slavery Statements Register as a public repository.
+- 🔓 **[Modern Slavery Act 2018 (Cth)](https://www.legislation.gov.au/C2018A00153/latest/text)** (act-statute, 2018-12-10)
+  - *Requires entities based or operating in Australia with annual consolidated revenue of more than 100 million Australian dollars to report each year on modern slavery risks in their operations and supply chains. It defines modern slavery by reference to the Criminal Code, the UN Trafficking Protocol and the worst forms of child labour. A 2024 amendment, in force in November 2024, created the Australian Anti-Slavery Commissioner.
 *
-  - Tags: `definition-scope`, `labour-exploitation-indicators`
+  - Tags: `definition-scope`, `supply-chain-due-diligence`, `transparency-reporting`
   - Entry: [`victim-identification/legislation/au-modern-slavery-act-2018.md`](victim-identification/legislation/au-modern-slavery-act-2018.md)
   - Source file: [`docs/victim-identification/legislation/au-modern-slavery-act-2018.html`](docs/victim-identification/legislation/au-modern-slavery-act-2018.html)
 
@@ -85,14 +85,14 @@
   - Source file: [`docs/victim-identification/legislation/eu-directive-2004-81.html`](docs/victim-identification/legislation/eu-directive-2004-81.html)
 
 - 🔓 **[Directive 2011/36/EU of the European Parliament and of the Council on Preventing and Combating Trafficking in Human Beings and Protecting Its Victims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0036)** (directive, 2011-04-05)
-  - *Core EU anti-trafficking directive establishing minimum rules on the definition of offences and sanctions related to trafficking in human beings. Articles 11–12 specifically address victim identification and assistance, requiring Member States to establish appropriate mechanisms for early identification and support, and to train officials likely to come into contact with victims.
+  - *Core EU anti-trafficking directive, setting minimum rules on offences and penalties, non-punishment of victims, and victim assistance. Article 11 requires early identification and support, and Articles 13-16 give children specific protection. It was amended by Directive (EU) 2024/1712, which Member States had to put into national law by 15 July 2026, so read the two together.
 *
   - Tags: `definition-scope`, `indicators-screening`, `first-responder-duties`, `non-punishment-link`, `child-victim-identification`
   - Entry: [`victim-identification/legislation/eu-directive-2011-36.md`](victim-identification/legislation/eu-directive-2011-36.md)
   - Source file: [`docs/victim-identification/legislation/eu-directive-2011-36.html`](docs/victim-identification/legislation/eu-directive-2011-36.html)
 
 - 🔓 **[Directive 2012/29/EU of the European Parliament and of the Council Establishing Minimum Standards on the Rights, Support and Protection of Victims of Crime (Victims' Rights Directive)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012L0029)** (directive, 2012-10-25)
-  - *Establishes minimum standards on the rights, support, and protection of victims of crime, including trafficking victims. Requires an individual assessment of victims to identify specific protection needs, and provides for the right to information, interpretation, support services, and participation in criminal proceedings. Particularly relevant for trafficking victims given their heightened vulnerability.
+  - *Sets minimum standards on the rights, support and protection of victims of crime, including trafficking victims. It requires an individual assessment of each victim's protection needs and gives rights to information, interpretation, support and participation. It was amended by Directive (EU) 2026/1472 of 17 June 2026, which Member States must mostly put into national law by 2 July 2028.
 *
   - Tags: `referral-pathway`, `interviewing-trauma-informed`, `assistance-entitlements`, `child-victim-identification`
   - Entry: [`victim-identification/legislation/eu-directive-2012-29.md`](victim-identification/legislation/eu-directive-2012-29.md)
@@ -107,48 +107,48 @@
 
 **IN**
 
-- 🔓 **[Immoral Traffic (Prevention) Act 1956 (India)](https://www.indiacode.nic.in/handle/123456789/1661)** (act-statute, 1956)
-  - *India's principal anti-sex trafficking statute. Criminalises keeping a brothel, living on earnings of prostitution, procuring persons for prostitution, and detaining persons in premises for prostitution.
-*
-  - Tags: `definition-scope`, `sex-trafficking-indicators`
-  - Entry: [`victim-identification/legislation/in-immoral-traffic-prevention-act-1956.md`](victim-identification/legislation/in-immoral-traffic-prevention-act-1956.md)
-
-- 🔓 **[Bonded Labour System (Abolition) Act 1976 (India)](https://www.indiacode.nic.in/handle/123456789/1476)** (act-statute, 1976)
-  - *Abolishes the bonded labour system throughout India. Provides for release and rehabilitation of bonded labourers. Creates offences for compelling bonded labour (up to 3 years). Requires District Magistrates to establish vigilance committees. Key case: Bandhua Mukti Morcha v Union of India (1984).
-*
-  - Tags: `definition-scope`, `labour-exploitation-indicators`
-  - Entry: [`victim-identification/legislation/in-bonded-labour-abolition-act-1976.md`](victim-identification/legislation/in-bonded-labour-abolition-act-1976.md)
-
-- 🔓 **[Constitution of India — Articles 21, 23, 24](https://www.constitutionofindia.net/articles/article-23/)** (act-statute, unknown)
+- 🔓 **[Constitution of India — Articles 21, 23, 24](https://www.constitutionofindia.net/articles/article-23/)** (act-statute, 1950-01-26)
   - *Article 23 directly prohibits trafficking in human beings and forced labour. Article 21 (right to life) interpreted expansively to include right to live with dignity. Article 24 prohibits child labour in hazardous occupations. Justiciable under Article 32.
 *
   - Tags: `definition-scope`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/legislation/in-constitution-arts-21-23-24.md`](victim-identification/legislation/in-constitution-arts-21-23-24.md)
 
+- 🔓 **[Immoral Traffic (Prevention) Act 1956 (India)](https://www.indiacode.nic.in/handle/123456789/1661)** (act-statute, 1956-12-30)
+  - *India's principal anti-sex trafficking statute. Criminalises keeping a brothel, living on earnings of prostitution, procuring persons for prostitution, and detaining persons in premises for prostitution.
+*
+  - Tags: `definition-scope`, `sex-trafficking-indicators`
+  - Entry: [`victim-identification/legislation/in-immoral-traffic-prevention-act-1956.md`](victim-identification/legislation/in-immoral-traffic-prevention-act-1956.md)
+
+- 🔓 **[Bonded Labour System (Abolition) Act 1976 (India)](https://www.indiacode.nic.in/handle/123456789/1476)** (act-statute, 1976-02-09)
+  - *Abolishes the bonded labour system throughout India, frees bonded labourers and cancels their bonded debts. Compelling someone to do bonded labour is punishable by up to three years in prison and a fine. State governments must set up vigilance committees in each district and sub-division, and district magistrates oversee enforcement. The leading case is Bandhua Mukti Morcha v Union of India (1983).
+*
+  - Tags: `definition-scope`, `labour-exploitation-indicators`
+  - Entry: [`victim-identification/legislation/in-bonded-labour-abolition-act-1976.md`](victim-identification/legislation/in-bonded-labour-abolition-act-1976.md)
+
 **UK**
 
-- 🔓 **[Human Trafficking and Exploitation (NI) Act 2015](https://www.legislation.gov.uk/nia/2015/2/contents)** (act-statute, 2015)
-  - *Northern Ireland's framework for prosecution, victim support, and tackling demand. Includes a provision criminalising the purchase of sexual services (§15), which is unique within the UK.
+- 🔓 **[Human Trafficking and Exploitation (Criminal Justice and Support for Victims) Act (Northern Ireland) 2015](https://www.legislation.gov.uk/nia/2015/2/contents)** (act-statute, 2015-01-13)
+  - *Northern Ireland's main statute on trafficking and slavery offences, victim support and demand. It gives adults assistance for at least 45 days after referral, provides independent guardians for children and a defence for victims compelled to offend, and makes paying for sexual services an offence.
 *
   - Tags: `definition-scope`, `non-punishment-link`, `first-responder-duties`
   - Entry: [`victim-identification/legislation/uk-human-trafficking-exploitation-ni-2015.md`](victim-identification/legislation/uk-human-trafficking-exploitation-ni-2015.md)
 
-- 🔓 **[Modern Slavery Act 2015](https://www.legislation.gov.uk/ukpga/2015/30/contents/enacted)** (act-statute, 2015-03-26)
-  - *Primary UK anti-trafficking and modern slavery statute. Consolidates offences of slavery, servitude, forced labour, and human trafficking. Section 45 provides a statutory defence for victims (non-punishment). Sections 49–51 establish guidance on victim identification and the role of first responders within the National Referral Mechanism.
+- 🔓 **[Modern Slavery Act 2015](https://www.legislation.gov.uk/ukpga/2015/30/contents)** (act-statute, 2015-03-26)
+  - *Primary anti-trafficking and modern slavery statute for England and Wales, with some provisions extending across the UK. It consolidates the offences of slavery, servitude, forced or compulsory labour and human trafficking, and gives victims a statutory defence in section 45. Sections 48-52 cover independent child trafficking advocates, statutory guidance on identifying victims, support, the presumption about age, and the duty on public authorities to notify suspected victims.
 *
   - Tags: `definition-scope`, `competent-authority-nrm`, `first-responder-duties`, `non-punishment-link`
   - Entry: [`victim-identification/legislation/uk-modern-slavery-act-2015.md`](victim-identification/legislation/uk-modern-slavery-act-2015.md)
   - Source file: [`docs/victim-identification/legislation/uk-modern-slavery-act-2015.html`](docs/victim-identification/legislation/uk-modern-slavery-act-2015.html)
 
 - 🔓 **[Human Trafficking and Exploitation (Scotland) Act 2015](https://www.legislation.gov.uk/asp/2015/12/contents)** (act-statute, 2015-11-04)
-  - *Scotland-specific trafficking and exploitation legislation establishing offences of human trafficking and slavery, servitude, and forced labour. Creates a duty to provide support to victims (including a minimum 90-day recovery and reflection period), introduces independent child trafficking guardians, and sets out victim identification duties for Scottish authorities.
+  - *Scotland's trafficking and exploitation statute, with a single offence of human trafficking and an offence of slavery, servitude and forced labour. Ministers must support adult victims for a period that regulations set at 90 days, or until a conclusive decision if that comes sooner (SSI 2018/90). It also provides independent child trafficking guardians, requires instructions to prosecutors about victims who offend, and places a duty on public bodies to notify the police.
 *
-  - Tags: `definition-scope`, `child-victim-identification`, `reflection-period-temporary-stay`, `first-responder-duties`
+  - Tags: `definition-scope`, `child-victim-identification`, `reflection-period-temporary-stay`, `first-responder-duties`, `non-punishment-link`
   - Entry: [`victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.md`](victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.md)
   - Source file: [`docs/victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.html`](docs/victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.html)
 
 - 🔓 **[Nationality and Borders Act 2022 (Part 5 — Modern Slavery)](https://www.legislation.gov.uk/ukpga/2022/36/part/5)** (act-statute, 2022-04-28)
-  - *Reforms the National Referral Mechanism process by introducing trafficking and slavery information notices, statutory time limits for conclusive grounds decisions, and a revised definition of victim status. Part 5 reshapes victim identification procedures, including the reasonable grounds threshold and disqualification criteria for certain individuals.
+  - *Part 5 puts key parts of the National Referral Mechanism on a statutory footing: information notices with consequences for late disclosure, decisions on the balance of probabilities at the conclusive grounds stage, and a recovery period of 30 days or until the conclusive grounds decision, whichever is later. It also allows protection to be refused on public order or bad faith grounds, and sets when confirmed victims get support and leave to remain.
 *
   - Tags: `competent-authority-nrm`, `definition-scope`, `referral-pathway`, `reflection-period-temporary-stay`
   - Entry: [`victim-identification/legislation/uk-nationality-borders-act-2022-pt5.md`](victim-identification/legislation/uk-nationality-borders-act-2022-pt5.md)
@@ -169,12 +169,12 @@
 
 **US**
 
-- 🔓 **[18 USC §§ 1589–1592 (Forced Labour, Trafficking, Document Servitude)](https://www.law.cornell.edu/uscode/text/18/part-I/chapter-77)** (act-statute, 2000-10-28)
+- 🔓 **[18 USC §§ 1589–1592 (Forced Labour, Trafficking, Document Servitude)](https://www.govinfo.gov/content/pkg/USCODE-2023-title18/pdf/USCODE-2023-title18-partI-chap77.pdf)** (act-statute, 2000-10-28)
   - *Core federal criminal provisions defining forced labour (§ 1589), trafficking with respect to peonage, slavery, involuntary servitude, or forced labour (§ 1590), sex trafficking of children or by force, fraud, or coercion (§ 1591), and unlawful conduct with respect to identity documents in furtherance of trafficking (§ 1592). These sections provide the definitional framework courts apply when identifying trafficking victims.
 *
   - Tags: `definition-scope`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/legislation/us-18-usc-1589-1592.md`](victim-identification/legislation/us-18-usc-1589-1592.md)
-  - Source file: [`docs/victim-identification/legislation/us-18-usc-1589-1592.html`](docs/victim-identification/legislation/us-18-usc-1589-1592.html)
+  - Source file: [`docs/victim-identification/legislation/us-18-usc-1589-1592.pdf`](docs/victim-identification/legislation/us-18-usc-1589-1592.pdf)
 
 - 🔓 **[Trafficking Victims Protection Act of 2000 (TVPA)](https://uscode.house.gov/view.xhtml?path=/prelim@title22/chapter78&edition=prelim)** (act-statute, 2000-10-28)
   - *Foundational US federal anti-trafficking statute. Defines "severe forms of trafficking in persons" (sex trafficking by force/fraud/coercion and labour trafficking), establishing the definitional framework for victim identification. Mandates federal agency coordination on victim identification and creates T visa pathway for identified victims.
@@ -182,13 +182,7 @@
   - Tags: `definition-scope`, `indicators-screening`, `assistance-entitlements`, `referral-pathway`
   - Entry: [`victim-identification/legislation/us-tvpa-2000.md`](victim-identification/legislation/us-tvpa-2000.md)
 
-- 🔓 **[8 CFR § 214.11 — T Visa Regulation (Nonimmigrant Victims of Severe Forms of Trafficking)](https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.11)** (regulation-rule, 2002-01-31)
-  - *Regulation governing T nonimmigrant status for victims of severe forms of trafficking. Establishes evidentiary standards for victim identification in T visa adjudication, including what constitutes a "severe form of trafficking in persons" and how applicants demonstrate physical presence due to trafficking. Current T visa rules are in Subpart C of 8 CFR Part 214.
-*
-  - Tags: `definition-scope`, `detention-immigration-interface`, `reflection-period-temporary-stay`
-  - Entry: [`victim-identification/legislation/us-8-cfr-214-11.md`](victim-identification/legislation/us-8-cfr-214-11.md)
-
-- 🔓 **[28 CFR Part 1100 — Trafficking in Persons (DOJ Regulation)](https://www.ecfr.gov/current/title-28/chapter-XI/part-1100)** (regulation-rule, 2002-04-12)
+- 🔓 **[28 CFR Part 1100 — Trafficking in Persons (DOJ Regulation)](https://www.ecfr.gov/current/title-28/chapter-XI/part-1100)** (regulation-rule, 2001-07-24)
   - *DOJ coordination regulation implementing the TVPA's victim protection mandate. Defines roles and responsibilities of federal law enforcement for victim identification, requires training of personnel in recognising trafficking indicators, and sets procedures for protecting and providing services to victims in federal custody, including continued presence authorisation.
 *
   - Tags: `first-responder-duties`, `indicators-screening`, `referral-pathway`, `assistance-entitlements`
@@ -202,37 +196,43 @@
   - Source file: [`docs/victim-identification/legislation/us-tvpra-2003.html`](docs/victim-identification/legislation/us-tvpra-2003.html)
 
 - 🔓 **[Trafficking Victims Protection Reauthorization Act of 2005](https://www.congress.gov/bill/109th-congress/house-bill/972)** (act-statute, 2006-01-10)
-  - *Added grant programs for state and local law enforcement training on victim identification and expanded extraterritorial jurisdiction over trafficking offences committed abroad by federal employees or contractors. Established pilot programme for services to juvenile trafficking victims.
+  - *Extends US jurisdiction to trafficking offences committed abroad by people employed by or accompanying the federal government. It also creates a pilot programme of residential treatment facilities for juvenile victims in the United States, and grants for state and local police to investigate and prosecute trafficking.
 *
   - Tags: `first-responder-duties`, `indicators-screening`, `child-victim-identification`
   - Entry: [`victim-identification/legislation/us-tvpra-2005.md`](victim-identification/legislation/us-tvpra-2005.md)
   - Source file: [`docs/victim-identification/legislation/us-tvpra-2005.html`](docs/victim-identification/legislation/us-tvpra-2005.html)
 
 - 🔓 **[William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008](https://www.congress.gov/bill/110th-congress/house-bill/7311)** (act-statute, 2008-12-23)
-  - *Strengthened protections for child trafficking victims, including mandatory screening of unaccompanied children at the border for trafficking indicators. Required HHS custody and care for unaccompanied alien children and expanded protections against retaliation for domestic workers reporting trafficking.
+  - *Strengthens protection for child victims: unaccompanied children from neighbouring countries must be screened for trafficking within 48 hours, and care of unaccompanied children sits with the Department of Health and Human Services. It also adds safeguards for domestic workers on A-3 and G-5 visas and requires an information pamphlet on workers' rights.
 *
   - Tags: `child-victim-identification`, `indicators-screening`, `detention-immigration-interface`, `first-responder-duties`
   - Entry: [`victim-identification/legislation/us-tvpra-2008.md`](victim-identification/legislation/us-tvpra-2008.md)
   - Source file: [`docs/victim-identification/legislation/us-tvpra-2008.html`](docs/victim-identification/legislation/us-tvpra-2008.html)
 
 - 🔓 **[Violence Against Women Reauthorization Act of 2013 (Title XII — Trafficking)](https://www.congress.gov/bill/113th-congress/senate-bill/47)** (act-statute, 2013-03-07)
-  - *Title XII of VAWA 2013 reauthorized the TVPA with expanded trafficking definitions, added an emergency victim assistance fund, and strengthened grant purpose areas to include sex trafficking. Clarified that victim services extend to trafficking victims who also experience domestic violence, sexual assault, or stalking.
+  - *Title XII reauthorised the Trafficking Victims Protection Act. It made it an offence to take or hold another person's immigration documents in connection with certain offences (18 USC 1597), added fraud in foreign labour contracting to the RICO list, extended civil claims for child victims, and set up grants for child sex trafficking victims.
 *
-  - Tags: `definition-scope`, `assistance-entitlements`, `sex-trafficking-indicators`
+  - Tags: `definition-scope`, `assistance-entitlements`, `sex-trafficking-indicators`, `civil-remedy`
   - Entry: [`victim-identification/legislation/us-tvpra-2013.md`](victim-identification/legislation/us-tvpra-2013.md)
   - Source file: [`docs/victim-identification/legislation/us-tvpra-2013.html`](docs/victim-identification/legislation/us-tvpra-2013.html)
 
-- 🔓 **[Justice for Victims of Trafficking Act (JVTA) 2015](https://www.congress.gov/bill/114th-congress/senate-bill/178)** (act-statute, 2015)
-  - *Adds 'patronizes' and 'solicits' to §1591(a) to target buyers of sex trafficking victims. Creates the Domestic Trafficking Victims' Fund. Amends CAPTA to include trafficking as child abuse. Clarifies that no proof of knowledge of minority needed when reckless disregard shown.
+- 🔓 **[Justice for Victims of Trafficking Act (JVTA) 2015](https://www.govinfo.gov/content/pkg/PLAW-114publ22/html/PLAW-114publ22.htm)** (act-statute, 2015-05-29)
+  - *Adds 'patronizes' and 'solicits' to 18 USC 1591 so that buyers of sex from trafficking victims are covered, and lets reckless disregard of a victim's age be enough. It also creates the Domestic Trafficking Victims' Fund, requires states to identify child sex trafficking victims in their child protection systems, and gives child victims longer to bring civil claims.
 *
   - Tags: `definition-scope`, `child-victim-identification`, `compensation-fund`
   - Entry: [`victim-identification/legislation/us-jvta-2015.md`](victim-identification/legislation/us-jvta-2015.md)
 
-- 🔓 **[Uyghur Forced Labor Prevention Act (UFLPA) 2021](https://www.cbp.gov/trade/forced-labor/UFLPA)** (act-statute, 2021)
-  - *Creates a rebuttable presumption that goods from Xinjiang are made with forced labor and barred under the Tariff Act §307. Requires importers to prove goods were not produced with forced labor to clear customs. CBP operational guidance published June 2022.
+- 🔓 **[Uyghur Forced Labor Prevention Act (UFLPA) 2021](https://www.cbp.gov/trade/forced-labor/UFLPA)** (act-statute, 2021-12-23)
+  - *Presumes that goods made wholly or partly in Xinjiang, or by a listed entity, involve forced labour and cannot be imported into the United States under section 307 of the Tariff Act of 1930. An importer can overcome this only with clear and convincing evidence. The presumption has applied since 21 June 2022, and CBP published guidance for importers on 13 June 2022.
 *
   - Tags: `supply-chain-due-diligence`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/legislation/us-uflpa-2021.md`](victim-identification/legislation/us-uflpa-2021.md)
+
+- 🔓 **[8 CFR Part 214, Subpart C - T Visa Regulation (formerly 8 CFR § 214.11)](https://www.govinfo.gov/content/pkg/FR-2024-04-30/html/2024-09022.htm)** (regulation-rule, 2024-04-30)
+  - *Rules for T nonimmigrant status (the T visa) for victims of a severe form of trafficking, moved from § 214.11 to Subpart C by a final rule published on 30 April 2024 and in force since 28 August 2024. They cover who counts as a victim, physical presence on account of trafficking, bona fide determinations and evidence. Section 214.11 now holds only the former rules.
+*
+  - Tags: `definition-scope`, `detention-immigration-interface`, `reflection-period-temporary-stay`
+  - Entry: [`victim-identification/legislation/us-8-cfr-214-11.md`](victim-identification/legislation/us-8-cfr-214-11.md)
 
 ### Case Law
 
@@ -820,12 +820,13 @@
 **ASEAN**
 
 - 🔓 **[ASEAN Convention Against Trafficking in Persons, Especially Women and Children (ACTIP)](https://asean.org/asean-convention-against-trafficking-in-persons-especially-women-and-children/)** (convention-treaty, 2015-11-21)
-  - *The first legally binding regional instrument on trafficking in the ASEAN region. Article 14 requires state parties to establish measures for the identification of victims, including through cooperation with NGOs. Articles 14–16 set out victim identification triggers, protection obligations, and assistance entitlements that apply once a person is identified as a victim or presumed victim of trafficking.
+  - *The first legally binding regional treaty on trafficking in ASEAN, in force since 8 March 2017 and now binding on all ten states that were members when it was signed. Article 14 requires national guidelines for identifying victims, recognition of identification made by the receiving state, care and support, and consideration of not holding victims liable for unlawful acts directly related to trafficking. Article 15 covers safe return.
 *
-  - Tags: `definition-scope`, `indicators-screening`, `assistance-entitlements`, `cross-border-referral-return`
+  - Tags: `definition-scope`, `indicators-screening`, `assistance-entitlements`, `cross-border-referral-return`, `non-punishment-link`
   - Entry: [`victim-identification/global-regional/asean-actip-2015.md`](victim-identification/global-regional/asean-actip-2015.md)
+  - Source file: [`docs/victim-identification/global-regional/asean-actip-2015.pdf`](docs/victim-identification/global-regional/asean-actip-2015.pdf)
 
-- 🔓 **[ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children (2015-2020)](https://asean.org/wp-content/uploads/2021/01/ASEAN-Convention-Against-Trafficking-in-Persons-Especially-Women-and-Children-Plan.pdf)** (declaration, 2015-11-21)
+- 🔓 **[ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children](https://asean.org/wp-content/uploads/2021/01/APA-FINAL.pdf)** (declaration, 2015-11-21)
   - *Regional action plan adopted alongside the ACTIP, setting out concrete measures across four pillars: prevention, protection, law enforcement/prosecution, and regional cooperation. Victim identification is a priority area under the protection pillar, requiring member states to develop screening procedures, train front-line responders, and establish referral mechanisms for identified and presumed victims.
 *
   - Tags: `indicators-screening`, `referral-pathway`, `first-responder-duties`, `cross-border-referral-return`
@@ -838,29 +839,30 @@
   - Tags: `indicators-screening`, `referral-pathway`, `competent-authority-nrm`, `cross-border-referral-return`
   - Entry: [`victim-identification/global-regional/asean-commit-regional-guidelines.md`](victim-identification/global-regional/asean-commit-regional-guidelines.md)
 
-- 🔓 **[ASEAN Plan of Action Against Trafficking in Persons, Especially Women and Children (2021-2025)](https://asean.org/our-communities/asean-political-security-community/peaceful-secure-and-stable-region/irregular-movement-of-people-people-smuggling-and-trafficking-in-persons/key-documents/)** (declaration, 2021-01-01)
-  - *Updated regional action plan continuing the victim identification priorities of the 2015-2020 Plan of Action. Builds on lessons learned from the first cycle and the Bohol TIP Work Plan to strengthen screening, referral pathways, and multi-agency coordination for identifying trafficking victims across ASEAN member states.
+- 🔓 **[ASEAN Multi-Sectoral Work Plan Against Trafficking in Persons 2023-2028 (Bohol TIP Work Plan 2.0)](https://asean.org/wp-content/uploads/2023/10/Adopted-ASEAN-Multi-Sectoral-Work-Plan-Against-TIP-2023-2028-as-of-08-21-23.pdf)** (declaration, 2023-08-21)
+  - *ASEAN's current work plan for carrying out the ACTIP and the ASEAN Plan of Action, adopted by ministers on 21 August 2023. It sets shared outcomes on prevention, victim protection, law enforcement and cooperation, with non-punishment of victims as a guiding principle. It follows the Bohol TIP Work Plan 2017-2020.
 *
-  - Tags: `indicators-screening`, `referral-pathway`, `competent-authority-nrm`, `cross-border-referral-return`
-  - Entry: [`victim-identification/global-regional/asean-plan-of-action-2021.md`](victim-identification/global-regional/asean-plan-of-action-2021.md)
+  - Tags: `indicators-screening`, `referral-pathway`, `non-punishment-link`, `cross-border-referral-return`
+  - Entry: [`victim-identification/global-regional/asean-multi-sectoral-work-plan-tip-2023-2028.md`](victim-identification/global-regional/asean-multi-sectoral-work-plan-tip-2023-2028.md)
+  - Source file: [`docs/victim-identification/global-regional/asean-multi-sectoral-work-plan-tip-2023-2028.pdf`](docs/victim-identification/global-regional/asean-multi-sectoral-work-plan-tip-2023-2028.pdf)
 
 **ECHR**
 
-- 🔓 **[Council of Europe Convention on Action against Trafficking in Human Beings (CETS No. 197)](https://www.coe.int/en/web/conventions/full-list/-/conventions/treaty/197)** (convention-treaty, 2005-05-16)
+- 🔓 **[Council of Europe Convention on Action against Trafficking in Human Beings (CETS No. 197)](https://rm.coe.int/168008371d)** (convention-treaty, 2005-05-16)
   - *The foundational Council of Europe treaty on combating human trafficking, establishing the framework for victim identification (Art. 10), the National Referral Mechanism model (Art. 10), a minimum 30-day recovery and reflection period (Art. 13), residence permits for victims (Art. 14), and the non-punishment principle (Art. 26). Articles 10-16 set out detailed obligations on identification, assistance, and protection of trafficking victims.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `reflection-period-temporary-stay`, `assistance-entitlements`, `non-punishment-link`
   - Entry: [`victim-identification/global-regional/echr-coe-convention-trafficking-2005.md`](victim-identification/global-regional/echr-coe-convention-trafficking-2005.md)
-  - Source file: [`docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.html`](docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.html)
+  - Source file: [`docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.pdf`](docs/victim-identification/global-regional/echr-coe-convention-trafficking-2005.pdf)
 
 **Global**
 
-- 🔓 **[Santa Marta Group Commitment to Combat Modern Slavery and Human Trafficking (2014)](https://santamartagroup.org/our-impact/human-trafficking-agreement-santa-marta-commitment)** (declaration, 2014)
-  - *Declaration by senior law enforcement leaders from over 25 countries, convened with the support of Pope Francis, committing to a partnership between police, the Church, and civil society to eradicate trafficking and modern slavery. Emphasizes the role of community-based networks in identifying victims who may not come to law enforcement attention and pledges improved international cooperation on identification and referral.
+- 🔓 **[Santa Marta Commitment: Declaration on Combating Human Trafficking and Slavery (2014)](https://www.cbcew.org.uk/human-trafficking-agreement-santa-marta-commitment/)** (declaration, 2014-04-10)
+  - *One-page declaration made in the Vatican by senior police officials from around the world, with the Catholic Church and the endorsement of Pope Francis. They commit to building partnerships with the Church and civil society to bring traffickers to justice and relieve victims' suffering, and to joint strategies on prevention, pastoral care and reintegration.
 *
-  - Tags: `first-responder-duties`, `referral-pathway`
+  - Tags: `multi-agency-cooperation`
   - Entry: [`victim-identification/global-regional/global-santa-marta-group-2014.md`](victim-identification/global-regional/global-santa-marta-group-2014.md)
-  - Source file: [`docs/victim-identification/global-regional/global-santa-marta-group-2014.html`](docs/victim-identification/global-regional/global-santa-marta-group-2014.html)
+  - Source file: [`docs/victim-identification/global-regional/global-santa-marta-group-2014.pdf`](docs/victim-identification/global-regional/global-santa-marta-group-2014.pdf)
 
 - 🔓 **[Bali Process Policy Guide on Protecting Victims of Trafficking (2nd ed., 2015)](https://www.baliprocess.net/regional-support-office/policy-guides-on-identification-and-protection-of-victims-of-trafficking/)** (guideline-sop, 2015)
   - *Asia-Pacific regional policy guide providing an overview of international standards for victim identification and protection, with extensive good-practice examples from Bali Process member countries. Covers identification procedures in mixed migration flows, protection and assistance standards, and return and reintegration considerations specific to the region.
@@ -886,16 +888,17 @@
 - 🔓 **[Protocol of 2014 to the Forced Labour Convention, 1930](https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:P029)** (protocol, 2014-06-11)
   - *Updates Convention No. 29 with modern obligations for prevention, protection, and remedies. Requires States to take measures for the identification, release, protection, and recovery of victims of forced labour, including trafficking victims, and mandates access to appropriate and effective remedies.
 *
-  - Tags: `definition-scope`, `labour-exploitation-indicators`, `indicators-screening`, `assistance-entitlements`
+  - Tags: `definition-scope`, `labour-exploitation-indicators`, `indicators-screening`, `assistance-entitlements`, `non-punishment-link`
   - Entry: [`victim-identification/global-regional/ilo-p29-protocol-forced-labour-2014.md`](victim-identification/global-regional/ilo-p29-protocol-forced-labour-2014.md)
 
 **OSCE**
 
-- 🔓 **[OSCE Action Plan to Combat Trafficking in Human Beings (2003, as updated)](https://www.osce.org/actionplan)** (declaration, 2003-07-24)
+- 🔓 **[OSCE Action Plan to Combat Trafficking in Human Beings (2003, as updated)](https://www.osce.org/files/f/documents/c/f/15944.pdf)** (declaration, 2003-07-24)
   - *Comprehensive OSCE framework (Permanent Council Decision No. 557) establishing recommendations across prosecution, prevention, protection, and partnerships for combating trafficking. Includes detailed provisions on National Referral Mechanisms, proactive victim identification by law enforcement, and multi-agency cooperation, updated by addenda in 2005 and 2013.
 *
   - Tags: `competent-authority-nrm`, `first-responder-duties`, `referral-pathway`, `indicators-screening`
   - Entry: [`victim-identification/global-regional/osce-action-plan-thb-2003.md`](victim-identification/global-regional/osce-action-plan-thb-2003.md)
+  - Source file: [`docs/victim-identification/global-regional/osce-action-plan-thb-2003.pdf`](docs/victim-identification/global-regional/osce-action-plan-thb-2003.pdf)
 
 **UN**
 
@@ -905,12 +908,12 @@
   - Tags: `definition-scope`, `assistance-entitlements`, `referral-pathway`, `cross-border-referral-return`
   - Entry: [`victim-identification/global-regional/un-palermo-protocol-2000.md`](victim-identification/global-regional/un-palermo-protocol-2000.md)
 
-- 🔓 **[United Nations Convention against Transnational Organized Crime](https://www.unodc.org/unodc/en/organized-crime/intro/UNTOC.html)** (convention-treaty, 2000-11-15)
+- 🔓 **[United Nations Convention against Transnational Organized Crime](https://www.unodc.org/documents/treaties/UNTOC/Publications/TOC%20Convention/TOCebook-e.pdf)** (convention-treaty, 2000-11-15)
   - *Parent convention to the Palermo Protocol, providing the overarching framework for international cooperation against transnational organized crime, including trafficking in persons. Establishes mutual legal assistance, extradition, and joint investigation mechanisms that underpin cross-border victim identification and referral.
 *
-  - Tags: `cross-border-referral-return`, `assistance-entitlements`
+  - Tags: `mutual-legal-assistance`, `joint-investigation-team`, `extradition-transfer`, `witness-protection`, `assistance-entitlements`
   - Entry: [`victim-identification/global-regional/un-untoc-2000.md`](victim-identification/global-regional/un-untoc-2000.md)
-  - Source file: [`docs/victim-identification/global-regional/un-untoc-2000.html`](docs/victim-identification/global-regional/un-untoc-2000.html)
+  - Source file: [`docs/victim-identification/global-regional/un-untoc-2000.pdf`](docs/victim-identification/global-regional/un-untoc-2000.pdf)
 
 - 🔓 **[OHCHR Recommended Principles and Guidelines on Human Rights and Human Trafficking (2002)](https://www.ohchr.org/en/publications/reference-publications/recommended-principles-and-guidelines-human-rights-and-human)** (guideline-sop, 2002)
   - *Foundational UN human-rights principles for anti-trafficking responses, establishing that the human rights of trafficked persons must be at the centre of all prevention, protection, and prosecution efforts. Guideline 2 specifically addresses victim identification, requiring States to develop guidelines and procedures for relevant authorities to enable identification and providing that trafficked persons shall not be detained, charged, or prosecuted for trafficking-related offences.
@@ -943,29 +946,29 @@
 **BR**
 
 - 🔓 **[Brazil: Lei 13.344/2016 (Lei de Enfrentamento ao Tráfico de Pessoas)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13344.htm)** (act-statute, 2016-10-06)
-  - *Brazilian anti-trafficking law replacing previous provisions. Defines trafficking as recruitment, transport, transfer, harbouring, or receipt for the purpose of exploitation. Covers sexual exploitation, forced labour, servitude, organ removal, and irregular adoption. Establishes prevention, protection, and prosecution framework.
+  - *Brazil's main anti-trafficking law, covering prevention, enforcement and victim assistance. It adds Article 149-A to the Penal Code, which punishes recruiting, transporting, buying or harbouring a person through threat, violence, coercion, fraud or abuse for organ removal, slave-like labour, servitude, illegal adoption or sexual exploitation, with 4 to 8 years in prison and a fine.
 *
-  - Tags: `definition-scope`, `element-act`, `element-purpose`
+  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`, `assistance-entitlements`
   - Entry: [`prosecution/legislation/br-lei-13344-2016.md`](prosecution/legislation/br-lei-13344-2016.md)
 
 **CA**
 
-- 🔓 **[Canada: Immigration and Refugee Protection Act, s.118 (Trafficking in Persons)](https://laws-lois.justice.gc.ca/eng/acts/i-2.5/page-26.html)** (act-statute, 2002-06-28)
-  - *Immigration provision criminalising transnational trafficking into Canada. Prohibits knowingly organising entry of persons through abduction, fraud, deception, use of force, or coercion. Maximum penalty of life imprisonment and $1M fine. Complements Criminal Code trafficking provisions for cross-border cases.
+- 🔓 **[Canada: Immigration and Refugee Protection Act, s.118 (Trafficking in Persons)](https://laws-lois.justice.gc.ca/eng/acts/I-2.5/section-118.html)** (act-statute, 2002-06-28)
+  - *Makes it an offence to knowingly organise people coming into Canada by abduction, fraud, deception, or the use or threat of force or coercion. The maximum penalty is life imprisonment, a fine of 1 million Canadian dollars, or both. It complements the Criminal Code trafficking offences in cross-border cases.
 *
   - Tags: `element-act`, `element-means`, `definition-scope`
   - Entry: [`prosecution/legislation/ca-irpa-s118.md`](prosecution/legislation/ca-irpa-s118.md)
 
-- 🔓 **[Canada: Criminal Code, ss.279.01-279.04 (Trafficking in Persons)](https://laws-lois.justice.gc.ca/eng/acts/c-46/page-65.html)** (act-statute, 2005-11-25)
-  - *Canadian criminal code provisions on trafficking in persons. S.279.01 criminalises trafficking (recruiting, transporting, harbouring, exercising control for exploitation) with maximum life imprisonment. S.279.04 defines exploitation as causing a person to provide labour or services through fear, deception, or abuse of power.
+- 🔓 **[Canada: Criminal Code, ss.279.01-279.04 (Trafficking in Persons)](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-279.01.html)** (act-statute, 2005-11-25)
+  - *Canada's Criminal Code trafficking offences. Trafficking carries up to life imprisonment where it involves kidnapping, aggravated assault, aggravated sexual assault or death, and up to 14 years otherwise. Exploitation means causing someone to provide labour or a service through conduct that could reasonably be expected to make them fear for their own safety or that of someone they know. A victim's consent is no defence.
 *
-  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
+  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`, `consent-irrelevance`
   - Entry: [`prosecution/legislation/ca-criminal-code-279.md`](prosecution/legislation/ca-criminal-code-279.md)
 
 **FR**
 
 - 🔓 **[France: Code Pénal, Articles 225-4-1 to 225-4-9 (Traite des êtres humains)](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006165298/)** (act-statute, 2013-08-05)
-  - *French criminal code provisions on trafficking in human beings. Art. 225-4-1 defines trafficking as recruiting, transporting, transferring, harbouring, or receiving a person for exploitation using threats, coercion, fraud, or abuse of vulnerability. Penalties range from 7 to 20 years depending on aggravating factors.
+  - *France's trafficking offences. Article 225-4-1 defines trafficking as recruiting, transporting, transferring, harbouring or receiving a person for exploitation through threats, coercion, deception, abuse of authority or vulnerability, or payment, and needs no such means for children. Penalties run from 7 years to life imprisonment, with life where torture or barbaric acts are used. Checked against the UNODC SHERLOC copy, so look for later changes on Légifrance.
 *
   - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
   - Entry: [`prosecution/legislation/fr-code-penal-225-4.md`](prosecution/legislation/fr-code-penal-225-4.md)
@@ -1024,9 +1027,9 @@
 **NL**
 
 - 🔓 **[Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel)](https://wetten.overheid.nl/BWBR0001854/2024-01-01#BoekTweede_TiteldeelXVIII_Artikel273f)** (act-statute, 2005-01-01)
-  - *Dutch criminal code provision on human trafficking (mensenhandel). Article 273f is the single comprehensive trafficking provision covering all forms of exploitation. Notably does not require proof of means for domestic trafficking of adults, and carries maximum penalties of 12-18 years.
+  - *Partly verified: checked against the Council of Europe's GRETA reports, not the Dutch text. Article 273f is the Netherlands' single trafficking offence for all forms of exploitation, punishable by up to 12 years, rising to 15, 18 or life in aggravated cases. Adult trafficking under subparagraph 1 requires means such as coercion or abuse of vulnerability. Subparagraph 3 does not, but the Supreme Court held in 2016 that intent to exploit must still be proved.
 *
-  - Tags: `definition-scope`, `element-act`, `element-purpose`
+  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
   - Entry: [`prosecution/legislation/nl-wetboek-sr-273f.md`](prosecution/legislation/nl-wetboek-sr-273f.md)
 
 **PH**
@@ -1037,10 +1040,10 @@
   - Tags: `definition-scope`, `element-act`, `element-purpose`
   - Entry: [`prosecution/legislation/ph-ra-9208-2003.md`](prosecution/legislation/ph-ra-9208-2003.md)
 
-- 🔓 **[Philippines: Republic Act 10364, Expanded Anti-Trafficking in Persons Act of 2012](https://lawphil.net/statutes/repacts/ra2013/ra_10364_2013.html)** (act-statute, 2012-02-06)
-  - *Amendments strengthening RA 9208. Expands definition of trafficking to cover online sexual exploitation, adds qualified trafficking offences (involving children, public officials), strengthens penalties, and enhances victim protection including confidentiality provisions and mandatory restitution. Further amended in 2022 by Republic Act 11862.
+- 🔓 **[Philippines: Republic Act 10364, Expanded Anti-Trafficking in Persons Act of 2012](https://lawphil.net/statutes/repacts/ra2013/ra_10364_2013.html)** (act-statute, 2013-02-06)
+  - *Strengthens RA 9208 by widening the definition of trafficking, making attempts, accomplices and accessories punishable, and adding to the list of qualified (aggravated) trafficking cases. It also tightens confidentiality and penalties. Further amended in 2022 by Republic Act 11862.
 *
-  - Tags: `definition-scope`, `element-purpose`, `mandatory-restitution`, `digital-forensics`
+  - Tags: `definition-scope`, `element-act`, `element-purpose`, `sentencing-penalty`
   - Entry: [`prosecution/legislation/ph-ra-10364-2012.md`](prosecution/legislation/ph-ra-10364-2012.md)
 
 - 🔓 **[Philippines: Republic Act 11862, Expanded Anti-Trafficking in Persons Act of 2022](https://lawphil.net/statutes/repacts/ra2022/ra_11862_2022.html)** (act-statute, 2022-06-23)
@@ -1076,11 +1079,12 @@
 
 **US**
 
-- 🔓 **[Trafficking Survivors Relief Act 2026](https://www.state.gov/international-and-domestic-law)** (act-statute, 2026)
-  - *Most recent federal trafficking legislation signed into law. Provides post-conviction relief mechanisms for trafficking survivors convicted of offences committed as a result of their trafficking.
+- 🔓 **[Trafficking Survivors Relief Act (Pub. L. 119-73)](https://www.govinfo.gov/content/pkg/PLAW-119publ73/html/PLAW-119publ73.htm)** (act-statute, 2026-01-23)
+  - *Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction for a non-violent offence that was a direct result of being trafficked, and to expunge related arrest records. Courts may also shorten a sentence, including for some violent offences, where the offence was a direct result of trafficking.
 *
-  - Tags: `non-punishment-link`
+  - Tags: `non-punishment-link`, `sentencing-penalty`
   - Entry: [`prosecution/legislation/us-trafficking-survivors-relief-act-2026.md`](prosecution/legislation/us-trafficking-survivors-relief-act-2026.md)
+  - Source file: [`docs/prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf`](docs/prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf)
 
 **VN**
 
@@ -1094,10 +1098,11 @@
 **ZA**
 
 - 🔓 **[South Africa: Prevention and Combating of Trafficking in Persons Act 7 of 2013 (PACOTIP)](https://www.gov.za/documents/prevention-and-combating-trafficking-persons-act)** (act-statute, 2013-07-29)
-  - *South Africa's comprehensive anti-trafficking legislation. Criminalises trafficking in persons with penalties up to life imprisonment. Addresses all forms of exploitation including forced labour, sexual exploitation, servitude, and organ removal. Includes provisions for victim identification, protection, and the role of social workers.
+  - *South Africa's comprehensive anti-trafficking law, in force since 9 August 2015. Trafficking carries a fine of up to R100 million, up to life imprisonment, or both. The Act also covers debt bondage and the use of victims' services, sets procedures for reporting and identifying victims, restricts the prosecution of victims for offences committed as a direct result of being trafficked, and lets courts order compensation.
 *
-  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
+  - Tags: `element-act`, `element-means`, `element-purpose`, `non-punishment-link`, `assistance-entitlements`
   - Entry: [`prosecution/legislation/za-pacotip-2013.md`](prosecution/legislation/za-pacotip-2013.md)
+  - Source file: [`docs/prosecution/legislation/za-pacotip-2013.pdf`](docs/prosecution/legislation/za-pacotip-2013.pdf)
 
 ### Case Law
 
@@ -1389,7 +1394,7 @@
 - 🔓 **[UNODC Model Law against Trafficking in Persons (2009)](https://www.unodc.org/documents/human-trafficking/UNODC_Model_Law_on_Trafficking_in_Persons.pdf)** (model-law-template, 2009)
   - *Model legislation to assist states in implementing the Trafficking Protocol. Provides template provisions covering criminalisation of trafficking (elements of offence), victim protection and assistance, prevention measures, and international cooperation. Key reference for comparing national implementations.
 *
-  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
+  - Tags: `element-act`, `element-means`, `element-purpose`, `non-punishment-link`
   - Entry: [`prosecution/global-regional/unodc-model-law-tip-2009.md`](prosecution/global-regional/unodc-model-law-tip-2009.md)
 
 ## Investigations
@@ -1467,38 +1472,38 @@
 **EU**
 
 - 🔓 **[Council Directive 2004/80/EC Relating to Compensation to Crime Victims](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32004L0080)** (directive, 2004-04-29)
-  - *EU directive requiring Member States to ensure that compensation is available to victims of violent intentional crime committed in their territory, including trafficking victims. Establishes a system of cooperation between Member States for cross-border compensation claims.
+  - *Requires every Member State to have a national scheme giving fair and appropriate compensation to victims of violent intentional crime committed in its territory. A victim from another Member State can apply through an authority in the country where they live, and the state where the crime happened pays.
 *
-  - Tags: `compensation-fund`, `civil-remedy`
+  - Tags: `compensation-fund`
   - Entry: [`victim-compensation/legislation/eu-compensation-directive-2004.md`](victim-compensation/legislation/eu-compensation-directive-2004.md)
 
 - 🔓 **[Directive (EU) 2024/1712 Amending Directive 2011/36/EU on Preventing and Combating Trafficking in Human Beings](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L1712)** (directive, 2024-06-13)
-  - *Amending directive strengthening the EU anti-trafficking framework. Adds forced marriage, illegal adoption, and forced surrogacy as forms of exploitation. Strengthens compensation provisions by requiring Member States to ensure trafficking victims have effective access to compensation, including from state funds.
+  - *Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, makes it an offence to use services knowing they come from a trafficking victim, and requires formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026.
 *
-  - Tags: `compensation-fund`, `definition-scope`, `reparation-order`
+  - Tags: `definition-scope`, `compensation-fund`, `non-punishment-link`, `referral-pathway`
   - Entry: [`victim-compensation/legislation/eu-directive-2024-1712.md`](victim-compensation/legislation/eu-directive-2024-1712.md)
 
 **UK**
 
-- 🔓 **[UK MSA 2015 — Slavery and Trafficking Reparation Orders (§8–§10)](https://www.legislation.gov.uk/ukpga/2015/30/part/1/crossheading/forfeiture-and-reparation)** (act-statute, 2015)
-  - *§8 empowers courts to make reparation orders requiring convicted offenders to pay compensation from confiscated assets under POCA 2002. Court must consider making an order in every conviction with a confiscation order.
+- 🔓 **[UK MSA 2015 — Slavery and Trafficking Reparation Orders (§8–§10)](https://www.legislation.gov.uk/ukpga/2015/30/section/8)** (act-statute, 2015-03-26)
+  - *Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not.
 *
   - Tags: `reparation-order`, `sentencing-penalty`
   - Entry: [`victim-compensation/legislation/uk-msa-2015-reparation-orders-ss8-10.md`](victim-compensation/legislation/uk-msa-2015-reparation-orders-ss8-10.md)
 
 **US**
 
-- 🔓 **[18 U.S.C. § 1595 — Civil Remedy for Trafficking Victims](https://www.law.cornell.edu/uscode/text/18/1595)** (act-statute, 2003)
-  - *Federal civil remedy provision allowing trafficking victims to bring civil actions against their traffickers and any person or entity that knowingly benefited from trafficking. Provides for actual damages, punitive damages, and attorneys' fees. Also permits state attorneys general to bring civil actions.
-*
-  - Tags: `civil-remedy`, `mandatory-restitution`
-  - Entry: [`victim-compensation/legislation/us-18usc1595-civil-remedy.md`](victim-compensation/legislation/us-18usc1595-civil-remedy.md)
-
-- 🔓 **[Mandatory Restitution (18 USC §1593) & Crime Victims' Rights Act (§3771)](https://www.law.cornell.edu/uscode/text/18/1593)** (act-statute, unknown)
+- 🔓 **[Mandatory Restitution (18 USC §1593) & Crime Victims' Rights Act (§3771)](https://www.law.cornell.edu/uscode/text/18/1593)** (act-statute, 2000-10-28)
   - *§1593 mandates full restitution in federal trafficking cases — court SHALL order for full amount of losses. §3771 provides broad victims' rights including right to restitution, right to be heard at sentencing, and right to proceedings free from unreasonable delay.
 *
   - Tags: `mandatory-restitution`, `sentencing-penalty`
   - Entry: [`victim-compensation/legislation/us-mandatory-restitution-18-usc-1593.md`](victim-compensation/legislation/us-mandatory-restitution-18-usc-1593.md)
+
+- 🔓 **[18 U.S.C. § 1595 — Civil Remedy for Trafficking Victims](https://www.govinfo.gov/content/pkg/USCODE-2023-title18/pdf/USCODE-2023-title18-partI-chap77-sec1595.pdf)** (act-statute, 2003-12-19)
+  - *Lets trafficking victims sue their traffickers, and anyone who knowingly benefits from a venture they knew or should have known involved trafficking, for damages and reasonable attorneys' fees. Victims have 10 years to sue, or until 10 years after turning 18 if they were children at the time. State attorneys general can also sue over sex trafficking under section 1591.
+*
+  - Tags: `civil-remedy`
+  - Entry: [`victim-compensation/legislation/us-18usc1595-civil-remedy.md`](victim-compensation/legislation/us-18usc1595-civil-remedy.md)
 
 ### Case Law
 
@@ -1674,8 +1679,8 @@
 
 **US**
 
-- 🔓 **[United States Sentencing Guidelines § 2H4.1 — Peonage, Involuntary Servitude, Forced Labor, Trafficking in Persons](https://www.ussc.gov/guidelines/2023-guidelines-manual/annotated-2023-chapter-2-h4)** (guideline-sop, 2023-11-01)
-  - *Federal sentencing guidelines for trafficking offences under 18 USC 1581-1592. Base offence level 22 with specific offence characteristics increasing levels for: number of victims, use of threats/violence, victims under 18, commercial sex acts, and death resulting. Key US federal sentencing framework.
+- 🔓 **[United States Sentencing Guidelines § 2H4.1 - Peonage, Involuntary Servitude, Slave Trade, and Child Soldiers](https://www.ussc.gov/sites/default/files/pdf/guidelines-manual/2023/GLMFull.pdf)** (guideline-sop, 2023-11-01)
+  - *Federal sentencing guideline for forced labour and servitude offences. The base offence level is 22 (18 for document offences), with increases for injury, use or threat of a dangerous weapon, holding a victim for more than 30 days, and other felonies committed alongside. Sex trafficking under 18 USC 1591 is sentenced under §§ 2G1.1 and 2G1.3 instead. This is the 2023 manual, so check the latest edition.
 *
   - Tags: `sentencing-guidelines`
   - Entry: [`sentencing/legislation/us-ussg-2h4-peonage.md`](sentencing/legislation/us-ussg-2h4-peonage.md)
@@ -1725,7 +1730,7 @@
 **UK**
 
 - 🔓 **[Youth Justice and Criminal Evidence Act 1999, ss.16-33 (Special Measures)](https://www.legislation.gov.uk/ukpga/1999/23/part/II/chapter/I)** (act-statute, 1999-07-27)
-  - *Primary legislation governing special measures for vulnerable and intimidated witnesses in criminal proceedings. Includes screens, live links, evidence given in private, video-recorded evidence-in-chief, and intermediaries. Section 28 enables pre-recorded cross-examination for vulnerable witnesses.
+  - *Primary legislation on special measures for vulnerable and intimidated witnesses in criminal proceedings, including screens, live links, evidence in private, video-recorded evidence, pre-recorded cross-examination and intermediaries. Complainants in slavery and trafficking cases are automatically eligible under section 17(4) unless they tell the court they do not want to be.
 *
   - Tags: `special-measures`, `trauma-informed-approach`
   - Entry: [`trauma-informed-courtroom-practice/legislation/uk-yjcea-1999.md`](trauma-informed-courtroom-practice/legislation/uk-yjcea-1999.md)

@@ -16,11 +16,11 @@ Updates Convention No. 29 with modern obligations for prevention, protection, an
 
 ## Key Provisions
 
-Arts. 1–4 (prevention, protection, victim identification and access to remedies)
+Art. 1 (measures, national policy, trafficking), Art. 2 (prevention), Art. 3 (identification and protection of victims), Art. 4(1) (remedies), Art. 4(2) (not prosecuting victims)
 
 ## Tags
 
-`definition-scope` · `labour-exploitation-indicators` · `indicators-screening` · `assistance-entitlements`
+`definition-scope` · `labour-exploitation-indicators` · `indicators-screening` · `assistance-entitlements` · `non-punishment-link`
 
 ## Source
 
@@ -41,16 +41,19 @@ source_url: "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P1
 access: public
 
 summary: >
-  Updates Convention No. 29 with modern obligations for prevention, protection, and remedies.
-  Requires States to take measures for the identification, release, protection, and recovery of victims of forced labour, including trafficking victims, and mandates access to appropriate and effective remedies.
+  Updates Convention No. 29 with modern obligations for prevention, protection, and
+  remedies. Requires States to take measures for the identification, release, protection,
+  and recovery of victims of forced labour, including trafficking victims, and mandates
+  access to appropriate and effective remedies.
 
-key_pinpoint: "Arts. 1–4 (prevention, protection, victim identification and access to remedies)"
+key_pinpoint: "Art. 1 (measures, national policy, trafficking), Art. 2 (prevention), Art. 3 (identification and protection of victims), Art. 4(1) (remedies), Art. 4(2) (not prosecuting victims)"
 
 tags:
   - definition-scope
   - labour-exploitation-indicators
   - indicators-screening
   - assistance-entitlements
+  - non-punishment-link
 
 added_by: "Claude Code (initial build)"
 date_added: 2026-03-09

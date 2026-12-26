@@ -6,17 +6,17 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | UK Parliament |
-| **Date Issued** | 2015 |
+| **Date Issued** | 2015-03-26 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-§8 empowers courts to make reparation orders requiring convicted offenders to pay compensation from confiscated assets under POCA 2002. Court must consider making an order in every conviction with a confiscation order.
+Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not.
 
 ## Key Provisions
 
-§8 (power); §9 (duty to consider where confiscation order made); §10 (enforcement)
+s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision)
 
 ## Tags
 
@@ -24,7 +24,7 @@
 
 ## Source
 
-[View source document](https://www.legislation.gov.uk/ukpga/2015/30/part/1/crossheading/forfeiture-and-reparation)
+[View source document](https://www.legislation.gov.uk/ukpga/2015/30/section/8)
 
 ---
 
@@ -35,15 +35,18 @@ jurisdiction: UK
 bucket: legislation
 document_type: act-statute
 issuing_body: "UK Parliament"
-date_issued: 2015
+date_issued: 2015-03-26
 status: current
-source_url: "https://www.legislation.gov.uk/ukpga/2015/30/part/1/crossheading/forfeiture-and-reparation"
+source_url: "https://www.legislation.gov.uk/ukpga/2015/30/section/8"
 access: public
 
 summary: >
-  §8 empowers courts to make reparation orders requiring convicted offenders to pay compensation from confiscated assets under POCA 2002. Court must consider making an order in every conviction with a confiscation order.
+  Lets a court order a convicted offender to compensate the victim for harm caused by
+  slavery or trafficking, where a confiscation order has also been made. Whenever the
+  court has this power it must consider making an order, even if nobody asks, and must
+  give reasons if it does not.
 
-key_pinpoint: "§8 (power); §9 (duty to consider where confiscation order made); §10 (enforcement)"
+key_pinpoint: "s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision)"
 
 tags:
   - reparation-order

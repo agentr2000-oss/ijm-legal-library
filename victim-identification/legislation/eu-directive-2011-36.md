@@ -12,11 +12,11 @@
 
 ## Summary
 
-Core EU anti-trafficking directive establishing minimum rules on the definition of offences and sanctions related to trafficking in human beings. Articles 11–12 specifically address victim identification and assistance, requiring Member States to establish appropriate mechanisms for early identification and support, and to train officials likely to come into contact with victims.
+Core EU anti-trafficking directive, setting minimum rules on offences and penalties, non-punishment of victims, and victim assistance. Article 11 requires early identification and support, and Articles 13-16 give children specific protection. It was amended by Directive (EU) 2024/1712, which Member States had to put into national law by 15 July 2026, so read the two together.
 
 ## Key Provisions
 
-Arts. 2–4 (offences and penalties), Art. 8 (non-prosecution/non-punishment), Arts. 11–12 (victim identification and assistance), Art. 13 (general provisions on assistance), Art. 14 (child victims), Art. 16 (child victims — unaccompanied), Art. 20 (reporting)
+Arts. 2-4 (offences and penalties), Art. 8 (non-punishment), Art. 11 (identification, assistance and support), Art. 12 (protection in criminal proceedings), Arts. 13-16 (children, including unaccompanied children), Art. 17 (compensation), Art. 18 (prevention and training)
 
 ## Tags
 
@@ -44,13 +44,13 @@ access: public
 local_file: "docs/victim-identification/legislation/eu-directive-2011-36.html"
 
 summary: >
-  Core EU anti-trafficking directive establishing minimum rules on the definition of offences
-  and sanctions related to trafficking in human beings. Articles 11–12 specifically address
-  victim identification and assistance, requiring Member States to establish appropriate
-  mechanisms for early identification and support, and to train officials likely to come into
-  contact with victims.
+  Core EU anti-trafficking directive, setting minimum rules on offences and penalties,
+  non-punishment of victims, and victim assistance. Article 11 requires early
+  identification and support, and Articles 13-16 give children specific protection. It was
+  amended by Directive (EU) 2024/1712, which Member States had to put into national law by
+  15 July 2026, so read the two together.
 
-key_pinpoint: "Arts. 2–4 (offences and penalties), Art. 8 (non-prosecution/non-punishment), Arts. 11–12 (victim identification and assistance), Art. 13 (general provisions on assistance), Art. 14 (child victims), Art. 16 (child victims — unaccompanied), Art. 20 (reporting)"
+key_pinpoint: "Arts. 2-4 (offences and penalties), Art. 8 (non-punishment), Art. 11 (identification, assistance and support), Art. 12 (protection in criminal proceedings), Arts. 13-16 (children, including unaccompanied children), Art. 17 (compensation), Art. 18 (prevention and training)"
 
 tags:
   - definition-scope

@@ -6,7 +6,7 @@
 | **Bucket** | Legislation |
 | **Document Type** | Act / Statute |
 | **Issuing Body** | Parliament of India |
-| **Date Issued** | 1956 |
+| **Date Issued** | 1956-12-30 |
 | **Status** | current |
 | **Access** | public |
 
@@ -16,7 +16,7 @@ India's principal anti-sex trafficking statute. Criminalises keeping a brothel, 
 
 ## Key Provisions
 
-§3 (keeping a brothel); §5 (procuring for prostitution); §6 (detaining in premises for prostitution)
+s. 3 (keeping a brothel), s. 4 (living on earnings of prostitution), s. 5 (procuring), s. 6 (detaining a person in premises), ss. 15-17 (search, rescue and custody)
 
 ## Tags
 
@@ -35,15 +35,17 @@ jurisdiction: IN
 bucket: legislation
 document_type: act-statute
 issuing_body: "Parliament of India"
-date_issued: 1956
+date_issued: 1956-12-30
 status: current
 source_url: "https://www.indiacode.nic.in/handle/123456789/1661"
 access: public
 
 summary: >
-  India's principal anti-sex trafficking statute. Criminalises keeping a brothel, living on earnings of prostitution, procuring persons for prostitution, and detaining persons in premises for prostitution.
+  India's principal anti-sex trafficking statute. Criminalises keeping a brothel, living
+  on earnings of prostitution, procuring persons for prostitution, and detaining persons
+  in premises for prostitution.
 
-key_pinpoint: "§3 (keeping a brothel); §5 (procuring for prostitution); §6 (detaining in premises for prostitution)"
+key_pinpoint: "s. 3 (keeping a brothel), s. 4 (living on earnings of prostitution), s. 5 (procuring), s. 6 (detaining a person in premises), ss. 15-17 (search, rescue and custody)"
 
 tags:
   - definition-scope

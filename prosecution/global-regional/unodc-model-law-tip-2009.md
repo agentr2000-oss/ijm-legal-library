@@ -16,11 +16,11 @@ Model legislation to assist states in implementing the Trafficking Protocol. Pro
 
 ## Key Provisions
 
-Chapter II (criminalisation — act, means, purpose elements), Chapter III (victim protection), Chapter V (international cooperation)
+Chapter II, Art. 5 (definitions); Chapter V, Arts. 8-11 (trafficking offence, aggravating circumstances, non-punishment, use of forced labour); Chapter VI (related offences); Chapter IX, Art. 37 (cooperation)
 
 ## Tags
 
-`definition-scope` · `element-act` · `element-means` · `element-purpose`
+`element-act` · `element-means` · `element-purpose` · `non-punishment-link`
 
 ## Source
 
@@ -39,21 +39,23 @@ date_issued: 2009
 status: current
 source_url: "https://www.unodc.org/documents/human-trafficking/UNODC_Model_Law_on_Trafficking_in_Persons.pdf"
 access: public
-
 local_file: ""
 docs_url: ""
 
 summary: >
-  Model legislation to assist states in implementing the Trafficking Protocol. Provides template provisions covering criminalisation of trafficking (elements of offence), victim protection and assistance, prevention measures, and international cooperation. Key reference for comparing national implementations.
+  Model legislation to assist states in implementing the Trafficking Protocol. Provides
+  template provisions covering criminalisation of trafficking (elements of offence),
+  victim protection and assistance, prevention measures, and international cooperation.
+  Key reference for comparing national implementations.
 
-key_pinpoint: "Chapter II (criminalisation — act, means, purpose elements), Chapter III (victim protection), Chapter V (international cooperation)"
+key_pinpoint: "Chapter II, Art. 5 (definitions); Chapter V, Arts. 8-11 (trafficking offence, aggravating circumstances, non-punishment, use of forced labour); Chapter VI (related offences); Chapter IX, Art. 37 (cooperation)"
 
 tags:
-  - definition-scope
   - element-act
   - element-means
   - element-purpose
+  - non-punishment-link
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```
