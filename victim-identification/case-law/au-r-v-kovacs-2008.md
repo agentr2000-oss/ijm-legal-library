@@ -12,7 +12,7 @@
 
 ## Summary
 
-Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.
+Unverified: not yet checked against the judgment. Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.
 
 ## Key Provisions
 
@@ -41,7 +41,14 @@ source_url: "https://archive.sclqld.org.au/qjudgment/2008/QCA08-417.pdf"
 access: public
 
 summary: >
-  Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.
+  Unverified: not yet checked against the judgment. Queensland Court of Appeal decision
+  involving the first successful trafficking prosecution outside the sex industry in
+  Australia. The case concerned a Filipino woman brought to Australia through a sham
+  marriage who was subjected to domestic servitude and repeated sexual assault. The
+  decision expanded the application of slavery and trafficking offences to forms of
+  exploitation beyond the commercial sex industry, establishing important precedent for
+  identifying victims of domestic servitude and forced labour facilitated through
+  immigration fraud.
 
 key_pinpoint: "De Jersey CJ, Muir and Fraser JJA; appeals allowed and retrials ordered on evidentiary grounds; reported at [2009] 2 Qd R 51"
 

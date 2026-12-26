@@ -12,7 +12,7 @@
 
 ## Summary
 
-Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.
+Unverified: not yet checked against the judgment. Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.
 
 ## Key Provisions
 
@@ -59,10 +59,10 @@ retrieval_notes: >
   labour trafficking conspiracy.
 
 summary: >
-  Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh
-  nationals for hospitality work in the US. Defendants used fraud, debt bondage, and
-  document confiscation. Significant case on the element of fraud in recruitment as an
-  act of trafficking.
+  Unverified: not yet checked against the judgment. Large-scale labour trafficking
+  prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in
+  the US. Defendants used fraud, debt bondage, and document confiscation. Significant case
+  on the element of fraud in recruitment as an act of trafficking.
 
 key_pinpoint: "Indictment and plea agreement (fraud in recruitment, debt bondage mechanisms)"
 

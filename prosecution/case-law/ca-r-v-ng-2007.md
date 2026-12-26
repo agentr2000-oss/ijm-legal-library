@@ -12,7 +12,7 @@
 
 ## Summary
 
-Early Canadian case addressing trafficking-related offences. Defendant convicted in connection with bringing persons into Canada for exploitative purposes. Important early precedent on the application of trafficking provisions in the Criminal Code before the 2012 amendments.
+Unverified: not yet checked against the judgment. Early Canadian case addressing trafficking-related offences. Defendant convicted in connection with bringing persons into Canada for exploitative purposes. Important early precedent on the application of trafficking provisions in the Criminal Code before the 2012 amendments.
 
 ## Key Provisions
 
@@ -58,10 +58,10 @@ retrieval_notes: >
   Canadian trafficking-related prosecution.
 
 summary: >
-  Early Canadian case addressing trafficking-related offences. Defendant convicted
-  in connection with bringing persons into Canada for exploitative purposes. Important
-  early precedent on the application of trafficking provisions in the Criminal Code
-  before the 2012 amendments.
+  Unverified: not yet checked against the judgment. Early Canadian case addressing
+  trafficking-related offences. Defendant convicted in connection with bringing persons
+  into Canada for exploitative purposes. Important early precedent on the application of
+  trafficking provisions in the Criminal Code before the 2012 amendments.
 
 key_pinpoint: "Findings on trafficking elements under pre-2012 Criminal Code provisions"
 

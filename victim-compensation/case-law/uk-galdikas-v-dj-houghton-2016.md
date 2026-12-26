@@ -12,7 +12,7 @@
 
 ## Summary
 
-High Court civil claim by Lithuanian agricultural workers subjected to forced labour conditions in poultry catching. Established that civil remedies are available for trafficking victims under common law (breach of contract, false imprisonment) alongside statutory MSA remedies.
+Unverified: not yet checked against the judgment. High Court civil claim by Lithuanian agricultural workers subjected to forced labour conditions in poultry catching. Established that civil remedies are available for trafficking victims under common law (breach of contract, false imprisonment) alongside statutory MSA remedies.
 
 ## Key Provisions
 
@@ -55,10 +55,10 @@ backend_confidence: confirmed-paywalled
 retrieval_notes: "Search BAILII/Westlaw for Galdikas v DJ Houghton Catching Services Ltd [2016] EWHC (QB). Civil claim by Lithuanian workers for forced labour in poultry catching."
 
 summary: >
-  High Court civil claim by Lithuanian agricultural workers subjected to forced labour
-  conditions in poultry catching. Established that civil remedies are available for
-  trafficking victims under common law (breach of contract, false imprisonment) alongside
-  statutory MSA remedies.
+  Unverified: not yet checked against the judgment. High Court civil claim by Lithuanian
+  agricultural workers subjected to forced labour conditions in poultry catching.
+  Established that civil remedies are available for trafficking victims under common law
+  (breach of contract, false imprisonment) alongside statutory MSA remedies.
 
 key_pinpoint: "Judgment on liability (forced labour conditions), quantum of damages"
 

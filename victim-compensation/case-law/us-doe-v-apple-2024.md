@@ -12,7 +12,7 @@
 
 ## Summary
 
-DRC cobalt miners sued Apple, Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit affirmed dismissal — TVPRA civil remedy (18 USC §1595) does not apply extraterritorially. Important limitation on supply chain litigation.
+Unverified: not yet checked against the judgment. DRC cobalt miners sued Apple, Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit affirmed dismissal — TVPRA civil remedy (18 USC §1595) does not apply extraterritorially. Important limitation on supply chain litigation.
 
 ## Key Provisions
 
@@ -41,7 +41,10 @@ source_url: "https://law.justia.com/cases/federal/appellate-courts/cadc/"
 access: public
 
 summary: >
-  DRC cobalt miners sued Apple, Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit affirmed dismissal — TVPRA civil remedy (18 USC §1595) does not apply extraterritorially. Important limitation on supply chain litigation.
+  Unverified: not yet checked against the judgment. DRC cobalt miners sued Apple,
+  Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit
+  affirmed dismissal — TVPRA civil remedy (18 USC §1595) does not apply
+  extraterritorially. Important limitation on supply chain litigation.
 
 key_pinpoint: "§1595 lacks extraterritorial reach; implications for supply chain accountability"
 

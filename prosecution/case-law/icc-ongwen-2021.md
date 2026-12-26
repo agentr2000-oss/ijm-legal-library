@@ -12,7 +12,7 @@
 
 ## Summary
 
-ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced pregnancy as crimes against humanity. Significant for recognising forced marriage as a distinct crime and for extensive findings on psychological coercion in the context of enslavement.
+Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced pregnancy as crimes against humanity. Significant for recognising forced marriage as a distinct crime and for extensive findings on psychological coercion in the context of enslavement.
 
 ## Key Provisions
 
@@ -43,10 +43,10 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced
-  pregnancy as crimes against humanity. Significant for recognising forced marriage
-  as a distinct crime and for extensive findings on psychological coercion in the
-  context of enslavement.
+  Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ongwen of
+  sexual slavery, forced marriage, and forced pregnancy as crimes against humanity.
+  Significant for recognising forced marriage as a distinct crime and for extensive
+  findings on psychological coercion in the context of enslavement.
 
 key_pinpoint: "Paras 2740-2780 (sexual slavery elements), paras 2990-3020 (forced marriage as separate crime), paras on psychological coercion"
 

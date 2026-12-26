@@ -12,7 +12,7 @@
 
 ## Summary
 
-Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on the distinction between forced labour and voluntary employment under coercive conditions.
+Unverified: not yet checked against the judgment. Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on the distinction between forced labour and voluntary employment under coercive conditions.
 
 ## Key Provisions
 
@@ -59,10 +59,11 @@ retrieval_notes: >
   labour case — Samoan garment factory.
 
 summary: >
-  Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over
-  200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined,
-  beaten, and denied food. Key authority on the distinction between forced labour and
-  voluntary employment under coercive conditions.
+  Unverified: not yet checked against the judgment. Ninth Circuit affirmed convictions for
+  involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a
+  Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on
+  the distinction between forced labour and voluntary employment under coercive
+  conditions.
 
 key_pinpoint: "Section III (elements of forced labour under 18 USC 1589), Section IV (sufficiency of evidence for involuntary servitude)"
 

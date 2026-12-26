@@ -12,7 +12,7 @@
 
 ## Summary
 
-ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.
+Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.
 
 ## Key Provisions
 
@@ -43,10 +43,10 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as
-  crimes against humanity and war crimes. Held that sexual slavery constitutes a
-  form of enslavement involving sexual violence, and that the perpetrator need not
-  have legal ownership over the victim.
+  Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ntaganda
+  of sexual slavery and forced marriage as crimes against humanity and war crimes. Held
+  that sexual slavery constitutes a form of enslavement involving sexual violence, and
+  that the perpetrator need not have legal ownership over the victim.
 
 key_pinpoint: "Paras 950-975 (elements of sexual slavery), paras 976-990 (forced marriage as other inhumane act)"
 

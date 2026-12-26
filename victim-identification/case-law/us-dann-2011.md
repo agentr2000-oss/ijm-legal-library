@@ -12,7 +12,7 @@
 
 ## Summary
 
-Labour trafficking case in which the Ninth Circuit examined the coercion analysis under 18 USC § 1589 (forced labour). The court addressed what constitutes a "scheme, plan, or pattern" intended to cause belief of serious harm, providing guidance on identifying victims of labour trafficking through coercive control indicators.
+Unverified: not yet checked against the judgment. Labour trafficking case in which the Ninth Circuit examined the coercion analysis under 18 USC § 1589 (forced labour). The court addressed what constitutes a "scheme, plan, or pattern" intended to cause belief of serious harm, providing guidance on identifying victims of labour trafficking through coercive control indicators.
 
 ## Key Provisions
 
@@ -57,10 +57,11 @@ retrieval_notes: >
   Export full opinion.
 
 summary: >
-  Labour trafficking case in which the Ninth Circuit examined the coercion analysis under
-  18 USC § 1589 (forced labour). The court addressed what constitutes a "scheme, plan, or
-  pattern" intended to cause belief of serious harm, providing guidance on identifying
-  victims of labour trafficking through coercive control indicators.
+  Unverified: not yet checked against the judgment. Labour trafficking case in which the
+  Ninth Circuit examined the coercion analysis under 18 USC § 1589 (forced labour). The
+  court addressed what constitutes a "scheme, plan, or pattern" intended to cause belief
+  of serious harm, providing guidance on identifying victims of labour trafficking through
+  coercive control indicators.
 
 key_pinpoint: "652 F.3d at 1168–1174 (coercion and forced labour analysis under § 1589)"
 

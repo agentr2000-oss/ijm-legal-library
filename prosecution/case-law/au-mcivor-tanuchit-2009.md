@@ -12,7 +12,7 @@
 
 ## Summary
 
-NSW Court of Criminal Appeal considered appeals against conviction for slavery offences under Division 270 of the Criminal Code. Key Australian authority on the elements of slavery and sexual servitude, establishing that exercising ownership-like control including psychological coercion can constitute slavery.
+Unverified: not yet checked against the judgment. NSW Court of Criminal Appeal considered appeals against conviction for slavery offences under Division 270 of the Criminal Code. Key Australian authority on the elements of slavery and sexual servitude, establishing that exercising ownership-like control including psychological coercion can constitute slavery.
 
 ## Key Provisions
 
@@ -43,10 +43,11 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  NSW Court of Criminal Appeal considered appeals against conviction for slavery
-  offences under Division 270 of the Criminal Code. Key Australian authority on the
-  elements of slavery and sexual servitude, establishing that exercising ownership-like
-  control including psychological coercion can constitute slavery.
+  Unverified: not yet checked against the judgment. NSW Court of Criminal Appeal
+  considered appeals against conviction for slavery offences under Division 270 of the
+  Criminal Code. Key Australian authority on the elements of slavery and sexual servitude,
+  establishing that exercising ownership-like control including psychological coercion can
+  constitute slavery.
 
 key_pinpoint: "Paras 50-70 (elements of slavery under Div 270), paras 75-90 (psychological coercion as ownership-like control)"
 

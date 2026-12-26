@@ -12,7 +12,7 @@
 
 ## Summary
 
-Sex trafficking conviction involving online exploitation. The Second Circuit analysed the force, fraud, and coercion indicators required under 18 USC § 1591 and addressed evidentiary sufficiency for victim identification in sex trafficking prosecutions, including the role of psychological coercion.
+Unverified: not yet checked against the judgment. Sex trafficking conviction involving online exploitation. The Second Circuit analysed the force, fraud, and coercion indicators required under 18 USC § 1591 and addressed evidentiary sufficiency for victim identification in sex trafficking prosecutions, including the role of psychological coercion.
 
 ## Key Provisions
 
@@ -57,10 +57,11 @@ retrieval_notes: >
   Export full opinion from appellate rehearing.
 
 summary: >
-  Sex trafficking conviction involving online exploitation. The Second Circuit analysed
-  the force, fraud, and coercion indicators required under 18 USC § 1591 and addressed
-  evidentiary sufficiency for victim identification in sex trafficking prosecutions,
-  including the role of psychological coercion.
+  Unverified: not yet checked against the judgment. Sex trafficking conviction involving
+  online exploitation. The Second Circuit analysed the force, fraud, and coercion
+  indicators required under 18 USC § 1591 and addressed evidentiary sufficiency for victim
+  identification in sex trafficking prosecutions, including the role of psychological
+  coercion.
 
 key_pinpoint: "628 F.3d at 40–47 (force/fraud/coercion analysis under § 1591)"
 

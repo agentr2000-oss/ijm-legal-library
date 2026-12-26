@@ -12,7 +12,7 @@
 
 ## Summary
 
-Sex trafficking case in which the Sixth Circuit examined the meaning of "force, fraud, or coercion" under 18 USC § 1591. The court's analysis of what conduct satisfies each element provides practical guidance for first responders and investigators seeking to identify victims of sex trafficking.
+Unverified: not yet checked against the judgment. Sex trafficking case in which the Sixth Circuit examined the meaning of "force, fraud, or coercion" under 18 USC § 1591. The court's analysis of what conduct satisfies each element provides practical guidance for first responders and investigators seeking to identify victims of sex trafficking.
 
 ## Key Provisions
 
@@ -57,10 +57,10 @@ retrieval_notes: >
   Export full opinion.
 
 summary: >
-  Sex trafficking case in which the Sixth Circuit examined the meaning of "force, fraud,
-  or coercion" under 18 USC § 1591. The court's analysis of what conduct satisfies each
-  element provides practical guidance for first responders and investigators seeking to
-  identify victims of sex trafficking.
+  Unverified: not yet checked against the judgment. Sex trafficking case in which the
+  Sixth Circuit examined the meaning of "force, fraud, or coercion" under 18 USC § 1591.
+  The court's analysis of what conduct satisfies each element provides practical guidance
+  for first responders and investigators seeking to identify victims of sex trafficking.
 
 key_pinpoint: "801 F.3d at 616–622 (definition of force, fraud, or coercion under § 1591)"
 

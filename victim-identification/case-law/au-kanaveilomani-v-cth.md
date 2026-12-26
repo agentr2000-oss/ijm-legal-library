@@ -12,7 +12,7 @@
 
 ## Summary
 
-Reported challenge concerning the support entitlements available to identified trafficking victims in Australia, including access to the Support for Trafficked People Program and related government assistance. The case is significant for victim identification because it addresses the legal framework governing what support victims are entitled to upon identification and the obligations of the Commonwealth to provide such support.
+Unverified: not yet checked against the judgment. Reported challenge concerning the support entitlements available to identified trafficking victims in Australia, including access to the Support for Trafficked People Program and related government assistance. The case is significant for victim identification because it addresses the legal framework governing what support victims are entitled to upon identification and the obligations of the Commonwealth to provide such support.
 
 ## Key Provisions
 
@@ -55,7 +55,12 @@ retrieval_notes: >
   Search AustLII Federal Court database for party name "Kanaveilomani" against the Commonwealth. Check alternative spellings (e.g., Kanaveilomani, Kanaveilo-mani). The case reportedly involves a challenge regarding trafficking victim support entitlements and may be unreported or indexed under a slightly different name. Also check Federal Circuit Court records and administrative appeals tribunal decisions.
 
 summary: >
-  Reported challenge concerning the support entitlements available to identified trafficking victims in Australia, including access to the Support for Trafficked People Program and related government assistance. The case is significant for victim identification because it addresses the legal framework governing what support victims are entitled to upon identification and the obligations of the Commonwealth to provide such support.
+  Unverified: not yet checked against the judgment. Reported challenge concerning the
+  support entitlements available to identified trafficking victims in Australia, including
+  access to the Support for Trafficked People Program and related government assistance.
+  The case is significant for victim identification because it addresses the legal
+  framework governing what support victims are entitled to upon identification and the
+  obligations of the Commonwealth to provide such support.
 
 key_pinpoint: "Reasoning on trafficking victim support entitlements and Commonwealth obligations"
 

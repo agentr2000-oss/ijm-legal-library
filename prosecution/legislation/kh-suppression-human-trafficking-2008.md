@@ -12,7 +12,7 @@
 
 ## Summary
 
-Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation. It is built around offences of unlawful removal and of selling, buying or exchanging people for exploitation, makes consent irrelevant where improper means are used, and lets exploited people claim damages alongside restitution of unjust enrichment.
+Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation. It is built around offences of unlawful removal and of selling, buying or exchanging people for exploitation, makes consent irrelevant where improper means are used, and lets exploited people claim damages alongside restitution of unjust enrichment. Check for later amendments before relying on it.
 
 ## Key Provisions
 
@@ -47,7 +47,8 @@ summary: >
   Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation.
   It is built around offences of unlawful removal and of selling, buying or exchanging
   people for exploitation, makes consent irrelevant where improper means are used, and
-  lets exploited people claim damages alongside restitution of unjust enrichment.
+  lets exploited people claim damages alongside restitution of unjust enrichment. Check
+  for later amendments before relying on it.
 
 key_pinpoint: "Art. 8 (unlawful removal), Art. 10 (purpose, exploitation and consent), Art. 11 (cross-border transfer), Art. 46 (restitution)"
 

@@ -12,7 +12,7 @@
 
 ## Summary
 
-Recent civil TVPA case addressing forced labour identification indicators. If verified, this decision contributes to the evolving judicial framework for recognising coercive labour practices and identifying victims through civil enforcement mechanisms.
+Unverified: not yet checked against the judgment. Recent civil TVPA case addressing forced labour identification indicators. If verified, this decision contributes to the evolving judicial framework for recognising coercive labour practices and identifying victims through civil enforcement mechanisms.
 
 ## Key Provisions
 
@@ -58,9 +58,10 @@ retrieval_notes: >
   Confirm existence before relying on this entry.
 
 summary: >
-  Recent civil TVPA case addressing forced labour identification indicators. If verified,
-  this decision contributes to the evolving judicial framework for recognising coercive
-  labour practices and identifying victims through civil enforcement mechanisms.
+  Unverified: not yet checked against the judgment. Recent civil TVPA case addressing
+  forced labour identification indicators. If verified, this decision contributes to the
+  evolving judicial framework for recognising coercive labour practices and identifying
+  victims through civil enforcement mechanisms.
 
 key_pinpoint: "To be confirmed upon retrieval — forced labour indicators under 18 USC § 1589"
 

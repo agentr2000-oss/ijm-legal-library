@@ -12,7 +12,7 @@
 
 ## Summary
 
-Quebec prosecution for trafficking in persons for sexual exploitation. Court convicted defendant of trafficking under Criminal Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.
+Unverified: not yet checked against the judgment. Quebec prosecution for trafficking in persons for sexual exploitation. Court convicted defendant of trafficking under Criminal Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.
 
 ## Key Provisions
 
@@ -58,10 +58,10 @@ retrieval_notes: >
   prosecution in Quebec.
 
 summary: >
-  Quebec prosecution for trafficking in persons for sexual exploitation. Court
-  convicted defendant of trafficking under Criminal Code s.279.01 and obtaining
-  material benefit from trafficking under s.279.02. Addressed the meaning of
-  'exercise control' and 'exploitation' in the context of sex trafficking.
+  Unverified: not yet checked against the judgment. Quebec prosecution for trafficking in
+  persons for sexual exploitation. Court convicted defendant of trafficking under Criminal
+  Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed
+  the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.
 
 key_pinpoint: "Paras on 'exercise control' under s.279.01, interpretation of material benefit under s.279.02"
 

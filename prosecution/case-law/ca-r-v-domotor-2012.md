@@ -12,7 +12,7 @@
 
 ## Summary
 
-First major human trafficking conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for forced labour. Established key precedents on the meaning of exploitation under Criminal Code s.279.04 and the use of vulnerability of victims as a means of control.
+Unverified: not yet checked against the judgment. First major human trafficking conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for forced labour. Established key precedents on the meaning of exploitation under Criminal Code s.279.04 and the use of vulnerability of victims as a means of control.
 
 ## Key Provisions
 
@@ -58,10 +58,10 @@ retrieval_notes: >
   trafficking conviction in Canada — Hungarian Roma victims.
 
 summary: >
-  First major human trafficking conviction in Canada. Defendants convicted of
-  trafficking Hungarian Roma nationals for forced labour. Established key precedents
-  on the meaning of exploitation under Criminal Code s.279.04 and the use of
-  vulnerability of victims as a means of control.
+  Unverified: not yet checked against the judgment. First major human trafficking
+  conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for
+  forced labour. Established key precedents on the meaning of exploitation under Criminal
+  Code s.279.04 and the use of vulnerability of victims as a means of control.
 
 key_pinpoint: "Paras on definition of exploitation under s.279.04, findings on vulnerability as means"
 

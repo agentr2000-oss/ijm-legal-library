@@ -12,7 +12,7 @@
 
 ## Summary
 
-Landmark civil TVPA case. Indian guest workers recruited through fraud and held in labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established that recruitment fraud in the home country constitutes trafficking under the TVPA.
+Unverified: not yet checked against the judgment. Landmark civil TVPA case. Indian guest workers recruited through fraud and held in labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established that recruitment fraud in the home country constitutes trafficking under the TVPA.
 
 ## Key Provisions
 
@@ -59,10 +59,10 @@ retrieval_notes: >
   Landmark TVPA civil remedy case — Indian H-2B guest workers.
 
 summary: >
-  Landmark civil TVPA case. Indian guest workers recruited through fraud and held in
-  labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M
-  in damages under 18 USC 1595. Established that recruitment fraud in the home country
-  constitutes trafficking under the TVPA.
+  Unverified: not yet checked against the judgment. Landmark civil TVPA case. Indian guest
+  workers recruited through fraud and held in labour trafficking conditions on oil rigs
+  after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established
+  that recruitment fraud in the home country constitutes trafficking under the TVPA.
 
 key_pinpoint: "Jury verdict (TVPA civil liability for recruitment fraud), damages award under 18 USC 1595"
 

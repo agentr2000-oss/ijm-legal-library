@@ -12,7 +12,7 @@
 
 ## Summary
 
-Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial application of the trafficking statute's civil remedy provision. The court's analysis of forced labour indicators in an international context informs how victim identification frameworks apply across borders and in civil enforcement settings.
+Unverified: not yet checked against the judgment. Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial application of the trafficking statute's civil remedy provision. The court's analysis of forced labour indicators in an international context informs how victim identification frameworks apply across borders and in civil enforcement settings.
 
 ## Key Provisions
 
@@ -57,10 +57,11 @@ retrieval_notes: >
   Export full opinion.
 
 summary: >
-  Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial
-  application of the trafficking statute's civil remedy provision. The court's analysis of
-  forced labour indicators in an international context informs how victim identification
-  frameworks apply across borders and in civil enforcement settings.
+  Unverified: not yet checked against the judgment. Civil action under the TVPA in which
+  the Ninth Circuit addressed the extraterritorial application of the trafficking
+  statute's civil remedy provision. The court's analysis of forced labour indicators in an
+  international context informs how victim identification frameworks apply across borders
+  and in civil enforcement settings.
 
 key_pinpoint: "662 F.3d at 1097–1102 (extraterritorial application, forced labour indicators in civil TVPA claims)"
 

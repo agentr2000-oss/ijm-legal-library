@@ -12,7 +12,7 @@
 
 ## Summary
 
-Civil TVPA action against major hotel chains alleging they knowingly benefited from sex trafficking on their premises. Court denied motions to dismiss, holding that hotel operators can be liable under 18 USC 1595(a) if they knew or should have known trafficking was occurring and benefited from it.
+Unverified: not yet checked against the judgment. Civil TVPA action against major hotel chains alleging they knowingly benefited from sex trafficking on their premises. Court denied motions to dismiss, holding that hotel operators can be liable under 18 USC 1595(a) if they knew or should have known trafficking was occurring and benefited from it.
 
 ## Key Provisions
 
@@ -59,10 +59,11 @@ retrieval_notes: >
   TVPA beneficiary liability — hotel chain sex trafficking.
 
 summary: >
-  Civil TVPA action against major hotel chains alleging they knowingly benefited from sex
-  trafficking on their premises. Court denied motions to dismiss, holding that hotel
-  operators can be liable under 18 USC 1595(a) if they knew or should have known
-  trafficking was occurring and benefited from it.
+  Unverified: not yet checked against the judgment. Civil TVPA action against major hotel
+  chains alleging they knowingly benefited from sex trafficking on their premises. Court
+  denied motions to dismiss, holding that hotel operators can be liable under 18 USC
+  1595(a) if they knew or should have known trafficking was occurring and benefited from
+  it.
 
 key_pinpoint: "Motion to dismiss ruling (knowledge standard under 18 USC 1595(a), beneficiary liability)"
 

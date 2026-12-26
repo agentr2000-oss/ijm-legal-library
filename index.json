@@ -12,7 +12,7 @@
     "backend_source": "AustLII",
     "backend_confidence": "likely-exists-needs-verification",
     "retrieval_notes": "Citation DPP (Cth) v Bai [2017] VSCA 100. Search AustLII Victorian Court of Appeal database and Victorian Reports. The case may also appear on the Supreme Court of Victoria judgment summaries page. If not located under this citation, check alternative party name spellings and the County Court trial decision.\n",
-    "summary": "Victorian Court of Appeal decision concerning forced labour and servitude offences under Division 270 of the Criminal Code. The case addresses the identification of victims in domestic servitude settings, where exploitation occurs within private households and may be less visible to authorities. Relevant to understanding how courts assess indicators of forced labour and coercion outside commercial or sex-industry contexts.\n",
+    "summary": "Unverified: not yet checked against the judgment. Victorian Court of Appeal decision concerning forced labour and servitude offences under Division 270 of the Criminal Code. The case addresses the identification of victims in domestic servitude settings, where exploitation occurs within private households and may be less visible to authorities. Relevant to understanding how courts assess indicators of forced labour and coercion outside commercial or sex-industry contexts.\n",
     "key_pinpoint": "Court of Appeal reasoning on elements of servitude and forced labour",
     "tags": [
       "labour-exploitation-indicators",
@@ -36,7 +36,7 @@
     "backend_source": "AustLII",
     "backend_confidence": "likely-exists-needs-verification",
     "retrieval_notes": "Search AustLII Federal Court database for party name \"Kanaveilomani\" against the Commonwealth. Check alternative spellings (e.g., Kanaveilomani, Kanaveilo-mani). The case reportedly involves a challenge regarding trafficking victim support entitlements and may be unreported or indexed under a slightly different name. Also check Federal Circuit Court records and administrative appeals tribunal decisions.\n",
-    "summary": "Reported challenge concerning the support entitlements available to identified trafficking victims in Australia, including access to the Support for Trafficked People Program and related government assistance. The case is significant for victim identification because it addresses the legal framework governing what support victims are entitled to upon identification and the obligations of the Commonwealth to provide such support.\n",
+    "summary": "Unverified: not yet checked against the judgment. Reported challenge concerning the support entitlements available to identified trafficking victims in Australia, including access to the Support for Trafficked People Program and related government assistance. The case is significant for victim identification because it addresses the legal framework governing what support victims are entitled to upon identification and the obligations of the Commonwealth to provide such support.\n",
     "key_pinpoint": "Reasoning on trafficking victim support entitlements and Commonwealth obligations",
     "tags": [
       "assistance-entitlements",
@@ -56,7 +56,7 @@
     "status": "current",
     "source_url": "https://archive.sclqld.org.au/qjudgment/2008/QCA08-417.pdf",
     "access": "public",
-    "summary": "Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.\n",
+    "summary": "Unverified: not yet checked against the judgment. Queensland Court of Appeal decision involving the first successful trafficking prosecution outside the sex industry in Australia. The case concerned a Filipino woman brought to Australia through a sham marriage who was subjected to domestic servitude and repeated sexual assault. The decision expanded the application of slavery and trafficking offences to forms of exploitation beyond the commercial sex industry, establishing important precedent for identifying victims of domestic servitude and forced labour facilitated through immigration fraud.\n",
     "key_pinpoint": "De Jersey CJ, Muir and Fraser JJA; appeals allowed and retrials ordered on evidentiary grounds; reported at [2009] 2 Qd R 51",
     "tags": [
       "labour-exploitation-indicators",
@@ -78,7 +78,7 @@
     "status": "current",
     "source_url": "https://eresources.hcourt.gov.au/showCase/2008/HCA/39",
     "access": "public",
-    "summary": "Leading High Court authority on the definition of slavery under Division 270 of the Criminal Code. The Court held, by a 6-1 majority, that slavery extends beyond chattel slavery to encompass de facto conditions where powers attaching to the right of ownership are exercised over a person. The prosecution need only establish the accused's intention to exercise such powers, not knowledge of the source of those powers. This decision is foundational for victim identification, as it confirms that indicators of control and exploitation \u2014 not formal legal ownership \u2014 define slavery in Australian law.\n",
+    "summary": "Unverified: not yet checked against the judgment. Leading High Court authority on the definition of slavery under Division 270 of the Criminal Code. The Court held, by a 6-1 majority, that slavery extends beyond chattel slavery to encompass de facto conditions where powers attaching to the right of ownership are exercised over a person. The prosecution need only establish the accused's intention to exercise such powers, not knowledge of the source of those powers. This decision is foundational for victim identification, as it confirms that indicators of control and exploitation \u2014 not formal legal ownership \u2014 define slavery in Australian law.\n",
     "key_pinpoint": "Gleeson CJ at [25]\u2013[33] (definition of slavery); Hayne J at [42]\u2013[50] (powers attaching to ownership)",
     "tags": [
       "definition-scope",
@@ -440,7 +440,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "801 F.3d 606 (6th Cir. 2015). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Sex trafficking case with detailed coercion analysis. Export full opinion.\n",
-    "summary": "Sex trafficking case in which the Sixth Circuit examined the meaning of \"force, fraud, or coercion\" under 18 USC \u00a7 1591. The court's analysis of what conduct satisfies each element provides practical guidance for first responders and investigators seeking to identify victims of sex trafficking.\n",
+    "summary": "Unverified: not yet checked against the judgment. Sex trafficking case in which the Sixth Circuit examined the meaning of \"force, fraud, or coercion\" under 18 USC \u00a7 1591. The court's analysis of what conduct satisfies each element provides practical guidance for first responders and investigators seeking to identify victims of sex trafficking.\n",
     "key_pinpoint": "801 F.3d at 616\u2013622 (definition of force, fraud, or coercion under \u00a7 1591)",
     "tags": [
       "sex-trafficking-indicators",
@@ -464,7 +464,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "652 F.3d 1160 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Labour trafficking case involving agricultural workers. Export full opinion.\n",
-    "summary": "Labour trafficking case in which the Ninth Circuit examined the coercion analysis under 18 USC \u00a7 1589 (forced labour). The court addressed what constitutes a \"scheme, plan, or pattern\" intended to cause belief of serious harm, providing guidance on identifying victims of labour trafficking through coercive control indicators.\n",
+    "summary": "Unverified: not yet checked against the judgment. Labour trafficking case in which the Ninth Circuit examined the coercion analysis under 18 USC \u00a7 1589 (forced labour). The court addressed what constitutes a \"scheme, plan, or pattern\" intended to cause belief of serious harm, providing guidance on identifying victims of labour trafficking through coercive control indicators.\n",
     "key_pinpoint": "652 F.3d at 1168\u20131174 (coercion and forced labour analysis under \u00a7 1589)",
     "tags": [
       "labour-exploitation-indicators",
@@ -487,7 +487,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "662 F.3d 1091 (9th Cir. 2011). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. Civil TVPA action with extraterritorial application analysis. Export full opinion.\n",
-    "summary": "Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial application of the trafficking statute's civil remedy provision. The court's analysis of forced labour indicators in an international context informs how victim identification frameworks apply across borders and in civil enforcement settings.\n",
+    "summary": "Unverified: not yet checked against the judgment. Civil action under the TVPA in which the Ninth Circuit addressed the extraterritorial application of the trafficking statute's civil remedy provision. The court's analysis of forced labour indicators in an international context informs how victim identification frameworks apply across borders and in civil enforcement settings.\n",
     "key_pinpoint": "662 F.3d at 1097\u20131102 (extraterritorial application, forced labour indicators in civil TVPA claims)",
     "tags": [
       "labour-exploitation-indicators",
@@ -510,7 +510,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "628 F.3d 36 (2d Cir. 2010). Available on Westlaw and LexisNexis. Check CourtListener (Free Law Project) for possible free access. Earlier SCOTUS phase at 560 U.S. 258 (2010). Export full opinion from appellate rehearing.\n",
-    "summary": "Sex trafficking conviction involving online exploitation. The Second Circuit analysed the force, fraud, and coercion indicators required under 18 USC \u00a7 1591 and addressed evidentiary sufficiency for victim identification in sex trafficking prosecutions, including the role of psychological coercion.\n",
+    "summary": "Unverified: not yet checked against the judgment. Sex trafficking conviction involving online exploitation. The Second Circuit analysed the force, fraud, and coercion indicators required under 18 USC \u00a7 1591 and addressed evidentiary sufficiency for victim identification in sex trafficking prosecutions, including the role of psychological coercion.\n",
     "key_pinpoint": "628 F.3d at 40\u201347 (force/fraud/coercion analysis under \u00a7 1591)",
     "tags": [
       "sex-trafficking-indicators",
@@ -533,7 +533,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "likely-exists-needs-verification",
     "retrieval_notes": "Recent civil TVPA case. Search Westlaw and LexisNexis for \"Ricchio v. Ahn\" with TVPA and forced labour filters. Verify citation, court, and date. If not found under this exact caption, broaden to recent civil TVPA forced-labour decisions (2023\u20132024). Confirm existence before relying on this entry.\n",
-    "summary": "Recent civil TVPA case addressing forced labour identification indicators. If verified, this decision contributes to the evolving judicial framework for recognising coercive labour practices and identifying victims through civil enforcement mechanisms.\n",
+    "summary": "Unverified: not yet checked against the judgment. Recent civil TVPA case addressing forced labour identification indicators. If verified, this decision contributes to the evolving judicial framework for recognising coercive labour practices and identifying victims through civil enforcement mechanisms.\n",
     "key_pinpoint": "To be confirmed upon retrieval \u2014 forced labour indicators under 18 USC \u00a7 1589",
     "tags": [
       "labour-exploitation-indicators",
@@ -556,7 +556,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "599 F.3d 215 (2d Cir. 2010). Available on Westlaw and LexisNexis. Check CourtListener for possible free access. High-profile domestic servitude prosecution. Export full opinion.\n",
-    "summary": "Landmark domestic servitude case involving two Indonesian domestic workers. The Second Circuit upheld convictions for forced labour and involuntary servitude, analysing labour exploitation indicators including document confiscation, isolation, physical abuse, and debt bondage in a household setting \u2014 key screening markers for identifying victims of domestic servitude.\n",
+    "summary": "Unverified: not yet checked against the judgment. Landmark domestic servitude case involving two Indonesian domestic workers. The Second Circuit upheld convictions for forced labour and involuntary servitude, analysing labour exploitation indicators including document confiscation, isolation, physical abuse, and debt bondage in a household setting \u2014 key screening markers for identifying victims of domestic servitude.\n",
     "key_pinpoint": "599 F.3d at 228\u2013243 (labour exploitation indicators, forced labour analysis)",
     "tags": [
       "labour-exploitation-indicators",
@@ -2759,7 +2759,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "NSW Court of Criminal Appeal considered appeals against conviction for slavery offences under Division 270 of the Criminal Code. Key Australian authority on the elements of slavery and sexual servitude, establishing that exercising ownership-like control including psychological coercion can constitute slavery.\n",
+    "summary": "Unverified: not yet checked against the judgment. NSW Court of Criminal Appeal considered appeals against conviction for slavery offences under Division 270 of the Criminal Code. Key Australian authority on the elements of slavery and sexual servitude, establishing that exercising ownership-like control including psychological coercion can constitute slavery.\n",
     "key_pinpoint": "Paras 50-70 (elements of slavery under Div 270), paras 75-90 (psychological coercion as ownership-like control)",
     "tags": [
       "element-means",
@@ -2810,7 +2810,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "2012 ONSC 3628. Search CanLII/Westlaw for R v Domotor. First major human trafficking conviction in Canada \u2014 Hungarian Roma victims.\n",
-    "summary": "First major human trafficking conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for forced labour. Established key precedents on the meaning of exploitation under Criminal Code s.279.04 and the use of vulnerability of victims as a means of control.\n",
+    "summary": "Unverified: not yet checked against the judgment. First major human trafficking conviction in Canada. Defendants convicted of trafficking Hungarian Roma nationals for forced labour. Established key precedents on the meaning of exploitation under Criminal Code s.279.04 and the use of vulnerability of victims as a means of control.\n",
     "key_pinpoint": "Paras on definition of exploitation under s.279.04, findings on vulnerability as means",
     "tags": [
       "element-means",
@@ -2836,7 +2836,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "[2007] BCJ No 1338. Search CanLII/Westlaw for R v Ng trafficking. Early Canadian trafficking-related prosecution.\n",
-    "summary": "Early Canadian case addressing trafficking-related offences. Defendant convicted in connection with bringing persons into Canada for exploitative purposes. Important early precedent on the application of trafficking provisions in the Criminal Code before the 2012 amendments.\n",
+    "summary": "Unverified: not yet checked against the judgment. Early Canadian case addressing trafficking-related offences. Defendant convicted in connection with bringing persons into Canada for exploitative purposes. Important early precedent on the application of trafficking provisions in the Criminal Code before the 2012 amendments.\n",
     "key_pinpoint": "Findings on trafficking elements under pre-2012 Criminal Code provisions",
     "tags": [
       "element-act",
@@ -2862,7 +2862,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "2013 QCCS 4549. Search CanLII/Westlaw for R v Urizar. Sex trafficking prosecution in Quebec.\n",
-    "summary": "Quebec prosecution for trafficking in persons for sexual exploitation. Court convicted defendant of trafficking under Criminal Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.\n",
+    "summary": "Unverified: not yet checked against the judgment. Quebec prosecution for trafficking in persons for sexual exploitation. Court convicted defendant of trafficking under Criminal Code s.279.01 and obtaining material benefit from trafficking under s.279.02. Addressed the meaning of 'exercise control' and 'exploitation' in the context of sex trafficking.\n",
     "key_pinpoint": "Paras on 'exercise control' under s.279.01, interpretation of material benefit under s.279.02",
     "tags": [
       "element-act",
@@ -3004,7 +3004,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.\n",
+    "summary": "Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ntaganda of sexual slavery and forced marriage as crimes against humanity and war crimes. Held that sexual slavery constitutes a form of enslavement involving sexual violence, and that the perpetrator need not have legal ownership over the victim.\n",
     "key_pinpoint": "Paras 950-975 (elements of sexual slavery), paras 976-990 (forced marriage as other inhumane act)",
     "tags": [
       "definition-scope",
@@ -3027,7 +3027,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced pregnancy as crimes against humanity. Significant for recognising forced marriage as a distinct crime and for extensive findings on psychological coercion in the context of enslavement.\n",
+    "summary": "Unverified: not yet checked against the judgment. ICC Trial Chamber convicted Ongwen of sexual slavery, forced marriage, and forced pregnancy as crimes against humanity. Significant for recognising forced marriage as a distinct crime and for extensive findings on psychological coercion in the context of enslavement.\n",
     "key_pinpoint": "Paras 2740-2780 (sexual slavery elements), paras 2990-3020 (forced marriage as separate crime), paras on psychological coercion",
     "tags": [
       "definition-scope",
@@ -3301,7 +3301,7 @@
     "backend_source": "PACER",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "Case No. 4:09-cr-00191 (W.D. Mo.). Search PACER for US v. Askarkhodjaev. Large-scale labour trafficking conspiracy.\n",
-    "summary": "Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.\n",
+    "summary": "Unverified: not yet checked against the judgment. Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.\n",
     "key_pinpoint": "Indictment and plea agreement (fraud in recruitment, debt bondage mechanisms)",
     "tags": [
       "element-act",
@@ -3327,7 +3327,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "538 F.3d 706 (7th Cir. 2008). Search Westlaw for US v. Calimlim. Domestic servitude case \u2014 Filipino domestic worker.\n",
-    "summary": "Seventh Circuit affirmed convictions for forced labour and document servitude of a Filipino domestic worker held in servitude for over 19 years by a couple who confiscated her passport and threatened deportation. Important precedent on psychological coercion as a means of maintaining forced labour.\n",
+    "summary": "Unverified: not yet checked against the judgment. Seventh Circuit affirmed convictions for forced labour and document servitude of a Filipino domestic worker held in servitude for over 19 years by a couple who confiscated her passport and threatened deportation. Important precedent on psychological coercion as a means of maintaining forced labour.\n",
     "key_pinpoint": "Pages 710-715 (psychological coercion as means), pages 716-720 (document servitude)",
     "tags": [
       "element-means",
@@ -3353,7 +3353,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "472 F.3d 638 (9th Cir. 2006). Search Westlaw for US v. Kil Soo Lee. Major forced labour case \u2014 Samoan garment factory.\n",
-    "summary": "Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on the distinction between forced labour and voluntary employment under coercive conditions.\n",
+    "summary": "Unverified: not yet checked against the judgment. Ninth Circuit affirmed convictions for involuntary servitude and forced labour of over 200 Vietnamese and Chinese workers in a Samoan garment factory. Workers were confined, beaten, and denied food. Key authority on the distinction between forced labour and voluntary employment under coercive conditions.\n",
     "key_pinpoint": "Section III (elements of forced labour under 18 USC 1589), Section IV (sufficiency of evidence for involuntary servitude)",
     "tags": [
       "element-means",
@@ -3377,7 +3377,7 @@
     "backend_source": "Westlaw",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "487 U.S. 931 (1988). Available on Westlaw and LexisNexis. Also check CourtListener (Free Law Project) \u2014 older SCOTUS opinions are sometimes available. Export full opinion.\n",
-    "summary": "US Supreme Court case defining \"involuntary servitude\" under 18 USC \u00a7 1584, narrowing it to compulsion through physical or legal coercion. Key to understanding the threshold for identifying victims of forced labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning of coercion for victim identification purposes.\n",
+    "summary": "Unverified: not yet checked against the judgment. US Supreme Court case defining \"involuntary servitude\" under 18 USC \u00a7 1584, narrowing it to compulsion through physical or legal coercion. Key to understanding the threshold for identifying victims of forced labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning of coercion for victim identification purposes.\n",
     "key_pinpoint": "487 U.S. at 944\u2013952 (definition of involuntary servitude and coercion)",
     "tags": [
       "definition-scope",
@@ -3517,7 +3517,7 @@
     "source_url": "https://asean.org/wp-content/uploads/2016/05/C3_Law-on-Suppression.pdf",
     "access": "public",
     "local_file": "docs/prosecution/legislation/kh-suppression-human-trafficking-2008.pdf",
-    "summary": "Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation. It is built around offences of unlawful removal and of selling, buying or exchanging people for exploitation, makes consent irrelevant where improper means are used, and lets exploited people claim damages alongside restitution of unjust enrichment.\n",
+    "summary": "Cambodia's trafficking and sexual exploitation law, in an unofficial UNICEF translation. It is built around offences of unlawful removal and of selling, buying or exchanging people for exploitation, makes consent irrelevant where improper means are used, and lets exploited people claim damages alongside restitution of unjust enrichment. Check for later amendments before relying on it.\n",
     "key_pinpoint": "Art. 8 (unlawful removal), Art. 10 (purpose, exploitation and consent), Art. 11 (cross-border transfer), Art. 46 (restitution)",
     "tags": [
       "element-act",
@@ -4172,7 +4172,7 @@
     "backend_source": "BAILII",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "Search BAILII/Westlaw for Galdikas v DJ Houghton Catching Services Ltd [2016] EWHC (QB). Civil claim by Lithuanian workers for forced labour in poultry catching.",
-    "summary": "High Court civil claim by Lithuanian agricultural workers subjected to forced labour conditions in poultry catching. Established that civil remedies are available for trafficking victims under common law (breach of contract, false imprisonment) alongside statutory MSA remedies.\n",
+    "summary": "Unverified: not yet checked against the judgment. High Court civil claim by Lithuanian agricultural workers subjected to forced labour conditions in poultry catching. Established that civil remedies are available for trafficking victims under common law (breach of contract, false imprisonment) alongside statutory MSA remedies.\n",
     "key_pinpoint": "Judgment on liability (forced labour conditions), quantum of damages",
     "tags": [
       "civil-remedy",
@@ -4221,7 +4221,7 @@
     "backend_source": "PACER",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "Case No. 2:19-cv-01738 (E.D. Pa.). Search PACER for A.B. v. Marriott International. TVPA beneficiary liability \u2014 hotel chain sex trafficking.\n",
-    "summary": "Civil TVPA action against major hotel chains alleging they knowingly benefited from sex trafficking on their premises. Court denied motions to dismiss, holding that hotel operators can be liable under 18 USC 1595(a) if they knew or should have known trafficking was occurring and benefited from it.\n",
+    "summary": "Unverified: not yet checked against the judgment. Civil TVPA action against major hotel chains alleging they knowingly benefited from sex trafficking on their premises. Court denied motions to dismiss, holding that hotel operators can be liable under 18 USC 1595(a) if they knew or should have known trafficking was occurring and benefited from it.\n",
     "key_pinpoint": "Motion to dismiss ruling (knowledge standard under 18 USC 1595(a), beneficiary liability)",
     "tags": [
       "civil-remedy",
@@ -4247,7 +4247,7 @@
     "backend_source": "PACER",
     "backend_confidence": "confirmed-paywalled",
     "retrieval_notes": "Case No. 1:08-cv-01220 (E.D. La.). Search PACER for David v. Signal International. Landmark TVPA civil remedy case \u2014 Indian H-2B guest workers.\n",
-    "summary": "Landmark civil TVPA case. Indian guest workers recruited through fraud and held in labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established that recruitment fraud in the home country constitutes trafficking under the TVPA.\n",
+    "summary": "Unverified: not yet checked against the judgment. Landmark civil TVPA case. Indian guest workers recruited through fraud and held in labour trafficking conditions on oil rigs after Hurricane Katrina. Jury awarded $14M in damages under 18 USC 1595. Established that recruitment fraud in the home country constitutes trafficking under the TVPA.\n",
     "key_pinpoint": "Jury verdict (TVPA civil liability for recruitment fraud), damages award under 18 USC 1595",
     "tags": [
       "civil-remedy",
@@ -4269,7 +4269,7 @@
     "status": "current",
     "source_url": "https://law.justia.com/cases/federal/appellate-courts/cadc/",
     "access": "public",
-    "summary": "DRC cobalt miners sued Apple, Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit affirmed dismissal \u2014 TVPRA civil remedy (18 USC \u00a71595) does not apply extraterritorially. Important limitation on supply chain litigation.\n",
+    "summary": "Unverified: not yet checked against the judgment. DRC cobalt miners sued Apple, Alphabet, Microsoft, Dell, Tesla for benefiting from child/forced labor. D.C. Circuit affirmed dismissal \u2014 TVPRA civil remedy (18 USC \u00a71595) does not apply extraterritorially. Important limitation on supply chain litigation.\n",
     "key_pinpoint": "\u00a71595 lacks extraterritorial reach; implications for supply chain accountability",
     "tags": [
       "civil-remedy",
@@ -4587,7 +4587,7 @@
     "status": "current",
     "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2013/324",
     "access": "public",
-    "summary": "Court of Appeal guidance on sentencing for conspiracy to require forced or compulsory labour, involving vulnerable men exploited by one family. Substantial sentences are required and slavery, servitude and forced labour do not carry a fixed ranking of culpability. The court found two of the sentences lenient but declined to increase them.\n",
+    "summary": "Court of Appeal guidance on sentencing for conspiracy to require forced or compulsory labour, involving vulnerable men exploited by one family. Substantial sentences are required and slavery, servitude and forced labour do not carry a fixed ranking of culpability. The court found two of the sentences lenient but declined to increase them. Decided before the Sentencing Council's 2021 guideline, which is now the starting point in England and Wales.\n",
     "key_pinpoint": "Paras 8-10 (relationship between the offences and sentencing principles), 28-29 (outcome)",
     "tags": [
       "sentencing-principles",
@@ -4608,7 +4608,7 @@
     "status": "current",
     "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2010/2880",
     "access": "public",
-    "summary": "Court of Appeal set out factors for sentencing trafficking for labour exploitation under the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of restaurant workers lured by false promises. It held the three-year sentences unduly lenient and substituted four years for two of the three offenders.\n",
+    "summary": "Court of Appeal set out factors for sentencing trafficking for labour exploitation under the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of restaurant workers lured by false promises. It held the three-year sentences unduly lenient and substituted four years for two of the three offenders. Decided before the Sentencing Council's 2021 guideline, which is now the starting point in England and Wales.\n",
     "key_pinpoint": "Paras 17 (sentencing factors), 33-34 (outcome)",
     "tags": [
       "sentencing-principles",

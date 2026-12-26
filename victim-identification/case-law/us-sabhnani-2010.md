@@ -12,7 +12,7 @@
 
 ## Summary
 
-Landmark domestic servitude case involving two Indonesian domestic workers. The Second Circuit upheld convictions for forced labour and involuntary servitude, analysing labour exploitation indicators including document confiscation, isolation, physical abuse, and debt bondage in a household setting — key screening markers for identifying victims of domestic servitude.
+Unverified: not yet checked against the judgment. Landmark domestic servitude case involving two Indonesian domestic workers. The Second Circuit upheld convictions for forced labour and involuntary servitude, analysing labour exploitation indicators including document confiscation, isolation, physical abuse, and debt bondage in a household setting — key screening markers for identifying victims of domestic servitude.
 
 ## Key Provisions
 
@@ -56,11 +56,11 @@ retrieval_notes: >
   for possible free access. High-profile domestic servitude prosecution. Export full opinion.
 
 summary: >
-  Landmark domestic servitude case involving two Indonesian domestic workers. The Second
-  Circuit upheld convictions for forced labour and involuntary servitude, analysing
-  labour exploitation indicators including document confiscation, isolation, physical
-  abuse, and debt bondage in a household setting — key screening markers for identifying
-  victims of domestic servitude.
+  Unverified: not yet checked against the judgment. Landmark domestic servitude case
+  involving two Indonesian domestic workers. The Second Circuit upheld convictions for
+  forced labour and involuntary servitude, analysing labour exploitation indicators
+  including document confiscation, isolation, physical abuse, and debt bondage in a
+  household setting — key screening markers for identifying victims of domestic servitude.
 
 key_pinpoint: "599 F.3d at 228–243 (labour exploitation indicators, forced labour analysis)"
 

@@ -12,7 +12,7 @@
 
 ## Summary
 
-Victorian Court of Appeal decision concerning forced labour and servitude offences under Division 270 of the Criminal Code. The case addresses the identification of victims in domestic servitude settings, where exploitation occurs within private households and may be less visible to authorities. Relevant to understanding how courts assess indicators of forced labour and coercion outside commercial or sex-industry contexts.
+Unverified: not yet checked against the judgment. Victorian Court of Appeal decision concerning forced labour and servitude offences under Division 270 of the Criminal Code. The case addresses the identification of victims in domestic servitude settings, where exploitation occurs within private households and may be less visible to authorities. Relevant to understanding how courts assess indicators of forced labour and coercion outside commercial or sex-industry contexts.
 
 ## Key Provisions
 
@@ -55,7 +55,12 @@ retrieval_notes: >
   Citation DPP (Cth) v Bai [2017] VSCA 100. Search AustLII Victorian Court of Appeal database and Victorian Reports. The case may also appear on the Supreme Court of Victoria judgment summaries page. If not located under this citation, check alternative party name spellings and the County Court trial decision.
 
 summary: >
-  Victorian Court of Appeal decision concerning forced labour and servitude offences under Division 270 of the Criminal Code. The case addresses the identification of victims in domestic servitude settings, where exploitation occurs within private households and may be less visible to authorities. Relevant to understanding how courts assess indicators of forced labour and coercion outside commercial or sex-industry contexts.
+  Unverified: not yet checked against the judgment. Victorian Court of Appeal decision
+  concerning forced labour and servitude offences under Division 270 of the Criminal Code.
+  The case addresses the identification of victims in domestic servitude settings, where
+  exploitation occurs within private households and may be less visible to authorities.
+  Relevant to understanding how courts assess indicators of forced labour and coercion
+  outside commercial or sex-industry contexts.
 
 key_pinpoint: "Court of Appeal reasoning on elements of servitude and forced labour"
 

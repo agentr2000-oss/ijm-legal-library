@@ -12,7 +12,7 @@
 
 ## Summary
 
-Court of Appeal set out factors for sentencing trafficking for labour exploitation under the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of restaurant workers lured by false promises. It held the three-year sentences unduly lenient and substituted four years for two of the three offenders.
+Court of Appeal set out factors for sentencing trafficking for labour exploitation under the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of restaurant workers lured by false promises. It held the three-year sentences unduly lenient and substituted four years for two of the three offenders. Decided before the Sentencing Council's 2021 guideline, which is now the starting point in England and Wales.
 
 ## Key Provisions
 
@@ -44,7 +44,9 @@ summary: >
   Court of Appeal set out factors for sentencing trafficking for labour exploitation under
   the Asylum and Immigration (Treatment of Claimants, etc.) Act 2004, in a case of
   restaurant workers lured by false promises. It held the three-year sentences unduly
-  lenient and substituted four years for two of the three offenders.
+  lenient and substituted four years for two of the three offenders. Decided before the
+  Sentencing Council's 2021 guideline, which is now the starting point in England and
+  Wales.
 
 key_pinpoint: "Paras 17 (sentencing factors), 33-34 (outcome)"
 

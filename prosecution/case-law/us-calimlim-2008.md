@@ -12,7 +12,7 @@
 
 ## Summary
 
-Seventh Circuit affirmed convictions for forced labour and document servitude of a Filipino domestic worker held in servitude for over 19 years by a couple who confiscated her passport and threatened deportation. Important precedent on psychological coercion as a means of maintaining forced labour.
+Unverified: not yet checked against the judgment. Seventh Circuit affirmed convictions for forced labour and document servitude of a Filipino domestic worker held in servitude for over 19 years by a couple who confiscated her passport and threatened deportation. Important precedent on psychological coercion as a means of maintaining forced labour.
 
 ## Key Provisions
 
@@ -59,10 +59,10 @@ retrieval_notes: >
   case — Filipino domestic worker.
 
 summary: >
-  Seventh Circuit affirmed convictions for forced labour and document servitude of a
-  Filipino domestic worker held in servitude for over 19 years by a couple who confiscated
-  her passport and threatened deportation. Important precedent on psychological coercion
-  as a means of maintaining forced labour.
+  Unverified: not yet checked against the judgment. Seventh Circuit affirmed convictions
+  for forced labour and document servitude of a Filipino domestic worker held in servitude
+  for over 19 years by a couple who confiscated her passport and threatened deportation.
+  Important precedent on psychological coercion as a means of maintaining forced labour.
 
 key_pinpoint: "Pages 710-715 (psychological coercion as means), pages 716-720 (document servitude)"
 

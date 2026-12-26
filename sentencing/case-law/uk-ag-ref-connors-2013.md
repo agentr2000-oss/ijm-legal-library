@@ -12,7 +12,7 @@
 
 ## Summary
 
-Court of Appeal guidance on sentencing for conspiracy to require forced or compulsory labour, involving vulnerable men exploited by one family. Substantial sentences are required and slavery, servitude and forced labour do not carry a fixed ranking of culpability. The court found two of the sentences lenient but declined to increase them.
+Court of Appeal guidance on sentencing for conspiracy to require forced or compulsory labour, involving vulnerable men exploited by one family. Substantial sentences are required and slavery, servitude and forced labour do not carry a fixed ranking of culpability. The court found two of the sentences lenient but declined to increase them. Decided before the Sentencing Council's 2021 guideline, which is now the starting point in England and Wales.
 
 ## Key Provisions
 
@@ -45,6 +45,8 @@ summary: >
   labour, involving vulnerable men exploited by one family. Substantial sentences are
   required and slavery, servitude and forced labour do not carry a fixed ranking of
   culpability. The court found two of the sentences lenient but declined to increase them.
+  Decided before the Sentencing Council's 2021 guideline, which is now the starting point
+  in England and Wales.
 
 key_pinpoint: "Paras 8-10 (relationship between the offences and sentencing principles), 28-29 (outcome)"
 

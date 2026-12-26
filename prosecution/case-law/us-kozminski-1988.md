@@ -12,7 +12,7 @@
 
 ## Summary
 
-US Supreme Court case defining "involuntary servitude" under 18 USC § 1584, narrowing it to compulsion through physical or legal coercion. Key to understanding the threshold for identifying victims of forced labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning of coercion for victim identification purposes.
+Unverified: not yet checked against the judgment. US Supreme Court case defining "involuntary servitude" under 18 USC § 1584, narrowing it to compulsion through physical or legal coercion. Key to understanding the threshold for identifying victims of forced labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning of coercion for victim identification purposes.
 
 ## Key Provisions
 
@@ -56,10 +56,11 @@ retrieval_notes: >
   (Free Law Project) — older SCOTUS opinions are sometimes available. Export full opinion.
 
 summary: >
-  US Supreme Court case defining "involuntary servitude" under 18 USC § 1584, narrowing it
-  to compulsion through physical or legal coercion. Key to understanding the threshold for
-  identifying victims of forced labour under pre-TVPA federal law, and still cited in
-  trafficking cases on the meaning of coercion for victim identification purposes.
+  Unverified: not yet checked against the judgment. US Supreme Court case defining
+  "involuntary servitude" under 18 USC § 1584, narrowing it to compulsion through physical
+  or legal coercion. Key to understanding the threshold for identifying victims of forced
+  labour under pre-TVPA federal law, and still cited in trafficking cases on the meaning
+  of coercion for victim identification purposes.
 
 key_pinpoint: "487 U.S. at 944–952 (definition of involuntary servitude and coercion)"
 
