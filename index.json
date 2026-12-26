@@ -1,52 +1,5 @@
 [
   {
-    "title": "DPP (Cth) v Bai [2017] VSCA 100",
-    "jurisdiction": "AU",
-    "bucket": "case-law",
-    "document_type": "judgment-opinion",
-    "issuing_body": "Supreme Court of Victoria \u2014 Court of Appeal",
-    "date_issued": "2017-05-01",
-    "status": "current",
-    "source_url": "",
-    "access": "backend-needed",
-    "backend_source": "AustLII",
-    "backend_confidence": "likely-exists-needs-verification",
-    "retrieval_notes": "Citation DPP (Cth) v Bai [2017] VSCA 100. Search AustLII Victorian Court of Appeal database and Victorian Reports. The case may also appear on the Supreme Court of Victoria judgment summaries page. If not located under this citation, check alternative party name spellings and the County Court trial decision.\n",
-    "summary": "Unverified, do not cite: searches in December 2026 found no trace of this case, and it may not exist. It was originally described as a Victorian Court of Appeal decision on forced labour and servitude under Division 270 of the Criminal Code.\n",
-    "key_pinpoint": "Court of Appeal reasoning on elements of servitude and forced labour",
-    "tags": [
-      "labour-exploitation-indicators",
-      "indicators-screening",
-      "definition-scope"
-    ],
-    "added_by": "Claude Code (initial build)",
-    "date_added": "2026-03-09",
-    "file": "victim-identification/case-law/au-dpp-v-bai-2017.md"
-  },
-  {
-    "title": "Kanaveilomani v Commonwealth",
-    "jurisdiction": "AU",
-    "bucket": "case-law",
-    "document_type": "judgment-opinion",
-    "issuing_body": "Federal Court of Australia",
-    "date_issued": "2017-01-01",
-    "status": "current",
-    "source_url": "",
-    "access": "backend-needed",
-    "backend_source": "AustLII",
-    "backend_confidence": "likely-exists-needs-verification",
-    "retrieval_notes": "Search AustLII Federal Court database for party name \"Kanaveilomani\" against the Commonwealth. Check alternative spellings (e.g., Kanaveilomani, Kanaveilo-mani). The case reportedly involves a challenge regarding trafficking victim support entitlements and may be unreported or indexed under a slightly different name. Also check Federal Circuit Court records and administrative appeals tribunal decisions.\n",
-    "summary": "Unverified, do not cite: searches in December 2026 found no trace of this case, and it may not exist. It was originally described as a challenge about support entitlements for trafficking victims in Australia.\n",
-    "key_pinpoint": "Reasoning on trafficking victim support entitlements and Commonwealth obligations",
-    "tags": [
-      "assistance-entitlements",
-      "referral-pathway"
-    ],
-    "added_by": "Claude Code (initial build)",
-    "date_added": "2026-03-09",
-    "file": "victim-identification/case-law/au-kanaveilomani-v-cth.md"
-  },
-  {
     "title": "R v Kovacs [2008] QCA 417",
     "jurisdiction": "AU",
     "bucket": "case-law",

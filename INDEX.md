@@ -2,14 +2,14 @@
 
 *Auto-generated on 2026-12-26 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 220**
+**Total entries: 218**
 
 | Jurisdiction | Count |
 |---|---|
 | UK | 48 |
 | US | 42 |
 | EU | 24 |
-| AU | 18 |
+| AU | 16 |
 | ECHR | 14 |
 | UNODC | 11 |
 | IN | 10 |
@@ -243,18 +243,6 @@
 *
   - Tags: `definition-scope`, `labour-exploitation-indicators`, `element-purpose`
   - Entry: [`victim-identification/case-law/au-r-v-kovacs-2008.md`](victim-identification/case-law/au-r-v-kovacs-2008.md)
-
-- 🔒 **Kanaveilomani v Commonwealth** (judgment-opinion, 2017-01-01)
-  - *Unverified, do not cite: searches in December 2026 found no trace of this case, and it may not exist. It was originally described as a challenge about support entitlements for trafficking victims in Australia.
-*
-  - Tags: `assistance-entitlements`, `referral-pathway`
-  - Entry: [`victim-identification/case-law/au-kanaveilomani-v-cth.md`](victim-identification/case-law/au-kanaveilomani-v-cth.md)
-
-- 🔒 **DPP (Cth) v Bai [2017] VSCA 100** (judgment-opinion, 2017-05-01)
-  - *Unverified, do not cite: searches in December 2026 found no trace of this case, and it may not exist. It was originally described as a Victorian Court of Appeal decision on forced labour and servitude under Division 270 of the Criminal Code.
-*
-  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `definition-scope`
-  - Entry: [`victim-identification/case-law/au-dpp-v-bai-2017.md`](victim-identification/case-law/au-dpp-v-bai-2017.md)
 
 **ECHR**
 
