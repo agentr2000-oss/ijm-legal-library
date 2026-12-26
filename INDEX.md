@@ -2,23 +2,24 @@
 
 *Auto-generated on 2026-12-26 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 233**
+**Total entries: 245**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 49 |
-| US | 42 |
+| UK | 52 |
+| US | 44 |
 | EU | 24 |
 | AU | 16 |
-| ECHR | 14 |
-| ASEAN | 12 |
+| ECHR | 15 |
+| ASEAN | 14 |
 | ILO | 11 |
 | UNODC | 11 |
 | IN | 10 |
 | OSCE | 6 |
 | CA | 6 |
+| Global | 5 |
 | UN | 5 |
-| Global | 4 |
+| NL | 4 |
 | ICC | 4 |
 | PH | 3 |
 | BR | 2 |
@@ -30,7 +31,6 @@
 | KH | 1 |
 | LA | 1 |
 | MY | 1 |
-| NL | 1 |
 | SG | 1 |
 | VN | 1 |
 | ZA | 1 |
@@ -831,6 +831,38 @@
   - Tags: `definition-scope`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2010.md`](victim-identification/journal-articles/eu-rijken-human-rights-approach-thb-2010.md)
 
+**NL**
+
+- 🔓 **[Oude Breuil, 'Little Rascals or Not-So-Ideal Victims: Dealing with Minors Trafficked for Exploitation in Criminal Activities in the Netherlands' (2021) 16 Anti-Trafficking Review 86](https://doi.org/10.14197/atr.201221166)** (journal-article, 2021)
+  - *Shows, from 37 interviews with frontline workers in four Dutch towns and cities, that children trafficked to commit crimes are often not recognised as victims. Seeing the issue as a 'Roma' problem hides victims from other backgrounds, and girls are more readily seen as victims than boys.
+*
+  - Tags: `child-victim-identification`, `first-responder-duties`, `indicators-screening`, `non-punishment-link`
+  - Entry: [`victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.md`](victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.md)
+  - Source file: [`docs/victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.pdf`](docs/victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.pdf)
+
+**UK**
+
+- 🔓 **[Cockbain and Bowers, 'Human Trafficking for Sex, Labour and Domestic Servitude: How Do Key Trafficking Types Compare and What Are Their Predictors?' (2019) 72 Crime, Law and Social Change 9](https://doi.org/10.1007/s10611-019-09836-7)** (journal-article, 2019)
+  - *Compares 2,630 confirmed victims in the UK's referral system who were trafficked for sex, domestic servitude or other labour. It finds large differences in who the victims are, how they were trafficked and how officials responded, and warns against treating all trafficking as one problem. Based on the published abstract.
+*
+  - Tags: `indicators-screening`, `labour-exploitation-indicators`, `sex-trafficking-indicators`, `competent-authority-nrm`
+  - Entry: [`victim-identification/journal-articles/uk-cockbain-bowers-trafficking-types-2019.md`](victim-identification/journal-articles/uk-cockbain-bowers-trafficking-types-2019.md)
+
+- 🔓 **[Lumley-Sapanski, Rodríguez-Huerta, Young, Nicholson and Schwarz, 'Criminalising Survivors of Modern Slavery: The United Kingdom's National Referral Mechanism as a Border-Making Process' (2026) 55 Journal of Social Policy 222](https://doi.org/10.1017/s0047279424000230)** (journal-article, 2024)
+  - *Analyses data on 55,000 cases in the UK's National Referral Mechanism. UK nationals are more likely than migrants to be confirmed as victims, and migrants referred by immigration bodies have significantly lower rates of positive decisions than those referred by others. The authors link this to immigration bodies having to identify victims and enforce immigration rules at the same time.
+*
+  - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `first-responder-duties`
+  - Entry: [`victim-identification/journal-articles/uk-lumley-sapanski-nrm-border-making-2024.md`](victim-identification/journal-articles/uk-lumley-sapanski-nrm-border-making-2024.md)
+  - Source file: [`docs/victim-identification/journal-articles/uk-lumley-sapanski-nrm-border-making-2024.pdf`](docs/victim-identification/journal-articles/uk-lumley-sapanski-nrm-border-making-2024.pdf)
+
+**US**
+
+- 🔓 **[Farrell, Dank, de Vries, Kafafian and Hughes, 'Failing Victims? Challenges of the Police Response to Human Trafficking' (2019) 18 Criminology & Public Policy 649](https://doi.org/10.1111/1745-9133.12456)** (journal-article, 2019)
+  - *Uses trafficking investigations and interviews in three US communities to show that victims often do not trust the police and rarely ask them for help. It recommends building trust, putting victims' safety first, and meeting their needs outside the justice system. Based on the published abstract.
+*
+  - Tags: `victim-engagement-interview`, `first-responder-duties`, `trauma-informed-approach`
+  - Entry: [`victim-identification/journal-articles/us-farrell-failing-victims-police-2019.md`](victim-identification/journal-articles/us-farrell-failing-victims-police-2019.md)
+
 ### Global & Regional Instruments
 
 **ASEAN**
@@ -1415,6 +1447,51 @@
   - Tags: `element-act`, `sentencing-penalty`, `evidence-corroboration`
   - Entry: [`prosecution/policy-commentary/us-hti-federal-trafficking-report.md`](prosecution/policy-commentary/us-hti-federal-trafficking-report.md)
 
+### Journal Articles
+
+**ASEAN**
+
+- 🔓 **[Fitzgerald, 'Protecting Forced Offenders: Applying the Non-Punishment Principle to Victims of Trafficking into Scam Centres' (2024) 4 Thai Legal Studies 162](https://doi.org/10.54157/tls.276200)** (journal-article, 2024)
+  - *Argues that people trafficked into Southeast Asian scam centres should not be punished for frauds they were forced to commit. It shows how authorities mistake these cases for labour disputes or immigration offences, compares compulsion and causation tests, and explains why the ordinary defence of duress falls short.
+*
+  - Tags: `non-punishment-link`, `defences`, `element-purpose`, `indicators-screening`
+  - Entry: [`prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.md`](prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.md)
+  - Source file: [`docs/prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf`](docs/prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf)
+
+**ECHR**
+
+- 🔓 **[Turanjanin and Stanisavljević, 'Human Trafficking and Forced Prostitution under Article 4 of the European Convention on Human Rights' (2024) 25 German Law Journal 262](https://doi.org/10.1017/glj.2023.98)** (journal-article, 2024)
+  - *Traces how the European Court of Human Rights brought trafficking and forced prostitution within Article 4, from Rantsev v Cyprus and Russia to S.M. v Croatia. It explains states' duties to have proper laws, take protective steps and investigate, and welcomes S.M. for covering forced prostitution even where there is no trafficking.
+*
+  - Tags: `definition-scope`, `element-means`, `element-purpose`
+  - Entry: [`prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.md`](prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.md)
+  - Source file: [`docs/prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf`](docs/prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf)
+
+**Global**
+
+- 🔓 **[Siller, 'Modern Slavery: Does International Law Distinguish between Slavery, Enslavement and Trafficking?' (2016) 14 Journal of International Criminal Justice 405](https://doi.org/10.1093/jicj/mqv075)** (journal-article, 2016)
+  - *Compares the international law definitions of slavery, enslavement and trafficking, and argues that the label 'modern slavery' has no use in international law. It then studies enslavement judgments and asks whether enslavement as a crime against humanity has already absorbed trafficking. Based on the published abstract.
+*
+  - Tags: `definition-scope`, `element-act`, `element-purpose`
+  - Entry: [`prosecution/journal-articles/global-siller-modern-slavery-distinctions-2016.md`](prosecution/journal-articles/global-siller-modern-slavery-distinctions-2016.md)
+
+**UK**
+
+- 🔓 **[Davy, 'The Section 45 Statutory Defence for Modern Slavery Victims in England and Wales: A Scoping Review of the Evidence on Its Use' (2026) Journal of Human Trafficking](https://doi.org/10.1080/23322705.2026.2777301)** (journal-article, 2026-12-23)
+  - *Reviews 26 studies and 33 cases from 2015 to 2026 and finds that no data exist on how often the section 45 defence is raised. In 29 reported criminal appeals, 11 succeeded in full, mostly where a plea was entered without the trafficking issue being tested; the author warns that these figures are not a success rate. Based on the published abstract.
+*
+  - Tags: `statutory-defence-s45`, `non-punishment-link`
+  - Entry: [`prosecution/journal-articles/uk-davy-section-45-scoping-review-2026.md`](prosecution/journal-articles/uk-davy-section-45-scoping-review-2026.md)
+
+**US**
+
+- 🔓 **[Farrell, DeLateur, Owens and Fahy, 'The Prosecution of State-Level Human Trafficking Cases in the United States' (2016) 6 Anti-Trafficking Review 48](https://doi.org/10.14197/atr.20121664)** (journal-article, 2016)
+  - *Looks at why few trafficking cases are prosecuted under US state laws, using cases from 2000 to 2010 in twelve counties and interviews with police and prosecutors. Roughly a third of the cases had no evidence to support the victim's account, and strong evidence made charges more likely. In nearly a third of cases, the potential victims were arrested.
+*
+  - Tags: `evidence-corroboration`, `victimless-prosecution`, `victim-engagement-interview`
+  - Entry: [`prosecution/journal-articles/us-farrell-state-level-prosecution-2016.md`](prosecution/journal-articles/us-farrell-state-level-prosecution-2016.md)
+  - Source file: [`docs/prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html`](docs/prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html)
+
 ### Global & Regional Instruments
 
 **UNODC**
@@ -1454,6 +1531,25 @@
 *
   - Tags: `threat-assessment`, `proactive-intelligence`
   - Entry: [`investigations/policy-commentary/uk-nca-strategic-assessment-2026.md`](investigations/policy-commentary/uk-nca-strategic-assessment-2026.md)
+
+### Journal Articles
+
+**ASEAN**
+
+- 🔓 **[Lazarus, Chiang, Dimitrova, Thu and Essien, 'What Do We Know about Human Trafficking and Scam Compounds in Southeast Asia (2020-2025)? A Qualitative Meta-Synthesis of Coercive Deviant Enterprises' (2026) 47 Deviant Behavior 1091](https://doi.org/10.1080/01639625.2025.2604138)** (journal-article, 2026)
+  - *Brings together fifty peer-reviewed studies on trafficking and scam compounds in Southeast Asia, published between January 2020 and August 2025. It describes compounds as organised businesses that rely on digital tools, weakly regulated special economic zones and insecure migration, and shows how people can be both victims and offenders. The saved copy is the authors' accepted version.
+*
+  - Tags: `threat-assessment`, `proactive-intelligence`, `element-purpose`, `non-punishment-link`
+  - Entry: [`investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.md`](investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.md)
+  - Source file: [`docs/investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf`](docs/investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf)
+
+**NL**
+
+- 🔓 **[Coster van Voorhout, 'Combatting Human Trafficking Holistically through Proactive Financial Investigations' (2020) 18 Journal of International Criminal Justice 87](https://doi.org/10.1093/jicj/mqaa013)** (journal-article, 2020)
+  - *Argues that investigators should follow the money from the start and not only after an arrest. Drawing on a Dutch partnership between banks and public bodies, it shows how bank records can help find victims, trace money and map networks, and how banks, financial intelligence units and police can cooperate across borders. Based on the published abstract.
+*
+  - Tags: `financial-investigation`, `proactive-intelligence`, `multi-agency-cooperation`
+  - Entry: [`investigations/journal-articles/nl-coster-van-voorhout-financial-investigations-2020.md`](investigations/journal-articles/nl-coster-van-voorhout-financial-investigations-2020.md)
 
 ### Global & Regional Instruments
 
@@ -1605,6 +1701,16 @@
 *
   - Tags: `civil-remedy`, `mandatory-restitution`
   - Entry: [`victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md`](victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md)
+
+### Journal Articles
+
+**NL**
+
+- 🔓 **[Cusveller and Kleemans, 'Fair Compensation for Victims of Human Trafficking? A Case Study of the Dutch Injured Party Claim' (2018) 24 International Review of Victimology 297](https://doi.org/10.1177/0269758018758427)** (journal-article, 2018)
+  - *Studies 190 Dutch case files from 2013 and 2014 to see why trafficking victims rarely receive full compensation in criminal courts. Only about 4 per cent of registered victims claimed, a fifth of the claims were inadmissible, and admissible claims were on average awarded half of what was asked, often for lack of proof. Based on the published abstract.
+*
+  - Tags: `reparation-order`, `civil-remedy`, `evidence-corroboration`
+  - Entry: [`victim-compensation/journal-articles/nl-cusveller-kleemans-injured-party-claim-2018.md`](victim-compensation/journal-articles/nl-cusveller-kleemans-injured-party-claim-2018.md)
 
 ## International Cooperation
 

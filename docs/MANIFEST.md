@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 07:22:30*
+*Last run: 2026-12-26 09:18:50*
 
 | Entry | File | Size |
 |---|---|---|
@@ -11,7 +11,11 @@
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
 | `investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf` | .pdf | 59 KB |
+| `investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf` | .pdf | 770 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
+| `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
+| `prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf` | .pdf | 370 KB |
+| `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
@@ -57,6 +61,8 @@
 | `victim-identification/global-regional/osce-action-plan-thb-2003.pdf` | .pdf | 85 KB |
 | `victim-identification/global-regional/un-untoc-2000.pdf` | .pdf | 399 KB |
 | `victim-identification/global-regional/unodc-model-law-thb-2009.pdf` | .pdf | 598 KB |
+| `victim-identification/journal-articles/nl-oude-breuil-minors-criminal-exploitation-2021.pdf` | .pdf | 310 KB |
+| `victim-identification/journal-articles/uk-lumley-sapanski-nrm-border-making-2024.pdf` | .pdf | 3322 KB |
 | `victim-identification/legislation/au-criminal-code-div-270-271.html` | .html | 772 KB |
 | `victim-identification/legislation/au-migration-act-bridging-visa-f.html` | .html | 564 KB |
 | `victim-identification/legislation/au-modern-slavery-act-2018.html` | .html | 183 KB |
