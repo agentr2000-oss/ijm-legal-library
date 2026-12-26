@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Survey of OSCE states and non-governmental organisations in 2020 and 2021 on how far trafficking commitments are being met, following an earlier survey in 2015. It finds steady progress but says work needs to be scaled up, and adds sections on vulnerability, demand and technology.
+Survey of how far OSCE states are meeting their trafficking commitments, with replies from 49 of the 57 states and 84 non-governmental organisations in 2020 and 2021. It finds steady progress since the previous survey in 2015-2016, held back by a lack of resources. New sections cover vulnerability, demand and technology.
 
 ## Key Provisions
 
-Survey findings and recommendations; short summary at https://www.osce.org/cthb/522937
+Section 1 (prevention), Section 2 (children), Section 3 (protection and assistance, p. 63), Section 4 (investigation and prosecution, p. 93), Section 5 (technology, p. 107)
 
 ## Tags
 
@@ -24,7 +24,9 @@ Survey findings and recommendations; short summary at https://www.osce.org/cthb/
 
 ## Source
 
-[View source document](https://www.osce.org/cthb/522934)
+[View source document](https://www.osce.org/files/f/documents/6/1/522934_1.pdf)
+
+**Local copy:** `docs/victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf`
 
 ---
 
@@ -37,16 +39,17 @@ document_type: report
 issuing_body: "OSCE"
 date_issued: 2022-07
 status: current
-source_url: "https://www.osce.org/cthb/522934"
+source_url: "https://www.osce.org/files/f/documents/6/1/522934_1.pdf"
 access: public
+local_file: "docs/victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf"
 
 summary: >
-  Partly verified: checked against published extracts only. Survey of OSCE states and
-  non-governmental organisations in 2020 and 2021 on how far trafficking commitments are
-  being met, following an earlier survey in 2015. It finds steady progress but says work
-  needs to be scaled up, and adds sections on vulnerability, demand and technology.
+  Survey of how far OSCE states are meeting their trafficking commitments, with replies
+  from 49 of the 57 states and 84 non-governmental organisations in 2020 and 2021. It
+  finds steady progress since the previous survey in 2015-2016, held back by a lack of
+  resources. New sections cover vulnerability, demand and technology.
 
-key_pinpoint: "Survey findings and recommendations; short summary at https://www.osce.org/cthb/522937"
+key_pinpoint: "Section 1 (prevention), Section 2 (children), Section 3 (protection and assistance, p. 63), Section 4 (investigation and prosecution, p. 93), Section 5 (technology, p. 107)"
 
 tags:
   - competent-authority-nrm

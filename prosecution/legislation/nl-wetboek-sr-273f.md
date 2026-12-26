@@ -1,4 +1,4 @@
-# Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel)
+# Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel), with the new version in force from 1 April 2027
 
 | Field | Value |
 |---|---|
@@ -12,51 +12,53 @@
 
 ## Summary
 
-Partly verified: checked against the Council of Europe's GRETA reports, not the Dutch text. Article 273f is the Netherlands' single trafficking offence for all forms of exploitation, punishable by up to 12 years, rising to 15, 18 or life in aggravated cases. Adult trafficking under subparagraph 1 requires means such as coercion or abuse of vulnerability. Subparagraph 3 does not, but the Supreme Court held in 2016 that intent to exploit must still be proved.
+The Dutch trafficking offence, being replaced on 1 April 2027. Until then the older Article 273f applies: up to 12 years in prison, 15 where the victim is a child, and more in the gravest cases. The linked new law makes trafficking a clearer offence, adds forced marriage, surrogacy and illegal adoption as forms of exploitation, says victims forced to commit offences are not punishable, and creates new offences of serious labour abuse and of knowingly profiting from trafficking (up to 6 years each).
 
 ## Key Provisions
 
-Art. 273f(1)(1) (main offence, with means), Art. 273f(1)(3) (no means, intent to exploit required), Art. 273f(1)(6) (profiting), Art. 273f(2) (forms of exploitation), Art. 273f(6) (position of vulnerability)
+New law (Staatsblad 2026, 312): Art. 273f(1)-(3) (offences and means), 273f(5) (exploitation), 273f(7) (consent irrelevant), 273f(9) (non-punishment), 273fa (serious abuse), 273fb (profiting), 273h (higher penalties). Start date: Staatsblad 2026, 429. Current text: wetten.overheid.nl, Wetboek van Strafrecht, Art. 273f
 
 ## Tags
 
-`definition-scope` · `element-act` · `element-means` · `element-purpose`
+`definition-scope` · `element-means` · `element-purpose` · `consent-irrelevance` · `non-punishment-link`
 
 ## Source
 
-[View source document](https://wetten.overheid.nl/BWBR0001854/2024-01-01#BoekTweede_TiteldeelXVIII_Artikel273f)
+[View source document](https://zoek.officielebekendmakingen.nl/stb-2026-312.html)
+
+**Local copy:** `docs/prosecution/legislation/nl-wetboek-sr-273f.pdf`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel)"
+title: "Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel), with the new version in force from 1 April 2027"
 jurisdiction: NL
 bucket: legislation
 document_type: act-statute
 issuing_body: "Dutch Parliament (Tweede Kamer)"
 date_issued: 2005-01-01
 status: current
-source_url: "https://wetten.overheid.nl/BWBR0001854/2024-01-01#BoekTweede_TiteldeelXVIII_Artikel273f"
+source_url: "https://zoek.officielebekendmakingen.nl/stb-2026-312.html"
 access: public
-local_file: ""
-docs_url: ""
+local_file: "docs/prosecution/legislation/nl-wetboek-sr-273f.pdf"
 
 summary: >
-  Partly verified: checked against the Council of Europe's GRETA reports, not the Dutch
-  text. Article 273f is the Netherlands' single trafficking offence for all forms of
-  exploitation, punishable by up to 12 years, rising to 15, 18 or life in aggravated
-  cases. Adult trafficking under subparagraph 1 requires means such as coercion or abuse
-  of vulnerability. Subparagraph 3 does not, but the Supreme Court held in 2016 that
-  intent to exploit must still be proved.
+  The Dutch trafficking offence, being replaced on 1 April 2027. Until then the older
+  Article 273f applies: up to 12 years in prison, 15 where the victim is a child, and more
+  in the gravest cases. The linked new law makes trafficking a clearer offence, adds
+  forced marriage, surrogacy and illegal adoption as forms of exploitation, says victims
+  forced to commit offences are not punishable, and creates new offences of serious labour
+  abuse and of knowingly profiting from trafficking (up to 6 years each).
 
-key_pinpoint: "Art. 273f(1)(1) (main offence, with means), Art. 273f(1)(3) (no means, intent to exploit required), Art. 273f(1)(6) (profiting), Art. 273f(2) (forms of exploitation), Art. 273f(6) (position of vulnerability)"
+key_pinpoint: "New law (Staatsblad 2026, 312): Art. 273f(1)-(3) (offences and means), 273f(5) (exploitation), 273f(7) (consent irrelevant), 273f(9) (non-punishment), 273fa (serious abuse), 273fb (profiting), 273h (higher penalties). Start date: Staatsblad 2026, 429. Current text: wetten.overheid.nl, Wetboek van Strafrecht, Art. 273f"
 
 tags:
   - definition-scope
-  - element-act
   - element-means
   - element-purpose
+  - consent-irrelevance
+  - non-punishment-link
 
 added_by: "claude"
 date_added: 2026-03-19

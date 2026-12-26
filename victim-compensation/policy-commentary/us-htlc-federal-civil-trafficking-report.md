@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Report on federal civil trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of them filed that year, and more than 940 million US dollars in damages and public settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on the Center's publications page.
+Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
 
 ## Key Provisions
 
-Case numbers, damages and settlements, types of case
+Part II (2024 cases), Part III (cases, outcomes and damages, 2003-2024)
 
 ## Tags
 
@@ -41,13 +41,13 @@ source_url: "https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. Report on federal civil
-  trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of
-  them filed that year, and more than 940 million US dollars in damages and public
-  settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on
-  the Center's publications page.
+  Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It
+  counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about
+  942 million US dollars won through judgments and public settlements, not counting
+  confidential settlements. Sex trafficking cases made up 53 per cent of all filings and
+  labour cases 45 per cent.
 
-key_pinpoint: "Case numbers, damages and settlements, types of case"
+key_pinpoint: "Part II (2024 cases), Part III (cases, outcomes and damages, 2003-2024)"
 
 tags:
   - civil-remedy

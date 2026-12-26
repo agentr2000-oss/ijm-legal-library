@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Report by a UK legal charity on trafficking survivors' access to legal advice in England and Wales, based on a survey of 86 support organisations. Nine in ten support workers had struggled to find a legal aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in exploitation. It calls for wider legal aid, including before referral.
+Report by a UK legal charity on trafficking survivors' access to legal advice, based on a 2022 survey with 86 responses from support organisations. Nine in ten had struggled to find a legal aid immigration lawyer, and 29 per cent said the lack of advice had left survivors in exploitation. It blames the legal aid funding system and calls for changes, including advice before survivors enter the referral system.
 
 ## Key Provisions
 
-Survey findings; recommendations on legal aid
+Executive summary (survey findings and recommendations on legal aid)
 
 ## Tags
 
@@ -41,13 +41,13 @@ source_url: "https://atleu.org.uk/news/2022/10/17/it-has-destroyed-me-new-report
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. Report by a UK legal charity
-  on trafficking survivors' access to legal advice in England and Wales, based on a survey
-  of 86 support organisations. Nine in ten support workers had struggled to find a legal
-  aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in
-  exploitation. It calls for wider legal aid, including before referral.
+  Report by a UK legal charity on trafficking survivors' access to legal advice, based on
+  a 2022 survey with 86 responses from support organisations. Nine in ten had struggled to
+  find a legal aid immigration lawyer, and 29 per cent said the lack of advice had left
+  survivors in exploitation. It blames the legal aid funding system and calls for changes,
+  including advice before survivors enter the referral system.
 
-key_pinpoint: "Survey findings; recommendations on legal aid"
+key_pinpoint: "Executive summary (survey findings and recommendations on legal aid)"
 
 tags:
   - assistance-entitlements

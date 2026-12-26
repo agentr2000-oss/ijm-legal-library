@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 10:04:58*
+*Last run: 2026-12-26 10:38:17*
 
 | Entry | File | Size |
 |---|---|---|
@@ -24,6 +24,7 @@
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
 | `prosecution/case-law/ph-people-v-casio-2014.html` | .html | 59 KB |
+| `prosecution/case-law/us-askarkhodjaev-2011.html` | .html | 35 KB |
 | `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
 | `prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf` | .pdf | 370 KB |
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
@@ -33,6 +34,7 @@
 | `prosecution/legislation/la-anti-trafficking-law-2015.pdf` | .pdf | 253 KB |
 | `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
+| `prosecution/legislation/nl-wetboek-sr-273f.pdf` | .pdf | 58 KB |
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
 | `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
@@ -58,6 +60,7 @@
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
+| `victim-compensation/case-law/us-david-v-signal-2015.pdf` | .pdf | 138 KB |
 | `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
@@ -130,6 +133,7 @@
 | `victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html` | .html | 328 KB |
 | `victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html` | .html | 172 KB |
 | `victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.html` | .html | 55 KB |
+| `victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf` | .pdf | 11073 KB |
 | `victim-identification/policy-commentary/uk-anti-slavery-intl-policy-paper.html` | .html | 71 KB |
 | `victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf` | .pdf | 1753 KB |
 | `victim-identification/policy-commentary/uk-greta-evaluation-uk-2026.pdf` | .pdf | 812 KB |

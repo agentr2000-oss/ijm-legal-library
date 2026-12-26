@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. It has a chapter on trafficking in human beings, next to one on migrant smuggling.
+Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. Its trafficking chapter says criminal networks increasingly recruit and control victims online, hide behind legal businesses, and rely more on psychological pressure than on violence, so that victims seldom see themselves as victims.
 
 ## Key Provisions
 
-Trafficking in human beings (from page 48); migrant smuggling (from page 50)
+Trafficking in human beings (pp. 48-49); migrant smuggling (from p. 50)
 
 ## Tags
 
@@ -24,7 +24,7 @@ Trafficking in human beings (from page 48); migrant smuggling (from page 50)
 
 ## Source
 
-[View source document](https://www.europol.europa.eu/publication-events/main-reports/changing-dna-of-serious-and-organised-crime)
+[View source document](https://www.europol.europa.eu/cms/sites/default/files/documents/EU-SOCTA-2025.pdf)
 
 ---
 
@@ -37,17 +37,16 @@ document_type: report
 issuing_body: "Europol"
 date_issued: 2025-03-18
 status: current
-source_url: "https://www.europol.europa.eu/publication-events/main-reports/changing-dna-of-serious-and-organised-crime"
+source_url: "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-SOCTA-2025.pdf"
 access: public
-local_file: ""
-docs_url: ""
 
 summary: >
-  Partly verified: checked against published extracts only. Europol's main assessment of
-  serious and organised crime in the EU, published on 18 March 2025. It has a chapter on
-  trafficking in human beings, next to one on migrant smuggling.
+  Europol's main assessment of serious and organised crime in the EU, published on 18
+  March 2025. Its trafficking chapter says criminal networks increasingly recruit and
+  control victims online, hide behind legal businesses, and rely more on psychological
+  pressure than on violence, so that victims seldom see themselves as victims.
 
-key_pinpoint: "Trafficking in human beings (from page 48); migrant smuggling (from page 50)"
+key_pinpoint: "Trafficking in human beings (pp. 48-49); migrant smuggling (from p. 50)"
 
 tags:
   - threat-assessment

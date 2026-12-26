@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on the Justice Canada trafficking handbook, not the judgment. Quebec Court of Appeal decision confirming convictions for trafficking in persons and related offences. It is cited for a broad reading of 'exercises control, direction or influence over the movements of a person' in s.279.01 of the Criminal Code, which generally points to a series of acts rather than an isolated one.
+Partly verified: based on the Justice Canada trafficking handbook and a published case analysis, not the judgment. First Canadian appeal court ruling on the trafficking offence in s.279.01 of the Criminal Code. It confirmed the conviction, held that no border needs to be crossed, and is cited for a broad reading of 'exercises control, direction or influence over the movements of a person'.
 
 ## Key Provisions
 
-Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2
+Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2; analysis by Plouffe-Malette, (2014) 44 Revue de droit de l'Universite de Sherbrooke 1
 
 ## Tags
 
@@ -62,13 +62,13 @@ retrieval_notes: >
   SOQUIJ; French-language judgment.
 
 summary: >
-  Partly verified: based on the Justice Canada trafficking handbook, not the judgment.
-  Quebec Court of Appeal decision confirming convictions for trafficking in persons and
-  related offences. It is cited for a broad reading of 'exercises control, direction or
-  influence over the movements of a person' in s.279.01 of the Criminal Code, which
-  generally points to a series of acts rather than an isolated one.
+  Partly verified: based on the Justice Canada trafficking handbook and a published case
+  analysis, not the judgment. First Canadian appeal court ruling on the trafficking
+  offence in s.279.01 of the Criminal Code. It confirmed the conviction, held that no
+  border needs to be crossed, and is cited for a broad reading of 'exercises control,
+  direction or influence over the movements of a person'.
 
-key_pinpoint: "Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2"
+key_pinpoint: "Paras 69, 72 and 74, as cited in the Justice Canada handbook, chapter 2; analysis by Plouffe-Malette, (2014) 44 Revue de droit de l'Universite de Sherbrooke 1"
 
 tags:
   - element-act

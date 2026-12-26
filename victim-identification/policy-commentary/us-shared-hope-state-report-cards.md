@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Grades each US state on how well its laws protect child sex trafficking victims. The October 2025 'Just Like Me' edition uses 10 key protections and found that 20 states still allow child victims to be prosecuted for prostitution. Only 18 protect them from prosecution for other crimes linked to their trafficking.
+Yearly grades for each US state on how well its written laws protect child sex trafficking victims, based on 10 policy goals. The 2025 edition reports that 20 states still allow these children to be prosecuted for prostitution. Its charts, which cover laws in force on 1 July 2025, show that fewer than half of the states protect them from prosecution for other crimes linked to their trafficking.
 
 ## Key Provisions
 
-State report cards; 10 key protections
+State report cards; National State Law Survey charts for Policy Goals 2 (prostitution offences) and 3 (other offences), under Related Resources
 
 ## Tags
 
@@ -41,13 +41,13 @@ source_url: "https://reportcards.sharedhope.org/"
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. Grades each US state on how
-  well its laws protect child sex trafficking victims. The October 2025 'Just Like Me'
-  edition uses 10 key protections and found that 20 states still allow child victims to be
-  prosecuted for prostitution. Only 18 protect them from prosecution for other crimes
-  linked to their trafficking.
+  Yearly grades for each US state on how well its written laws protect child sex
+  trafficking victims, based on 10 policy goals. The 2025 edition reports that 20 states
+  still allow these children to be prosecuted for prostitution. Its charts, which cover
+  laws in force on 1 July 2025, show that fewer than half of the states protect them from
+  prosecution for other crimes linked to their trafficking.
 
-key_pinpoint: "State report cards; 10 key protections"
+key_pinpoint: "State report cards; National State Law Survey charts for Policy Goals 2 (prostitution offences) and 3 (other offences), under Related Resources"
 
 tags:
   - child-victim-identification

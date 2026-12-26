@@ -1,4 +1,4 @@
-# R v Domotor and Others (Ontario Superior Court of Justice)
+# R v Domotor and Others, [2012] OJ No 3630 (Ontario Superior Court of Justice)
 
 | Field | Value |
 |---|---|
@@ -6,21 +6,21 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | Ontario Superior Court of Justice |
-| **Date Issued** | 2011 |
+| **Date Issued** | 2012 |
 | **Status** | current |
 | **Access** | backend-needed |
 
 ## Summary
 
-Partly verified: based on UNODC's case summary, which covers a bail ruling of 26 January 2011, not the convictions. A Hungarian family group was charged with trafficking 19 Hungarian men of Roma background for unpaid construction work in Ontario, taking their documents and social assistance and threatening them. UNODC describes it as Canada's first successful conviction for trafficking for forced labour.
+Partly verified: based on summaries by Justice Canada and UNODC, not the judgment. A family group trafficked Hungarian men for unpaid construction work in Ontario, taking their documents and social assistance and threatening them. After guilty pleas, the leader was sentenced to a total of 7 years and his son to 5 years, and UNODC calls it Canada's first successful conviction for trafficking for forced labour.
 
 ## Key Provisions
 
-UNODC SHERLOC case page (facts and bail ruling)
+Justice Canada handbook, Annex B (sentencing chart, entry for R v Domotor, Domotor, and Kolompar)
 
 ## Tags
 
-`element-act` · `element-means` · `labour-exploitation-indicators`
+`element-act` · `element-means` · `labour-exploitation-indicators` · `sentencing-penalty`
 
 ## Access
 
@@ -33,24 +33,24 @@ This document requires backend retrieval.
 
 ### Retrieval Notes
 
-The earlier citation, 2012 ONSC 3628, has not been confirmed. Search CanLII or Westlaw for R v Domotor sentencing and trial rulings (Hamilton, Ontario, 2011-2012).
+Sentencing decision: [2012] OJ No 3630 (Ontario Superior Court of Justice). Bail review: 2011 ONSC 626. Search CanLII or Westlaw. UNODC case summary: https://sherloc.unodc.org/c ld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en
 
 ## Source
 
-[View source document](https://sherloc.unodc.org/cld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en)
+[View source document](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/a2.html)
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "R v Domotor and Others (Ontario Superior Court of Justice)"
+title: "R v Domotor and Others, [2012] OJ No 3630 (Ontario Superior Court of Justice)"
 jurisdiction: CA
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "Ontario Superior Court of Justice"
-date_issued: 2011
+date_issued: 2012
 status: current
-source_url: "https://sherloc.unodc.org/cld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en"
+source_url: "https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/a2.html"
 access: backend-needed
 local_file: ""
 docs_url: ""
@@ -58,22 +58,24 @@ backend_source: Westlaw
 backend_confidence: likely-exists-needs-verification
 
 retrieval_notes: >
-  The earlier citation, 2012 ONSC 3628, has not been confirmed. Search CanLII or Westlaw
-  for R v Domotor sentencing and trial rulings (Hamilton, Ontario, 2011-2012).
+  Sentencing decision: [2012] OJ No 3630 (Ontario Superior Court of Justice). Bail review:
+  2011 ONSC 626. Search CanLII or Westlaw. UNODC case summary: https://sherloc.unodc.org/c
+  ld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en
 
 summary: >
-  Partly verified: based on UNODC's case summary, which covers a bail ruling of 26 January
-  2011, not the convictions. A Hungarian family group was charged with trafficking 19
-  Hungarian men of Roma background for unpaid construction work in Ontario, taking their
-  documents and social assistance and threatening them. UNODC describes it as Canada's
-  first successful conviction for trafficking for forced labour.
+  Partly verified: based on summaries by Justice Canada and UNODC, not the judgment. A
+  family group trafficked Hungarian men for unpaid construction work in Ontario, taking
+  their documents and social assistance and threatening them. After guilty pleas, the
+  leader was sentenced to a total of 7 years and his son to 5 years, and UNODC calls it
+  Canada's first successful conviction for trafficking for forced labour.
 
-key_pinpoint: "UNODC SHERLOC case page (facts and bail ruling)"
+key_pinpoint: "Justice Canada handbook, Annex B (sentencing chart, entry for R v Domotor, Domotor, and Kolompar)"
 
 tags:
   - element-act
   - element-means
   - labour-exploitation-indicators
+  - sentencing-penalty
 
 added_by: "claude"
 date_added: 2026-03-19

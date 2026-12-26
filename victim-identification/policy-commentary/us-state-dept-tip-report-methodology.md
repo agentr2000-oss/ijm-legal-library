@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by effort against the minimum standards in US law, not by the size of the problem. Whether victims are identified proactively is one of the factors.
+Partly verified: checked against the State Department's official notices, not the report itself. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the action they take against the minimum standards in US law, not by the size of the problem.
 
 ## Key Provisions
 
@@ -41,11 +41,11 @@ source_url: "https://www.state.gov/reports/2026-trafficking-in-persons-report/"
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. Yearly US assessment of what
-  governments around the world do against trafficking, covering April 2025 to March 2026.
-  Countries are ranked in tiers by effort against the minimum standards in US law, not by
-  the size of the problem. Whether victims are identified proactively is one of the
-  factors.
+  Partly verified: checked against the State Department's official notices, not the report
+  itself. Yearly US assessment of what governments around the world do against
+  trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the
+  action they take against the minimum standards in US law, not by the size of the
+  problem.
 
 key_pinpoint: "Methodology; tier placement; minimum standards; country narratives"
 

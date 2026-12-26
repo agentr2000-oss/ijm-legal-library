@@ -488,8 +488,8 @@
 
 **EU**
 
-- 🔓 **[European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards](https://ec.europa.eu/anti-trafficking/eu-policy/guidelines-identification-victims_en)** (guideline-sop, 2013)
-  - *Partly verified: checked against published extracts only. Reference document from the European Commission to help border guards and consular staff identify possible trafficking victims. It covers identification, interviewing, referral and data collection.
+- 🔓 **[European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52014SC0165)** (guideline-sop, 2013)
+  - *Partly verified: checked against a 2014 European Commission document that describes these guidelines, because the Commission's own page for them is no longer online. Reference document to help border guards and consular staff identify possible trafficking victims. It lists indicative guidelines and points to existing handbooks, manuals and EU-funded projects.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md`](victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md)
@@ -607,8 +607,8 @@
   - Tags: `indicators-screening`, `child-victim-identification`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/operational-guidance/us-shared-hope-intervene-tool.md`](victim-identification/operational-guidance/us-shared-hope-intervene-tool.md)
 
-- 🔓 **[HHS OTIP Adult Human Trafficking Screening Tool and Guide / Look-Beneath-the-Surface](https://www.acf.hhs.gov/otip/toolkit/adult-human-trafficking-screening-tool-and-guide)** (toolkit-manual, 2018)
-  - *Partly verified: checked against published extracts only. Survivor-centred, trauma-informed tool and guide from the Office on Trafficking in Persons, for health, behavioural health and social work staff to screen adults for trafficking or the risk of it.
+- 🔓 **[HHS OTIP Adult Human Trafficking Screening Tool and Guide / Look-Beneath-the-Surface](https://www.porh.psu.edu/wp-content/uploads/Adult-Human-Trafficking-Screening-Tool-and-Guide.pdf)** (toolkit-manual, 2018-01)
+  - *Survivor-centred, trauma-informed tool with eight questions, funded by the US health department's Office on Trafficking in Persons, for health, behavioural health and social work staff to screen adults for trafficking or the risk of it. The guide covers preparation, building trust, safety planning and referral. The link is to a university's copy, because the government site could not be opened.
 *
   - Tags: `indicators-screening`, `interviewing-trauma-informed`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/us-hhs-otip-screening-tool.md`](victim-identification/operational-guidance/us-hhs-otip-screening-tool.md)
@@ -722,11 +722,12 @@
 
 **OSCE**
 
-- 🔓 **[OSCE: 2021 Survey Report of Efforts to Implement OSCE Commitments and Recommended Actions to Combat Trafficking in Human Beings](https://www.osce.org/cthb/522934)** (report, 2022-07)
-  - *Partly verified: checked against published extracts only. Survey of OSCE states and non-governmental organisations in 2020 and 2021 on how far trafficking commitments are being met, following an earlier survey in 2015. It finds steady progress but says work needs to be scaled up, and adds sections on vulnerability, demand and technology.
+- 🔓 **[OSCE: 2021 Survey Report of Efforts to Implement OSCE Commitments and Recommended Actions to Combat Trafficking in Human Beings](https://www.osce.org/files/f/documents/6/1/522934_1.pdf)** (report, 2022-07)
+  - *Survey of how far OSCE states are meeting their trafficking commitments, with replies from 49 of the 57 states and 84 non-governmental organisations in 2020 and 2021. It finds steady progress since the previous survey in 2015-2016, held back by a lack of resources. New sections cover vulnerability, demand and technology.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/osce-survey-nrm-participating-states.md`](victim-identification/policy-commentary/osce-survey-nrm-participating-states.md)
+  - Source file: [`docs/victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf`](docs/victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf)
 
 - 🔓 **[OSCE: Putting Victims First - The 'Social Path' to Identification and Assistance (2023)](https://www.osce.org/files/f/documents/9/c/538452.pdf)** (report, 2023)
   - *Discussion paper arguing that trafficking victims should be identified and helped whether or not they take part in criminal proceedings. It notes that in many countries only the police can formally identify a victim, and explains how a 'social path' led by other services could work.
@@ -736,8 +737,8 @@
 
 **UK**
 
-- 🔒 **[ECPAT UK, 'Missing Out: A Study of Child Trafficking in the North-West, North-East and West Midlands' (Beddoe, 2007)](https://www.antislavery.org/reports/missing-out-a-study-of-child-trafficking-in-the-north-west-north-east-and-west-midlands/)** (report, 2007-01)
-  - *Partly verified: checked against published extracts only. Early research on trafficked children in three English regions. It recorded 80 known or suspected cases, and 48 of those children went missing from care and were never found, which exposed serious gaps in child protection.
+- 🔓 **[ECPAT UK, 'Missing Out: A Study of Child Trafficking in the North-West, North-East and West Midlands' (Beddoe, 2007)](https://www.antislavery.org/wp-content/uploads/2022/11/Missing_out_report.pdf)** (report, 2007-01)
+  - *Early research on trafficked children in three English regions. It found 80 children known or suspected to have been trafficked, of whom 48 (60 per cent) had gone missing from social services care and were never found. It calls for a national strategy and a guardian for separated children.
 *
   - Tags: `child-victim-identification`, `indicators-screening`, `first-responder-duties`
   - Entry: [`victim-identification/policy-commentary/uk-ecpat-missing-out-child-trafficking-2007.md`](victim-identification/policy-commentary/uk-ecpat-missing-out-child-trafficking-2007.md)
@@ -757,7 +758,7 @@
   - Source file: [`docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf`](docs/victim-identification/policy-commentary/uk-greta-evaluation-uk-2021.pdf)
 
 - 🔓 **[ATLEU: 'It Has Destroyed Me' - A Legal Advice System on the Brink (2022)](https://atleu.org.uk/news/2022/10/17/it-has-destroyed-me-new-report)** (commentary-analysis, 2022-10-17)
-  - *Partly verified: checked against published extracts only. Report by a UK legal charity on trafficking survivors' access to legal advice in England and Wales, based on a survey of 86 support organisations. Nine in ten support workers had struggled to find a legal aid immigration lawyer, and 29 per cent said a lack of advice had left survivors in exploitation. It calls for wider legal aid, including before referral.
+  - *Report by a UK legal charity on trafficking survivors' access to legal advice, based on a 2022 survey with 86 responses from support organisations. Nine in ten had struggled to find a legal aid immigration lawyer, and 29 per cent said the lack of advice had left survivors in exploitation. It blames the legal aid funding system and calls for changes, including advice before survivors enter the referral system.
 *
   - Tags: `assistance-entitlements`, `compensation-fund`, `referral-pathway`
   - Entry: [`victim-identification/policy-commentary/uk-atleu-nrm-legal-analysis.md`](victim-identification/policy-commentary/uk-atleu-nrm-legal-analysis.md)
@@ -838,13 +839,13 @@
   - Source file: [`docs/victim-identification/policy-commentary/us-polaris-typology-2017.html`](docs/victim-identification/policy-commentary/us-polaris-typology-2017.html)
 
 - 🔓 **[Shared Hope International: State Report Cards on Child and Youth Sex Trafficking](https://reportcards.sharedhope.org/)** (report, 2025-10-14)
-  - *Partly verified: checked against published extracts only. Grades each US state on how well its laws protect child sex trafficking victims. The October 2025 'Just Like Me' edition uses 10 key protections and found that 20 states still allow child victims to be prosecuted for prostitution. Only 18 protect them from prosecution for other crimes linked to their trafficking.
+  - *Yearly grades for each US state on how well its written laws protect child sex trafficking victims, based on 10 policy goals. The 2025 edition reports that 20 states still allow these children to be prosecuted for prostitution. Its charts, which cover laws in force on 1 July 2025, show that fewer than half of the states protect them from prosecution for other crimes linked to their trafficking.
 *
   - Tags: `child-victim-identification`, `non-punishment-link`, `sex-trafficking-indicators`
   - Entry: [`victim-identification/policy-commentary/us-shared-hope-state-report-cards.md`](victim-identification/policy-commentary/us-shared-hope-state-report-cards.md)
 
 - 🔓 **[US State Department: Trafficking in Persons Report 2026](https://www.state.gov/reports/2026-trafficking-in-persons-report/)** (report, 2026)
-  - *Partly verified: checked against published extracts only. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by effort against the minimum standards in US law, not by the size of the problem. Whether victims are identified proactively is one of the factors.
+  - *Partly verified: checked against the State Department's official notices, not the report itself. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the action they take against the minimum standards in US law, not by the size of the problem.
 *
   - Tags: `indicators-screening`, `competent-authority-nrm`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
@@ -1116,11 +1117,12 @@
 
 **NL**
 
-- 🔓 **[Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel)](https://wetten.overheid.nl/BWBR0001854/2024-01-01#BoekTweede_TiteldeelXVIII_Artikel273f)** (act-statute, 2005-01-01)
-  - *Partly verified: checked against the Council of Europe's GRETA reports, not the Dutch text. Article 273f is the Netherlands' single trafficking offence for all forms of exploitation, punishable by up to 12 years, rising to 15, 18 or life in aggravated cases. Adult trafficking under subparagraph 1 requires means such as coercion or abuse of vulnerability. Subparagraph 3 does not, but the Supreme Court held in 2016 that intent to exploit must still be proved.
+- 🔓 **[Netherlands: Wetboek van Strafrecht, Article 273f (Mensenhandel), with the new version in force from 1 April 2027](https://zoek.officielebekendmakingen.nl/stb-2026-312.html)** (act-statute, 2005-01-01)
+  - *The Dutch trafficking offence, being replaced on 1 April 2027. Until then the older Article 273f applies: up to 12 years in prison, 15 where the victim is a child, and more in the gravest cases. The linked new law makes trafficking a clearer offence, adds forced marriage, surrogacy and illegal adoption as forms of exploitation, says victims forced to commit offences are not punishable, and creates new offences of serious labour abuse and of knowingly profiting from trafficking (up to 6 years each).
 *
-  - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`
+  - Tags: `definition-scope`, `element-means`, `element-purpose`, `consent-irrelevance`, `non-punishment-link`
   - Entry: [`prosecution/legislation/nl-wetboek-sr-273f.md`](prosecution/legislation/nl-wetboek-sr-273f.md)
+  - Source file: [`docs/prosecution/legislation/nl-wetboek-sr-273f.pdf`](docs/prosecution/legislation/nl-wetboek-sr-273f.pdf)
 
 **PH**
 
@@ -1238,14 +1240,14 @@
   - Tags: `element-means`, `evidence-corroboration`, `sex-trafficking-indicators`
   - Entry: [`prosecution/case-law/ca-r-v-ng-2007.md`](prosecution/case-law/ca-r-v-ng-2007.md)
 
-- 🔒 **[R v Domotor and Others (Ontario Superior Court of Justice)](https://sherloc.unodc.org/cld/case-law-doc/criminalgroupcrimetype/can/2011/domotor_et_al.html?lng=en)** (judgment-opinion, 2011)
-  - *Partly verified: based on UNODC's case summary, which covers a bail ruling of 26 January 2011, not the convictions. A Hungarian family group was charged with trafficking 19 Hungarian men of Roma background for unpaid construction work in Ontario, taking their documents and social assistance and threatening them. UNODC describes it as Canada's first successful conviction for trafficking for forced labour.
+- 🔒 **[R v Domotor and Others, [2012] OJ No 3630 (Ontario Superior Court of Justice)](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/a2.html)** (judgment-opinion, 2012)
+  - *Partly verified: based on summaries by Justice Canada and UNODC, not the judgment. A family group trafficked Hungarian men for unpaid construction work in Ontario, taking their documents and social assistance and threatening them. After guilty pleas, the leader was sentenced to a total of 7 years and his son to 5 years, and UNODC calls it Canada's first successful conviction for trafficking for forced labour.
 *
-  - Tags: `element-act`, `element-means`, `labour-exploitation-indicators`
+  - Tags: `element-act`, `element-means`, `labour-exploitation-indicators`, `sentencing-penalty`
   - Entry: [`prosecution/case-law/ca-r-v-domotor-2012.md`](prosecution/case-law/ca-r-v-domotor-2012.md)
 
 - 🔒 **[Urizar c R, 2013 QCCA 46](https://www.justice.gc.ca/eng/rp-pr/cj-jp/tp/hcjpotp2-gtpupjp2/p2.html)** (judgment-opinion, 2013)
-  - *Partly verified: based on the Justice Canada trafficking handbook, not the judgment. Quebec Court of Appeal decision confirming convictions for trafficking in persons and related offences. It is cited for a broad reading of 'exercises control, direction or influence over the movements of a person' in s.279.01 of the Criminal Code, which generally points to a series of acts rather than an isolated one.
+  - *Partly verified: based on the Justice Canada trafficking handbook and a published case analysis, not the judgment. First Canadian appeal court ruling on the trafficking offence in s.279.01 of the Criminal Code. It confirmed the conviction, held that no border needs to be crossed, and is cited for a broad reading of 'exercises control, direction or influence over the movements of a person'.
 *
   - Tags: `element-act`, `definition-scope`
   - Entry: [`prosecution/case-law/ca-r-v-urizar-2013.md`](prosecution/case-law/ca-r-v-urizar-2013.md)
@@ -1420,11 +1422,12 @@
   - Tags: `element-means`, `labour-exploitation-indicators`, `definition-scope`
   - Entry: [`prosecution/case-law/us-calimlim-2008.md`](prosecution/case-law/us-calimlim-2008.md)
 
-- 🔒 **United States v. Askarkhodjaev, No. 09-00191 (W.D. Mo. 2011)** (judgment-opinion, 2011)
-  - *Unverified: not yet checked against the judgment. Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.
+- 🔓 **[United States v. Askarkhodjaev (Giant Labor Solutions), No. 09-00191 (W.D. Mo.), sentenced 9 May 2011](https://archives.fbi.gov/archives/kansascity/press-releases/2011/uzbek-man-sentenced-for-role-in-multi-national-racketeering-and-forced-labor-enterprise)** (judgment-opinion, 2011-05-09)
+  - *Based on the US Justice Department's announcement, not a judgment. An Uzbek national was sentenced to 12 years in prison and ordered to pay 172,000 US dollars to victims for leading a network that recruited workers from Jamaica, the Dominican Republic, the Philippines and elsewhere with false promises. They were made to work in hotels and other service jobs in up to 14 states under threat of deportation and financial penalties; prosecutors said it was the first US case to charge forced labour trafficking as part of a racketeering conspiracy.
 *
-  - Tags: `element-act`, `element-means`, `labour-exploitation-indicators`
+  - Tags: `element-act`, `element-means`, `labour-exploitation-indicators`, `sentencing-penalty`
   - Entry: [`prosecution/case-law/us-askarkhodjaev-2011.md`](prosecution/case-law/us-askarkhodjaev-2011.md)
+  - Source file: [`docs/prosecution/case-law/us-askarkhodjaev-2011.html`](docs/prosecution/case-law/us-askarkhodjaev-2011.html)
 
 ### Prosecution & Procedure / Statutory Guidance
 
@@ -1490,8 +1493,8 @@
 
 **US**
 
-- 🔓 **[US Department of Justice: Human Trafficking Prosecution Unit (HTPU)](https://www.justice.gov/crt/human-trafficking-prosecution-unit-htpu)** (guideline-sop, unknown)
-  - *Partly verified: checked against published extracts only. This specialist unit was set up in 2007 in the Justice Department's Civil Rights Division and handles forced labour, transnational sex trafficking and sex trafficking of adults. It helps US Attorneys' Offices with charging, trials and victim support, while child sex trafficking within the United States goes to a different section.
+- 🔓 **[US Department of Justice: The Human Trafficking Prosecution Unit and the Child Exploitation and Obscenity Section - An Overview (2017)](https://www.justice.gov/usao/page/file/1008856/dl)** (commentary-analysis, 2017-11)
+  - *Article by the heads of the two US Justice Department units that lead on trafficking prosecutions, in an issue of the United States Attorneys' Bulletin devoted to trafficking. The Human Trafficking Prosecution Unit, set up in 2007, focuses on forced labour, transnational sex trafficking and sex trafficking of adults; the other unit focuses on child sex trafficking. It dates from 2017, so check current arrangements.
 *
   - Tags: `multi-agency-cooperation`, `evidence-corroboration`
   - Entry: [`prosecution/operational-guidance/us-doj-htpu-resources.md`](prosecution/operational-guidance/us-doj-htpu-resources.md)
@@ -1721,8 +1724,8 @@
 
 **EU**
 
-- 🔓 **[Europol: EU Serious and Organised Crime Threat Assessment 2025 - The Changing DNA of Serious and Organised Crime](https://www.europol.europa.eu/publication-events/main-reports/changing-dna-of-serious-and-organised-crime)** (report, 2025-03-18)
-  - *Partly verified: checked against published extracts only. Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. It has a chapter on trafficking in human beings, next to one on migrant smuggling.
+- 🔓 **[Europol: EU Serious and Organised Crime Threat Assessment 2025 - The Changing DNA of Serious and Organised Crime](https://www.europol.europa.eu/cms/sites/default/files/documents/EU-SOCTA-2025.pdf)** (report, 2025-03-18)
+  - *Europol's main assessment of serious and organised crime in the EU, published on 18 March 2025. Its trafficking chapter says criminal networks increasingly recruit and control victims online, hide behind legal businesses, and rely more on psychological pressure than on violence, so that victims seldom see themselves as victims.
 *
   - Tags: `threat-assessment`, `proactive-intelligence`
   - Entry: [`investigations/global-regional/eu-socta-2025.md`](investigations/global-regional/eu-socta-2025.md)
@@ -1830,11 +1833,12 @@
 
 **US**
 
-- 🔒 **[David v. Signal International, LLC, No. 08-1220 (E.D. La. 2015)](https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_08-cv-01220/pdf/USCOURTS-laed-2_08-cv-01220-40.pdf)** (judgment-opinion, 2015-02-18)
-  - *Partly verified: the verdict itself has not been checked. Civil trafficking case by Indian workers recruited for Signal's facilities in Pascagoula, Mississippi after Hurricane Katrina, who alleged false promises of permanent residence and deplorable living conditions. A first jury trial for five workers took place in early 2015; the award was widely reported as about $14 million.
+- 🔓 **[David v. Signal International, LLC, No. 08-1220 (E.D. La. 2015)](https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_08-cv-01220/pdf/USCOURTS-laed-2_08-cv-01220-37.pdf)** (judgment-opinion, 2015-03-20)
+  - *Civil trafficking case by Indian workers recruited after Hurricane Katrina to work for Signal, a US marine company in Mississippi and Texas. In February 2015 a jury awarded the first five workers over 14 million US dollars against Signal and two co-defendants. The linked court order made that award final and refused to delay payment, partly because Signal was close to bankruptcy.
 *
   - Tags: `civil-remedy`, `labour-exploitation-indicators`
   - Entry: [`victim-compensation/case-law/us-david-v-signal-2015.md`](victim-compensation/case-law/us-david-v-signal-2015.md)
+  - Source file: [`docs/victim-compensation/case-law/us-david-v-signal-2015.pdf`](docs/victim-compensation/case-law/us-david-v-signal-2015.pdf)
 
 - 🔓 **[A.B. v. Marriott International, Inc., No. 19-5770 (E.D. Pa. 22 April 2020)](https://www.govinfo.gov/content/pkg/USCOURTS-paed-2_19-cv-05770/pdf/USCOURTS-paed-2_19-cv-05770-0.pdf)** (judgment-opinion, 2020-04-22)
   - *Federal court allowed a sex trafficking survivor's civil claim under 18 U.S.C. § 1595 to proceed against Marriott, as franchisor of three Philadelphia hotels, on the basis that it should have known of the trafficking and had an actual agency relationship with the hotels. It dismissed the claims based on actual knowledge and apparent agency, so the motion to dismiss was granted in part and denied in part.
@@ -1870,13 +1874,13 @@
 **US**
 
 - 🔓 **[Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking (2024 report)](https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf)** (report, 2024)
-  - *Partly verified: checked against published extracts only. Report on federal civil trafficking cases under 18 USC 1595. It counts 1,212 cases up to the end of 2024, 280 of them filed that year, and more than 940 million US dollars in damages and public settlements. An earlier edition covers 2003 to 2023, and a 2025 data update is listed on the Center's publications page.
+  - *Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
 *
   - Tags: `civil-remedy`, `mandatory-restitution`
   - Entry: [`victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md`](victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md)
 
 - 🔓 **[Human Trafficking Legal Center: Research and Case Data](https://htlegalcenter.org/our-work/data-driven-research/)** (database-portal, unknown)
-  - *Partly verified: checked against published extracts only. The Center tracks federal civil trafficking lawsuits brought in the United States under 18 USC 1595. By the end of 2024 it had counted 1,212 cases, growing from six filed in 2004 to 280 in 2024.
+  - *Web page with key figures from the Center's databases of civil and criminal trafficking cases in US federal courts. By the end of 2024 it had counted 1,212 civil cases under 18 USC 1595, growing from six filed in 2004 to 280 in 2024, and nearly half included allegations of forced labour.
 *
   - Tags: `civil-remedy`, `mandatory-restitution`
   - Entry: [`victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md`](victim-compensation/policy-commentary/us-htlc-civil-criminal-databases.md)
@@ -2123,8 +2127,8 @@
 
 **US**
 
-- 🔓 **[US State Department: Trauma-Informed Approach (in the Trafficking in Persons Reports)](https://2021-2025.state.gov/reports/2018-trafficking-in-persons-report/)** (report, 2018)
-  - *Partly verified: checked against published extracts only. The 2018 Trafficking in Persons Report explains why police, courts and service providers need a trauma-informed approach and includes a practical checklist, such as noticing when a survivor shuts down, offering breaks and giving choices. Later reports keep the same definition. The separate web page this entry used to cite could not be traced.
+- 🔓 **[US State Department: Implementing a Trauma-Informed Approach (Trafficking in Persons Report 2018)](https://www.justice.gov/eoir/page/file/1176716/download)** (report, 2018-06)
+  - *Short section of the 2018 Trafficking in Persons Report on why police, courts and service providers need a trauma-informed approach. Its checklist covers signs that a survivor is overwhelmed, frequent breaks, giving choices, and not treating changes in memory as lying. The link is to the US Justice Department's copy of the full report.
 *
   - Tags: `trauma-informed-approach`, `victim-engagement-interview`
   - Entry: [`trauma-informed-courtroom-practice/policy-commentary/us-state-dept-trauma-informed-2019.md`](trauma-informed-courtroom-practice/policy-commentary/us-state-dept-trauma-informed-2019.md)

@@ -8,36 +8,23 @@
 | **Issuing Body** | ECPAT UK |
 | **Date Issued** | 2007-01 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Partly verified: checked against published extracts only. Early research on trafficked children in three English regions. It recorded 80 known or suspected cases, and 48 of those children went missing from care and were never found, which exposed serious gaps in child protection.
+Early research on trafficked children in three English regions. It found 80 children known or suspected to have been trafficked, of whom 48 (60 per cent) had gone missing from social services care and were never found. It calls for a national strategy and a guardian for separated children.
 
 ## Key Provisions
 
-80 known or suspected cases, 48 missing from care
+Findings on the 80 children and the 48 who went missing; recommendations on guardianship and a national strategy
 
 ## Tags
 
 `child-victim-identification` · `indicators-screening` · `first-responder-duties`
 
-## Access
-
-This document requires backend retrieval.
-
-| Field | Value |
-|---|---|
-| **Backend Source** | subscription-journal |
-| **Confidence** | likely-exists-needs-verification |
-
-### Retrieval Notes
-
-Christine Beddoe, "Missing Out: A Study of Child Trafficking in the North-West, North-East and West Midlands" (ECPAT UK, 2007). Originally published by ECPAT UK in partnership with Save the Children. Referenced on the Anti-Slavery International reports page. Verify whether a digital copy is held by ECPAT UK archives or available through academic library subscriptions.
-
 ## Source
 
-[View source document](https://www.antislavery.org/reports/missing-out-a-study-of-child-trafficking-in-the-north-west-north-east-and-west-midlands/)
+[View source document](https://www.antislavery.org/wp-content/uploads/2022/11/Missing_out_report.pdf)
 
 ---
 
@@ -50,25 +37,16 @@ document_type: report
 issuing_body: "ECPAT UK"
 date_issued: 2007-01
 status: current
-source_url: "https://www.antislavery.org/reports/missing-out-a-study-of-child-trafficking-in-the-north-west-north-east-and-west-midlands/"
-access: backend-needed
-backend_source: subscription-journal
-backend_confidence: likely-exists-needs-verification
-
-retrieval_notes: >
-  Christine Beddoe, "Missing Out: A Study of Child Trafficking in the North-West,
-  North-East and West Midlands" (ECPAT UK, 2007). Originally published by ECPAT UK in
-  partnership with Save the Children. Referenced on the Anti-Slavery International reports
-  page. Verify whether a digital copy is held by ECPAT UK archives or available through
-  academic library subscriptions.
+source_url: "https://www.antislavery.org/wp-content/uploads/2022/11/Missing_out_report.pdf"
+access: public
 
 summary: >
-  Partly verified: checked against published extracts only. Early research on trafficked
-  children in three English regions. It recorded 80 known or suspected cases, and 48 of
-  those children went missing from care and were never found, which exposed serious gaps
-  in child protection.
+  Early research on trafficked children in three English regions. It found 80 children
+  known or suspected to have been trafficked, of whom 48 (60 per cent) had gone missing
+  from social services care and were never found. It calls for a national strategy and a
+  guardian for separated children.
 
-key_pinpoint: "80 known or suspected cases, 48 missing from care"
+key_pinpoint: "Findings on the 80 children and the 48 who went missing; recommendations on guardianship and a national strategy"
 
 tags:
   - child-victim-identification

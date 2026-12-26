@@ -1,4 +1,4 @@
-# United States v. Askarkhodjaev, No. 09-00191 (W.D. Mo. 2011)
+# United States v. Askarkhodjaev (Giant Labor Solutions), No. 09-00191 (W.D. Mo.), sentenced 9 May 2011
 
 | Field | Value |
 |---|---|
@@ -6,71 +6,60 @@
 | **Bucket** | Case Law |
 | **Document Type** | Judgment / Opinion |
 | **Issuing Body** | US District Court, Western District of Missouri |
-| **Date Issued** | 2011 |
+| **Date Issued** | 2011-05-09 |
 | **Status** | current |
-| **Access** | backend-needed |
+| **Access** | public |
 
 ## Summary
 
-Unverified: not yet checked against the judgment. Large-scale labour trafficking prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in the US. Defendants used fraud, debt bondage, and document confiscation. Significant case on the element of fraud in recruitment as an act of trafficking.
+Based on the US Justice Department's announcement, not a judgment. An Uzbek national was sentenced to 12 years in prison and ordered to pay 172,000 US dollars to victims for leading a network that recruited workers from Jamaica, the Dominican Republic, the Philippines and elsewhere with false promises. They were made to work in hotels and other service jobs in up to 14 states under threat of deportation and financial penalties; prosecutors said it was the first US case to charge forced labour trafficking as part of a racketeering conspiracy.
 
 ## Key Provisions
 
-Indictment and plea agreement (fraud in recruitment, debt bondage mechanisms)
+Press release of 9 May 2011 (sentence, methods, racketeering charge, sentences of co-defendants)
 
 ## Tags
 
-`element-act` · `element-means` · `labour-exploitation-indicators`
+`element-act` · `element-means` · `labour-exploitation-indicators` · `sentencing-penalty`
 
-## Access
+## Source
 
-This document requires backend retrieval.
+[View source document](https://archives.fbi.gov/archives/kansascity/press-releases/2011/uzbek-man-sentenced-for-role-in-multi-national-racketeering-and-forced-labor-enterprise)
 
-| Field | Value |
-|---|---|
-| **Backend Source** | PACER |
-| **Confidence** | confirmed-paywalled |
-
-### Retrieval Notes
-
-Case No. 4:09-cr-00191 (W.D. Mo.). Search PACER for US v. Askarkhodjaev. Large-scale labour trafficking conspiracy.
+**Local copy:** `docs/prosecution/case-law/us-askarkhodjaev-2011.html`
 
 ---
 
 <!-- entry metadata (parsed by scripts — do not remove) -->
 ```yaml
-title: "United States v. Askarkhodjaev, No. 09-00191 (W.D. Mo. 2011)"
+title: "United States v. Askarkhodjaev (Giant Labor Solutions), No. 09-00191 (W.D. Mo.), sentenced 9 May 2011"
 jurisdiction: US
 bucket: case-law
 document_type: judgment-opinion
 issuing_body: "US District Court, Western District of Missouri"
-date_issued: 2011
+date_issued: 2011-05-09
 status: current
-source_url: ""
-access: backend-needed
-
-local_file: ""
-docs_url: ""
-
-backend_source: PACER
-backend_confidence: confirmed-paywalled
-retrieval_notes: >
-  Case No. 4:09-cr-00191 (W.D. Mo.). Search PACER for US v. Askarkhodjaev. Large-scale
-  labour trafficking conspiracy.
+source_url: "https://archives.fbi.gov/archives/kansascity/press-releases/2011/uzbek-man-sentenced-for-role-in-multi-national-racketeering-and-forced-labor-enterprise"
+access: public
+local_file: "docs/prosecution/case-law/us-askarkhodjaev-2011.html"
 
 summary: >
-  Unverified: not yet checked against the judgment. Large-scale labour trafficking
-  prosecution involving recruitment of Uzbek and Kazakh nationals for hospitality work in
-  the US. Defendants used fraud, debt bondage, and document confiscation. Significant case
-  on the element of fraud in recruitment as an act of trafficking.
+  Based on the US Justice Department's announcement, not a judgment. An Uzbek national was
+  sentenced to 12 years in prison and ordered to pay 172,000 US dollars to victims for
+  leading a network that recruited workers from Jamaica, the Dominican Republic, the
+  Philippines and elsewhere with false promises. They were made to work in hotels and
+  other service jobs in up to 14 states under threat of deportation and financial
+  penalties; prosecutors said it was the first US case to charge forced labour trafficking
+  as part of a racketeering conspiracy.
 
-key_pinpoint: "Indictment and plea agreement (fraud in recruitment, debt bondage mechanisms)"
+key_pinpoint: "Press release of 9 May 2011 (sentence, methods, racketeering charge, sentences of co-defendants)"
 
 tags:
   - element-act
   - element-means
   - labour-exploitation-indicators
+  - sentencing-penalty
 
-added_by: claude
+added_by: "claude"
 date_added: 2026-03-19
 ```
