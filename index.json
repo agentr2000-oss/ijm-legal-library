@@ -5884,8 +5884,8 @@
     "status": "current",
     "source_url": "https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2022/detail",
     "access": "public",
-    "summary": "Partly verified: the official websites could not be opened, so this is based on Indonesian legal news and commentary. Sets out how victims of trafficking and some other serious crimes ask an Indonesian court to make the offender or a third party pay restitution. The request can be made during the trial or, if that was missed, after the judgment is final.\n",
-    "key_pinpoint": "Art. 11(1) (request after a final judgment); to be checked against the official text",
+    "summary": "Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. State-paid compensation is only for victims of terrorism and gross human rights violations, but trafficking victims can still bring a civil claim for losses the court did not deal with.\n",
+    "key_pinpoint": "Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 9 (civil claims), Art. 11(1) (request after a final judgment, from legal news), Art. 18 (compensation); Registry explanation: https://kepaniteraan.mahkamahagung.go.id/id/prosedur-berperkara/2068-inilah-ketentuan-restitusi-dan-kompensasi-korban-tindak-pidana",
     "tags": [
       "mandatory-restitution",
       "reparation-order"
@@ -5954,6 +5954,29 @@
     "added_by": "Claude (import from resources.json)",
     "date_added": "2026-03-18",
     "file": "victim-compensation/legislation/us-mandatory-restitution-18-usc-1593.md"
+  },
+  {
+    "title": "Guidebook on Restitution in Trafficking in Persons Cases (Buku Pedoman Restitusi dalam Perkara Tindak Pidana Perdagangan Orang, Supreme Court of Indonesia, 2025)",
+    "jurisdiction": "ID",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "Supreme Court of the Republic of Indonesia, with ASEAN-Australia Counter Trafficking (ASEAN-ACT)",
+    "date_issued": "2025-12-29",
+    "status": "current",
+    "source_url": "https://www.aseanact.org/story/indonesia-restitution-guidelines/",
+    "access": "backend-needed",
+    "backend_source": "other",
+    "backend_confidence": "likely-exists-needs-verification",
+    "retrieval_notes": "No public copy of the guidebook was found online in December 2026. Ask ASEAN-ACT (contact page at www.aseanact.org) or the Supreme Court of Indonesia for the book issued under Chief Justice Decision No. 254/KMA/SK.HK2.2/XII/2025 of 29 December 2025. It is also called the pocket book (Buku Saku). Official description: Supreme Court Annual Report 2025, p. 47, https://kepaniteraan.mahkamahagung.go.id/images/laporan_tahunan/FA_LAPTAH_2025.pdf\n",
+    "summary": "Partly verified: the guidebook itself was not found online, so this is based on descriptions by ASEAN-ACT and in the Supreme Court's 2025 annual report. It gives Indonesian judges practical direction on when and how to consider, calculate and order restitution in trafficking cases, building on Supreme Court Regulation No. 1 of 2022. It treats restitution as a core duty of the court rather than an optional extra; it was put into effect on 29 December 2025 and launched on 13 April 2026.\n",
+    "key_pinpoint": "To be added once the guidebook is obtained; see ASEAN-ACT article (18 May 2026) and Supreme Court Annual Report 2025, p. 47",
+    "tags": [
+      "mandatory-restitution",
+      "reparation-order"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-28",
+    "file": "victim-compensation/operational-guidance/id-restitution-guidebook-trafficking-2025.md"
   },
   {
     "title": "Criminal Injuries Compensation: A Guide (CICA)",

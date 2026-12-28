@@ -2,7 +2,7 @@
 
 *Auto-generated on 2026-12-28 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 305**
+**Total entries: 306**
 
 | Jurisdiction | Count |
 |---|---|
@@ -22,9 +22,9 @@
 | CA | 6 |
 | NL | 4 |
 | ICC | 4 |
+| ID | 3 |
 | BR | 2 |
 | SG | 2 |
-| ID | 2 |
 | MM | 2 |
 | TH | 2 |
 | VE | 1 |
@@ -1930,7 +1930,7 @@
 **ID**
 
 - 🔓 **[Supreme Court Regulation (PERMA) No. 1 of 2022 on Procedures for Requesting and Granting Restitution and Compensation to Victims of Crime (Indonesia)](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2022/detail)** (regulation-rule, 2022-02-25)
-  - *Partly verified: the official websites could not be opened, so this is based on Indonesian legal news and commentary. Sets out how victims of trafficking and some other serious crimes ask an Indonesian court to make the offender or a third party pay restitution. The request can be made during the trial or, if that was missed, after the judgment is final.
+  - *Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. State-paid compensation is only for victims of terrorism and gross human rights violations, but trafficking victims can still bring a civil claim for losses the court did not deal with.
 *
   - Tags: `mandatory-restitution`, `reparation-order`
   - Entry: [`victim-compensation/legislation/id-perma-1-2022-restitution.md`](victim-compensation/legislation/id-perma-1-2022-restitution.md)
@@ -2044,6 +2044,14 @@
   - Source file: [`docs/victim-compensation/case-law/us-cb-v-naseeb-2026.pdf`](docs/victim-compensation/case-law/us-cb-v-naseeb-2026.pdf)
 
 ### Operational Guidance
+
+**ID**
+
+- 🔒 **[Guidebook on Restitution in Trafficking in Persons Cases (Buku Pedoman Restitusi dalam Perkara Tindak Pidana Perdagangan Orang, Supreme Court of Indonesia, 2025)](https://www.aseanact.org/story/indonesia-restitution-guidelines/)** (guideline-sop, 2025-12-29)
+  - *Partly verified: the guidebook itself was not found online, so this is based on descriptions by ASEAN-ACT and in the Supreme Court's 2025 annual report. It gives Indonesian judges practical direction on when and how to consider, calculate and order restitution in trafficking cases, building on Supreme Court Regulation No. 1 of 2022. It treats restitution as a core duty of the court rather than an optional extra; it was put into effect on 29 December 2025 and launched on 13 April 2026.
+*
+  - Tags: `mandatory-restitution`, `reparation-order`
+  - Entry: [`victim-compensation/operational-guidance/id-restitution-guidebook-trafficking-2025.md`](victim-compensation/operational-guidance/id-restitution-guidebook-trafficking-2025.md)
 
 **UK**
 
