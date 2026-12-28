@@ -1,10 +1,11 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-26 10:38:17*
+*Last run: 2026-12-28 01:08:43*
 
 | Entry | File | Size |
 |---|---|---|
 | `international-cooperation/global-regional/asean-mlat-2004.pdf` | .pdf | 360 KB |
+| `international-cooperation/global-regional/un-convention-against-cybercrime-2024.pdf` | .pdf | 499 KB |
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
 | `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
 | `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
@@ -28,6 +29,7 @@
 | `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
 | `prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf` | .pdf | 370 KB |
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
+| `prosecution/legislation/bd-human-trafficking-migrant-smuggling-act-2026.html` | .html | 246 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
@@ -48,9 +50,12 @@
 | `prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf` | .pdf | 1852 KB |
 | `prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf` | .pdf | 2589 KB |
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
+| `prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf` | .pdf | 668 KB |
 | `prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf` | .pdf | 682 KB |
 | `prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.pdf` | .pdf | 826 KB |
 | `prosecution/policy-commentary/un-sr-non-punishment-principle-2021.pdf` | .pdf | 277 KB |
+| `prosecution/policy-commentary/unodc-issue-paper-consent-2014.pdf` | .pdf | 892 KB |
+| `prosecution/policy-commentary/unodc-issue-paper-exploitation-2015.pdf` | .pdf | 1790 KB |
 | `sentencing/case-law/uk-r-v-rooney-2019.html` | .html | 121 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf` | .pdf | 92 KB |
@@ -60,8 +65,10 @@
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
+| `victim-compensation/case-law/us-cb-v-naseeb-2026.pdf` | .pdf | 310 KB |
 | `victim-compensation/case-law/us-david-v-signal-2015.pdf` | .pdf | 138 KB |
 | `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
+| `victim-compensation/global-regional/un-basic-principles-effective-remedy-2014.pdf` | .pdf | 108 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
 | `victim-identification/case-law/echr-le-v-greece-2016.html` | .html | 129 KB |
@@ -93,6 +100,7 @@
 | `victim-identification/legislation/eu-directive-2004-81.html` | .html | 57 KB |
 | `victim-identification/legislation/eu-directive-2011-36.html` | .html | 114 KB |
 | `victim-identification/legislation/eu-directive-2012-29.html` | .html | 184 KB |
+| `victim-identification/legislation/eu-directive-2026-1472.html` | .html | 241 KB |
 | `victim-identification/legislation/eu-forced-labour-regulation-2024-3015.html` | .html | 284 KB |
 | `victim-identification/legislation/eu-framework-decision-2002-629.html` | .html | 16 KB |
 | `victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.html` | .html | 46 KB |
@@ -106,6 +114,8 @@
 | `victim-identification/legislation/us-tvpra-2013.html` | .html | 391 KB |
 | `victim-identification/operational-guidance/asean-bali-process-victim-id-guide.pdf` | .pdf | 1938 KB |
 | `victim-identification/operational-guidance/asean-do-no-harm-guide-2022.pdf` | .pdf | 7640 KB |
+| `victim-identification/operational-guidance/asean-gender-sensitive-guideline-women-victims-2016.pdf` | .pdf | 519 KB |
+| `victim-identification/operational-guidance/asean-migrant-fishers-guidelines-2024.pdf` | .pdf | 374 KB |
 | `victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf` | .pdf | 1751 KB |
 | `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 71 KB |
 | `victim-identification/operational-guidance/au-red-cross-support-guidelines.html` | .html | 44 KB |
@@ -143,6 +153,7 @@
 | `victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.pdf` | .pdf | 251 KB |
 | `victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf` | .pdf | 9555 KB |
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
+| `victim-identification/policy-commentary/unodc-trafficking-marriage-2020.pdf` | .pdf | 5844 KB |
 | `victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.pdf` | .pdf | 2152 KB |
 | `victim-identification/policy-commentary/us-polaris-typology-2017.html` | .html | 112 KB |
 | `victim-identification/prosecution-procedure/eu-eurojust-prosecution-guidance.html` | .html | 148 KB |
