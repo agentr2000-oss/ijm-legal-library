@@ -1,9 +1,11 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-28 08:31:14*
+*Last run: 2026-12-29 00:57:42*
 
 | Entry | File | Size |
 |---|---|---|
+| `international-cooperation/global-regional/asean-declaration-cybercrime-online-scams-2025.pdf` | .pdf | 166 KB |
+| `international-cooperation/global-regional/asean-leaders-declaration-tip-technology-2023.pdf` | .pdf | 173 KB |
 | `international-cooperation/global-regional/asean-mlat-2004.pdf` | .pdf | 360 KB |
 | `international-cooperation/global-regional/un-convention-against-cybercrime-2024.pdf` | .pdf | 499 KB |
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
@@ -11,6 +13,7 @@
 | `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
+| `international-cooperation/operational-guidance/unodc-model-law-mutual-assistance-2022.pdf` | .pdf | 466 KB |
 | `international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf` | .pdf | 11740 KB |
 | `investigations/case-law/echr-as-v-latvia-2026.html` | .html | 148 KB |
 | `investigations/case-law/echr-bb-v-slovakia-2024.html` | .html | 109 KB |
@@ -19,7 +22,9 @@
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
 | `investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf` | .pdf | 59 KB |
 | `investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf` | .pdf | 770 KB |
+| `investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf` | .pdf | 2020 KB |
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
+| `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
 | `investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf` | .pdf | 5379 KB |
 | `investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf` | .pdf | 11084 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
@@ -49,6 +54,7 @@
 | `prosecution/operational-guidance/ca-doj-handbook-tip.pdf` | .pdf | 2100 KB |
 | `prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf` | .pdf | 1852 KB |
 | `prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf` | .pdf | 2589 KB |
+| `prosecution/operational-guidance/us-doj-journal-human-trafficking-2026.pdf` | .pdf | 2948 KB |
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
 | `prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf` | .pdf | 668 KB |
 | `prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf` | .pdf | 682 KB |
@@ -56,8 +62,10 @@
 | `prosecution/policy-commentary/un-sr-non-punishment-principle-2021.pdf` | .pdf | 277 KB |
 | `prosecution/policy-commentary/unodc-issue-paper-consent-2014.pdf` | .pdf | 892 KB |
 | `prosecution/policy-commentary/unodc-issue-paper-exploitation-2015.pdf` | .pdf | 1790 KB |
+| `sentencing/case-law/nz-matamata-v-r-2022.pdf` | .pdf | 173 KB |
 | `sentencing/case-law/uk-r-v-rooney-2019.html` | .html | 121 KB |
 | `sentencing/legislation/eu-asset-recovery-directive-2024-1260.html` | .html | 260 KB |
+| `sentencing/operational-guidance/unodc-manual-module-14-sentencing-2009.pdf` | .pdf | 864 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf` | .pdf | 92 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf` | .pdf | 97 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf` | .pdf | 1126 KB |
@@ -119,6 +127,7 @@
 | `victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf` | .pdf | 1751 KB |
 | `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 71 KB |
 | `victim-identification/operational-guidance/au-red-cross-support-guidelines.html` | .html | 44 KB |
+| `victim-identification/operational-guidance/eu-forced-labour-regulation-guidelines-2026.html` | .html | 1117 KB |
 | `victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.pdf` | .pdf | 1748 KB |
 | `victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html` | .html | 107 KB |
 | `victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html` | .html | 49 KB |
