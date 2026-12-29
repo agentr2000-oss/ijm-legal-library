@@ -2,12 +2,12 @@
 
 *Auto-generated on 2026-12-29 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 376**
+**Total entries: 379**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 62 |
-| US | 54 |
+| UK | 63 |
+| US | 55 |
 | ECHR | 27 |
 | EU | 27 |
 | UNODC | 25 |
@@ -24,13 +24,13 @@
 | NL | 4 |
 | ID | 4 |
 | TH | 3 |
+| VN | 3 |
 | BR | 2 |
 | MY | 2 |
 | SG | 2 |
 | KH | 2 |
 | LA | 2 |
 | MM | 2 |
-| VN | 2 |
 | ZA | 2 |
 | NZ | 2 |
 | NE | 1 |
@@ -1385,6 +1385,12 @@
   - Entry: [`prosecution/legislation/vn-law-53-2024-trafficking.md`](prosecution/legislation/vn-law-53-2024-trafficking.md)
   - Source file: [`docs/prosecution/legislation/vn-law-53-2024-trafficking.pdf`](docs/prosecution/legislation/vn-law-53-2024-trafficking.pdf)
 
+- 🔓 **[Viet Nam: Penal Code No. 36/2026/QH16, Articles 132 and 133 (trafficking), in force from 1 March 2027](https://luatvietnam.vn/hinh-su/bo-luat-hinh-su-2026-so-36-2026-qh16-459101-d1.html)** (act-statute, 2026-11-20)
+  - *Passed on 20 November 2026, this code replaces the 2015 Penal Code from 1 March 2027. Trafficking carries 5 to 20 years in prison, and trafficking anyone under 18 (before: under 16) carries 7 years up to life; companies can also be fined and shut down. The articles do not define trafficking, so read them with Law No. 53/2024; the link is to the Vietnamese text.
+*
+  - Tags: `sentencing-penalty`, `element-act`, `child-victim-identification`, `definition-scope`
+  - Entry: [`prosecution/legislation/vn-penal-code-2026-trafficking.md`](prosecution/legislation/vn-penal-code-2026-trafficking.md)
+
 **ZA**
 
 - 🔓 **[South Africa: Prevention and Combating of Trafficking in Persons Act 7 of 2013 (PACOTIP)](https://www.gov.za/documents/prevention-and-combating-trafficking-persons-act)** (act-statute, 2013-07-29)
@@ -1660,6 +1666,12 @@
 *
   - Tags: `statutory-defence-s45`, `judicial-directions`, `non-punishment-link`, `child-victim-identification`
   - Entry: [`prosecution/case-law/uk-r-v-finch-2026.md`](prosecution/case-law/uk-r-v-finch-2026.md)
+
+- 🔓 **[R v How and Yang [2026] EWCA Crim 476 (Court of Appeal of England and Wales, 17 April 2026)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/476)** (judgment-opinion, 2026-04-17)
+  - *Held that the trafficking offence in section 2 of the Modern Slavery Act 2015 does not need proof of force, deception or other 'means', even when the victim is an adult. It is enough to arrange or help with someone's travel with a view to their being exploited, so the UK offence is wider than the international definition. The Court added that not everyone trafficked in this wider sense will necessarily be able to use the section 45 defence.
+*
+  - Tags: `element-means`, `element-act`, `consent-irrelevance`, `definition-scope`, `statutory-defence-s45`
+  - Entry: [`prosecution/case-law/uk-r-v-how-yang-2026.md`](prosecution/case-law/uk-r-v-how-yang-2026.md)
 
 **US**
 
@@ -2412,6 +2424,12 @@
   - Tags: `civil-remedy`, `sex-trafficking-indicators`, `child-victim-identification`
   - Entry: [`victim-compensation/case-law/us-cb-v-naseeb-2026.md`](victim-compensation/case-law/us-cb-v-naseeb-2026.md)
   - Source file: [`docs/victim-compensation/case-law/us-cb-v-naseeb-2026.pdf`](docs/victim-compensation/case-law/us-cb-v-naseeb-2026.pdf)
+
+- 🔓 **[Cisco Systems, Inc. v. Doe, No. 24-856 (Supreme Court of the United States, 23 June 2026)](https://www.law.cornell.edu/supremecourt/text/24-856)** (judgment-opinion, 2026-06-23)
+  - *By six votes to three, held that US courts may not create new claims under the Alien Tort Statute, and that companies cannot be sued under it for helping others break international law. The claims in this case included forced labour. It closes most of the route tried in Nestlé v. Doe; the opinion does not mention the separate right to sue in US trafficking law, 18 U.S.C. 1595.
+*
+  - Tags: `civil-remedy`, `supply-chain-due-diligence`
+  - Entry: [`victim-compensation/case-law/us-cisco-v-doe-2026.md`](victim-compensation/case-law/us-cisco-v-doe-2026.md)
 
 ### Operational Guidance
 
