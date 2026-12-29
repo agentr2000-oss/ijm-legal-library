@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-29 00:57:42*
+*Last run: 2026-12-29 09:21:07*
 
 | Entry | File | Size |
 |---|---|---|
@@ -17,6 +17,7 @@
 | `international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf` | .pdf | 11740 KB |
 | `investigations/case-law/echr-as-v-latvia-2026.html` | .html | 148 KB |
 | `investigations/case-law/echr-bb-v-slovakia-2024.html` | .html | 109 KB |
+| `investigations/case-law/echr-m-and-others-v-italy-bulgaria-2012.html` | .html | 211 KB |
 | `investigations/case-law/echr-tv-v-spain-2024.html` | .html | 200 KB |
 | `investigations/case-law/ph-people-v-rodriguez-2023.html` | .html | 51 KB |
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
@@ -25,12 +26,15 @@
 | `investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf` | .pdf | 2020 KB |
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
 | `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
+| `investigations/policy-commentary/ilo-profits-and-poverty-2024.pdf` | .pdf | 582 KB |
 | `investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf` | .pdf | 5379 KB |
 | `investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf` | .pdf | 11084 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
+| `prosecution/case-law/no-hr-2017-1124-a-garden-centres.pdf` | .pdf | 533 KB |
 | `prosecution/case-law/ph-people-v-casio-2014.html` | .html | 59 KB |
 | `prosecution/case-law/us-askarkhodjaev-2011.html` | .html | 35 KB |
+| `prosecution/case-law/us-v-raniere-2022.pdf` | .pdf | 354 KB |
 | `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
 | `prosecution/journal-articles/echr-turanjanin-article-4-forced-prostitution-2024.pdf` | .pdf | 370 KB |
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
@@ -42,10 +46,12 @@
 | `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
 | `prosecution/legislation/nl-wetboek-sr-273f.pdf` | .pdf | 58 KB |
+| `prosecution/legislation/pk-prevention-trafficking-in-persons-act-2018.pdf` | .pdf | 946 KB |
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
 | `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
 | `prosecution/legislation/tl-law-3-2017-trafficking.pdf` | .pdf | 684 KB |
+| `prosecution/legislation/ug-prevention-trafficking-in-persons-act-2009.pdf` | .pdf | 101 KB |
 | `prosecution/legislation/uk-crime-and-policing-act-2026-part-4.html` | .html | 135 KB |
 | `prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf` | .pdf | 211 KB |
 | `prosecution/legislation/vn-law-53-2024-trafficking.pdf` | .pdf | 1212 KB |
@@ -75,6 +81,7 @@
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-compensation/case-law/us-cb-v-naseeb-2026.pdf` | .pdf | 310 KB |
 | `victim-compensation/case-law/us-david-v-signal-2015.pdf` | .pdf | 138 KB |
+| `victim-compensation/case-law/us-doe-v-red-roof-inns-2021.pdf` | .pdf | 249 KB |
 | `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
 | `victim-compensation/global-regional/un-basic-principles-effective-remedy-2014.pdf` | .pdf | 108 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
@@ -96,6 +103,7 @@
 | `victim-identification/global-regional/global-bali-process-victim-protection-2015.pdf` | .pdf | 1929 KB |
 | `victim-identification/global-regional/global-santa-marta-group-2014.pdf` | .pdf | 230 KB |
 | `victim-identification/global-regional/osce-action-plan-thb-2003.pdf` | .pdf | 85 KB |
+| `victim-identification/global-regional/un-optional-protocol-sale-of-children-2000.pdf` | .pdf | 3442 KB |
 | `victim-identification/global-regional/un-slavery-convention-1926.pdf` | .pdf | 92 KB |
 | `victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf` | .pdf | 512 KB |
 | `victim-identification/global-regional/un-untoc-2000.pdf` | .pdf | 399 KB |
@@ -133,6 +141,7 @@
 | `victim-identification/operational-guidance/ilo-hard-to-see-harder-to-count-2012.html` | .html | 49 KB |
 | `victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.html` | .html | 52 KB |
 | `victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.html` | .html | 49 KB |
+| `victim-identification/operational-guidance/ilo-state-imposed-forced-labour-guidance-2026.pdf` | .pdf | 376 KB |
 | `victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf` | .pdf | 492 KB |
 | `victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf` | .pdf | 574 KB |
 | `victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.html` | .html | 72 KB |
@@ -160,6 +169,8 @@
 | `victim-identification/policy-commentary/uk-iasc-annual-report-2025-26.html` | .html | 366 KB |
 | `victim-identification/policy-commentary/un-cedaw-general-recommendation-38-2020.pdf` | .pdf | 419 KB |
 | `victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.pdf` | .pdf | 251 KB |
+| `victim-identification/policy-commentary/un-sr-child-trafficking-displacement-2026.pdf` | .pdf | 341 KB |
+| `victim-identification/policy-commentary/un-sr-slavery-convention-centenary-2026.pdf` | .pdf | 366 KB |
 | `victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf` | .pdf | 9555 KB |
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
 | `victim-identification/policy-commentary/unodc-trafficking-marriage-2020.pdf` | .pdf | 5844 KB |
