@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-29 09:26:56*
+*Last run: 2026-12-29 12:39:32*
 
 | Entry | File | Size |
 |---|---|---|
@@ -40,11 +40,13 @@
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
 | `prosecution/legislation/bd-human-trafficking-migrant-smuggling-act-2026.html` | .html | 246 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
+| `prosecution/legislation/gh-human-trafficking-act-2005.pdf` | .pdf | 142 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
 | `prosecution/legislation/la-anti-trafficking-law-2015.pdf` | .pdf | 253 KB |
 | `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
+| `prosecution/legislation/ng-trafficking-in-persons-act-2015.pdf` | .pdf | 369 KB |
 | `prosecution/legislation/nl-wetboek-sr-273f.pdf` | .pdf | 58 KB |
 | `prosecution/legislation/pk-prevention-trafficking-in-persons-act-2018.pdf` | .pdf | 946 KB |
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
@@ -77,6 +79,7 @@
 | `trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf` | .pdf | 1126 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-achieving-best-evidence-2022.pdf` | .pdf | 2363 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
+| `trauma-informed-courtroom-practice/operational-guidance/un-victim-centred-evidence-paper-2025.pdf` | .pdf | 313 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-compensation/case-law/us-cb-v-naseeb-2026.pdf` | .pdf | 310 KB |
@@ -84,6 +87,7 @@
 | `victim-compensation/case-law/us-doe-v-red-roof-inns-2021.pdf` | .pdf | 249 KB |
 | `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
 | `victim-compensation/global-regional/un-basic-principles-effective-remedy-2014.pdf` | .pdf | 108 KB |
+| `victim-compensation/journal-articles/id-saodana-restitution-law-3-2026.pdf` | .pdf | 574 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
 | `victim-identification/case-law/echr-le-v-greece-2016.html` | .html | 129 KB |
@@ -103,6 +107,7 @@
 | `victim-identification/global-regional/global-bali-process-victim-protection-2015.pdf` | .pdf | 1929 KB |
 | `victim-identification/global-regional/global-santa-marta-group-2014.pdf` | .pdf | 230 KB |
 | `victim-identification/global-regional/osce-action-plan-thb-2003.pdf` | .pdf | 85 KB |
+| `victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.pdf` | .pdf | 458 KB |
 | `victim-identification/global-regional/un-optional-protocol-sale-of-children-2000.pdf` | .pdf | 3442 KB |
 | `victim-identification/global-regional/un-slavery-convention-1926.pdf` | .pdf | 92 KB |
 | `victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf` | .pdf | 512 KB |

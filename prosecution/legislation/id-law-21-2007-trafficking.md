@@ -16,7 +16,7 @@ Indonesia's main trafficking law, in an English translation approved by the just
 
 ## Key Provisions
 
-Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution)
+Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)
 
 ## Tags
 
@@ -50,7 +50,7 @@ summary: >
   2023), in force from 2 January 2026, is reported to replace the core offence in Article
   2 with its own Article 455, so check the current position.
 
-key_pinpoint: "Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution)"
+key_pinpoint: "Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)"
 
 tags:
   - element-act

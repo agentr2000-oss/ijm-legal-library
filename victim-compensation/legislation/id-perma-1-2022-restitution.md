@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. State-paid compensation is only for victims of terrorism and gross human rights violations, but trafficking victims can still bring a civil claim for losses the court did not deal with.
+Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. It limits state-paid compensation to victims of terrorism and gross human rights violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read the two together.
 
 ## Key Provisions
 
@@ -45,9 +45,9 @@ summary: >
   official text could not be opened. Sets out how victims of trafficking and some other
   serious crimes ask the court trying the case to order the offender or a third party to
   pay for lost income, suffering, medical and psychological care, and legal and transport
-  costs. State-paid compensation is only for victims of terrorism and gross human rights
-  violations, but trafficking victims can still bring a civil claim for losses the court
-  did not deal with.
+  costs. It limits state-paid compensation to victims of terrorism and gross human rights
+  violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read
+  the two together.
 
 key_pinpoint: "Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 9 (civil claims), Art. 11(1) (request after a final judgment, from legal news), Art. 18 (compensation); Registry explanation: https://kepaniteraan.mahkamahagung.go.id/id/prosedur-berperkara/2068-inilah-ketentuan-restitusi-dan-kompensasi-korban-tindak-pidana"
 

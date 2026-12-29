@@ -16,7 +16,7 @@ Partly verified: the guidebook itself was not found online, so this is based on 
 
 ## Key Provisions
 
-To be added once the guidebook is obtained; see ASEAN-ACT article (18 May 2026) and Supreme Court Annual Report 2025, p. 47
+To be added once the guidebook is obtained; see ASEAN-ACT article (18 May 2026) and Supreme Court Annual Report 2025, p. 47. The guidebook came out before Law No. 3 of 2026, which adds new restitution and compensation rules
 
 ## Tags
 
@@ -71,7 +71,7 @@ summary: >
   treats restitution as a core duty of the court rather than an optional extra; it was put
   into effect on 29 December 2025 and launched on 13 April 2026.
 
-key_pinpoint: "To be added once the guidebook is obtained; see ASEAN-ACT article (18 May 2026) and Supreme Court Annual Report 2025, p. 47"
+key_pinpoint: "To be added once the guidebook is obtained; see ASEAN-ACT article (18 May 2026) and Supreme Court Annual Report 2025, p. 47. The guidebook came out before Law No. 3 of 2026, which adds new restitution and compensation rules"
 
 tags:
   - mandatory-restitution
