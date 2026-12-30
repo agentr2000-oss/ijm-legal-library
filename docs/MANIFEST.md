@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-30 13:33:28*
+*Last run: 2026-12-30 14:41:34*
 
 | Entry | File | Size |
 |---|---|---|
@@ -24,6 +24,7 @@
 | `investigations/global-regional/eu-europol-emsc-2025.pdf` | .pdf | 2808 KB |
 | `investigations/global-regional/unodc-toolkit-5-9-crime-scene.pdf` | .pdf | 59 KB |
 | `investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.pdf` | .pdf | 770 KB |
+| `investigations/journal-articles/kh-lazarus-survivor-narratives-2025.pdf` | .pdf | 1050 KB |
 | `investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf` | .pdf | 2020 KB |
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
 | `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
@@ -169,6 +170,7 @@
 | `victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html` | .html | 104 KB |
 | `victim-identification/policy-commentary/au-anti-slavery-australia-research.html` | .html | 125 KB |
 | `victim-identification/policy-commentary/au-jcle-trafficking-report.html` | .html | 128 KB |
+| `victim-identification/policy-commentary/de-gihr-monitoring-report-trafficking-2026.pdf` | .pdf | 672 KB |
 | `victim-identification/policy-commentary/echr-factsheet-trafficking-2024.pdf` | .pdf | 246 KB |
 | `victim-identification/policy-commentary/echr-greta-guidance-note-nrm.pdf` | .pdf | 648 KB |
 | `victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf` | .pdf | 822 KB |

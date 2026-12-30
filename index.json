@@ -2749,6 +2749,30 @@
     "file": "victim-identification/policy-commentary/au-jcle-trafficking-report.md"
   },
   {
+    "title": "Monitoring Report 2026: Human Trafficking in Germany, Second Periodic Report (Summary)",
+    "jurisdiction": "DE",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "German Institute for Human Rights (National Rapporteur Mechanism on trafficking in human beings)",
+    "date_issued": "2026-10",
+    "status": "current",
+    "source_url": "https://www.institut-fuer-menschenrechte.de/fileadmin/Redaktion/Publikationen/Weitere_Publikationen/Summary_Monitoring_Report_2026_Human_Trafficking_in_Germany.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/policy-commentary/de-gihr-monitoring-report-trafficking-2026.pdf",
+    "summary": "The independent rapporteur's check on how Germany applies the Council of Europe trafficking convention and the EU Anti-Trafficking Directive, using 2023-2024 data and later legal changes. It finds there is still no binding national referral mechanism, that the reflection period requires contact with law enforcement and residence permits depend on giving evidence, and that the non-punishment rule is rarely applied consistently. It found no progress on access to compensation, and says a bill to implement the revised Directive had not been adopted by September 2026.\n",
+    "key_pinpoint": "Sections 3.3 (identification), 3.5-3.6 (reflection period and residence permits), 3.7 (criminal proceedings and non-punishment), 3.8 (compensation), 4.1 (draft law), 7 (recommendations)",
+    "tags": [
+      "country-assessment",
+      "referral-pathway",
+      "reflection-period-temporary-stay",
+      "non-punishment-link",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-identification/policy-commentary/de-gihr-monitoring-report-trafficking-2026.md"
+  },
+  {
     "title": "ECtHR Factsheet: Trafficking in Human Beings",
     "jurisdiction": "ECHR",
     "bucket": "policy-commentary",
@@ -4876,6 +4900,27 @@
     "file": "prosecution/journal-articles/us-farrell-state-level-prosecution-2016.md"
   },
   {
+    "title": "Simpson, Dykstra, Redlich and Quas, 'Challenges in Sex Trafficking Cases: Views from Expert Prosecutors' (2026) Journal of Human Trafficking",
+    "jurisdiction": "US",
+    "bucket": "journal-articles",
+    "document_type": "journal-article",
+    "issuing_body": "Journal of Human Trafficking",
+    "date_issued": "2026-10-27",
+    "status": "current",
+    "source_url": "https://doi.org/10.1080/23322705.2026.2754926",
+    "access": "public",
+    "summary": "Interviews with attorneys experienced in prosecuting trafficking, grouped into five themes: the adversity victims face, greater reliance on digital evidence, the need for proactive investigations, what makes trafficking different, and educating both the public and professionals. It points to ways to improve investigations and to where resources are most needed. Based on the published abstract.\n",
+    "key_pinpoint": "Free to read online (CC BY-NC-ND); page numbers not checked",
+    "tags": [
+      "evidence-corroboration",
+      "digital-forensics",
+      "proactive-intelligence"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/journal-articles/us-simpson-expert-prosecutors-2026.md"
+  },
+  {
     "title": "Tong, Victim or Offender? Forced Criminality, Electronic Evidence, and the Protection of Vietnamese Trafficking Victims in Southeast Asian Scam Compounds (Journal of Human Trafficking, 2026)",
     "jurisdiction": "VN",
     "bucket": "journal-articles",
@@ -6098,6 +6143,28 @@
     "file": "prosecution/operational-guidance/us-doj-journal-human-trafficking-2026.md"
   },
   {
+    "title": "Counsel's Guide to the Trafficking Survivors Relief Act: A Manual for Clearing Federal Criminal Records for Survivors of Human Trafficking",
+    "jurisdiction": "US",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "Freedom Network USA",
+    "date_issued": "2026-10",
+    "status": "current",
+    "source_url": "https://freedomnetworkusa.org/app/uploads/2026/11/CounselsGuidetotheTraffickingSurvivorsReliefActOct2026.pdf",
+    "access": "public",
+    "summary": "Step-by-step manual for lawyers helping trafficking survivors clear federal criminal records under the 2026 Trafficking Survivors Relief Act (18 USC \u00a7 3771A). It explains who is eligible, when a conviction can be vacated, an arrest record expunged or a sentence reduced, and what evidence to gather, including survivor declarations and service-provider affidavits. It also covers the Act's new duress defence (18 USC \u00a7 28) and immigration risks, and warns that the federal courts have not yet interpreted many of the key terms.\n",
+    "key_pinpoint": "Part III.B-C (Level A and Level B offences; 'direct result'), III.D (types of relief), IV.B (motion, affidavit and declaration), IV.F (duress defence), V.C (immigration)",
+    "tags": [
+      "non-punishment-link",
+      "defences",
+      "evidence-corroboration",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/operational-guidance/us-freedom-network-tsra-counsel-guide-2026.md"
+  },
+  {
     "title": "PACOTIP Manual: guide to the Prevention and Combating of Trafficking in Persons Act 7 of 2013 (South Africa, 2023)",
     "jurisdiction": "ZA",
     "bucket": "operational-guidance",
@@ -6938,6 +7005,29 @@
     "file": "investigations/journal-articles/asean-lazarus-scam-compounds-review-2026.md"
   },
   {
+    "title": "Lazarus, Chiang and Button, 'Assessing Human Trafficking and Cybercrime Intersections Through Survivor Narratives' (2026) 47 Deviant Behavior 1252",
+    "jurisdiction": "KH",
+    "bucket": "journal-articles",
+    "document_type": "journal-article",
+    "issuing_body": "Deviant Behavior",
+    "date_issued": "2025-02-25",
+    "status": "current",
+    "source_url": "https://doi.org/10.1080/01639625.2025.2470402",
+    "access": "public",
+    "local_file": "docs/investigations/journal-articles/kh-lazarus-survivor-narratives-2025.pdf",
+    "summary": "Close study of one survivor's published account of being trafficked into scam compounds in Cambodia, including what he said about others held there. It follows the case from a false job offer through loss of passports, work targets and punishments, sale to another company and rescue with help from an NGO. The authors note that relying on a single testimony limits the findings.\n",
+    "key_pinpoint": "47(7) Deviant Behavior 1252-1269, first published online 25 February 2025; in the saved copy: Table 2 and Results (six themes, pages 8-10), Limitations (page 14)",
+    "tags": [
+      "indicators-screening",
+      "element-act",
+      "element-means",
+      "element-purpose"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/journal-articles/kh-lazarus-survivor-narratives-2025.md"
+  },
+  {
     "title": "Coster van Voorhout, 'Combatting Human Trafficking Holistically through Proactive Financial Investigations' (2020) 18 Journal of International Criminal Justice 87",
     "jurisdiction": "NL",
     "bucket": "journal-articles",
@@ -7216,6 +7306,28 @@
     "file": "investigations/policy-commentary/eu-sirius-electronic-evidence-report-2025.md"
   },
   {
+    "title": "A World of Deceit: Mapping the Landscape of the Global Scam Centre Phenomenon",
+    "jurisdiction": "Global",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Global Initiative Against Transnational Organized Crime",
+    "date_issued": "2026-03",
+    "status": "current",
+    "source_url": "https://globalinitiative.net/wp-content/uploads/2026/03/Kristina-Amerhauser-Alex-Goodwin-A-world-of-deceit-Mapping-the-landscape-of-the-global-scam-centre-phenomenom-GI-TOC-March-2026-1.pdf",
+    "access": "public",
+    "summary": "Research brief on how scam centres operate in four world regions, from prisons and flats to the large compounds of Southeast Asia, where many workers are trafficked and forced to scam. It sets out six things that help them grow: networked groups, technology, money, political protection, people and geopolitics. Its seven recommendations include going after leaders rather than low-level workers, following the money, and helping former scammers into legal work so that they do not return to scamming.\n",
+    "key_pinpoint": "Ten key points (pages 4-5), Compounds and major office operations (page 12), People (page 28), Recommendations (pages 35-37)",
+    "tags": [
+      "threat-assessment",
+      "financial-investigation",
+      "proactive-intelligence",
+      "multi-agency-cooperation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/policy-commentary/global-gi-toc-world-of-deceit-2026.md"
+  },
+  {
     "title": "ILO: Profits and Poverty: The Economics of Forced Labour (2nd edition, 19 March 2024)",
     "jurisdiction": "ILO",
     "bucket": "policy-commentary",
@@ -7236,6 +7348,28 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "investigations/policy-commentary/ilo-profits-and-poverty-2024.md"
+  },
+  {
+    "title": "Scam Compounds in Myanmar: Trafficking into Scam Compounds in Myanmar since the 2021 Coup",
+    "jurisdiction": "MM",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Centre for Information Resilience (Myanmar Witness)",
+    "date_issued": "2026-04-28",
+    "status": "current",
+    "source_url": "https://www.info-res.org/app/uploads/2026/05/FINAL-Scam-Centres-Report-1-.pdf",
+    "access": "public",
+    "summary": "Open-source investigation that identified at least 137 suspected scam compounds, mostly in Myanmar, with signs of forced labour, trafficking or other abuse at around half of them. It traces how people are recruited through false job adverts, moved across borders, controlled and sold between compounds, and how operations spread to rural areas after military clearance operations. The victim evidence comes largely from social media, which the authors say has limits, and the report includes distressing descriptions of violence.\n",
+    "key_pinpoint": "Sections 3 (recruitment), 4 (transit routes), 5 (patterns in trafficking reports), 8 (methodology and limitations)",
+    "tags": [
+      "threat-assessment",
+      "proactive-intelligence",
+      "element-act",
+      "element-means"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/policy-commentary/mm-info-res-scam-compounds-2026.md"
   },
   {
     "title": "NCA National Strategic Assessment 2026: Modern Slavery and Human Trafficking",
@@ -8230,6 +8364,28 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-30",
     "file": "victim-compensation/policy-commentary/eu-lsi-access-to-compensation-2026.md"
+  },
+  {
+    "title": "Migrant Workers' Struggles Accessing Remedies at the Bottom of Supply Chains",
+    "jurisdiction": "TH",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Mekong Migration Network",
+    "date_issued": "2026-09",
+    "status": "current",
+    "source_url": "https://mekongmigration.org/wp-content/uploads/2026/09/Accessing-Remedies_Final_compressed.pdf",
+    "access": "public",
+    "summary": "Five case studies from Thailand on why migrant workers rarely recover wages or compensation; four are labour disputes and one is a trafficking case. In the trafficking case, the Kanchanaburi Provincial Court dismissed trafficking and forced-labour charges concerning 14 Myanmar workers on a sugarcane plantation, so they could not get trafficking-related remedies; the paper says the case is under appeal. It also reports a Supreme Court ruling of 5 August 2025 that 35 undocumented workers were entitled to payment from the state Employee Welfare Fund.\n",
+    "key_pinpoint": "Case Study Three (Supreme Court ruling on the Employee Welfare Fund, pages 5-7), Case Study Four (Kanchanaburi plantation case, pages 7-8), Conclusion and Recommendations (page 10)",
+    "tags": [
+      "compensation-fund",
+      "civil-remedy",
+      "labour-exploitation-indicators",
+      "supply-chain-due-diligence"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-compensation/policy-commentary/th-mmn-accessing-remedies-2026.md"
   },
   {
     "title": "Human Trafficking Legal Center: Research and Case Data",
