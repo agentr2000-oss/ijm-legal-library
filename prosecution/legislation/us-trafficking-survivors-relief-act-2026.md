@@ -12,15 +12,15 @@
 
 ## Summary
 
-Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction for a non-violent offence that was a direct result of being trafficked, and to expunge related arrest records. Courts may also shorten a sentence, including for some violent offences, where the offence was a direct result of trafficking.
+Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction for a non-violent offence that was a direct result of being trafficked, and to expunge related arrest records. Courts may also shorten a sentence, including for some violent offences, where the offence was a direct result of trafficking. The Act also adds a duress defence (18 USC 28) for a defendant who can show they were a victim of trafficking when they committed an offence the Act covers.
 
 ## Key Provisions
 
-18 USC § 3771A(b) (motions and standard of proof), (c) (vacating convictions), (d) (expunging arrests), (e) (reducing sentences)
+18 USC § 3771A(b) (motions and standard of proof), (c) (vacating convictions), (d) (expunging arrests), (e) (reducing sentences); 18 USC § 28 (duress defence), added by section 6 of the Act
 
 ## Tags
 
-`non-punishment-link` · `sentencing-penalty`
+`non-punishment-link` · `defences` · `sentencing-penalty`
 
 ## Source
 
@@ -47,12 +47,15 @@ summary: >
   Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction
   for a non-violent offence that was a direct result of being trafficked, and to expunge
   related arrest records. Courts may also shorten a sentence, including for some violent
-  offences, where the offence was a direct result of trafficking.
+  offences, where the offence was a direct result of trafficking. The Act also adds a
+  duress defence (18 USC 28) for a defendant who can show they were a victim of
+  trafficking when they committed an offence the Act covers.
 
-key_pinpoint: "18 USC § 3771A(b) (motions and standard of proof), (c) (vacating convictions), (d) (expunging arrests), (e) (reducing sentences)"
+key_pinpoint: "18 USC § 3771A(b) (motions and standard of proof), (c) (vacating convictions), (d) (expunging arrests), (e) (reducing sentences); 18 USC § 28 (duress defence), added by section 6 of the Act"
 
 tags:
   - non-punishment-link
+  - defences
   - sentencing-penalty
 
 added_by: "Claude (import from resources.json)"

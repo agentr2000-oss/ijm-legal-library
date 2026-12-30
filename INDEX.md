@@ -1526,9 +1526,9 @@
 **US**
 
 - 🔓 **[Trafficking Survivors Relief Act (Pub. L. 119-73)](https://www.govinfo.gov/content/pkg/PLAW-119publ73/html/PLAW-119publ73.htm)** (act-statute, 2026-01-23)
-  - *Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction for a non-violent offence that was a direct result of being trafficked, and to expunge related arrest records. Courts may also shorten a sentence, including for some violent offences, where the offence was a direct result of trafficking.
+  - *Creates 18 USC 3771A, which lets survivors ask a federal court to vacate a conviction for a non-violent offence that was a direct result of being trafficked, and to expunge related arrest records. Courts may also shorten a sentence, including for some violent offences, where the offence was a direct result of trafficking. The Act also adds a duress defence (18 USC 28) for a defendant who can show they were a victim of trafficking when they committed an offence the Act covers.
 *
-  - Tags: `non-punishment-link`, `sentencing-penalty`
+  - Tags: `non-punishment-link`, `defences`, `sentencing-penalty`
   - Entry: [`prosecution/legislation/us-trafficking-survivors-relief-act-2026.md`](prosecution/legislation/us-trafficking-survivors-relief-act-2026.md)
   - Source file: [`docs/prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf`](docs/prosecution/legislation/us-trafficking-survivors-relief-act-2026.pdf)
 
