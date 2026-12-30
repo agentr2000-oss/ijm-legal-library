@@ -380,6 +380,27 @@
     "file": "victim-identification/case-law/mr-mrg-sos-esclaves-v-mauritania-2017.md"
   },
   {
+    "title": "R (AAM) v Secretary of State for the Home Department [2026] EWCA Civ 1411 (Court of Appeal, England and Wales, 4 November 2026)",
+    "jurisdiction": "UK",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Appeal (Civil Division), England and Wales",
+    "date_issued": "2026-11-04",
+    "status": "current",
+    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1411",
+    "access": "public",
+    "summary": "A Syrian man was kidnapped in Libya, held for a month and forced to ask his family for a ransom. The Court of Appeal held that this can, depending on the facts, be exploitation under the UK's 2022 definition of a trafficking victim, and that countries may go further than the minimum list in the European trafficking convention. The Home Office was wrong not to consider the question, so its appeal was dismissed.\n",
+    "key_pinpoint": "Paras 1-4 (issue and facts), para. 45 (wider than the European convention), paras 47-52 (meaning of 'exploited' in regulation 3(6)(d)), para. 54 (conclusion)",
+    "tags": [
+      "definition-scope",
+      "competent-authority-nrm",
+      "element-purpose"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-identification/case-law/uk-aam-v-sshd-2026.md"
+  },
+  {
     "title": "R (AYA and Others) v Secretary of State for the Home Department [2026] EWHC 1742 (Admin)",
     "jurisdiction": "UK",
     "bucket": "case-law",
@@ -2149,6 +2170,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "victim-identification/operational-guidance/echr-greta-guidance-note-labour-2020.md"
+  },
+  {
+    "title": "Data Protection Challenges in Anti-Trafficking Policies: A Practical Guide (KOK and La Strada International, datACT project, 2015)",
+    "jurisdiction": "EU",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "KOK e.V. (German NGO Network against Trafficking in Human Beings)",
+    "date_issued": 2015,
+    "status": "current",
+    "source_url": "https://www.kok-gegen-menschenhandel.de/fileadmin/user_upload/datAct_engl_Online_1_.pdf",
+    "access": "public",
+    "summary": "Guide to protecting trafficked people's personal data when they are identified, supported or counted in statistics. It explains when sensitive data may be collected or shared, why informed consent matters, and gives model standards for support organisations. It was written before the EU's General Data Protection Regulation took effect in 2018, so check it against current law.\n",
+    "key_pinpoint": "Section 5.2 (identification and access to support, p. 69), section 5.3 (support organisations, p. 75), Annex I (rights of the person, p. 82), Annex II (datACT standards, p. 84)",
+    "tags": [
+      "data-protection-confidentiality",
+      "referral-pathway",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-identification/operational-guidance/eu-datact-data-protection-guide-2015.md"
   },
   {
     "title": "European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards",
@@ -3971,6 +4013,28 @@
     "file": "prosecution/case-law/no-hr-2017-1124-a-garden-centres.md"
   },
   {
+    "title": "Acuerdo Plenario No. 04-2023/CIJ-112 on Trafficking in Persons (Supreme Court of Peru, 28 November 2023)",
+    "jurisdiction": "PE",
+    "bucket": "case-law",
+    "document_type": "decision",
+    "issuing_body": "Supreme Court of Justice of Peru (criminal chambers in plenary)",
+    "date_issued": "2023-11-28",
+    "status": "current",
+    "source_url": "https://img.lpderecho.pe/wp-content/uploads/2023/12/Acuerdo-Plenario-04-2023-CIJ-112-LPDerecho.pdf",
+    "access": "public",
+    "summary": "Guidance from Peru's Supreme Court judges on the trafficking offence in Article 129-A of the Criminal Code; lower courts must follow the paragraphs listed as binding unless they give new reasons. It says trafficking for labour exploitation covers only the gravest forms, such as slavery, servitude, forced labour and the worst forms of child labour, not every breach of labour rules or poor working conditions. It also covers child victims, illegal adoption and the sale of children; the text is in Spanish.\n",
+    "key_pinpoint": "Paras 10-12 (offence, children and consent), para. 16 onwards (transporting and transferring), paras 47-51 (forced labour, labour exploitation and children), para. 66 (list of binding paragraphs), paras 67-68 (effect)",
+    "tags": [
+      "element-purpose",
+      "definition-scope",
+      "labour-exploitation-indicators",
+      "child-victim-identification"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/case-law/pe-acuerdo-plenario-04-2023-trafficking.md"
+  },
+  {
     "title": "People v Becaylas, G.R. No. 266047 (Supreme Court of the Philippines, 11 April 2024)",
     "jurisdiction": "PH",
     "bucket": "case-law",
@@ -4061,6 +4125,28 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "prosecution/case-law/ph-people-v-peek-2025.md"
+  },
+  {
+    "title": "People v WWW, XXX, YYY, VVV and ZZZ, G.R. No. 281201 (Supreme Court of the Philippines, 19 August 2026)",
+    "jurisdiction": "PH",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Supreme Court of the Philippines (First Division)",
+    "date_issued": "2026-08-19",
+    "status": "current",
+    "source_url": "https://lawphil.net/judjuris/juri2026/aug2026/gr_281201_2026.html",
+    "access": "public",
+    "summary": "Two girls aged 17 were promised work in a shop and then exploited in prostitution. The Court upheld life sentences for four people, including those who had not recruited the girls themselves but housed them, presented them to customers or collected the money: once a conspiracy is proved, each member answers for the acts of all. The crime was 'qualified', or more serious, because the victims were children and three or more people acted together.\n",
+    "key_pinpoint": "Discussion of the elements under Secs. 4(a), 6(a) and 6(c) of RA 9208, as amended; final ruling (life imprisonment, fines and damages)",
+    "tags": [
+      "element-act",
+      "child-victim-identification",
+      "sex-trafficking-indicators",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/case-law/ph-people-v-www-2026.md"
   },
   {
     "title": "Rajendran s/o Nagarethinam v Public Prosecutor and another appeal [2021] SGHC 200",
@@ -4934,6 +5020,52 @@
     "file": "prosecution/legislation/ca-irpa-s118.md"
   },
   {
+    "title": "Colombia: Law 2608 of 2026 on Trafficking in Persons (amending Law 985 of 2005 and the Criminal Code)",
+    "jurisdiction": "CO",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Congress of the Republic of Colombia",
+    "date_issued": "2026-07-27",
+    "status": "current",
+    "source_url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=193805",
+    "access": "public",
+    "summary": "Colombia's new trafficking law, in force since July 2026, rewrites the crime and much of the 2005 trafficking law. Trafficking carries 13 to 23 years in prison and a fine; the listed forms of exploitation include forced crime, illegal adoption, forced marriage, reproductive exploitation and forced recruitment of adults in the armed conflict, and the victim's consent does not clear the offender. The State must ensure that victims are not prosecuted for crimes they committed because they were trafficked, and a special fund pays for anti-trafficking work and reparation; the text is in Spanish.\n",
+    "key_pinpoint": "Art. 2 (principles, including no prosecution of victims), Art. 3 (offence, Criminal Code Art. 188A), Art. 4 (aggravated cases), Art. 8 (protection and assistance), Art. 19 (fund)",
+    "tags": [
+      "element-purpose",
+      "consent-irrelevance",
+      "non-punishment-link",
+      "compensation-fund",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/co-ley-2608-2026-trafficking.md"
+  },
+  {
+    "title": "Dominican Republic: Law 137-03 on Migrant Smuggling and Trafficking in Persons",
+    "jurisdiction": "DO",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Congress of the Dominican Republic",
+    "date_issued": "2003-08-07",
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Dominican-Republic-TIP-Law-2003-Spanish.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/do-ley-137-03-trafficking.pdf",
+    "summary": "The Dominican Republic's law on trafficking and migrant smuggling, in Spanish; the saved copy is the original 2003 text. Victims have a right to privacy, legal help, health care and housing, but may be spared prosecution only if they help identify the organisers. The law has since been changed: the Senate's own report says a 2025 bill set the penalty at 20 to 25 years in prison and removed the time limit for prosecution, and the press reports that it became law, so check the current text.\n",
+    "key_pinpoint": "Art. 3 (offence; penalties since changed), Art. 7 (aggravated cases), Art. 8 (victims who cooperate), Arts 9-11 (privacy, legal help and assistance)",
+    "tags": [
+      "element-means",
+      "assistance-entitlements",
+      "non-punishment-link",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/do-ley-137-03-trafficking.md"
+  },
+  {
     "title": "France: Code P\u00e9nal, Articles 225-4-1 to 225-4-9 (Traite des \u00eatres humains)",
     "jurisdiction": "FR",
     "bucket": "legislation",
@@ -4980,6 +5112,30 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "prosecution/legislation/gh-human-trafficking-act-2005.md"
+  },
+  {
+    "title": "Guatemala: Decree 9-2009, Law against Sexual Violence, Exploitation and Trafficking in Persons",
+    "jurisdiction": "GT",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Congress of the Republic of Guatemala",
+    "date_issued": "2009-03-20",
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Guatemala-TIP-Law-2009-Spanish.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/gt-decreto-9-2009-trafficking.pdf",
+    "summary": "Guatemala's law on sexual violence, exploitation and trafficking, in the official Spanish text of 2009. Trafficking carries 8 to 18 years in prison and a fine; the definition does not require force or deception, and the victim's consent never counts. Convicted traffickers must compensate victims even if the victims did not ask for it, and witnesses can testify by video link; check for later changes.\n",
+    "key_pinpoint": "Art. 11 (victims' rights), Art. 47 (offence, Criminal Code Art. 202 Ter), Art. 48 (paying for exploitation), Art. 49 (aggravated cases), Art. 58 (compensation), Arts 62-66 (witness protection and video testimony)",
+    "tags": [
+      "element-act",
+      "consent-irrelevance",
+      "mandatory-restitution",
+      "special-measures",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/gt-decreto-9-2009-trafficking.md"
   },
   {
     "title": "Indonesia: Criminal Code (Law No. 1 of 2023), Article 455 on Trafficking in Persons, as amended by Law No. 1 of 2026",
@@ -5050,6 +5206,30 @@
     "file": "prosecution/legislation/in-bharatiya-nyaya-sanhita-2023-ss143-146.md"
   },
   {
+    "title": "Kenya: Counter-Trafficking in Persons Act (No. 8 of 2010)",
+    "jurisdiction": "KE",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Parliament of Kenya",
+    "date_issued": 2010,
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Kenya-TIP-Act-2010.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/ke-counter-trafficking-in-persons-act-2010.pdf",
+    "summary": "Kenya's trafficking law: at least 30 years in prison, a fine of at least 30 million shillings, or both, and life for repeat offenders. Consent is no defence where force, deception or abuse was used, no such means need be shown for children, and victims are not liable for being in Kenya illegally or for crimes that directly resulted from being trafficked. Courts can order restitution and a national fund helps victims; this is the 2012 text, and a bill to change the Act was open for public comment in 2026.\n",
+    "key_pinpoint": "S. 3 (offence, consent and children), s. 13 (restitution), s. 14 (victims not liable), s. 15 (support), s. 16 (no court fees for victims' civil claims), ss. 22-24 (assistance fund), s. 25 (crimes abroad)",
+    "tags": [
+      "element-means",
+      "consent-irrelevance",
+      "non-punishment-link",
+      "assistance-entitlements",
+      "compensation-fund"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/ke-counter-trafficking-in-persons-act-2010.md"
+  },
+  {
     "title": "Law on Combating Online Scams (Cambodia, 6 April 2026), unofficial English translation",
     "jurisdiction": "KH",
     "bucket": "legislation",
@@ -5117,6 +5297,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-26",
     "file": "prosecution/legislation/la-anti-trafficking-law-2015.md"
+  },
+  {
+    "title": "Lao PDR: Penal Code (No. 26/NA, 2017), Article 215 on Human Trafficking",
+    "jurisdiction": "LA",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Assembly of the Lao PDR",
+    "date_issued": "2017-05-17",
+    "status": "current",
+    "source_url": "https://laoofficialgazette.gov.la/kcfinder/upload/files/1Oct2020_Lao%20Penal%20Code_English%20version.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/la-penal-code-2017-art-215-trafficking.pdf",
+    "summary": "The Lao PDR's current trafficking offence, in an unofficial English translation; it replaced the offence in the 2015 anti-trafficking law. Depending on the offender's role it carries 5 to 12 years in prison, rising to 15 to 20 years where a child is trafficked or an organised group is involved, and life where the victim is left permanently disabled or infected with HIV. For children no force or deception is needed, and preparing or attempting the crime is also punished.\n",
+    "key_pinpoint": "Art. 215 (human trafficking), pp. 65-66 of the translation; read with the 2015 Law on Anti-Trafficking in Persons for victim protection",
+    "tags": [
+      "element-act",
+      "element-means",
+      "element-purpose",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/la-penal-code-2017-art-215-trafficking.md"
   },
   {
     "title": "Sri Lanka: Penal Code, section 360C (trafficking), added in 2006",
@@ -5272,6 +5475,29 @@
     "added_by": "claude",
     "date_added": "2026-03-19",
     "file": "prosecution/legislation/nl-wetboek-sr-273f.md"
+  },
+  {
+    "title": "Nepal: Human Trafficking and Transportation (Control) Act, 2064 (2007)",
+    "jurisdiction": "NP",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Parliament of Nepal",
+    "date_issued": "2007-07-24",
+    "status": "current",
+    "source_url": "https://sherloc.unodc.org/cld/uploads/res/human-trafficking-and-transportation-control-act-2007_html/Human_Trafficking_and_Transportation_Control_Act_2007.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/np-human-trafficking-transportation-act-2007.pdf",
+    "summary": "Nepal's trafficking law, in English translation. Buying or selling a person carries 20 years in prison, and taking someone abroad for sale or prostitution 10 to 15 years, or 15 to 20 for a child; but the law also punishes people in prostitution and makes the accused prove their innocence. Courts must order compensation of at least half the fine, and a victim's statement certified by a judge can be used even if the victim does not come to court; a bill to amend the law was still before parliament in 2026.\n",
+    "key_pinpoint": "S. 4 (offences), s. 6 (certified statements), s. 9 (burden of proof), s. 15 (penalties), s. 17 (compensation), s. 25 (victims' privacy)",
+    "tags": [
+      "element-act",
+      "sentencing-penalty",
+      "evidence-corroboration",
+      "mandatory-restitution"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/np-human-trafficking-transportation-act-2007.md"
   },
   {
     "title": "2022 Implementing Rules and Regulations of Republic Act No. 9208 (Anti-Trafficking in Persons Act), as amended by RA 10364 and RA 11862 (Philippines)",
@@ -5982,6 +6208,50 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-28",
     "file": "prosecution/policy-commentary/osce-non-punishment-recommendations-2013.md"
+  },
+  {
+    "title": "CPS Modern Slavery National Scrutiny Panel: Learning and Action (9 November 2026)",
+    "jurisdiction": "UK",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Crown Prosecution Service",
+    "date_issued": "2026-11-09",
+    "status": "current",
+    "source_url": "https://www.cps.gov.uk/publication/cps-modern-slavery-national-scrutiny-panel-learning-and-action",
+    "access": "public",
+    "summary": "First report of a panel, chaired by the Independent Anti-Slavery Commissioner, that reviews finished modern slavery cases on county lines, sexual exploitation and forced labour. It stresses early advice to police, building cases on evidence other than the victim's testimony, and keeping victims engaged. It records 397 prosecutions in England and Wales in the year to June 2026, against 25,373 people referred as possible victims across the UK.\n",
+    "key_pinpoint": "Key findings; investigation and prosecution challenges; insights from reviewed cases; action taken by the CPS",
+    "tags": [
+      "victimless-prosecution",
+      "evidence-corroboration",
+      "multi-agency-cooperation",
+      "victim-engagement-interview"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/policy-commentary/uk-cps-modern-slavery-scrutiny-panel-2026.md"
+  },
+  {
+    "title": "HMCPSI: Inspection of CPS policy and guidance for cases involving the National Referral Mechanism (25 July 2023)",
+    "jurisdiction": "UK",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "HM Crown Prosecution Service Inspectorate",
+    "date_issued": "2023-07-25",
+    "status": "current",
+    "source_url": "https://hmcpsi.justiceinspectorates.gov.uk/report/an-inspection-of-the-effectiveness-of-crown-prosecution-service-policy-and-guidance-for-the-handling-of-cases-involving-the-national-referral-mechanism/",
+    "access": "public",
+    "local_file": "docs/prosecution/policy-commentary/uk-hmcpsi-nrm-inspection-2023.pdf",
+    "summary": "Official inspection of how prosecutors in England and Wales handle cases where the accused may be a victim of modern slavery. It found the guidance thorough but very long, and asked for clearer practical advice and a way to check that decisions on the section 45 defence are consistent. The CPS says a follow-up in December 2026 found all four recommendations met.\n",
+    "key_pinpoint": "Para. 1.21 (recommendations), chapter 4 (guidance), chapter 5 (training and support); CPS response of 17 December 2026: https://www.cps.gov.uk/publication/cps-response-hmcpsi-addendum-assurance-cases-involving-section-45-defence-under-modern",
+    "tags": [
+      "statutory-defence-s45",
+      "competent-authority-nrm",
+      "non-punishment-link"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/policy-commentary/uk-hmcpsi-nrm-inspection-2023.md"
   },
   {
     "title": "Independent Anti-Slavery Commissioner: The Modern Slavery Act 2015 Statutory Defence - A Call for Evidence (2020)",
@@ -6710,6 +6980,49 @@
     "file": "investigations/operational-guidance/au-austrac-forced-sexual-servitude-2022.md"
   },
   {
+    "title": "Bali Process: Guide on Following the Money in Trafficking in Persons Cases (2026)",
+    "jurisdiction": "Global",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "Regional Support Office of the Bali Process",
+    "date_issued": 2026,
+    "status": "current",
+    "source_url": "https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2026/07/02160545/Guide-on-Following-the-Money-in-Trafficking-in-Persons-Cases_Final_Edit-1.pdf",
+    "access": "public",
+    "summary": "Guide for police, prosecutors and other officials on tracing the money in trafficking cases, updating an earlier Bali Process guide. It explains how trafficking profits are hidden, lists warning signs for cash, bank accounts, money transfers and virtual assets, and sets out how to trace, freeze and confiscate them. It is practical advice and not legally binding.\n",
+    "key_pinpoint": "Section 2 (money laundering risks, from p. 8), Section 3.3 (financial investigations, from p. 35; warning signs, pp. 37-41), Section 3.4 (technology, from p. 45), Section 4 (working with partners, from p. 48)",
+    "tags": [
+      "financial-investigation",
+      "confiscation-forfeiture",
+      "proactive-intelligence",
+      "multi-agency-cooperation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/operational-guidance/bali-process-following-the-money-2026.md"
+  },
+  {
+    "title": "Principles on Effective Interviewing for Investigations and Information Gathering (Mendez Principles, May 2021)",
+    "jurisdiction": "Global",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "Steering Committee of Experts, published by the Association for the Prevention of Torture",
+    "date_issued": "2021-05",
+    "status": "current",
+    "source_url": "https://www.apt.ch/sites/default/files/publications/apt_PoEI_EN_11.pdf",
+    "access": "public",
+    "summary": "Six principles for interviewing without pressure or threats, based on research, law and professional ethics. They are written mainly for interviews with suspects, but also apply to victims and witnesses, and explain how to build trust, get reliable information and respond to people in vulnerable situations. They are not specific to trafficking.\n",
+    "key_pinpoint": "Paras 8-10 (when the Principles apply), Principle 2 (practice, from p. 15), Principle 3 (vulnerability, from p. 28), Principle 5 (accountability, from p. 35)",
+    "tags": [
+      "victim-engagement-interview",
+      "interviewing-trauma-informed",
+      "evidence-corroboration"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/operational-guidance/global-mendez-principles-2021.md"
+  },
+  {
     "title": "ILO-IOE Combating Forced Labour: Handbook for Employers (3rd Ed, 2025)",
     "jurisdiction": "ILO",
     "bucket": "operational-guidance",
@@ -6798,6 +7111,27 @@
     "file": "investigations/operational-guidance/uk-college-of-policing-modern-slavery.md"
   },
   {
+    "title": "Berkeley Protocol on Digital Open Source Investigations (OHCHR and UC Berkeley Human Rights Center, 2022)",
+    "jurisdiction": "UN",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "Office of the UN High Commissioner for Human Rights and Human Rights Center, UC Berkeley",
+    "date_issued": 2022,
+    "status": "current",
+    "source_url": "https://humanrights.berkeley.edu/wp-content/uploads/archive/2024/02/Berkeley-Protocol.pdf",
+    "access": "public",
+    "summary": "International standards for using public online material, such as posts, photos and videos, as evidence of serious crimes and human rights violations. It covers how to find, check, store and present such material, and how to protect the safety and privacy of investigators, witnesses and victims. It is not specific to trafficking, but is useful for cases with online evidence.\n",
+    "key_pinpoint": "Whole document; see the chapters on principles, legal framework, security, preparation and the investigation process",
+    "tags": [
+      "digital-forensics",
+      "evidence-corroboration",
+      "data-protection-confidentiality"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/operational-guidance/un-berkeley-protocol-2022.md"
+  },
+  {
     "title": "UN Manual on Investigative Interviewing for Criminal Investigation (DPO, OHCHR and UNODC, February 2024)",
     "jurisdiction": "UN",
     "bucket": "operational-guidance",
@@ -6817,6 +7151,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "investigations/operational-guidance/un-manual-investigative-interviewing-2024.md"
+  },
+  {
+    "title": "UNODC: Toolkit on the Investigation and Prosecution of Trafficking in Persons for Organ Removal (2022)",
+    "jurisdiction": "UNODC",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "United Nations Office on Drugs and Crime",
+    "date_issued": 2022,
+    "status": "current",
+    "source_url": "https://www.unodc.org/res/human-trafficking/glo-act2/tip-for-or-toolkit/Module_1.pdf",
+    "access": "public",
+    "summary": "Toolkit for investigators and prosecutors on one of the least understood forms of trafficking. It explains how organ trafficking works, how it differs from lawful transplants, what evidence to gather and how to protect victims. It is made up of six modules and seven practical tools; the link opens the introduction.\n",
+    "key_pinpoint": "Module 1 (introduction), Module 3 (protecting and assisting victims), Module 4 (the transplant process); each module is a separate file",
+    "tags": [
+      "element-purpose",
+      "evidence-corroboration",
+      "victim-engagement-interview"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/operational-guidance/unodc-organ-removal-toolkit-2022.md"
   },
   {
     "title": "FinCEN Alert FIN-2026-Alert005 on Money Laundering Activity Associated with Digital Asset Investment Scam Centers (3 September 2026)",
@@ -6839,6 +7194,26 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "investigations/operational-guidance/us-fincen-alert-scam-centers-2026.md"
+  },
+  {
+    "title": "SIRIUS EU Electronic Evidence Situation Report 2025 (Europol and Eurojust, July 2026)",
+    "jurisdiction": "EU",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Europol and Eurojust",
+    "date_issued": "2026-07",
+    "status": "current",
+    "source_url": "https://www.europol.europa.eu/cms/sites/default/files/documents/SIRIUS-Electronic-Evidence-Situation-Report-2025.pdf",
+    "access": "public",
+    "summary": "Yearly report on how police, prosecutors and courts in the EU obtain digital evidence from online companies abroad. It shows what data they ask for most, why requests are refused or delayed, and how ready they are for the EU's new electronic evidence rules, which apply from August 2026. It is not about trafficking specifically, but trafficking cases increasingly rely on this kind of evidence.\n",
+    "key_pinpoint": "Law enforcement view (from p. 20), judicial view (from p. 36), service providers' view (from p. 76)",
+    "tags": [
+      "digital-forensics",
+      "mutual-legal-assistance"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/policy-commentary/eu-sirius-electronic-evidence-report-2025.md"
   },
   {
     "title": "ILO: Profits and Poverty: The Economics of Forced Labour (2nd edition, 19 March 2024)",
@@ -6885,6 +7260,28 @@
     "file": "investigations/policy-commentary/uk-nca-strategic-assessment-2026.md"
   },
   {
+    "title": "UN: Use of artificial intelligence in trafficking in persons, and related challenges in response, CTOC/COP/WG.4/2026/3 (background paper, 7 April 2026)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "issue-paper",
+    "issuing_body": "Working Group on Trafficking in Persons, Conference of the Parties to UNTOC",
+    "date_issued": "2026-04-07",
+    "status": "current",
+    "source_url": "https://www.unodc.org/documents/treaties/WG_TIP_2026/CTOC_COP_WG.4_2026_3_E.pdf",
+    "access": "public",
+    "local_file": "docs/investigations/policy-commentary/un-artificial-intelligence-trafficking-paper-2026.pdf",
+    "summary": "UN paper on how traffickers use artificial intelligence, for example chatbots that recruit many people at once across languages and places. It also looks at how police, prosecutors and others can use the same tools, such as sorting large amounts of data, and at the risks for privacy and human rights. It gives examples of national laws and guidance.\n",
+    "key_pinpoint": "Part V (use by traffickers, from para. 11), Part VI (use against trafficking, from para. 22), Part VII (challenges, from para. 30)",
+    "tags": [
+      "digital-forensics",
+      "proactive-intelligence",
+      "multi-agency-cooperation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/policy-commentary/un-artificial-intelligence-trafficking-paper-2026.md"
+  },
+  {
     "title": "UN Human Rights: 'A Wicked Problem' - Seeking Human Rights-Based Solutions to Trafficking into Cyber Scam Operations in South-East Asia (February 2026)",
     "jurisdiction": "UN",
     "bucket": "policy-commentary",
@@ -6906,6 +7303,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "investigations/policy-commentary/un-ohchr-wicked-problem-scam-operations-2026.md"
+  },
+  {
+    "title": "UN: Combating trafficking in persons in relation to scam centres, CTOC/COP/WG.4/2026/2 (background paper, 14 April 2026)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "issue-paper",
+    "issuing_body": "Working Group on Trafficking in Persons, Conference of the Parties to UNTOC",
+    "date_issued": "2026-04-14",
+    "status": "current",
+    "source_url": "https://www.unodc.org/documents/treaties/WG_TIP_2026/CTOC_COP_WG.4_2026_2_E.pdf",
+    "access": "public",
+    "local_file": "docs/investigations/policy-commentary/un-scam-centres-background-paper-2026.pdf",
+    "summary": "UN paper on people trafficked into scam centres and forced to commit online fraud. It describes how the networks work and control victims through quotas, violence and guarded compounds, and what countries have done on detection, prosecution, evidence, protection and safe return. It asks governments how to apply better the rule that victims should not be punished for crimes they were forced to commit.\n",
+    "key_pinpoint": "Part II (questions for governments), Part III (legal framework), Part IV (how scam centres work, from para. 8)",
+    "tags": [
+      "element-purpose",
+      "non-punishment-link",
+      "cross-border-referral-return",
+      "multi-agency-cooperation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "investigations/policy-commentary/un-scam-centres-background-paper-2026.md"
   },
   {
     "title": "UNODC: Casinos, Cyber Fraud, and Trafficking in Persons for Forced Criminality in Southeast Asia (2023)",
@@ -7020,6 +7440,26 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "investigations/policy-commentary/unodc-trafficking-corruption-asean-review-2025.md"
+  },
+  {
+    "title": "Labour Prosecutor's Office v Volkswagen do Brasil (Vale do Rio Cristalino farm), Regional Labour Court of the 8th Region, Brazil, 24 February 2026",
+    "jurisdiction": "BR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Regional Labour Court of the 8th Region (TRT-8), Brazil",
+    "date_issued": "2026-02-24",
+    "status": "current",
+    "source_url": "https://agenciabrasil.ebc.com.br/en/direitos-humanos/noticia/2026-02/brazilian-court-upholds-slave-labor-ruling-against-volkswagen",
+    "access": "public",
+    "summary": "Partly verified: based on a report by Brazil's public news agency, not the judgment. The court upheld an order for Volkswagen to pay 165 million reais for slave-like labour at a subsidiary's cattle farm in the Amazon during the military dictatorship, in a collective case brought by labour prosecutors. The money goes to worker protection funds rather than to individual victims, four of whom have a separate claim, and the company says it will take the case to higher courts.\n",
+    "key_pinpoint": "To be checked against the judgment (case 0001135-97.2024.5.08.0118, number from press reports)",
+    "tags": [
+      "civil-remedy",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-compensation/case-law/br-volkswagen-cristalino-2026.md"
   },
   {
     "title": "Nevsun Resources Ltd. v. Araya, 2020 SCC 5 (Supreme Court of Canada, 28 February 2020)",
@@ -7361,6 +7801,28 @@
     "added_by": "Claude (import from resources.json)",
     "date_added": "2026-03-18",
     "file": "victim-compensation/case-law/us-doe-v-apple-2024.md"
+  },
+  {
+    "title": "Doe v. Grindr Inc., No. 24-475, 128 F.4th 1148 (9th Cir. 18 February 2025)",
+    "jurisdiction": "US",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "US Court of Appeals for the Ninth Circuit",
+    "date_issued": "2025-02-18",
+    "status": "current",
+    "source_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/02/18/24-475.pdf",
+    "access": "public",
+    "local_file": "docs/victim-compensation/case-law/us-doe-v-grindr-2025.pdf",
+    "summary": "A person who used a dating app while under age sued its owner for the harm that followed, including a trafficking claim under 18 USC 1595. The court dismissed every claim: section 230 protects online platforms from claims about other people's content, and the exception for trafficking claims applies only where the platform itself knowingly took part in, or knowingly benefited from, trafficking. Turning a blind eye was not enough, and the Supreme Court declined to hear the case in October 2025.\n",
+    "key_pinpoint": "Pp. 11-14 of the opinion (trafficking claim and the FOSTA exception to section 230)",
+    "tags": [
+      "civil-remedy",
+      "child-victim-identification",
+      "sex-trafficking-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-compensation/case-law/us-doe-v-grindr-2025.md"
   },
   {
     "title": "Doe #1 v. Red Roof Inns, Inc., 21 F.4th 714 (11th Cir. 2021)",
@@ -7746,6 +8208,28 @@
     "added_by": "claude",
     "date_added": "2026-03-19",
     "file": "victim-compensation/operational-guidance/uk-cica-trafficking-victims.md"
+  },
+  {
+    "title": "La Strada International: Advancing Access to Compensation for Victims of Human Trafficking (May 2026)",
+    "jurisdiction": "EU",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "La Strada International",
+    "date_issued": "2026-05",
+    "status": "current",
+    "source_url": "https://documentation.lastradainternational.org/lsidocs/3662-LSI_REPORT_Advancing%20Access%20to%20Compensation%20for%20Victims%20of%20Human%20Trafficking.pdf",
+    "access": "public",
+    "summary": "Study of whether newer EU laws on supply chains, forced labour products and confiscated assets can help trafficking victims get compensation in France, Germany and Spain. It finds that victims still face lack of information, fear of retaliation, complex procedures and orders that are not enforced. It says EU law still does not require advance payments, state funds or the use of confiscated assets for victims, and makes recommendations.\n",
+    "key_pinpoint": "Conclusions and key recommendations (from p. 46)",
+    "tags": [
+      "compensation-fund",
+      "civil-remedy",
+      "confiscation-forfeiture",
+      "supply-chain-due-diligence"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "victim-compensation/policy-commentary/eu-lsi-access-to-compensation-2026.md"
   },
   {
     "title": "Human Trafficking Legal Center: Research and Case Data",
@@ -8176,6 +8660,28 @@
     "file": "international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.md"
   },
   {
+    "title": "Joint Investigation Teams: Practical Guide (JITs Network, Eurojust, Europol and OLAF, 2021)",
+    "jurisdiction": "EU",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "EU Network of National Experts on Joint Investigation Teams and Eurojust",
+    "date_issued": "2021-12",
+    "status": "current",
+    "source_url": "https://www.eurojust.europa.eu/sites/default/files/assets/joint_investigation_teams_practical_guide_2021_en.pdf",
+    "access": "public",
+    "local_file": "docs/international-cooperation/operational-guidance/eu-jits-practical-guide-2021.pdf",
+    "summary": "Step-by-step guide to setting up and running a joint investigation team, in which police and prosecutors from two or more countries work on one case under a signed agreement. It covers the legal basis, sharing evidence, working with countries outside the EU, funding and closing the team, with a checklist and a model agreement. It applies to all serious cross-border crime, including trafficking.\n",
+    "key_pinpoint": "Chapter 1 (concept and legal framework), Section 8.1 (checklist for setting up a team, p. 87), model agreement",
+    "tags": [
+      "joint-investigation-team",
+      "mutual-legal-assistance",
+      "evidence-corroboration"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "international-cooperation/operational-guidance/eu-jits-practical-guide-2021.md"
+  },
+  {
     "title": "Regional Action Guidelines on Trafficking in Persons, Guide 4: International Cooperation (IDB and UNODC, March 2025)",
     "jurisdiction": "UNODC",
     "bucket": "operational-guidance",
@@ -8548,6 +9054,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "sentencing/case-law/vu-public-prosecutor-v-somon-2022.md"
+  },
+  {
+    "title": "Dos Santos v S [2017] ZAGPPHC 641, 2018 (1) SACR 20 (GP) (High Court, Pretoria, 7 September 2017)",
+    "jurisdiction": "ZA",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "High Court of South Africa, Gauteng Division, Pretoria",
+    "date_issued": "2017-09-07",
+    "status": "current",
+    "source_url": "https://www.saflii.org/za/cases/ZAGPPHC/2017/641.html",
+    "access": "public",
+    "summary": "Partly verified: the court database blocks automated access, so this is based on search extracts of the judgment and of later cases. A woman was sentenced to life in prison for trafficking victims for sexual exploitation, under the trafficking rules in the 2007 sexual offences law that applied before the 2013 Act; the sentence is reported to have been upheld on appeal. Later South African trafficking sentences refer to it.\n",
+    "key_pinpoint": "To be checked against the judgment; s. 70 of Act 32 of 2007 (earlier trafficking offence)",
+    "tags": [
+      "sentencing-penalty",
+      "sentencing-principles",
+      "sex-trafficking-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "sentencing/case-law/za-dos-santos-v-s-2017.md"
   },
   {
     "title": "Directive (EU) 2024/1260 on Asset Recovery and Confiscation",

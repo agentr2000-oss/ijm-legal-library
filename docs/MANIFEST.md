@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-30 10:57:58*
+*Last run: 2026-12-30 13:33:28*
 
 | Entry | File | Size |
 |---|---|---|
@@ -13,6 +13,7 @@
 | `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
+| `international-cooperation/operational-guidance/eu-jits-practical-guide-2021.pdf` | .pdf | 3743 KB |
 | `international-cooperation/operational-guidance/unodc-model-law-mutual-assistance-2022.pdf` | .pdf | 466 KB |
 | `international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf` | .pdf | 11740 KB |
 | `investigations/case-law/echr-as-v-latvia-2026.html` | .html | 148 KB |
@@ -27,6 +28,8 @@
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
 | `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
 | `investigations/policy-commentary/ilo-profits-and-poverty-2024.pdf` | .pdf | 582 KB |
+| `investigations/policy-commentary/un-artificial-intelligence-trafficking-paper-2026.pdf` | .pdf | 318 KB |
+| `investigations/policy-commentary/un-scam-centres-background-paper-2026.pdf` | .pdf | 341 KB |
 | `investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf` | .pdf | 5379 KB |
 | `investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf` | .pdf | 11084 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
@@ -40,14 +43,19 @@
 | `prosecution/journal-articles/us-farrell-state-level-prosecution-2016.html` | .html | 83 KB |
 | `prosecution/legislation/bd-human-trafficking-migrant-smuggling-act-2026.html` | .html | 246 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
+| `prosecution/legislation/do-ley-137-03-trafficking.pdf` | .pdf | 94 KB |
 | `prosecution/legislation/gh-human-trafficking-act-2005.pdf` | .pdf | 142 KB |
+| `prosecution/legislation/gt-decreto-9-2009-trafficking.pdf` | .pdf | 1348 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
+| `prosecution/legislation/ke-counter-trafficking-in-persons-act-2010.pdf` | .pdf | 215 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
 | `prosecution/legislation/la-anti-trafficking-law-2015.pdf` | .pdf | 253 KB |
+| `prosecution/legislation/la-penal-code-2017-art-215-trafficking.pdf` | .pdf | 688 KB |
 | `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
 | `prosecution/legislation/ng-trafficking-in-persons-act-2015.pdf` | .pdf | 369 KB |
 | `prosecution/legislation/nl-wetboek-sr-273f.pdf` | .pdf | 58 KB |
+| `prosecution/legislation/np-human-trafficking-transportation-act-2007.pdf` | .pdf | 49 KB |
 | `prosecution/legislation/pk-prevention-trafficking-in-persons-act-2018.pdf` | .pdf | 946 KB |
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
@@ -65,6 +73,7 @@
 | `prosecution/operational-guidance/us-doj-journal-human-trafficking-2026.pdf` | .pdf | 2948 KB |
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
 | `prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf` | .pdf | 668 KB |
+| `prosecution/policy-commentary/uk-hmcpsi-nrm-inspection-2023.pdf` | .pdf | 587 KB |
 | `prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf` | .pdf | 682 KB |
 | `prosecution/policy-commentary/uk-modern-slavery-pec-barriers-2025.pdf` | .pdf | 826 KB |
 | `prosecution/policy-commentary/un-sr-non-punishment-principle-2021.pdf` | .pdf | 277 KB |
@@ -84,6 +93,7 @@
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-compensation/case-law/us-cb-v-naseeb-2026.pdf` | .pdf | 310 KB |
 | `victim-compensation/case-law/us-david-v-signal-2015.pdf` | .pdf | 138 KB |
+| `victim-compensation/case-law/us-doe-v-grindr-2025.pdf` | .pdf | 204 KB |
 | `victim-compensation/case-law/us-doe-v-red-roof-inns-2021.pdf` | .pdf | 249 KB |
 | `victim-compensation/case-law/us-ratha-v-rubicon-2026.pdf` | .pdf | 476 KB |
 | `victim-compensation/global-regional/un-basic-principles-effective-remedy-2014.pdf` | .pdf | 108 KB |
