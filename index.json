@@ -4981,6 +4981,28 @@
     "file": "prosecution/legislation/gh-human-trafficking-act-2005.md"
   },
   {
+    "title": "Indonesia: Criminal Code (Law No. 1 of 2023), Article 455 on Trafficking in Persons, as amended by Law No. 1 of 2026",
+    "jurisdiction": "ID",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Republic of Indonesia",
+    "date_issued": "2026-01-02",
+    "status": "current",
+    "source_url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-1-tahun-2026",
+    "access": "public",
+    "summary": "Indonesia's main trafficking offence since 2 January 2026, replacing Article 2 of the 2007 trafficking law. Recruiting, moving, sheltering or receiving someone by force, fraud, debt or abuse of power, in order to exploit them in Indonesia, carries up to 15 years in prison or a fine of up to category VII (5 billion rupiah), with the same penalty if the person is actually exploited. The earlier three-year minimum is gone, although older sources still show it; the link is to the Indonesian text of the 2026 law on a legal website.\n",
+    "key_pinpoint": "Law No. 1 of 2026, Art. VII no. 40 (new wording of Criminal Code Art. 455); Criminal Code Art. 622(1)(q) and (9) (Article 2 of Law No. 21 of 2007 replaced, and references to it now mean Art. 455); Law No. 1 of 2026, Art. I (special minimum sentences removed from other laws, with some exceptions)",
+    "tags": [
+      "element-act",
+      "element-means",
+      "element-purpose",
+      "sentencing-penalty"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/id-criminal-code-art-455-trafficking.md"
+  },
+  {
     "title": "Indonesia: Law No. 21 of 2007 on the Eradication of the Criminal Act of Trafficking in Persons",
     "jurisdiction": "ID",
     "bucket": "legislation",
@@ -5116,6 +5138,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "prosecution/legislation/lk-penal-code-s360c-trafficking.md"
+  },
+  {
+    "title": "Myanmar: Anti-Online Scam Law (Pyidaungsu Hluttaw Law No. 3/2026)",
+    "jurisdiction": "MM",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Pyidaungsu Hluttaw (Union Parliament of Myanmar)",
+    "date_issued": "2026-07-31",
+    "status": "current",
+    "source_url": "https://www.moi.gov.mm/moi:eng/news/21718",
+    "access": "public",
+    "summary": "Partly verified: the information ministry confirms the law was enacted on 31 July 2026, but its full text could not be opened, so the rest comes from search summaries of press reports and one published analysis. It is reported to carry 10 years to life for running scam centres or for trafficking or forcing people into them, and death where the abuse kills someone. The analysis says it does not protect people forced to run scams from being punished, so read it with the 2022 trafficking law.\n",
+    "key_pinpoint": "To be checked against the official text (12 chapters, 63 sections, including chapters on prohibitions and penalties)",
+    "tags": [
+      "element-purpose",
+      "sentencing-penalty",
+      "non-punishment-link"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/mm-anti-online-scam-law-2026.md"
   },
   {
     "title": "Myanmar: Anti Trafficking in Persons Law (No. 5/2005)",
@@ -5320,6 +5363,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-28",
     "file": "prosecution/legislation/ph-ra-11930-2022.md"
+  },
+  {
+    "title": "Philippines: Republic Act 12312, Anti-POGO Act of 2025",
+    "jurisdiction": "PH",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Philippine Congress",
+    "date_issued": "2025-10-23",
+    "status": "current",
+    "source_url": "https://lawphil.net/statutes/repacts/ra2025/ra_12312_2025.html",
+    "access": "public",
+    "summary": "Bans offshore online gaming operations (known as POGOs), an industry linked to trafficking and scam centres in the Philippines. Section 9 bans recruiting, moving or housing people for this work and treats it as trafficking under the anti-trafficking law, even when it is presented as a job or training. Other breaches carry 6 to 12 years in prison and heavy fines, count as grounds for money laundering cases, and lead to loss of property, part of which can be released to protect trafficking victims.\n",
+    "key_pinpoint": "Sec. 4 (banned acts, including helping people travel on false documents), Sec. 8 (link to money laundering law), Sec. 9 (trafficking; some words are missing from the linked copy, so check the official text), Sec. 13 (penalties), Sec. 14 (public officials), Sec. 15 (forfeiture and victim protection), Sec. 17 (amends RA 9208)",
+    "tags": [
+      "element-act",
+      "element-purpose",
+      "sentencing-penalty",
+      "confiscation-forfeiture",
+      "financial-investigation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "prosecution/legislation/ph-ra-12312-2025-anti-pogo-act.md"
   },
   {
     "title": "Philippines: Republic Act 9208, Anti-Trafficking in Persons Act of 2003",
@@ -8737,6 +8803,28 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-26",
     "file": "trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.md"
+  },
+  {
+    "title": "Canada: Protecting Victims Act (Bill C-16), S.C. 2026, c. 19",
+    "jurisdiction": "CA",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Parliament of Canada",
+    "date_issued": "2026-06-18",
+    "status": "current",
+    "source_url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-16/royal-assent",
+    "access": "public",
+    "summary": "A wide criminal law reform, mostly in force since 18 July 2026, that changes how trafficking cases are proved and how victims give evidence. On request, courts must normally let trafficking victims have a support person or animal, testify from outside the courtroom or behind a screen, and not be questioned by the accused in person. It also widens the test for exploitation, which now covers fear for psychological safety, and makes a killing committed while controlling someone to exploit them first-degree murder.\n",
+    "key_pinpoint": "s. 35 (exploitation, Criminal Code s. 279.04), s. 38 (support person or animal, s. 486.1), s. 39 (testifying outside the courtroom or behind a screen, s. 486.2), s. 40 (no personal cross-examination by the accused, s. 486.3), s. 25 (first-degree murder, s. 231(5.1)(b)), s. 205 (start dates)",
+    "tags": [
+      "special-measures",
+      "trauma-informed-approach",
+      "element-means",
+      "definition-scope"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-30",
+    "file": "trauma-informed-courtroom-practice/legislation/ca-protecting-victims-act-2026.md"
   },
   {
     "title": "Revised Rule on the Examination of Child Witnesses, A.M. No. 25-03-23-SC (Supreme Court of the Philippines, 17 June 2026)",

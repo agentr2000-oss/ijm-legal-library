@@ -2,7 +2,7 @@
 
 *Auto-generated on 2026-12-30 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 412**
+**Total entries: 416**
 
 | Jurisdiction | Count |
 |---|---|
@@ -17,21 +17,21 @@
 | UN | 19 |
 | Global | 13 |
 | ILO | 13 |
-| PH | 12 |
-| CA | 10 |
+| PH | 13 |
+| CA | 11 |
 | OSCE | 9 |
-| ID | 6 |
+| ID | 7 |
 | ICC | 5 |
 | NL | 4 |
 | VN | 4 |
 | HK | 3 |
+| MM | 3 |
 | TH | 3 |
 | BR | 2 |
 | MY | 2 |
 | SG | 2 |
 | KH | 2 |
 | LA | 2 |
-| MM | 2 |
 | ZA | 2 |
 | NZ | 2 |
 | KE | 2 |
@@ -1245,6 +1245,12 @@
   - Entry: [`prosecution/legislation/id-law-21-2007-trafficking.md`](prosecution/legislation/id-law-21-2007-trafficking.md)
   - Source file: [`docs/prosecution/legislation/id-law-21-2007-trafficking.pdf`](docs/prosecution/legislation/id-law-21-2007-trafficking.pdf)
 
+- 🔓 **[Indonesia: Criminal Code (Law No. 1 of 2023), Article 455 on Trafficking in Persons, as amended by Law No. 1 of 2026](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/undang-undang-1-tahun-2026)** (act-statute, 2026-01-02)
+  - *Indonesia's main trafficking offence since 2 January 2026, replacing Article 2 of the 2007 trafficking law. Recruiting, moving, sheltering or receiving someone by force, fraud, debt or abuse of power, in order to exploit them in Indonesia, carries up to 15 years in prison or a fine of up to category VII (5 billion rupiah), with the same penalty if the person is actually exploited. The earlier three-year minimum is gone, although older sources still show it; the link is to the Indonesian text of the 2026 law on a legal website.
+*
+  - Tags: `element-act`, `element-means`, `element-purpose`, `sentencing-penalty`
+  - Entry: [`prosecution/legislation/id-criminal-code-art-455-trafficking.md`](prosecution/legislation/id-criminal-code-art-455-trafficking.md)
+
 **IN**
 
 - 🔓 **[Bharatiya Nyaya Sanhita 2023, sections 143-146 (India: trafficking, exploitation of a trafficked person, slavery and compulsory labour)](https://indiankanoon.org/doc/149679501/)** (act-statute, 2023-12-25)
@@ -1299,6 +1305,12 @@
 *
   - Tags: `non-punishment-link`
   - Entry: [`prosecution/legislation/mm-trafficking-law-2022.md`](prosecution/legislation/mm-trafficking-law-2022.md)
+
+- 🔓 **[Myanmar: Anti-Online Scam Law (Pyidaungsu Hluttaw Law No. 3/2026)](https://www.moi.gov.mm/moi:eng/news/21718)** (act-statute, 2026-07-31)
+  - *Partly verified: the information ministry confirms the law was enacted on 31 July 2026, but its full text could not be opened, so the rest comes from search summaries of press reports and one published analysis. It is reported to carry 10 years to life for running scam centres or for trafficking or forcing people into them, and death where the abuse kills someone. The analysis says it does not protect people forced to run scams from being punished, so read it with the 2022 trafficking law.
+*
+  - Tags: `element-purpose`, `sentencing-penalty`, `non-punishment-link`
+  - Entry: [`prosecution/legislation/mm-anti-online-scam-law-2026.md`](prosecution/legislation/mm-anti-online-scam-law-2026.md)
 
 **MY**
 
@@ -1358,6 +1370,12 @@
 *
   - Tags: `non-punishment-link`, `victim-engagement-interview`, `digital-forensics`, `financial-investigation`, `referral-pathway`
   - Entry: [`prosecution/legislation/ph-irr-ra-9208-2022.md`](prosecution/legislation/ph-irr-ra-9208-2022.md)
+
+- 🔓 **[Philippines: Republic Act 12312, Anti-POGO Act of 2025](https://lawphil.net/statutes/repacts/ra2025/ra_12312_2025.html)** (act-statute, 2025-10-23)
+  - *Bans offshore online gaming operations (known as POGOs), an industry linked to trafficking and scam centres in the Philippines. Section 9 bans recruiting, moving or housing people for this work and treats it as trafficking under the anti-trafficking law, even when it is presented as a job or training. Other breaches carry 6 to 12 years in prison and heavy fines, count as grounds for money laundering cases, and lead to loss of property, part of which can be released to protect trafficking victims.
+*
+  - Tags: `element-act`, `element-purpose`, `sentencing-penalty`, `confiscation-forfeiture`, `financial-investigation`
+  - Entry: [`prosecution/legislation/ph-ra-12312-2025-anti-pogo-act.md`](prosecution/legislation/ph-ra-12312-2025-anti-pogo-act.md)
 
 **PK**
 
@@ -2965,6 +2983,14 @@
 ## Trauma-Informed Courtroom Practice
 
 ### Legislation & Regulations
+
+**CA**
+
+- 🔓 **[Canada: Protecting Victims Act (Bill C-16), S.C. 2026, c. 19](https://www.parl.ca/documentviewer/en/45-1/bill/C-16/royal-assent)** (act-statute, 2026-06-18)
+  - *A wide criminal law reform, mostly in force since 18 July 2026, that changes how trafficking cases are proved and how victims give evidence. On request, courts must normally let trafficking victims have a support person or animal, testify from outside the courtroom or behind a screen, and not be questioned by the accused in person. It also widens the test for exploitation, which now covers fear for psychological safety, and makes a killing committed while controlling someone to exploit them first-degree murder.
+*
+  - Tags: `special-measures`, `trauma-informed-approach`, `element-means`, `definition-scope`
+  - Entry: [`trauma-informed-courtroom-practice/legislation/ca-protecting-victims-act-2026.md`](trauma-informed-courtroom-practice/legislation/ca-protecting-victims-act-2026.md)
 
 **PH**
 
