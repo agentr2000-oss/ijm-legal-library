@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the guidelines are only in Lao, so this is based on ASEAN-ACT's English description. The first official court guidelines of this kind by an ASEAN country, telling judges and court staff how to keep trafficking victims safe and treat them with dignity during a case. The Lao text can be downloaded from the linked page.
+Partly verified: the guidelines are only in Lao, so this is based on ASEAN-ACT's English description and our own reading of the contents page. The first official court guidelines of this kind by an ASEAN country, telling judges and court staff how to keep trafficking victims safe and treat them with dignity during a case. The Lao text can be downloaded from the linked page.
 
 ## Key Provisions
 
-Full text in Lao only (41 pages)
+Lao text, 41 pages. Part II: safety and privacy, p. 6; evidence, p. 7; how judges and staff treat victims and witnesses, p. 9; information and services, p. 10; child victims, p. 15; victims with disabilities, p. 18. Part III: international cooperation, p. 22
 
 ## Tags
 
@@ -42,11 +42,12 @@ access: public
 
 summary: >
   Partly verified: the guidelines are only in Lao, so this is based on ASEAN-ACT's English
-  description. The first official court guidelines of this kind by an ASEAN country,
-  telling judges and court staff how to keep trafficking victims safe and treat them with
-  dignity during a case. The Lao text can be downloaded from the linked page.
+  description and our own reading of the contents page. The first official court
+  guidelines of this kind by an ASEAN country, telling judges and court staff how to keep
+  trafficking victims safe and treat them with dignity during a case. The Lao text can be
+  downloaded from the linked page.
 
-key_pinpoint: "Full text in Lao only (41 pages)"
+key_pinpoint: "Lao text, 41 pages. Part II: safety and privacy, p. 6; evidence, p. 7; how judges and staff treat victims and witnesses, p. 9; information and services, p. 10; child victims, p. 15; victims with disabilities, p. 18. Part III: international cooperation, p. 22"
 
 tags:
   - trauma-informed-approach

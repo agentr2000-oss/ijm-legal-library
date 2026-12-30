@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-30 07:13:27*
+*Last run: 2026-12-30 10:57:58*
 
 | Entry | File | Size |
 |---|---|---|
@@ -140,6 +140,7 @@
 | `victim-identification/operational-guidance/asean-practitioner-guidelines-victim-id.pdf` | .pdf | 1751 KB |
 | `victim-identification/operational-guidance/au-afp-trafficking-indicators.html` | .html | 71 KB |
 | `victim-identification/operational-guidance/au-red-cross-support-guidelines.html` | .html | 44 KB |
+| `victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.pdf` | .pdf | 885 KB |
 | `victim-identification/operational-guidance/eu-forced-labour-regulation-guidelines-2026.html` | .html | 1117 KB |
 | `victim-identification/operational-guidance/eu-fra-severe-labour-exploitation-2015.pdf` | .pdf | 1748 KB |
 | `victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html` | .html | 107 KB |

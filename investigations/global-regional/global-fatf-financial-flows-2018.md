@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to draw out money laundering indicators, sets out good practice, and lists red flags in an annex.
+Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to show that each type makes and hides money differently, sets out good practice such as partnerships between police, banks and charities, and lists warning signs for each type in an annex. It finds that the clearest signs usually appear in transactions linked to victims and lower-level offenders.
 
 ## Key Provisions
 
-Part One (scope and proceeds), Part Two (case studies and indicators), Part Three (good practice), Annex B (red flag indicators)
+Part One, p. 9 (scale and proceeds), Part Two, p. 18 (case studies by type), Part Three, p. 35 (challenges and good practice), Annex B, p. 65 (warning signs), Annex C, p. 71 (steps for governments)
 
 ## Tags
 
@@ -43,12 +43,14 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  Partly verified: checked against published extracts only. Report on how money moves in
-  trafficking for forced labour, sexual exploitation and organ removal, updating the human
-  trafficking findings of the 2011 report. It uses case studies to draw out money
-  laundering indicators, sets out good practice, and lists red flags in an annex.
+  Report on how money moves in trafficking for forced labour, sexual exploitation and
+  organ removal, updating the human trafficking findings of the 2011 report. It uses case
+  studies to show that each type makes and hides money differently, sets out good practice
+  such as partnerships between police, banks and charities, and lists warning signs for
+  each type in an annex. It finds that the clearest signs usually appear in transactions
+  linked to victims and lower-level offenders.
 
-key_pinpoint: "Part One (scope and proceeds), Part Two (case studies and indicators), Part Three (good practice), Annex B (red flag indicators)"
+key_pinpoint: "Part One, p. 9 (scale and proceeds), Part Two, p. 18 (case studies by type), Part Three, p. 35 (challenges and good practice), Annex B, p. 65 (warning signs), Annex C, p. 71 (steps for governments)"
 
 tags:
   - financial-investigation

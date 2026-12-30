@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against published extracts only. The Wage and Hour Division has no power to investigate trafficking itself, but its workplace inspectors are often the first federal officials to meet vulnerable workers and can spot and refer possible cases. It can also certify requests for U visas and, since 2015, T visas.
+The Wage and Hour Division has no power to investigate trafficking itself, but its workplace inspectors are trained to notice signs such as confiscated documents, restricted movement or communication, coached answers and threats. They refer suspected cases to law enforcement and can work out the restitution owed to victims. The Division may also certify U visa and T visa applications linked to its workplace investigations.
 
 ## Key Provisions
 
-Detecting indicators during workplace investigations; U and T visa certification
+Warning signs during workplace investigations; referrals; restitution calculations; U and T visa certification
 
 ## Tags
 
@@ -41,12 +41,13 @@ source_url: "https://www.dol.gov/agencies/oasp/resources/trafficking/whd"
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. The Wage and Hour Division has
-  no power to investigate trafficking itself, but its workplace inspectors are often the
-  first federal officials to meet vulnerable workers and can spot and refer possible
-  cases. It can also certify requests for U visas and, since 2015, T visas.
+  The Wage and Hour Division has no power to investigate trafficking itself, but its
+  workplace inspectors are trained to notice signs such as confiscated documents,
+  restricted movement or communication, coached answers and threats. They refer suspected
+  cases to law enforcement and can work out the restitution owed to victims. The Division
+  may also certify U visa and T visa applications linked to its workplace investigations.
 
-key_pinpoint: "Detecting indicators during workplace investigations; U and T visa certification"
+key_pinpoint: "Warning signs during workplace investigations; referrals; restitution calculations; U and T visa certification"
 
 tags:
   - labour-exploitation-indicators

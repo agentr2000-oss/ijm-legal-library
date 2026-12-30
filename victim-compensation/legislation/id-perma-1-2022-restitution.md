@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. It limits state-paid compensation to victims of terrorism and gross human rights violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read the two together.
+Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender, or a third party willing to pay, to cover lost property or income, suffering, medical and psychological care, and legal and transport costs. Victims can ask before the prosecutor's sentencing demand, or within 90 days of learning that the judgment is final, and judges must tell victims who testify about this right. It limits state-paid compensation to victims of terrorism and gross human rights violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read the two together.
 
 ## Key Provisions
 
-Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 9 (civil claims), Art. 11(1) (request after a final judgment, from legal news), Art. 18 (compensation); Registry explanation: https://kepaniteraan.mahkamahagung.go.id/id/prosedur-berperkara/2068-inilah-ketentuan-restitusi-dan-kompensasi-korban-tindak-pidana
+Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 8 (requests during the trial; judge informs the victim), Art. 9 (civil claims), Arts 11-12 (requests after a final judgment, 90 days), Art. 18 (compensation); checked against the copy at https://www.datahukum.com/peraturan/PERMA-1-2022
 
 ## Tags
 
@@ -41,15 +41,16 @@ source_url: "https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-
 access: public
 
 summary: >
-  Partly verified: based on the Supreme Court Registry's own explanation, because the
-  official text could not be opened. Sets out how victims of trafficking and some other
-  serious crimes ask the court trying the case to order the offender or a third party to
-  pay for lost income, suffering, medical and psychological care, and legal and transport
-  costs. It limits state-paid compensation to victims of terrorism and gross human rights
+  Sets out how victims of trafficking and some other serious crimes ask the court trying
+  the case to order the offender, or a third party willing to pay, to cover lost property
+  or income, suffering, medical and psychological care, and legal and transport costs.
+  Victims can ask before the prosecutor's sentencing demand, or within 90 days of learning
+  that the judgment is final, and judges must tell victims who testify about this right.
+  It limits state-paid compensation to victims of terrorism and gross human rights
   violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read
   the two together.
 
-key_pinpoint: "Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 9 (civil claims), Art. 11(1) (request after a final judgment, from legal news), Art. 18 (compensation); Registry explanation: https://kepaniteraan.mahkamahagung.go.id/id/prosedur-berperkara/2068-inilah-ketentuan-restitusi-dan-kompensasi-korban-tindak-pidana"
+key_pinpoint: "Art. 2 (crimes covered), Art. 4 (what can be claimed), Art. 5 (how to apply), Art. 8 (requests during the trial; judge informs the victim), Art. 9 (civil claims), Arts 11-12 (requests after a final judgment, 90 days), Art. 18 (compensation); checked against the copy at https://www.datahukum.com/peraturan/PERMA-1-2022"
 
 tags:
   - mandatory-restitution

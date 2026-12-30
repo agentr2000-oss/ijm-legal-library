@@ -579,11 +579,12 @@
 
 **EU**
 
-- 🔓 **[European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52014SC0165)** (guideline-sop, 2013)
-  - *Partly verified: checked against a 2014 European Commission document that describes these guidelines, because the Commission's own page for them is no longer online. Reference document to help border guards and consular staff identify possible trafficking victims. It lists indicative guidelines and points to existing handbooks, manuals and EU-funded projects.
+- 🔓 **[European Commission Guidelines for the Identification of Victims of Trafficking in Human Beings, Especially for Consular Services and Border Guards](https://erasmusplus.prorefugiu.org/wp-content/uploads/2015/03/Guidelines-for-Identification-of-THB.pdf)** (guideline-sop, 2013)
+  - *Short guidelines to help border guards and consular staff notice possible trafficking victims and send them to the right authorities. They cover training, interviewing, referral, data protection, cooperation and prevention, with special guidelines for children, and point to fuller manuals by Frontex and the Council of the Baltic Sea States. The Commission's own page for them is no longer online, so the link is to a copy on a project website.
 *
   - Tags: `indicators-screening`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md`](victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.md)
+  - Source file: [`docs/victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.pdf`](docs/victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.pdf)
 
 - 🔓 **[Severe Labour Exploitation: Workers Moving Within or Into the European Union — States' Obligations and Victims' Rights](https://fra.europa.eu/en/publication/2015/severe-labour-exploitation-workers-moving-within-or-european-union)** (report, 2015)
   - *EU-wide study of severe labour exploitation, based on 616 expert interviews in 21 Member States. It looks at the forms and frequency of exploitation, risk factors, and why victims often go unidentified and without justice, and gives opinions for governments. A 2019 follow-up report interviewed 237 exploited workers in eight Member States.
@@ -726,7 +727,7 @@
   - Source file: [`docs/victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html`](docs/victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html)
 
 - 🔓 **[DOL Wage and Hour Division Guidance on Identifying Trafficking in Labor Cases](https://www.dol.gov/agencies/oasp/resources/trafficking/whd)** (guideline-sop, unknown)
-  - *Partly verified: checked against published extracts only. The Wage and Hour Division has no power to investigate trafficking itself, but its workplace inspectors are often the first federal officials to meet vulnerable workers and can spot and refer possible cases. It can also certify requests for U visas and, since 2015, T visas.
+  - *The Wage and Hour Division has no power to investigate trafficking itself, but its workplace inspectors are trained to notice signs such as confiscated documents, restricted movement or communication, coached answers and threats. They refer suspected cases to law enforcement and can work out the restitution owed to victims. The Division may also certify U visa and T visa applications linked to its workplace investigations.
 *
   - Tags: `labour-exploitation-indicators`, `indicators-screening`, `first-responder-duties`, `referral-pathway`
   - Entry: [`victim-identification/operational-guidance/us-dol-forced-labour-indicators.md`](victim-identification/operational-guidance/us-dol-forced-labour-indicators.md)
@@ -1045,7 +1046,7 @@
   - Source file: [`docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf`](docs/victim-identification/global-regional/asean-plan-of-action-2015.pdf)
 
 - 🔓 **[COMMIT Guidelines on Victim Identification and Referral Mechanisms: Common Guidelines for the Greater Mekong Sub-Region](https://www.iom.int/coordinated-mekong-ministerial-initiative-against-trafficking-commit-process)** (guideline-sop, 2016)
-  - *Partly verified: checked against published extracts only. Common guidelines on identifying and referring trafficking victims, developed in 2016 by the six countries in the COMMIT process: Cambodia, China, Lao PDR, Myanmar, Thailand and Viet Nam. They take a human rights-centred approach with attention to women and children.
+  - *Partly verified: the website that hosted the guidelines has closed, so this is based on published extracts and on IOM's page about the COMMIT process, which lists them. Common guidelines on identifying and referring trafficking victims, developed in 2016 by the six countries in the COMMIT process: Cambodia, China, Lao PDR, Myanmar, Thailand and Viet Nam. They take a human rights-centred approach with attention to women and children.
 *
   - Tags: `indicators-screening`, `referral-pathway`, `competent-authority-nrm`, `cross-border-referral-return`
   - Entry: [`victim-identification/global-regional/asean-commit-regional-guidelines.md`](victim-identification/global-regional/asean-commit-regional-guidelines.md)
@@ -1515,8 +1516,8 @@
   - Tags: `element-act`, `definition-scope`
   - Entry: [`prosecution/case-law/ca-r-v-urizar-2013.md`](prosecution/case-law/ca-r-v-urizar-2013.md)
 
-- 🔓 **[R v T.J.F., 2024 SCC 38 (Supreme Court of Canada, 15 November 2024)](https://scc-csc.ca/judgments-jugements/cb/2024/40749/)** (judgment-opinion, 2024-11-15)
-  - *Partly verified: based on search summaries of the court's own case brief and of legal commentary, because the court's website blocks automated visits. In its first ruling on Canada's 2005 trafficking offences, the Court overturned an acquittal and ordered a new trial. The trial judge had wrongly treated evidence of repeated violence as mere past bad behaviour, when it could itself show how the person was exploited.
+- 🔓 **[R v T.J.F., 2024 SCC 38 (Supreme Court of Canada, 15 November 2024)](https://www.scc-csc.ca/judgments-jugements/cb/2024/40749/)** (judgment-opinion, 2024-11-15)
+  - *Partly verified: based on the Court's own plain-language case brief, not the full judgment. The Court set aside a man's acquittals for trafficking and receiving a material benefit and ordered a new trial, with two judges dissenting. The trial judge had wrongly treated evidence of his regular violence and threats as mere past bad behaviour, when it could be relevant to the trafficking offence and to exploitation.
 *
   - Tags: `element-means`, `element-purpose`, `evidence-corroboration`
   - Entry: [`prosecution/case-law/ca-r-v-tjf-2024.md`](prosecution/case-law/ca-r-v-tjf-2024.md)
@@ -2015,7 +2016,7 @@
 **US**
 
 - 🔓 **[Human Trafficking Institute: Federal Human Trafficking Report (2023 edition)](https://traffickinginstitute.org/federal-human-trafficking-report/)** (report, 2024)
-  - *Partly verified: checked against published extracts only. Yearly review of human trafficking prosecutions in US federal courts. The latest edition found covers 2023, when 202 new criminal cases were filed. It covers federal criminal cases only and does not measure how common trafficking is.
+  - *Yearly review of human trafficking prosecutions in US federal courts. The latest edition found covers 2023, when 202 new criminal cases were filed: 197 for sex trafficking and 5 for forced labour. It covers federal cases only, and says it does not measure how common trafficking is.
 *
   - Tags: `element-act`, `sentencing-penalty`, `evidence-corroboration`
   - Entry: [`prosecution/policy-commentary/us-hti-federal-trafficking-report.md`](prosecution/policy-commentary/us-hti-federal-trafficking-report.md)
@@ -2138,8 +2139,8 @@
   - Entry: [`investigations/case-law/echr-m-and-others-v-italy-bulgaria-2012.md`](investigations/case-law/echr-m-and-others-v-italy-bulgaria-2012.md)
   - Source file: [`docs/investigations/case-law/echr-m-and-others-v-italy-bulgaria-2012.html`](docs/investigations/case-law/echr-m-and-others-v-italy-bulgaria-2012.html)
 
-- 🔓 **[T.I. and Others v. Greece, App. No. 40311/10 (ECtHR, 18 July 2019)](https://hudoc.echr.coe.int/eng?i=001-194787)** (judgment-opinion, 2019-07-18)
-  - *Partly verified: only the Court's own English summary was read, not the full judgment. Russian women trafficked to Greece said consulate staff had been bribed to issue their visas; the Court found a breach of Article 4 because the investigation was slow and incomplete, some offences ran out of time, and the women were not properly involved. When public officials are accused of helping traffickers, the authorities must act with special care.
+- 🔓 **[T.I. and Others v. Greece, App. No. 40311/10 (ECtHR, 18 July 2019)](https://hudoc.echr.coe.int/eng?i=001-194441)** (judgment-opinion, 2019-07-18)
+  - *Russian women trafficked to Greece for sexual exploitation said consulate staff had helped the traffickers by issuing their visas. The Court found breaches of Article 4: the law in force before October 2002 was too weak, so some charges ran out of time; the criminal cases took too long; and the women were not properly involved in the visa inquiry. When public officials are accused of being part of a trafficking network, the authorities must act with special care; the full judgment is in French only.
 *
   - Tags: `evidence-corroboration`, `victim-engagement-interview`, `sex-trafficking-indicators`
   - Entry: [`investigations/case-law/echr-ti-v-greece-2019.md`](investigations/case-law/echr-ti-v-greece-2019.md)
@@ -2158,8 +2159,8 @@
   - Entry: [`investigations/case-law/echr-bb-v-slovakia-2024.md`](investigations/case-law/echr-bb-v-slovakia-2024.md)
   - Source file: [`docs/investigations/case-law/echr-bb-v-slovakia-2024.html`](docs/investigations/case-law/echr-bb-v-slovakia-2024.html)
 
-- 🔓 **[Petrov v. the Republic of Moldova, App. No. 38066/18 (ECtHR, 5 March 2026)](https://hudoc.echr.coe.int/eng?i=001-249197)** (judgment-opinion, 2026-03-05)
-  - *Partly verified: only the Court's own summary was read, not the full judgment. A prisoner ranked as an 'outcast' by other inmates was made to do menial, unpaid work for years. The Court found a breach of Article 4: this was forced labour, not ordinary prison work, and the authorities knew about it but did nothing to protect him, so states must also act against forced labour imposed by private people inside prisons.
+- 🔓 **[Petrov v. the Republic of Moldova, App. No. 38066/18 (ECtHR, 5 March 2026)](https://hudoc.echr.coe.int/eng?i=001-248848)** (judgment-opinion, 2026-03-05)
+  - *A prisoner ranked as an 'outcast' by other inmates was made to do hard, menial work for years under an unofficial prisoners' code, at real risk of violence or humiliation if he refused. The Court found breaches of Article 4 (forced labour) and of the ban on degrading treatment combined with discrimination: the work was a punishment, not ordinary prison work, and the authorities knew about it but did nothing to protect him. States must therefore act against forced labour imposed by private people inside prisons; the full judgment is in French only.
 *
   - Tags: `definition-scope`, `element-means`, `labour-exploitation-indicators`
   - Entry: [`investigations/case-law/echr-petrov-v-moldova-2026.md`](investigations/case-law/echr-petrov-v-moldova-2026.md)
@@ -2369,7 +2370,7 @@
   - Entry: [`investigations/global-regional/global-fatf-ml-risks-2011.md`](investigations/global-regional/global-fatf-ml-risks-2011.md)
 
 - 🔓 **[FATF and Asia/Pacific Group on Money Laundering: Financial Flows from Human Trafficking (2018)](https://www.fatf-gafi.org/en/publications/Methodsandtrends/Human-trafficking.html)** (report, 2018-07)
-  - *Partly verified: checked against published extracts only. Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to draw out money laundering indicators, sets out good practice, and lists red flags in an annex.
+  - *Report on how money moves in trafficking for forced labour, sexual exploitation and organ removal, updating the human trafficking findings of the 2011 report. It uses case studies to show that each type makes and hides money differently, sets out good practice such as partnerships between police, banks and charities, and lists warning signs for each type in an annex. It finds that the clearest signs usually appear in transactions linked to victims and lower-level offenders.
 *
   - Tags: `financial-investigation`, `proactive-intelligence`
   - Entry: [`investigations/global-regional/global-fatf-financial-flows-2018.md`](investigations/global-regional/global-fatf-financial-flows-2018.md)
@@ -2416,7 +2417,7 @@
 **ID**
 
 - 🔓 **[Supreme Court Regulation (PERMA) No. 1 of 2022 on Procedures for Requesting and Granting Restitution and Compensation to Victims of Crime (Indonesia)](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2022/detail)** (regulation-rule, 2022-02-25)
-  - *Partly verified: based on the Supreme Court Registry's own explanation, because the official text could not be opened. Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender or a third party to pay for lost income, suffering, medical and psychological care, and legal and transport costs. It limits state-paid compensation to victims of terrorism and gross human rights violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read the two together.
+  - *Sets out how victims of trafficking and some other serious crimes ask the court trying the case to order the offender, or a third party willing to pay, to cover lost property or income, suffering, medical and psychological care, and legal and transport costs. Victims can ask before the prosecutor's sentencing demand, or within 90 days of learning that the judgment is final, and judges must tell victims who testify about this right. It limits state-paid compensation to victims of terrorism and gross human rights violations, but Law No. 3 of 2026 now also gives trafficking victims that right, so read the two together.
 *
   - Tags: `mandatory-restitution`, `reparation-order`
   - Entry: [`victim-compensation/legislation/id-perma-1-2022-restitution.md`](victim-compensation/legislation/id-perma-1-2022-restitution.md)
@@ -2453,8 +2454,8 @@
 
 **CA**
 
-- 🔓 **[Nevsun Resources Ltd. v. Araya, 2020 SCC 5 (Supreme Court of Canada, 28 February 2020)](https://scc-csc.ca/judgments-jugements/cb/2020/37919/)** (judgment-opinion, 2020-02-28)
-  - *Partly verified: based on search summaries of the court's case brief and of legal commentary, because the court's website blocks automated visits. Eritrean workers said they were forced to work at a mine owned by a Canadian company's subsidiary. A divided Court let their case go ahead: international law bans on slavery and forced labour are part of Canadian law and might support a claim for damages against a company, but it did not decide whether the claims were true.
+- 🔓 **[Nevsun Resources Ltd. v. Araya, 2020 SCC 5 (Supreme Court of Canada, 28 February 2020)](https://www.scc-csc.ca/judgments-jugements/cb/2020/37919/)** (judgment-opinion, 2020-02-28)
+  - *Partly verified: based on the Court's own plain-language case brief, not the full judgment. Eritrean workers said they were forced to work at a mine owned through a Canadian company's subsidiary. A divided Court let their case go ahead: customary international law, including its bans on slavery and forced labour, is automatically part of Canadian law, so courts could in the right case hold a Canadian company responsible, but the Court did not decide whether Nevsun was.
 *
   - Tags: `civil-remedy`, `supply-chain-due-diligence`, `labour-exploitation-indicators`
   - Entry: [`victim-compensation/case-law/ca-nevsun-v-araya-2020.md`](victim-compensation/case-law/ca-nevsun-v-araya-2020.md)
@@ -3087,7 +3088,7 @@
 **LA**
 
 - 🔓 **[Victim-Sensitive Courts Guidelines for Trafficking in Persons Cases (Lao PDR, 2023)](https://www.aseanact.org/resources/lao-pdr-launches-new-judicial-guidelines-on-victim-sensitivity-the-first-in-the-asean-region/)** (guideline-sop, 2023)
-  - *Partly verified: the guidelines are only in Lao, so this is based on ASEAN-ACT's English description. The first official court guidelines of this kind by an ASEAN country, telling judges and court staff how to keep trafficking victims safe and treat them with dignity during a case. The Lao text can be downloaded from the linked page.
+  - *Partly verified: the guidelines are only in Lao, so this is based on ASEAN-ACT's English description and our own reading of the contents page. The first official court guidelines of this kind by an ASEAN country, telling judges and court staff how to keep trafficking victims safe and treat them with dignity during a case. The Lao text can be downloaded from the linked page.
 *
   - Tags: `trauma-informed-approach`, `special-measures`, `assistance-entitlements`
   - Entry: [`trauma-informed-courtroom-practice/operational-guidance/la-victim-sensitive-court-guidelines-2023.md`](trauma-informed-courtroom-practice/operational-guidance/la-victim-sensitive-court-guidelines-2023.md)

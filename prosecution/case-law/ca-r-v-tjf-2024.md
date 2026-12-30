@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: based on search summaries of the court's own case brief and of legal commentary, because the court's website blocks automated visits. In its first ruling on Canada's 2005 trafficking offences, the Court overturned an acquittal and ordered a new trial. The trial judge had wrongly treated evidence of repeated violence as mere past bad behaviour, when it could itself show how the person was exploited.
+Partly verified: based on the Court's own plain-language case brief, not the full judgment. The Court set aside a man's acquittals for trafficking and receiving a material benefit and ordered a new trial, with two judges dissenting. The trial judge had wrongly treated evidence of his regular violence and threats as mere past bad behaviour, when it could be relevant to the trafficking offence and to exploitation.
 
 ## Key Provisions
 
@@ -24,7 +24,7 @@ Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation; amended since, 
 
 ## Source
 
-[View source document](https://scc-csc.ca/judgments-jugements/cb/2024/40749/)
+[View source document](https://www.scc-csc.ca/judgments-jugements/cb/2024/40749/)
 
 ---
 
@@ -37,15 +37,15 @@ document_type: judgment-opinion
 issuing_body: "Supreme Court of Canada"
 date_issued: 2024-11-15
 status: current
-source_url: "https://scc-csc.ca/judgments-jugements/cb/2024/40749/"
+source_url: "https://www.scc-csc.ca/judgments-jugements/cb/2024/40749/"
 access: public
 
 summary: >
-  Partly verified: based on search summaries of the court's own case brief and of legal
-  commentary, because the court's website blocks automated visits. In its first ruling on
-  Canada's 2005 trafficking offences, the Court overturned an acquittal and ordered a new
-  trial. The trial judge had wrongly treated evidence of repeated violence as mere past
-  bad behaviour, when it could itself show how the person was exploited.
+  Partly verified: based on the Court's own plain-language case brief, not the full
+  judgment. The Court set aside a man's acquittals for trafficking and receiving a
+  material benefit and ordered a new trial, with two judges dissenting. The trial judge
+  had wrongly treated evidence of his regular violence and threats as mere past bad
+  behaviour, when it could be relevant to the trafficking offence and to exploitation.
 
 key_pinpoint: "Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation; amended since, on 18 July 2026); paragraph numbers to be added from the full judgment"
 

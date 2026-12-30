@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: only the Court's own summary was read, not the full judgment. A prisoner ranked as an 'outcast' by other inmates was made to do menial, unpaid work for years. The Court found a breach of Article 4: this was forced labour, not ordinary prison work, and the authorities knew about it but did nothing to protect him, so states must also act against forced labour imposed by private people inside prisons.
+A prisoner ranked as an 'outcast' by other inmates was made to do hard, menial work for years under an unofficial prisoners' code, at real risk of violence or humiliation if he refused. The Court found breaches of Article 4 (forced labour) and of the ban on degrading treatment combined with discrimination: the work was a punishment, not ordinary prison work, and the authorities knew about it but did nothing to protect him. States must therefore act against forced labour imposed by private people inside prisons; the full judgment is in French only.
 
 ## Key Provisions
 
-Court's legal summary, March 2026 (HUDOC 002-14575), section on Article 4 para. 2
+Paras 94-98 and 104 (what counts as forced labour), paras 109-114 (why this was not ordinary prison work), paras 115-118 (duty to protect); English summary: HUDOC 002-14575
 
 ## Tags
 
@@ -24,7 +24,7 @@ Court's legal summary, March 2026 (HUDOC 002-14575), section on Article 4 para. 
 
 ## Source
 
-[View source document](https://hudoc.echr.coe.int/eng?i=001-249197)
+[View source document](https://hudoc.echr.coe.int/eng?i=001-248848)
 
 ---
 
@@ -37,17 +37,19 @@ document_type: judgment-opinion
 issuing_body: "European Court of Human Rights"
 date_issued: 2026-03-05
 status: current
-source_url: "https://hudoc.echr.coe.int/eng?i=001-249197"
+source_url: "https://hudoc.echr.coe.int/eng?i=001-248848"
 access: public
 
 summary: >
-  Partly verified: only the Court's own summary was read, not the full judgment. A
-  prisoner ranked as an 'outcast' by other inmates was made to do menial, unpaid work for
-  years. The Court found a breach of Article 4: this was forced labour, not ordinary
-  prison work, and the authorities knew about it but did nothing to protect him, so states
-  must also act against forced labour imposed by private people inside prisons.
+  A prisoner ranked as an 'outcast' by other inmates was made to do hard, menial work for
+  years under an unofficial prisoners' code, at real risk of violence or humiliation if he
+  refused. The Court found breaches of Article 4 (forced labour) and of the ban on
+  degrading treatment combined with discrimination: the work was a punishment, not
+  ordinary prison work, and the authorities knew about it but did nothing to protect him.
+  States must therefore act against forced labour imposed by private people inside
+  prisons; the full judgment is in French only.
 
-key_pinpoint: "Court's legal summary, March 2026 (HUDOC 002-14575), section on Article 4 para. 2"
+key_pinpoint: "Paras 94-98 and 104 (what counts as forced labour), paras 109-114 (why this was not ordinary prison work), paras 115-118 (duty to protect); English summary: HUDOC 002-14575"
 
 tags:
   - definition-scope

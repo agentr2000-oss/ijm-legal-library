@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: only the Court's own English summary was read, not the full judgment. Russian women trafficked to Greece said consulate staff had been bribed to issue their visas; the Court found a breach of Article 4 because the investigation was slow and incomplete, some offences ran out of time, and the women were not properly involved. When public officials are accused of helping traffickers, the authorities must act with special care.
+Russian women trafficked to Greece for sexual exploitation said consulate staff had helped the traffickers by issuing their visas. The Court found breaches of Article 4: the law in force before October 2002 was too weak, so some charges ran out of time; the criminal cases took too long; and the women were not properly involved in the visa inquiry. When public officials are accused of being part of a trafficking network, the authorities must act with special care; the full judgment is in French only.
 
 ## Key Provisions
 
-Court's summary: Information Note 231, July 2019 (HUDOC 002-12558)
+Para. 138 (duty to investigate), paras 143-144 (weak legal framework), paras 155-158 (delay), paras 163-168 (visa inquiry and special care); English summary: HUDOC 002-12558
 
 ## Tags
 
@@ -24,7 +24,7 @@ Court's summary: Information Note 231, July 2019 (HUDOC 002-12558)
 
 ## Source
 
-[View source document](https://hudoc.echr.coe.int/eng?i=001-194787)
+[View source document](https://hudoc.echr.coe.int/eng?i=001-194441)
 
 ---
 
@@ -37,18 +37,18 @@ document_type: judgment-opinion
 issuing_body: "European Court of Human Rights"
 date_issued: 2019-07-18
 status: current
-source_url: "https://hudoc.echr.coe.int/eng?i=001-194787"
+source_url: "https://hudoc.echr.coe.int/eng?i=001-194441"
 access: public
 
 summary: >
-  Partly verified: only the Court's own English summary was read, not the full judgment.
-  Russian women trafficked to Greece said consulate staff had been bribed to issue their
-  visas; the Court found a breach of Article 4 because the investigation was slow and
-  incomplete, some offences ran out of time, and the women were not properly involved.
-  When public officials are accused of helping traffickers, the authorities must act with
-  special care.
+  Russian women trafficked to Greece for sexual exploitation said consulate staff had
+  helped the traffickers by issuing their visas. The Court found breaches of Article 4:
+  the law in force before October 2002 was too weak, so some charges ran out of time; the
+  criminal cases took too long; and the women were not properly involved in the visa
+  inquiry. When public officials are accused of being part of a trafficking network, the
+  authorities must act with special care; the full judgment is in French only.
 
-key_pinpoint: "Court's summary: Information Note 231, July 2019 (HUDOC 002-12558)"
+key_pinpoint: "Para. 138 (duty to investigate), paras 143-144 (weak legal framework), paras 155-158 (delay), paras 163-168 (visa inquiry and special care); English summary: HUDOC 002-12558"
 
 tags:
   - evidence-corroboration

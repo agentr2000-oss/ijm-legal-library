@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against a 2014 European Commission document that describes these guidelines, because the Commission's own page for them is no longer online. Reference document to help border guards and consular staff identify possible trafficking victims. It lists indicative guidelines and points to existing handbooks, manuals and EU-funded projects.
+Short guidelines to help border guards and consular staff notice possible trafficking victims and send them to the right authorities. They cover training, interviewing, referral, data protection, cooperation and prevention, with special guidelines for children, and point to fuller manuals by Frontex and the Council of the Baltic Sea States. The Commission's own page for them is no longer online, so the link is to a copy on a project website.
 
 ## Key Provisions
 
-Described in Commission staff working document SWD(2014) 165, section on identifying victims (link); the guidelines themselves were published in 2013
+Operational guidelines, pp. 5-6 (identification, interviewing, referral, data); special guidelines for children, from p. 7
 
 ## Tags
 
@@ -24,7 +24,9 @@ Described in Commission staff working document SWD(2014) 165, section on identif
 
 ## Source
 
-[View source document](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52014SC0165)
+[View source document](https://erasmusplus.prorefugiu.org/wp-content/uploads/2015/03/Guidelines-for-Identification-of-THB.pdf)
+
+**Local copy:** `docs/victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.pdf`
 
 ---
 
@@ -37,17 +39,19 @@ document_type: guideline-sop
 issuing_body: "European Commission"
 date_issued: 2013
 status: current
-source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52014SC0165"
+source_url: "https://erasmusplus.prorefugiu.org/wp-content/uploads/2015/03/Guidelines-for-Identification-of-THB.pdf"
 access: public
+local_file: "docs/victim-identification/operational-guidance/eu-ec-guidelines-victim-id-2013.pdf"
 
 summary: >
-  Partly verified: checked against a 2014 European Commission document that describes
-  these guidelines, because the Commission's own page for them is no longer online.
-  Reference document to help border guards and consular staff identify possible
-  trafficking victims. It lists indicative guidelines and points to existing handbooks,
-  manuals and EU-funded projects.
+  Short guidelines to help border guards and consular staff notice possible trafficking
+  victims and send them to the right authorities. They cover training, interviewing,
+  referral, data protection, cooperation and prevention, with special guidelines for
+  children, and point to fuller manuals by Frontex and the Council of the Baltic Sea
+  States. The Commission's own page for them is no longer online, so the link is to a copy
+  on a project website.
 
-key_pinpoint: "Described in Commission staff working document SWD(2014) 165, section on identifying victims (link); the guidelines themselves were published in 2013"
+key_pinpoint: "Operational guidelines, pp. 5-6 (identification, interviewing, referral, data); special guidelines for children, from p. 7"
 
 tags:
   - indicators-screening

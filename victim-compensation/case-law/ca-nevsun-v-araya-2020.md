@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: based on search summaries of the court's case brief and of legal commentary, because the court's website blocks automated visits. Eritrean workers said they were forced to work at a mine owned by a Canadian company's subsidiary. A divided Court let their case go ahead: international law bans on slavery and forced labour are part of Canadian law and might support a claim for damages against a company, but it did not decide whether the claims were true.
+Partly verified: based on the Court's own plain-language case brief, not the full judgment. Eritrean workers said they were forced to work at a mine owned through a Canadian company's subsidiary. A divided Court let their case go ahead: customary international law, including its bans on slavery and forced labour, is automatically part of Canadian law, so courts could in the right case hold a Canadian company responsible, but the Court did not decide whether Nevsun was.
 
 ## Key Provisions
 
@@ -24,7 +24,7 @@ Paragraph numbers to be added from the full judgment
 
 ## Source
 
-[View source document](https://scc-csc.ca/judgments-jugements/cb/2020/37919/)
+[View source document](https://www.scc-csc.ca/judgments-jugements/cb/2020/37919/)
 
 ---
 
@@ -37,16 +37,16 @@ document_type: judgment-opinion
 issuing_body: "Supreme Court of Canada"
 date_issued: 2020-02-28
 status: current
-source_url: "https://scc-csc.ca/judgments-jugements/cb/2020/37919/"
+source_url: "https://www.scc-csc.ca/judgments-jugements/cb/2020/37919/"
 access: public
 
 summary: >
-  Partly verified: based on search summaries of the court's case brief and of legal
-  commentary, because the court's website blocks automated visits. Eritrean workers said
-  they were forced to work at a mine owned by a Canadian company's subsidiary. A divided
-  Court let their case go ahead: international law bans on slavery and forced labour are
-  part of Canadian law and might support a claim for damages against a company, but it did
-  not decide whether the claims were true.
+  Partly verified: based on the Court's own plain-language case brief, not the full
+  judgment. Eritrean workers said they were forced to work at a mine owned through a
+  Canadian company's subsidiary. A divided Court let their case go ahead: customary
+  international law, including its bans on slavery and forced labour, is automatically
+  part of Canadian law, so courts could in the right case hold a Canadian company
+  responsible, but the Court did not decide whether Nevsun was.
 
 key_pinpoint: "Paragraph numbers to be added from the full judgment"
 
