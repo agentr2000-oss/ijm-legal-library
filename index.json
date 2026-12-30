@@ -1602,8 +1602,8 @@
     "source_url": "https://www.legislation.gov.uk/asp/2015/12/contents",
     "access": "public",
     "local_file": "docs/victim-identification/legislation/uk-human-trafficking-exploitation-scotland-2015.html",
-    "summary": "Scotland's trafficking and exploitation statute, with a single offence of human trafficking and an offence of slavery, servitude and forced labour. Ministers must support adult victims for a period that regulations set at 90 days, or until a conclusive decision if that comes sooner (SSI 2018/90). It also provides independent child trafficking guardians, requires instructions to prosecutors about victims who offend, and places a duty on public bodies to notify the police.\n",
-    "key_pinpoint": "ss. 1-4 (offences), s. 8 (Lord Advocate's instructions on prosecuting victims), ss. 9-10 (support and assistance), s. 11 (child trafficking guardians), s. 12 (presumption about age), s. 38 (duty to notify)",
+    "summary": "Scotland's trafficking and exploitation statute, with a single offence of human trafficking and an offence of slavery, servitude and forced labour. Ministers must support adult victims for a period that regulations set at 90 days, or until a conclusive decision if that comes sooner (SSI 2018/90); there are also independent child trafficking guardians and instructions to prosecutors about victims who offend. From 1 February 2027 councils, health boards, the ambulance and fire services and other named public bodies must also tell the police about adults who appear to be victims but have not agreed to enter the National Referral Mechanism, without identifying them unless they consent.\n",
+    "key_pinpoint": "ss. 1-4 (offences), s. 8 (Lord Advocate's instructions on prosecuting victims), ss. 9-10 (support and assistance), s. 11 (child trafficking guardians), s. 12 (presumption about age), s. 38 (duty to notify; SSI 2026/60 and SSI 2026/129)",
     "tags": [
       "definition-scope",
       "child-victim-identification",
@@ -1649,8 +1649,8 @@
     "source_url": "https://www.legislation.gov.uk/ukpga/2015/30/contents",
     "access": "public",
     "local_file": "docs/victim-identification/legislation/uk-modern-slavery-act-2015.html",
-    "summary": "Primary anti-trafficking and modern slavery statute for England and Wales, with some provisions extending across the UK. It consolidates the offences of slavery, servitude, forced or compulsory labour and human trafficking, and gives victims a statutory defence in section 45. Sections 48-52 cover independent child trafficking advocates, statutory guidance on identifying victims, support, the presumption about age, and the duty on public authorities to notify suspected victims.\n",
-    "key_pinpoint": "ss. 1-4 (offences), s. 45 (defence for victims), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)",
+    "summary": "Primary anti-trafficking and modern slavery statute for England and Wales, with some provisions extending across the UK. It consolidates the offences of slavery, servitude, forced or compulsory labour and human trafficking, and covers child trafficking advocates, guidance on identifying victims, support, the presumption about age and the duty to notify suspected victims. Section 45 gives victims a defence, but not for the offences listed in Schedule 4; for offences committed since 29 June 2026, that list includes many more terrorism offences.\n",
+    "key_pinpoint": "ss. 1-4 (offences), s. 45 (defence for victims), Sch. 4 (offences the defence does not cover; widened by s. 237 of the Crime and Policing Act 2026), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)",
     "tags": [
       "definition-scope",
       "competent-authority-nrm",
@@ -3524,7 +3524,7 @@
     "source_url": "https://scc-csc.ca/judgments-jugements/cb/2024/40749/",
     "access": "public",
     "summary": "Partly verified: based on search summaries of the court's own case brief and of legal commentary, because the court's website blocks automated visits. In its first ruling on Canada's 2005 trafficking offences, the Court overturned an acquittal and ordered a new trial. The trial judge had wrongly treated evidence of repeated violence as mere past bad behaviour, when it could itself show how the person was exploited.\n",
-    "key_pinpoint": "Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation); paragraph numbers to be added from the full judgment",
+    "key_pinpoint": "Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation; amended since, on 18 July 2026); paragraph numbers to be added from the full judgment",
     "tags": [
       "element-means",
       "element-purpose",
@@ -4896,8 +4896,8 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Canada's Criminal Code trafficking offences. Trafficking carries up to life imprisonment where it involves kidnapping, aggravated assault, aggravated sexual assault or death, and up to 14 years otherwise. Exploitation means causing someone to provide labour or a service through conduct that could reasonably be expected to make them fear for their own safety or that of someone they know. A victim's consent is no defence.\n",
-    "key_pinpoint": "s. 279.01 (trafficking), s. 279.011 (person under 18), s. 279.02 (material benefit), s. 279.03 (withholding documents), s. 279.04 (exploitation)",
+    "summary": "Canada's Criminal Code trafficking offences, with up to life imprisonment where they involve kidnapping, aggravated assault, aggravated sexual assault or death, and up to 14 years otherwise; a victim's consent is no defence. Exploitation means causing someone to provide labour or a service through conduct that could reasonably be expected to make them fear for their own safety or that of someone they know. Since 18 July 2026 (Protecting Victims Act, Bill C-16) safety includes psychological safety, and courts must consider a longer list of signs, such as deception, controlling behaviour, abuse of trust and targeting of vulnerabilities.\n",
+    "key_pinpoint": "s. 279.01 (trafficking), s. 279.011 (person under 18), s. 279.02 (material benefit), s. 279.03 (withholding documents), s. 279.04 (exploitation; amended by s. 35 of Bill C-16, 45th Parliament)",
     "tags": [
       "definition-scope",
       "element-act",
@@ -4991,8 +4991,8 @@
     "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Indonesia-TIP-Law-2007.pdf",
     "access": "public",
     "local_file": "docs/prosecution/legislation/id-law-21-2007-trafficking.pdf",
-    "summary": "Indonesia's main trafficking law, in an English translation approved by the justice ministry. It sets minimum sentences, protects victims who offend under coercion from criminal charges, and entitles victims to restitution. The new Criminal Code (Law 1 of 2023), in force from 2 January 2026, is reported to replace the core offence in Article 2 with its own Article 455, so check the current position.\n",
-    "key_pinpoint": "Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)",
+    "summary": "Indonesia's main trafficking law, in an English translation approved by the justice ministry. Since 2 January 2026 its core offence (Article 2) has been replaced by Article 455 of the new Criminal Code, which carries up to 15 years in prison or a fine, and Law No. 1 of 2026 has removed the minimum sentences shown in this text. The rest still applies, including the definitions, protection from charges for victims who offend under coercion, and victims' right to restitution.\n",
+    "key_pinpoint": "Art. 1 (definitions), Art. 2 (offence, now Criminal Code Art. 455 as amended by Law No. 1 of 2026), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)",
     "tags": [
       "element-act",
       "element-means",
@@ -5083,8 +5083,8 @@
     "source_url": "https://data.opendevelopmentmekong.net/dataset/256bfe08-444f-4e9f-aad1-28a2c951d67a/resource/2cee5812-665f-4c1b-a477-55ebd2d6a0b3/download/promulgated-tip-law.pdf",
     "access": "public",
     "local_file": "docs/prosecution/legislation/la-anti-trafficking-law-2015.pdf",
-    "summary": "The Lao PDR's dedicated trafficking law, in English translation. It defines trafficking broadly, including debt bondage and concealed marriage or adoption, and sets penalties from five years up to life imprisonment or death in the gravest cases. Victims are exempt from liability for prostitution and illegal immigration, and can claim civil compensation during criminal proceedings.\n",
-    "key_pinpoint": "Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties)",
+    "summary": "The Lao PDR's dedicated trafficking law, in English translation, now used mainly for prevention and victim protection. UNODC's 2026 legislative review says its trafficking offence was repealed in 2017 and is now Article 215 of the Penal Law, with 5 to 12 years in prison, 15 to 20 years where the victim is a child, and life in the gravest cases. Under this law victims are exempt from liability for prostitution and illegal immigration, and can claim civil compensation during criminal proceedings.\n",
+    "key_pinpoint": "Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties, replaced by Penal Law Art. 215)",
     "tags": [
       "definition-scope",
       "non-punishment-link",
@@ -5264,7 +5264,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Strengthens RA 9208 by widening the definition of trafficking, making attempts, accomplices and accessories punishable, and adding to the list of qualified (aggravated) trafficking cases. It also tightens confidentiality and penalties. Further amended in 2022 by Republic Act 11862.\n",
+    "summary": "Strengthens RA 9208 by widening the definition of trafficking, making attempts, accomplices and accessories punishable, and adding to the list of qualified (aggravated) trafficking cases. It also tightens confidentiality and penalties. Further amended in 2022 by Republic Act 11862 and in 2025 by Republic Act 12312, which adds recruiting people for offshore gaming work.\n",
     "key_pinpoint": "Sec. 3 (definitions), Secs. 4-A to 4-C (attempt, accomplices, accessories), Sec. 6 (qualified trafficking), Sec. 7 (confidentiality), Sec. 10 (penalties)",
     "tags": [
       "definition-scope",
@@ -5286,7 +5286,7 @@
     "status": "current",
     "source_url": "https://lawphil.net/statutes/repacts/ra2022/ra_11862_2022.html",
     "access": "public",
-    "summary": "Latest major amendment of the Philippine trafficking law (Republic Act 9208). It targets online exploitation, including online sexual abuse and exploitation of children, penalises internet intermediaries that knowingly or by gross negligence allow their infrastructure to be used to promote trafficking, and sets duties for internet, tourism and other private businesses.\n",
+    "summary": "Major 2022 amendment of the Philippine trafficking law (Republic Act 9208). It targets online exploitation, including online sexual abuse and exploitation of children, penalises internet intermediaries that knowingly or by gross negligence allow their infrastructure to be used to promote trafficking, and sets duties for internet, tourism and other private businesses.\n",
     "key_pinpoint": "s.3 (definitions), s.5 (acts that promote trafficking), s.8, inserting new s.9 (private sector duties)",
     "tags": [
       "definition-scope",
@@ -5333,7 +5333,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Philippine primary anti-trafficking legislation. Defines and criminalises trafficking in persons with penalties of 20 years to life imprisonment. Establishes the Inter-Agency Council Against Trafficking (IACAT) and provides for victim protection, recovery, and reintegration programmes. Amended in 2012 (Republic Act 10364) and 2022 (Republic Act 11862).\n",
+    "summary": "Philippine primary anti-trafficking legislation. Defines and criminalises trafficking in persons with penalties of 20 years to life imprisonment, establishes the Inter-Agency Council Against Trafficking (IACAT) and provides for victim protection, recovery and reintegration programmes. Amended in 2012 (Republic Act 10364), 2022 (Republic Act 11862) and 2025 (Republic Act 12312, section 9, which treats recruiting or moving people for offshore gaming work as trafficking).\n",
     "key_pinpoint": "Sec. 3 (definition), Sec. 4 (acts of trafficking), Sec. 5 (acts that promote trafficking), Sec. 6 (qualified trafficking), Sec. 10 (penalties), Sec. 17 (legal protection of victims), Sec. 20 (IACAT)",
     "tags": [
       "definition-scope",
@@ -5379,8 +5379,8 @@
     "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Singapore-2014-TIP-Act.pdf",
     "access": "public",
     "local_file": "docs/prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf",
-    "summary": "Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines trafficking by act, means and purpose, needs no means element for children, makes consent irrelevant, and provides fines, imprisonment and caning, along with shelter and counselling for victims. The saved copy is the 2015 version; check Singapore Statutes Online for later changes.\n",
-    "key_pinpoint": "s.2 (exploitation), s.3 (offence and consent), s.4 (penalties), s.19 (assistance to victims)",
+    "summary": "Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines trafficking by act, means and purpose, needs no means element for children, makes consent irrelevant, and provides fines, imprisonment and caning, along with shelter and counselling for victims. The saved copy is the 2015 version; since 17 August 2026 caning is no longer mandatory for repeat offenders (Act 21 of 2025), and courts decide whether to order it.\n",
+    "key_pinpoint": "s.2 (exploitation), s.3 (offence and consent), s.4 (penalties; s.4(1)(b) changed by s.65 of Act 21 of 2025), s.19 (assistance to victims)",
     "tags": [
       "element-act",
       "element-means",
@@ -5517,8 +5517,8 @@
     "source_url": "https://www.legislation.gov.uk/ukpga/2026/20/part/4",
     "access": "public",
     "local_file": "docs/prosecution/legislation/uk-crime-and-policing-act-2026-part-4.html",
-    "summary": "Creates new UK offences of child criminal exploitation (up to 10 years in prison) and controlling another person's home for criminal purposes, known as 'cuckooing' (up to 5 years), plus court orders to prevent child criminal exploitation. The section 45 defence for slavery victims does not apply to the child criminal exploitation offence. As of 26 December 2026 neither offence was in force, so check before relying on them.\n",
-    "key_pinpoint": "s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.255 (commencement)",
+    "summary": "Creates new UK offences of child criminal exploitation (up to 10 years in prison) and controlling another person's home for criminal purposes, known as 'cuckooing' (up to 5 years), plus court orders to prevent child criminal exploitation. The section 45 defence for slavery victims does not apply to the child criminal exploitation offence. As of 29 December 2026 neither offence was in force, but section 237, which removes the section 45 defence for many more terrorism offences, has applied since 29 June 2026.\n",
+    "key_pinpoint": "s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.237 (terrorism offences and section 45; outside Part 4), s.255 (commencement)",
     "tags": [
       "definition-scope",
       "child-victim-identification",
@@ -5607,8 +5607,8 @@
     "access": "public",
     "local_file": "docs/prosecution/legislation/za-pacotip-2013.pdf",
     "docs_url": "",
-    "summary": "South Africa's comprehensive anti-trafficking law, in force since 9 August 2015. Trafficking carries a fine of up to R100 million, up to life imprisonment, or both. The Act also covers debt bondage and the use of victims' services, sets procedures for reporting and identifying victims, restricts the prosecution of victims for offences committed as a direct result of being trafficked, and lets courts order compensation.\n",
-    "key_pinpoint": "s. 1 (definitions), s. 4 (offence), s. 13 (penalties), ss. 18-19 (reporting and identifying victims), s. 22 (prosecution of victims), s. 29 (compensation)",
+    "summary": "South Africa's comprehensive anti-trafficking law, in force since 9 August 2015 except for the sections on visas for foreign victims (ss. 15-16), which the justice ministry's copy still shows as not started. Trafficking carries a fine of up to R100 million, up to life imprisonment, or both. The Act also covers debt bondage and the use of victims' services, sets procedures for reporting and identifying victims, restricts the prosecution of victims for offences committed as a direct result of being trafficked, and lets courts order compensation.\n",
+    "key_pinpoint": "s. 1 (definitions), s. 4 (offence), s. 13 (penalties), ss. 15-16 (visas for foreign victims, not started), ss. 18-19 (reporting and identifying victims), s. 22 (prosecution of victims), s. 29 (compensation)",
     "tags": [
       "element-act",
       "element-means",
@@ -7498,7 +7498,7 @@
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, makes it an offence to use services knowing they come from a trafficking victim, and requires formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026.\n",
+    "summary": "Amends Directive 2011/36/EU by adding the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, making it an offence to use services knowing they come from a trafficking victim, and requiring formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026; in September 2026 the Commission opened proceedings against 20 Member States for missing that date, so check whether the country concerned has acted.\n",
     "key_pinpoint": "Art. 1(1) (forms of exploitation), Art. 1(6) (non-punishment, Art. 8), Art. 1(9) (identification and referral, Art. 11), Art. 1(14) (compensation and prevention, Arts. 17-18), Art. 1(15) (knowing use of services, Art. 18a)",
     "tags": [
       "definition-scope",
@@ -7562,8 +7562,8 @@
     "status": "current",
     "source_url": "https://www.legislation.gov.uk/ukpga/2015/30/section/8",
     "access": "public",
-    "summary": "Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not.\n",
-    "key_pinpoint": "s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision)",
+    "summary": "Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not. Since 29 June 2026, where both orders are made in the same case, the court must direct that any unpaid reparation is paid out of the money recovered under the confiscation order.\n",
+    "key_pinpoint": "s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision, amended 29 June 2026); Crime and Policing Act 2026, Sch. 21 para. 12 (payment to victims first)",
     "tags": [
       "reparation-order",
       "sentencing-penalty"
@@ -8493,8 +8493,8 @@
     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1260",
     "access": "public",
     "local_file": "docs/sentencing/legislation/eu-asset-recovery-directive-2024-1260.html",
-    "summary": "Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that victims' claims against a person facing confiscation are taken into account in the proceedings.\n",
-    "key_pinpoint": "Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims)",
+    "summary": "Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that victims' claims against a person facing confiscation are taken into account in the proceedings. National laws were due by 23 November 2026.\n",
+    "key_pinpoint": "Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims), Art. 33 (deadline for national laws)",
     "tags": [
       "confiscation-forfeiture",
       "financial-investigation",
@@ -8514,8 +8514,8 @@
     "status": "current",
     "source_url": "https://www.legislation.gov.uk/ukpga/2015/30/section/7",
     "access": "public",
-    "summary": "Adds the slavery, servitude and forced labour offence (s.1) and the human trafficking offence (s.2) to the list of 'criminal lifestyle' offences in Schedule 2 to the Proceeds of Crime Act 2002, for confiscation proceedings in England and Wales. Read with the reparation order provisions in ss.8-10.\n",
-    "key_pinpoint": "s.7(2)-(3) (amending Schedule 2 to the Proceeds of Crime Act 2002)",
+    "summary": "Adds the slavery, servitude and forced labour offence (s.1) and the human trafficking offence (s.2) to the list of 'criminal lifestyle' offences in Schedule 2 to the Proceeds of Crime Act 2002, for confiscation proceedings in England and Wales. The 2002 Act's confiscation rules were changed in many places on 29 June 2026 by Schedule 21 to the Crime and Policing Act 2026, so use the current text. Read with the reparation order provisions in ss.8-10.\n",
+    "key_pinpoint": "s.7(2)-(3) (amending Schedule 2 to the Proceeds of Crime Act 2002); Crime and Policing Act 2026, Sch. 21 (2026 changes to the confiscation rules)",
     "tags": [
       "confiscation-forfeiture",
       "financial-investigation"
@@ -8530,14 +8530,14 @@
     "bucket": "legislation",
     "document_type": "guideline-sop",
     "issuing_body": "United States Sentencing Commission",
-    "date_issued": "2023-11-01",
+    "date_issued": "2026-11-01",
     "status": "current",
-    "source_url": "https://www.ussc.gov/sites/default/files/pdf/guidelines-manual/2023/GLMFull.pdf",
+    "source_url": "https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-2-e-k",
     "access": "public",
     "local_file": "",
     "docs_url": "",
-    "summary": "Federal sentencing guideline for forced labour and servitude offences. The base offence level is 22 (18 for document offences), with increases for injury, use or threat of a dangerous weapon, holding a victim for more than 30 days, and other felonies committed alongside. Sex trafficking under 18 USC 1591 is sentenced under \u00a7\u00a7 2G1.1 and 2G1.3 instead. This is the 2023 manual, so check the latest edition.\n",
-    "key_pinpoint": "\u00a7 2H4.1(a) (base offence level), \u00a7 2H4.1(b) (specific offence characteristics), Application Note 3 (more than ten victims)",
+    "summary": "Federal sentencing guideline for forced labour and servitude offences, checked in the 2026 manual. The base offence level is 22 (18 for document offences), with increases for injury, use or threat of a dangerous weapon, holding a victim for more than 30 days, and other felonies committed alongside. Sex trafficking under 18 USC 1591 is sentenced under \u00a7\u00a7 2G1.1 and 2G1.3 instead.\n",
+    "key_pinpoint": "\u00a7 2H4.1(a) (base offence level), \u00a7 2H4.1(b) (specific offence characteristics), Application Notes 1-2 (the 2023 note on cases with more than ten victims is no longer there)",
     "tags": [
       "sentencing-guidelines"
     ],
@@ -8748,7 +8748,7 @@
     "status": "current",
     "source_url": "https://sc.judiciary.gov.ph/a-m-no-25-03-23-sc-re-proposed-revised-rule-on-the-examination-of-child-witnesses/",
     "access": "public",
-    "summary": "Partly verified: the court's website could not be opened, so this is based on search summaries of the court's press release and of news reports. Replaces the 2000 rule on child witnesses: children can testify by video link from outside the courtroom, recorded interviews can be used even when the child testifies, and shielding the child from the accused becomes the normal practice. Check the date it took effect in the official text.\n",
+    "summary": "Partly verified: the court's website could not be opened, so this is based on search summaries of the court's press release and of news reports. Replaces the 2000 rule on child witnesses: children can testify by video link from outside the courtroom, recorded interviews can be used even when the child testifies, and shielding the child from the accused becomes the normal practice. Section 36 is reported to start it 15 days after newspaper publication, and the press gave 23 November 2026 as the date, so confirm this in the official text.\n",
     "key_pinpoint": "To be checked against the official text; it replaces the Rule on Examination of a Child Witness (A.M. No. 004-07-SC, 2000)",
     "tags": [
       "special-measures",

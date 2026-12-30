@@ -12,11 +12,11 @@
 
 ## Summary
 
-Creates new UK offences of child criminal exploitation (up to 10 years in prison) and controlling another person's home for criminal purposes, known as 'cuckooing' (up to 5 years), plus court orders to prevent child criminal exploitation. The section 45 defence for slavery victims does not apply to the child criminal exploitation offence. As of 26 December 2026 neither offence was in force, so check before relying on them.
+Creates new UK offences of child criminal exploitation (up to 10 years in prison) and controlling another person's home for criminal purposes, known as 'cuckooing' (up to 5 years), plus court orders to prevent child criminal exploitation. The section 45 defence for slavery victims does not apply to the child criminal exploitation offence. As of 29 December 2026 neither offence was in force, but section 237, which removes the section 45 defence for many more terrorism offences, has applied since 29 June 2026.
 
 ## Key Provisions
 
-s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.255 (commencement)
+s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.237 (terrorism offences and section 45; outside Part 4), s.255 (commencement)
 
 ## Tags
 
@@ -47,10 +47,11 @@ summary: >
   Creates new UK offences of child criminal exploitation (up to 10 years in prison) and
   controlling another person's home for criminal purposes, known as 'cuckooing' (up to 5
   years), plus court orders to prevent child criminal exploitation. The section 45 defence
-  for slavery victims does not apply to the child criminal exploitation offence. As of 26
-  December 2026 neither offence was in force, so check before relying on them.
+  for slavery victims does not apply to the child criminal exploitation offence. As of 29
+  December 2026 neither offence was in force, but section 237, which removes the section
+  45 defence for many more terrorism offences, has applied since 29 June 2026.
 
-key_pinpoint: "s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.255 (commencement)"
+key_pinpoint: "s.48 (child criminal exploitation; s.48(6) section 45 defence excluded), s.49 (proof), ss.50-63 (prevention orders, England and Wales), s.65 (controlling another's home), s.68 (hiding items inside the body), s.69 (guidance), s.237 (terrorism offences and section 45; outside Part 4), s.255 (commencement)"
 
 tags:
   - definition-scope

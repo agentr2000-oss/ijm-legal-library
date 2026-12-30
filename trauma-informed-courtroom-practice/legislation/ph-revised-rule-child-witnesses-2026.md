@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: the court's website could not be opened, so this is based on search summaries of the court's press release and of news reports. Replaces the 2000 rule on child witnesses: children can testify by video link from outside the courtroom, recorded interviews can be used even when the child testifies, and shielding the child from the accused becomes the normal practice. Check the date it took effect in the official text.
+Partly verified: the court's website could not be opened, so this is based on search summaries of the court's press release and of news reports. Replaces the 2000 rule on child witnesses: children can testify by video link from outside the courtroom, recorded interviews can be used even when the child testifies, and shielding the child from the accused becomes the normal practice. Section 36 is reported to start it 15 days after newspaper publication, and the press gave 23 November 2026 as the date, so confirm this in the official text.
 
 ## Key Provisions
 
@@ -45,7 +45,9 @@ summary: >
   summaries of the court's press release and of news reports. Replaces the 2000 rule on
   child witnesses: children can testify by video link from outside the courtroom, recorded
   interviews can be used even when the child testifies, and shielding the child from the
-  accused becomes the normal practice. Check the date it took effect in the official text.
+  accused becomes the normal practice. Section 36 is reported to start it 15 days after
+  newspaper publication, and the press gave 23 November 2026 as the date, so confirm this
+  in the official text.
 
 key_pinpoint: "To be checked against the official text; it replaces the Rule on Examination of a Child Witness (A.M. No. 004-07-SC, 2000)"
 

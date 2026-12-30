@@ -12,11 +12,11 @@
 
 ## Summary
 
-Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines trafficking by act, means and purpose, needs no means element for children, makes consent irrelevant, and provides fines, imprisonment and caning, along with shelter and counselling for victims. The saved copy is the 2015 version; check Singapore Statutes Online for later changes.
+Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines trafficking by act, means and purpose, needs no means element for children, makes consent irrelevant, and provides fines, imprisonment and caning, along with shelter and counselling for victims. The saved copy is the 2015 version; since 17 August 2026 caning is no longer mandatory for repeat offenders (Act 21 of 2025), and courts decide whether to order it.
 
 ## Key Provisions
 
-s.2 (exploitation), s.3 (offence and consent), s.4 (penalties), s.19 (assistance to victims)
+s.2 (exploitation), s.3 (offence and consent), s.4 (penalties; s.4(1)(b) changed by s.65 of Act 21 of 2025), s.19 (assistance to victims)
 
 ## Tags
 
@@ -47,10 +47,11 @@ summary: >
   Singapore's dedicated trafficking statute, in force since 1 March 2015. It defines
   trafficking by act, means and purpose, needs no means element for children, makes
   consent irrelevant, and provides fines, imprisonment and caning, along with shelter and
-  counselling for victims. The saved copy is the 2015 version; check Singapore Statutes
-  Online for later changes.
+  counselling for victims. The saved copy is the 2015 version; since 17 August 2026 caning
+  is no longer mandatory for repeat offenders (Act 21 of 2025), and courts decide whether
+  to order it.
 
-key_pinpoint: "s.2 (exploitation), s.3 (offence and consent), s.4 (penalties), s.19 (assistance to victims)"
+key_pinpoint: "s.2 (exploitation), s.3 (offence and consent), s.4 (penalties; s.4(1)(b) changed by s.65 of Act 21 of 2025), s.19 (assistance to victims)"
 
 tags:
   - element-act

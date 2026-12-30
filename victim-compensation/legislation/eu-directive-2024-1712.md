@@ -12,7 +12,7 @@
 
 ## Summary
 
-Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, makes it an offence to use services knowing they come from a trafficking victim, and requires formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026.
+Amends Directive 2011/36/EU by adding the exploitation of surrogacy, forced marriage and illegal adoption to the forms of exploitation, making it an offence to use services knowing they come from a trafficking victim, and requiring formal referral mechanisms. Victims must have access to existing state compensation schemes, and Member States may set up a victims fund. National laws were due by 15 July 2026; in September 2026 the Commission opened proceedings against 20 Member States for missing that date, so check whether the country concerned has acted.
 
 ## Key Provisions
 
@@ -43,11 +43,13 @@ local_file: ""
 docs_url: ""
 
 summary: >
-  Amends Directive 2011/36/EU. It adds the exploitation of surrogacy, forced marriage and
-  illegal adoption to the forms of exploitation, makes it an offence to use services
-  knowing they come from a trafficking victim, and requires formal referral mechanisms.
+  Amends Directive 2011/36/EU by adding the exploitation of surrogacy, forced marriage and
+  illegal adoption to the forms of exploitation, making it an offence to use services
+  knowing they come from a trafficking victim, and requiring formal referral mechanisms.
   Victims must have access to existing state compensation schemes, and Member States may
-  set up a victims fund. National laws were due by 15 July 2026.
+  set up a victims fund. National laws were due by 15 July 2026; in September 2026 the
+  Commission opened proceedings against 20 Member States for missing that date, so check
+  whether the country concerned has acted.
 
 key_pinpoint: "Art. 1(1) (forms of exploitation), Art. 1(6) (non-punishment, Art. 8), Art. 1(9) (identification and referral, Art. 11), Art. 1(14) (compensation and prevention, Arts. 17-18), Art. 1(15) (knowing use of services, Art. 18a)"
 

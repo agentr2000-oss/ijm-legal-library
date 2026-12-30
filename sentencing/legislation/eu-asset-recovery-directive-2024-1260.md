@@ -12,11 +12,11 @@
 
 ## Summary
 
-Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that victims' claims against a person facing confiscation are taken into account in the proceedings.
+Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that victims' claims against a person facing confiscation are taken into account in the proceedings. National laws were due by 23 November 2026.
 
 ## Key Provisions
 
-Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims)
+Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims), Art. 33 (deadline for national laws)
 
 ## Tags
 
@@ -47,9 +47,9 @@ summary: >
   Sets EU minimum rules on tracing, freezing and confiscating criminal assets, and covers
   offences under the Anti-Trafficking Directive 2011/36/EU. Member States must ensure that
   victims' claims against a person facing confiscation are taken into account in the
-  proceedings.
+  proceedings. National laws were due by 23 November 2026.
 
-key_pinpoint: "Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims)"
+key_pinpoint: "Art. 2(1)(c) (trafficking offences in scope), Art. 18 (compensation of victims), Art. 33 (deadline for national laws)"
 
 tags:
   - confiscation-forfeiture

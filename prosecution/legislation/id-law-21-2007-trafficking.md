@@ -12,11 +12,11 @@
 
 ## Summary
 
-Indonesia's main trafficking law, in an English translation approved by the justice ministry. It sets minimum sentences, protects victims who offend under coercion from criminal charges, and entitles victims to restitution. The new Criminal Code (Law 1 of 2023), in force from 2 January 2026, is reported to replace the core offence in Article 2 with its own Article 455, so check the current position.
+Indonesia's main trafficking law, in an English translation approved by the justice ministry. Since 2 January 2026 its core offence (Article 2) has been replaced by Article 455 of the new Criminal Code, which carries up to 15 years in prison or a fine, and Law No. 1 of 2026 has removed the minimum sentences shown in this text. The rest still applies, including the definitions, protection from charges for victims who offend under coercion, and victims' right to restitution.
 
 ## Key Provisions
 
-Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)
+Art. 1 (definitions), Art. 2 (offence, now Criminal Code Art. 455 as amended by Law No. 1 of 2026), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)
 
 ## Tags
 
@@ -45,12 +45,13 @@ local_file: "docs/prosecution/legislation/id-law-21-2007-trafficking.pdf"
 
 summary: >
   Indonesia's main trafficking law, in an English translation approved by the justice
-  ministry. It sets minimum sentences, protects victims who offend under coercion from
-  criminal charges, and entitles victims to restitution. The new Criminal Code (Law 1 of
-  2023), in force from 2 January 2026, is reported to replace the core offence in Article
-  2 with its own Article 455, so check the current position.
+  ministry. Since 2 January 2026 its core offence (Article 2) has been replaced by Article
+  455 of the new Criminal Code, which carries up to 15 years in prison or a fine, and Law
+  No. 1 of 2026 has removed the minimum sentences shown in this text. The rest still
+  applies, including the definitions, protection from charges for victims who offend under
+  coercion, and victims' right to restitution.
 
-key_pinpoint: "Art. 1 (definitions), Art. 2 (offence), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)"
+key_pinpoint: "Art. 1 (definitions), Art. 2 (offence, now Criminal Code Art. 455 as amended by Law No. 1 of 2026), Art. 18 (non-punishment), Art. 48 (restitution; see also Law No. 3 of 2026 on witness and victim protection)"
 
 tags:
   - element-act

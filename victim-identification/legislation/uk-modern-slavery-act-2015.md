@@ -12,11 +12,11 @@
 
 ## Summary
 
-Primary anti-trafficking and modern slavery statute for England and Wales, with some provisions extending across the UK. It consolidates the offences of slavery, servitude, forced or compulsory labour and human trafficking, and gives victims a statutory defence in section 45. Sections 48-52 cover independent child trafficking advocates, statutory guidance on identifying victims, support, the presumption about age, and the duty on public authorities to notify suspected victims.
+Primary anti-trafficking and modern slavery statute for England and Wales, with some provisions extending across the UK. It consolidates the offences of slavery, servitude, forced or compulsory labour and human trafficking, and covers child trafficking advocates, guidance on identifying victims, support, the presumption about age and the duty to notify suspected victims. Section 45 gives victims a defence, but not for the offences listed in Schedule 4; for offences committed since 29 June 2026, that list includes many more terrorism offences.
 
 ## Key Provisions
 
-ss. 1-4 (offences), s. 45 (defence for victims), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)
+ss. 1-4 (offences), s. 45 (defence for victims), Sch. 4 (offences the defence does not cover; widened by s. 237 of the Crime and Policing Act 2026), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)
 
 ## Tags
 
@@ -46,12 +46,13 @@ local_file: "docs/victim-identification/legislation/uk-modern-slavery-act-2015.h
 summary: >
   Primary anti-trafficking and modern slavery statute for England and Wales, with some
   provisions extending across the UK. It consolidates the offences of slavery, servitude,
-  forced or compulsory labour and human trafficking, and gives victims a statutory defence
-  in section 45. Sections 48-52 cover independent child trafficking advocates, statutory
-  guidance on identifying victims, support, the presumption about age, and the duty on
-  public authorities to notify suspected victims.
+  forced or compulsory labour and human trafficking, and covers child trafficking
+  advocates, guidance on identifying victims, support, the presumption about age and the
+  duty to notify suspected victims. Section 45 gives victims a defence, but not for the
+  offences listed in Schedule 4; for offences committed since 29 June 2026, that list
+  includes many more terrorism offences.
 
-key_pinpoint: "ss. 1-4 (offences), s. 45 (defence for victims), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)"
+key_pinpoint: "ss. 1-4 (offences), s. 45 (defence for victims), Sch. 4 (offences the defence does not cover; widened by s. 237 of the Crime and Policing Act 2026), s. 46 (special measures), s. 48 (child trafficking advocates), s. 49 (identification guidance), s. 50A (support), s. 51 (presumption about age), s. 52 (duty to notify), s. 54 (supply chain statements)"
 
 tags:
   - definition-scope

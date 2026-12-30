@@ -12,11 +12,11 @@
 
 ## Summary
 
-The Lao PDR's dedicated trafficking law, in English translation. It defines trafficking broadly, including debt bondage and concealed marriage or adoption, and sets penalties from five years up to life imprisonment or death in the gravest cases. Victims are exempt from liability for prostitution and illegal immigration, and can claim civil compensation during criminal proceedings.
+The Lao PDR's dedicated trafficking law, in English translation, now used mainly for prevention and victim protection. UNODC's 2026 legislative review says its trafficking offence was repealed in 2017 and is now Article 215 of the Penal Law, with 5 to 12 years in prison, 15 to 20 years where the victim is a child, and life in the gravest cases. Under this law victims are exempt from liability for prostitution and illegal immigration, and can claim civil compensation during criminal proceedings.
 
 ## Key Provisions
 
-Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties)
+Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties, replaced by Penal Law Art. 215)
 
 ## Tags
 
@@ -44,13 +44,14 @@ access: public
 local_file: "docs/prosecution/legislation/la-anti-trafficking-law-2015.pdf"
 
 summary: >
-  The Lao PDR's dedicated trafficking law, in English translation. It defines trafficking
-  broadly, including debt bondage and concealed marriage or adoption, and sets penalties
-  from five years up to life imprisonment or death in the gravest cases. Victims are
-  exempt from liability for prostitution and illegal immigration, and can claim civil
-  compensation during criminal proceedings.
+  The Lao PDR's dedicated trafficking law, in English translation, now used mainly for
+  prevention and victim protection. UNODC's 2026 legislative review says its trafficking
+  offence was repealed in 2017 and is now Article 215 of the Penal Law, with 5 to 12 years
+  in prison, 15 to 20 years where the victim is a child, and life in the gravest cases.
+  Under this law victims are exempt from liability for prostitution and illegal
+  immigration, and can claim civil compensation during criminal proceedings.
 
-key_pinpoint: "Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties)"
+key_pinpoint: "Art. 2 (definition), Art. 36 (civil compensation), Arts 37-39 (victim identification and rights), Art. 89 (penalties, replaced by Penal Law Art. 215)"
 
 tags:
   - definition-scope

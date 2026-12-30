@@ -12,11 +12,11 @@
 
 ## Summary
 
-Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not.
+Lets a court order a convicted offender to compensate the victim for harm caused by slavery or trafficking, where a confiscation order has also been made. Whenever the court has this power it must consider making an order, even if nobody asks, and must give reasons if it does not. Since 29 June 2026, where both orders are made in the same case, the court must direct that any unpaid reparation is paid out of the money recovered under the confiscation order.
 
 ## Key Provisions
 
-s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision)
+s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision, amended 29 June 2026); Crime and Policing Act 2026, Sch. 21 para. 12 (payment to victims first)
 
 ## Tags
 
@@ -44,9 +44,11 @@ summary: >
   Lets a court order a convicted offender to compensate the victim for harm caused by
   slavery or trafficking, where a confiscation order has also been made. Whenever the
   court has this power it must consider making an order, even if nobody asks, and must
-  give reasons if it does not.
+  give reasons if it does not. Since 29 June 2026, where both orders are made in the same
+  case, the court must direct that any unpaid reparation is paid out of the money
+  recovered under the confiscation order.
 
-key_pinpoint: "s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision)"
+key_pinpoint: "s. 8 (power), s. 8(7) (duty to consider and give reasons), s. 9 (effect of the order and amount), s. 10 (supplementary provision, amended 29 June 2026); Crime and Policing Act 2026, Sch. 21 para. 12 (payment to victims first)"
 
 tags:
   - reparation-order

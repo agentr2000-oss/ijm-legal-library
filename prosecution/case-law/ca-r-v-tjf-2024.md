@@ -16,7 +16,7 @@ Partly verified: based on search summaries of the court's own case brief and of 
 
 ## Key Provisions
 
-Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation); paragraph numbers to be added from the full judgment
+Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation; amended since, on 18 July 2026); paragraph numbers to be added from the full judgment
 
 ## Tags
 
@@ -47,7 +47,7 @@ summary: >
   trial. The trial judge had wrongly treated evidence of repeated violence as mere past
   bad behaviour, when it could itself show how the person was exploited.
 
-key_pinpoint: "Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation); paragraph numbers to be added from the full judgment"
+key_pinpoint: "Criminal Code ss. 279.01 (trafficking) and 279.04 (exploitation; amended since, on 18 July 2026); paragraph numbers to be added from the full judgment"
 
 tags:
   - element-means
