@@ -2,38 +2,38 @@
 
 *Auto-generated on 2026-12-31 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 447**
+**Total entries: 472**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 74 |
+| UK | 81 |
 | US | 59 |
-| EU | 35 |
+| EU | 36 |
+| ECHR | 28 |
 | UNODC | 28 |
-| ECHR | 27 |
-| ASEAN | 24 |
+| ASEAN | 26 |
 | AU | 22 |
 | UN | 22 |
 | IN | 19 |
-| Global | 16 |
+| Global | 19 |
 | PH | 14 |
 | ILO | 13 |
+| OSCE | 11 |
 | CA | 11 |
-| OSCE | 9 |
 | ID | 7 |
 | ICC | 5 |
+| TH | 5 |
 | NL | 4 |
+| SG | 4 |
 | VN | 4 |
 | MM | 4 |
-| TH | 4 |
 | BR | 3 |
 | HK | 3 |
+| MY | 3 |
 | KE | 3 |
 | KH | 3 |
 | LA | 3 |
 | ZA | 3 |
-| MY | 2 |
-| SG | 2 |
 | NZ | 2 |
 | MR | 1 |
 | DE | 1 |
@@ -43,17 +43,22 @@
 | VE | 1 |
 | BD | 1 |
 | BN | 1 |
+| BO | 1 |
 | CO | 1 |
 | DO | 1 |
+| ET | 1 |
 | FR | 1 |
 | GH | 1 |
 | GT | 1 |
 | LK | 1 |
+| MW | 1 |
 | NG | 1 |
 | NP | 1 |
 | PK | 1 |
 | TL | 1 |
+| TW | 1 |
 | UG | 1 |
+| ZM | 1 |
 | EC | 1 |
 | IE | 1 |
 | VU | 1 |
@@ -445,6 +450,18 @@
   - Tags: `definition-scope`, `competent-authority-nrm`, `element-purpose`
   - Entry: [`victim-identification/case-law/uk-aam-v-sshd-2026.md`](victim-identification/case-law/uk-aam-v-sshd-2026.md)
 
+- 🔓 **[R (BHS) v Secretary of State for the Home Department [2026] EWHC 3303 (Admin) (High Court, 11 December 2026)](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/3303)** (judgment-opinion, 2026-12-11)
+  - *A recognised victim who had lost his home was refused a return to accommodation for victims of modern slavery. The High Court held the 2026 refusal unlawful, because the Home Office did not make the judgement its own statutory guidance requires and left out the fact that he had no other accommodation. His arguments on the risk of being trafficked again and on Article 4 of the European Convention on Human Rights failed.
+*
+  - Tags: `assistance-entitlements`, `competent-authority-nrm`
+  - Entry: [`victim-identification/case-law/uk-r-bhs-v-sshd-2026.md`](victim-identification/case-law/uk-r-bhs-v-sshd-2026.md)
+
+- 🔓 **[R (ABW) v Secretary of State for the Home Department [2026] EWCA Civ 1644 (Court of Appeal, England and Wales, 16 December 2026)](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1644)** (judgment-opinion, 2026-12-16)
+  - *About people who may be trafficking victims but are disqualified from support on public order grounds. The court held that, after disqualification, neither the Council of Europe trafficking convention nor UK law obliges the Home Office to go on to a final decision on whether the person is a victim, but it has a discretion to do so. The government's appeal was still dismissed, because its fixed practice of always stopping the process at that point was unlawful.
+*
+  - Tags: `competent-authority-nrm`, `reflection-period-temporary-stay`, `assistance-entitlements`
+  - Entry: [`victim-identification/case-law/uk-r-abw-v-sshd-2026.md`](victim-identification/case-law/uk-r-abw-v-sshd-2026.md)
+
 **US**
 
 - 🔓 **[United States v. Sabhnani, 599 F.3d 215 (2d Cir. 2010)](https://static.case.law/f3d/599/html/0215-01.html)** (judgment-opinion, 2010-03-25)
@@ -814,6 +831,12 @@
   - Entry: [`victim-identification/policy-commentary/echr-guide-article-4-slavery.md`](victim-identification/policy-commentary/echr-guide-article-4-slavery.md)
   - Source file: [`docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf`](docs/victim-identification/policy-commentary/echr-guide-article-4-slavery.pdf)
 
+- 🔓 **[GRETA 15th General Report on its Activities, covering 1 January to 31 December 2025 (Council of Europe, 2026)](https://edoc.coe.int/en/trafficking-in-human-beings/12608-15th-general-report-greta-group-of-experts-on-action-against-trafficking-in-human-beings.html)** (report, 2026-04)
+  - *Yearly report of the body that monitors the Council of Europe trafficking convention. Its special chapter looks at people trafficked to commit crimes, and at why they are often treated as offenders instead of victims. It reports that 22 of the 47 countries evaluated had a specific rule on not punishing victims, and recommends such rules together with guidance and training for police, prosecutors and judges.
+*
+  - Tags: `non-punishment-link`, `country-assessment`, `competent-authority-nrm`, `child-victim-identification`
+  - Entry: [`victim-identification/policy-commentary/echr-greta-15th-general-report-2026.md`](victim-identification/policy-commentary/echr-greta-15th-general-report-2026.md)
+
 **EU**
 
 - 🔓 **[FRA Guardianship for Children Deprived of Parental Care: A Handbook to Reinforce Guardianship Systems to Cater for the Specific Needs of Child Victims of Trafficking](https://fra.europa.eu/en/publication/2014/guardianship-children-deprived-parental-care)** (toolkit-manual, 2014-06-26)
@@ -856,7 +879,7 @@
 **OSCE**
 
 - 🔓 **[OSCE: 2021 Survey Report of Efforts to Implement OSCE Commitments and Recommended Actions to Combat Trafficking in Human Beings](https://www.osce.org/files/f/documents/6/1/522934_1.pdf)** (report, 2022-07)
-  - *Survey of how far OSCE states are meeting their trafficking commitments, with replies from 49 of the 57 states and 84 non-governmental organisations in 2020 and 2021. It finds steady progress since the previous survey in 2015-2016, held back by a lack of resources. New sections cover vulnerability, demand and technology.
+  - *Survey of how far OSCE states are meeting their trafficking commitments, with replies from 49 of the 57 states and 84 non-governmental organisations in 2020 and 2021. It finds steady progress since the previous survey in 2015-2016, held back by a lack of resources. A newer edition, the Survey Report 2026, is also in this library.
 *
   - Tags: `competent-authority-nrm`, `referral-pathway`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/osce-survey-nrm-participating-states.md`](victim-identification/policy-commentary/osce-survey-nrm-participating-states.md)
@@ -867,6 +890,13 @@
 *
   - Tags: `competent-authority-nrm`, `indicators-screening`, `assistance-entitlements`, `referral-pathway`
   - Entry: [`victim-identification/policy-commentary/osce-social-path-victim-id-2023.md`](victim-identification/policy-commentary/osce-social-path-victim-id-2023.md)
+
+- 🔓 **[OSCE: Survey Report 2026 - Tracking Implementation of the OSCE Commitments and Recommended Actions to Combat Trafficking in Human Beings](https://cthb.osce.org/sites/default/files/documents/publications/2026/03/SurveyReport_2026_Screen_260318.good_.pdf)** (report, 2026-03)
+  - *Survey of how far OSCE states are meeting their trafficking commitments, with replies from 55 states and 56 non-governmental organisations. Labour exploitation was the most common form reported (32 per cent), followed by sexual exploitation (21 per cent) and forced criminality (17 per cent). Investigations rose sharply between 2018 and 2024, but support still falls short in places, especially for foreign boys.
+*
+  - Tags: `country-assessment`, `competent-authority-nrm`, `referral-pathway`, `assistance-entitlements`
+  - Entry: [`victim-identification/policy-commentary/osce-survey-report-2026.md`](victim-identification/policy-commentary/osce-survey-report-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/osce-survey-report-2026.pdf`](docs/victim-identification/policy-commentary/osce-survey-report-2026.pdf)
 
 **UK**
 
@@ -1005,6 +1035,15 @@
   - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
 
 ### Journal Articles
+
+**ASEAN**
+
+- 🔓 **[Franceschini, Wyndham, Le, Li, Torres Lliró, Mukhopadhyay and Bo, 'Imperfect Victims: Comparing Chinese and Vietnamese Survivors of Forced Criminality in Southeast Asia's Online Scam Industry' (2026) 21 Asian Journal of Criminology 28](https://doi.org/10.1007/s11417-026-09495-3)** (journal-article, 2026-05-22)
+  - *Compares Chinese and Vietnamese survivors of online scam compounds, using surveys, interviews, media coverage and 21 Vietnamese trafficking cases involving 130 victims, tried between 2022 and 2024. It argues that many are not recognised as victims because they are often young men who thought they were taking legitimate or questionable work, and so do not fit the usual picture. It calls for laws that clearly cover forced criminality, consistent use of the non-punishment principle, and support that men can use.
+*
+  - Tags: `indicators-screening`, `non-punishment-link`, `definition-scope`, `assistance-entitlements`
+  - Entry: [`victim-identification/journal-articles/asean-franceschini-imperfect-victims-2026.md`](victim-identification/journal-articles/asean-franceschini-imperfect-victims-2026.md)
+  - Source file: [`docs/victim-identification/journal-articles/asean-franceschini-imperfect-victims-2026.pdf`](docs/victim-identification/journal-articles/asean-franceschini-imperfect-victims-2026.pdf)
 
 **EU**
 
@@ -1225,6 +1264,15 @@
   - Entry: [`prosecution/legislation/bn-anti-trafficking-order-2019.md`](prosecution/legislation/bn-anti-trafficking-order-2019.md)
   - Source file: [`docs/prosecution/legislation/bn-anti-trafficking-order-2019.pdf`](docs/prosecution/legislation/bn-anti-trafficking-order-2019.pdf)
 
+**BO**
+
+- 🔓 **[Bolivia: Law No. 263 of 2012, Comprehensive Law against Trafficking and Smuggling of Persons (Ley Integral contra la Trata y Tráfico de Personas)](https://sherloc.unodc.org/cld/uploads/res/document/ley-integral-contra-la-trata-y-trafico-de-personas_html/Ley_integral_contra_la_trata_y_trafico_de_personas_263.pdf)** (act-statute, 2012-07-31)
+  - *Bolivia's main anti-trafficking law, in Spanish. It rewrites Article 281 bis of the Criminal Code to punish trafficking with 10 to 15 years in prison even if the victim consented, and covers purposes such as forced labour, sexual exploitation, forced begging and servile marriage. Victims may not be investigated or charged for offences that are a direct result of being trafficked, and there is no time limit for bringing trafficking cases.
+*
+  - Tags: `element-means`, `element-purpose`, `consent-irrelevance`, `non-punishment-link`, `sentencing-penalty`
+  - Entry: [`prosecution/legislation/bo-ley-263-trafficking-2012.md`](prosecution/legislation/bo-ley-263-trafficking-2012.md)
+  - Source file: [`docs/prosecution/legislation/bo-ley-263-trafficking-2012.pdf`](docs/prosecution/legislation/bo-ley-263-trafficking-2012.pdf)
+
 **BR**
 
 - 🔓 **[Brazil: Lei 13.344/2016 (Lei de Enfrentamento ao Tráfico de Pessoas)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13344.htm)** (act-statute, 2016-10-06)
@@ -1263,6 +1311,15 @@
   - Tags: `element-means`, `assistance-entitlements`, `non-punishment-link`, `sentencing-penalty`
   - Entry: [`prosecution/legislation/do-ley-137-03-trafficking.md`](prosecution/legislation/do-ley-137-03-trafficking.md)
   - Source file: [`docs/prosecution/legislation/do-ley-137-03-trafficking.pdf`](docs/prosecution/legislation/do-ley-137-03-trafficking.pdf)
+
+**ET**
+
+- 🔓 **[Ethiopia: Proclamation No. 1178/2020 on the Prevention and Suppression of Trafficking in Persons and Smuggling of Persons](https://sherloc.unodc.org/cld/uploads/res/document/proclamation_no_11782020_prevention_and_suppression_of_trafficking_in_persons_and_smuggling_of_persons_proclamation_html/Proc.1178_Preven_supp._of_Traffic._in_person_Smuggling.pdf)** (act-statute, 2020-04-01)
+  - *Ethiopia's law on trafficking and migrant smuggling, in Amharic and English, which replaced the 2015 proclamation. Exploitation is punished with 7 to 15 years' rigorous imprisonment, rising in aggravated cases and up to life or death where the victim dies, and consent is no excuse where unlawful means were used. Courts can order offenders to compensate victims, a fund pays for rehabilitation, and victims may not be held in police stations or prisons.
+*
+  - Tags: `element-act`, `element-means`, `consent-irrelevance`, `compensation-fund`, `assistance-entitlements`
+  - Entry: [`prosecution/legislation/et-proclamation-1178-2020-trafficking.md`](prosecution/legislation/et-proclamation-1178-2020-trafficking.md)
+  - Source file: [`docs/prosecution/legislation/et-proclamation-1178-2020-trafficking.pdf`](docs/prosecution/legislation/et-proclamation-1178-2020-trafficking.pdf)
 
 **FR**
 
@@ -1381,6 +1438,15 @@
 *
   - Tags: `element-purpose`, `sentencing-penalty`, `non-punishment-link`
   - Entry: [`prosecution/legislation/mm-anti-online-scam-law-2026.md`](prosecution/legislation/mm-anti-online-scam-law-2026.md)
+
+**MW**
+
+- 🔓 **[Malawi: Trafficking in Persons Act (No. 3 of 2015)](https://www.warnathgroup.com/wp-content/uploads/2015/03/Malawi-2015-TIP-Act.pdf)** (act-statute, 2015-04-17)
+  - *Malawi's main anti-trafficking law. It provides for prison terms, without the option of a fine, of 14 years for trafficking adults, 21 years for trafficking children and life for aggravated forms, and a victim's consent is irrelevant where any of the listed means were used. A person certified as trafficked may not be prosecuted for matters directly resulting from it, and may sue for compensation whatever their immigration status.
+*
+  - Tags: `element-means`, `consent-irrelevance`, `non-punishment-link`, `civil-remedy`, `witness-protection`
+  - Entry: [`prosecution/legislation/mw-trafficking-in-persons-act-2015.md`](prosecution/legislation/mw-trafficking-in-persons-act-2015.md)
+  - Source file: [`docs/prosecution/legislation/mw-trafficking-in-persons-act-2015.pdf`](docs/prosecution/legislation/mw-trafficking-in-persons-act-2015.pdf)
 
 **MY**
 
@@ -1505,6 +1571,15 @@
   - Entry: [`prosecution/legislation/tl-law-3-2017-trafficking.md`](prosecution/legislation/tl-law-3-2017-trafficking.md)
   - Source file: [`docs/prosecution/legislation/tl-law-3-2017-trafficking.pdf`](docs/prosecution/legislation/tl-law-3-2017-trafficking.pdf)
 
+**TW**
+
+- 🔓 **[Taiwan: Human Trafficking Prevention Act (as amended on 14 June 2023)](https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0080177)** (act-statute, 2023-06-14)
+  - *Taiwan's main anti-trafficking law, in the official English translation. It covers sexual exploitation, forced or badly underpaid labour, organ removal and making someone commit crimes, and no unlawful means need be shown where the victim is under 18. Victims may have penalties reduced or waived for offences resulting from being trafficked, may be questioned by video link, and in limited cases their earlier statements can be used at trial.
+*
+  - Tags: `element-means`, `element-purpose`, `non-punishment-link`, `special-measures`, `assistance-entitlements`
+  - Entry: [`prosecution/legislation/tw-human-trafficking-prevention-act-2023.md`](prosecution/legislation/tw-human-trafficking-prevention-act-2023.md)
+  - Source file: [`docs/prosecution/legislation/tw-human-trafficking-prevention-act-2023.html`](docs/prosecution/legislation/tw-human-trafficking-prevention-act-2023.html)
+
 **UG**
 
 - 🔓 **[Uganda: Prevention of Trafficking in Persons Act 2009](https://www.mia.go.ug/sites/default/files/resources/Prevention%20Trafficking%20Persons%20Act%2C%202009.pdf)** (act-statute, 2009)
@@ -1555,6 +1630,15 @@
   - Tags: `element-act`, `element-means`, `element-purpose`, `non-punishment-link`, `assistance-entitlements`
   - Entry: [`prosecution/legislation/za-pacotip-2013.md`](prosecution/legislation/za-pacotip-2013.md)
   - Source file: [`docs/prosecution/legislation/za-pacotip-2013.pdf`](docs/prosecution/legislation/za-pacotip-2013.pdf)
+
+**ZM**
+
+- 🔓 **[Zambia: Anti-Human Trafficking Act (No. 11 of 2008), as amended in 2022](https://zambialii.org/akn/zm/act/2008/11/eng@2022-11-16)** (act-statute, 2008)
+  - *Partly verified: read in the original 2008 text (the saved copy), because the version with the changes made by Act No. 16 of 2022 could not be opened. The 2008 text punishes trafficking with 20 to 30 years in prison, and with 25 years to life where it is for sexual exploitation. A victim can be prosecuted for an offence resulting directly from being trafficked only with the written authority of the Director of Public Prosecutions, and courts can order offenders to pay victims compensation.
+*
+  - Tags: `element-act`, `sentencing-penalty`, `non-punishment-link`, `reparation-order`, `reflection-period-temporary-stay`
+  - Entry: [`prosecution/legislation/zm-anti-human-trafficking-act-2008.md`](prosecution/legislation/zm-anti-human-trafficking-act-2008.md)
+  - Source file: [`docs/prosecution/legislation/zm-anti-human-trafficking-act-2008.pdf`](docs/prosecution/legislation/zm-anti-human-trafficking-act-2008.pdf)
 
 ### Case Law
 
@@ -1833,11 +1917,23 @@
   - Tags: `abuse-of-process`, `non-punishment-link`, `statutory-defence-s45`, `indicators-screening`
   - Entry: [`prosecution/case-law/uk-r-v-afu-2023.md`](prosecution/case-law/uk-r-v-afu-2023.md)
 
+- 🔓 **[Baniulyte v R [2025] EWCA Crim 1205 (Court of Appeal, England and Wales, 26 September 2025)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1205)** (judgment-opinion, 2025-09-26)
+  - *Drug convictions quashed because the defendant's lawyer never advised on the section 45 defence for trafficking victims, which would quite probably have succeeded. The court said that duress and the section 45 defence are not the same, and that the second may succeed where the first fails. It refused to grant anonymity, because there was no strong evidence that an exception to open justice was necessary.
+*
+  - Tags: `statutory-defence-s45`, `defences`, `abuse-of-process`, `non-punishment-link`
+  - Entry: [`prosecution/case-law/uk-baniulyte-v-r-2025.md`](prosecution/case-law/uk-baniulyte-v-r-2025.md)
+
 - 🔓 **[R v Webb and Somerset-How [2025] EWCA Crim 1491 (Court of Appeal of England and Wales, 19 November 2025)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1491)** (judgment-opinion, 2025-11-19)
   - *Explains what 'slavery' means in section 1 of the Modern Slavery Act 2015: controlling another person's life so completely that they lose any real personal freedom, without any need for legal ownership. The Court offers model questions for juries. It quashed the slavery conviction of two people who ill-treated a disabled man, because the jury had been misdirected, but their nine-year sentences for ill-treatment stood.
 *
   - Tags: `definition-scope`, `element-purpose`, `judicial-directions`
   - Entry: [`prosecution/case-law/uk-r-v-webb-somerset-how-2025.md`](prosecution/case-law/uk-r-v-webb-somerset-how-2025.md)
+
+- 🔓 **[R v Kwiatkowska [2026] EWCA Crim 45 (Court of Appeal, England and Wales, 4 February 2026)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/45)** (judgment-opinion, 2026-02-04)
+  - *Appeals by a woman who said she had been trafficked and made to steal since early childhood. The court quashed her 2011 and 2015 convictions, accepting that the first prosecution was an abuse of process and that the second would probably not have gone ahead had her status as a victim been considered. It upheld those from 2017, 2019 and 2020: prosecuting her was not an abuse of process, and the section 45 defence was one she had declined or would not have used.
+*
+  - Tags: `statutory-defence-s45`, `abuse-of-process`, `non-punishment-link`
+  - Entry: [`prosecution/case-law/uk-r-v-kwiatkowska-2026.md`](prosecution/case-law/uk-r-v-kwiatkowska-2026.md)
 
 - 🔓 **[R v Nguyen [2026] EWCA Crim 388 (Court of Appeal, England and Wales, 27 March 2026)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/388)** (judgment-opinion, 2026-03-27)
   - *Refused late appeals by a Vietnamese man who had pleaded guilty to growing cannabis and to missing a court date. Being officially recognised as a trafficking victim deserves respect but does not settle whether the section 45 defence applies, especially where the decision rested on his own account and he pleaded guilty after proper advice. The court also said the defence can cover failing to do something, not only acts; compare R v AFU (2023), where the appeal succeeded.
@@ -1965,6 +2061,20 @@
   - Tags: `definition-scope`, `element-purpose`, `labour-exploitation-indicators`, `evidence-corroboration`, `supply-chain-due-diligence`
   - Entry: [`prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md`](prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md)
   - Source file: [`docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf`](docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf)
+
+**UK**
+
+- 🔓 **[Policy for Prosecuting Cases of Modern Slavery and Human Trafficking (Northern Ireland, updated May 2022)](https://www.ppsni.gov.uk/publications/policy-prosecuting-cases-modern-slavery-and-human-trafficking)** (guideline-sop, 2022-05-26)
+  - *Sets out how prosecutors in Northern Ireland decide and run modern slavery cases, support victims and witnesses, and approach sentencing. Where a suspect may be a trafficking victim, it uses a four-stage test: signs of trafficking, duress, the statutory defence, and whether prosecution is in the public interest. Prosecutors must ask the police to investigate the trafficking and refer the person for identification, even if a guilty plea is expected.
+*
+  - Tags: `non-punishment-link`, `defences`, `competent-authority-nrm`, `special-measures`, `sentencing-penalty`
+  - Entry: [`prosecution/operational-guidance/uk-ni-pps-policy-modern-slavery-2022.md`](prosecution/operational-guidance/uk-ni-pps-policy-modern-slavery-2022.md)
+
+- 🔓 **[Lord Advocate's Instructions for Non-Prosecution of Victims of Human Trafficking (Scotland, updated 15 January 2024)](https://www.copfs.gov.uk/publications/lord-advocate-s-instructions-non-prosecution-of-victims-of-human-trafficking/html)** (guideline-sop, 2024-01-15)
+  - *Instructions that Scottish prosecutors must follow, issued under section 8 of the Human Trafficking and Exploitation (Scotland) Act 2015. There is a strong presumption against prosecuting a child whose offending happened in the course of, or because of, being trafficked or exploited, and an adult who was compelled to offend as a direct result of it. Prosecutors must look for signs of exploitation themselves, have the police refer suspected victims for identification, and generally wait for the final decision before prosecuting.
+*
+  - Tags: `non-punishment-link`, `statutory-defence-s45`, `competent-authority-nrm`, `indicators-screening`
+  - Entry: [`prosecution/operational-guidance/uk-scotland-lord-advocate-non-prosecution-2024.md`](prosecution/operational-guidance/uk-scotland-lord-advocate-non-prosecution-2024.md)
 
 **UNODC**
 
@@ -2174,6 +2284,21 @@
   - Tags: `assistance-entitlements`, `definition-scope`, `trauma-informed-approach`
   - Entry: [`prosecution/journal-articles/global-demeke-human-rights-based-approach-2024.md`](prosecution/journal-articles/global-demeke-human-rights-based-approach-2024.md)
 
+- 🔓 **[Le and Trinh, 'Trafficked into Online Fraud: Identifying Forced-Criminality Victims in Scam-Centre Operations and the Policy Risks of Criminalization' (2026) 12(1) Cogent Social Sciences 2776977](https://doi.org/10.1080/23311886.2026.2776977)** (journal-article, 2026-12-29)
+  - *Partly verified: based on extracts shown in search results, because the journal's website could not be opened. It proposes an early screening method that places people in scam centres on a scale between victim and offender, and a test of whether the crime was caused by the trafficking. It draws on public testimony and published studies, so it explains how the problem works, not how common it is.
+*
+  - Tags: `non-punishment-link`, `indicators-screening`, `defences`
+  - Entry: [`prosecution/journal-articles/global-le-trinh-forced-criminality-scam-2026.md`](prosecution/journal-articles/global-le-trinh-forced-criminality-scam-2026.md)
+
+**MY**
+
+- 🔓 **[Mohammed Na'aim, Nordin and Rajamanickam, 'The Use of Depositions in Court for Human Trafficking Offences in Malaysia' (2026) 11(1) Journal of Nusantara Studies 232](https://doi.org/10.24200/jonus.vol11iss1pp232-245)** (journal-article, 2026)
+  - *Explains section 61A of Malaysia's anti-trafficking Act, which lets courts use the recorded statements of trafficked people who cannot be found for the trial. It discusses the Federal Court's decision in Ketheeswaran Kanagaratnam, which upheld the section even though the defence cannot cross-examine the witness. The authors recommend amending the section to make clear that such statements are not conclusive and can be challenged.
+*
+  - Tags: `evidence-corroboration`, `special-measures`, `judicial-directions`
+  - Entry: [`prosecution/journal-articles/my-naaim-depositions-trafficking-2026.md`](prosecution/journal-articles/my-naaim-depositions-trafficking-2026.md)
+  - Source file: [`docs/prosecution/journal-articles/my-naaim-depositions-trafficking-2026.pdf`](docs/prosecution/journal-articles/my-naaim-depositions-trafficking-2026.pdf)
+
 **UK**
 
 - 🔓 **[Columb, Beyond recognition: Human trafficking for organ removal and the Modern Slavery Act (Probation Journal, 2026)](https://doi.org/10.1177/02645505261460210)** (journal-article, 2026-08-09)
@@ -2234,6 +2359,12 @@
 *
   - Tags: `definition-scope`, `element-means`, `element-purpose`
   - Entry: [`prosecution/global-regional/global-bellagio-harvard-guidelines-slavery-2012.md`](prosecution/global-regional/global-bellagio-harvard-guidelines-slavery-2012.md)
+
+- 🔓 **[Allain and Schwarz, Anti-Slavery Model Legislation (25 September 2026)](https://www.nottingham.ac.uk/research/beacons-of-excellence/rights-lab/resources/reports-and-briefings/2026/september/anti-slavery-model-legislation.pdf)** (model-law-template, 2026-09-25)
+  - *Model provisions that countries can use to make slavery, the slave trade, servitude, forced labour and practices similar to slavery separate crimes, each with a commentary on its history in treaties and case law. It is meant to fill gaps left by national trafficking laws, which often do not ban these practices on their own. It is an academic proposal, not a binding text or a United Nations instrument.
+*
+  - Tags: `definition-scope`, `element-purpose`
+  - Entry: [`prosecution/global-regional/global-anti-slavery-model-legislation-2026.md`](prosecution/global-regional/global-anti-slavery-model-legislation-2026.md)
 
 **UNODC**
 
@@ -2332,6 +2463,12 @@
   - Tags: `victim-engagement-interview`, `interviewing-trauma-informed`, `evidence-corroboration`
   - Entry: [`investigations/operational-guidance/global-mendez-principles-2021.md`](investigations/operational-guidance/global-mendez-principles-2021.md)
 
+- 🔓 **[Corroborative Evidence for Trafficking in Persons Investigations: Practice Guide](https://www.warnathgroup.com/wp-content/uploads/2024/03/WG-Corroborative-Evidence-Practice-Guide-.pdf)** (toolkit-manual, 2024)
+  - *Practical guide for investigators and prosecutors in any country on finding evidence that supports a victim's account, so that a case does not rest on the victim alone. It explains what corroborative evidence is, sets out what to collect at each phase of an investigation, and works through example scenarios.
+*
+  - Tags: `evidence-corroboration`, `crime-scene-evidence`, `victimless-prosecution`, `victim-engagement-interview`
+  - Entry: [`investigations/operational-guidance/global-warnath-corroborative-evidence-2024.md`](investigations/operational-guidance/global-warnath-corroborative-evidence-2024.md)
+
 - 🔓 **[Bali Process: Guide on Following the Money in Trafficking in Persons Cases (2026)](https://s3.ap-southeast-2.amazonaws.com/assets.rso.baliprocess.net/app/uploads/2026/07/02160545/Guide-on-Following-the-Money-in-Trafficking-in-Persons-Cases_Final_Edit-1.pdf)** (guideline-sop, 2026)
   - *Guide for police, prosecutors and other officials on tracing the money in trafficking cases, updating an earlier Bali Process guide. It explains how trafficking profits are hidden, lists warning signs for cash, bank accounts, money transfers and virtual assets, and sets out how to trace, freeze and confiscate them. It is practical advice and not legally binding.
 *
@@ -2361,6 +2498,14 @@
   - Tags: `financial-investigation`, `digital-forensics`, `multi-agency-cooperation`, `confiscation-forfeiture`, `indicators-screening`
   - Entry: [`investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.md`](investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.md)
   - Source file: [`docs/investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf`](docs/investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf)
+
+**TH**
+
+- 🔓 **[IOM Thailand: Training Manual on the Investigation of Trafficking in Persons and Cyber Related Crimes for Frontline Officers](https://thailand.iom.int/sites/g/files/tmzbdl1371/files/documents/2026-10/en_training-manual_traffick-cyber.pdf)** (toolkit-manual, 2026)
+  - *Partly verified: based on extracts and IOM's own description shown in search results, because IOM Thailand's website could not be opened. Training manual for frontline officers on cases where trafficking and cybercrime overlap, covering online recruitment, tracing money and digital investigation. One module deals with digital evidence, including how to preserve it so that Thai courts will accept it.
+*
+  - Tags: `digital-forensics`, `financial-investigation`, `indicators-screening`
+  - Entry: [`investigations/operational-guidance/th-iom-training-manual-trafficking-cyber-2026.md`](investigations/operational-guidance/th-iom-training-manual-trafficking-cyber-2026.md)
 
 **UK**
 
@@ -2435,6 +2580,15 @@
 *
   - Tags: `threat-assessment`, `proactive-intelligence`, `element-act`, `element-means`
   - Entry: [`investigations/policy-commentary/mm-info-res-scam-compounds-2026.md`](investigations/policy-commentary/mm-info-res-scam-compounds-2026.md)
+
+**OSCE**
+
+- 🔓 **[OSCE: Trafficking into Cyber Scam Operations - Implications for the OSCE Region, Exploratory Assessment (April 2026)](https://cthb.osce.org/sites/default/files/documents/publications/2026/04/Cyber%20Scam_Screen_260429.pdf)** (report, 2026-04)
+  - *Looks at how people across the OSCE region are recruited into scam centres, using 82 recruitment adverts, 750 Telegram messages and survivors' accounts. It says at least 22 OSCE states had been affected by April 2026, and that adverts copy genuine job offers, so officials should look for several warning signs together. It provides a list of indicators and recommends treating forced criminality as trafficking and writing non-punishment into law.
+*
+  - Tags: `indicators-screening`, `threat-assessment`, `proactive-intelligence`, `non-punishment-link`
+  - Entry: [`investigations/policy-commentary/osce-trafficking-cyber-scam-operations-2026.md`](investigations/policy-commentary/osce-trafficking-cyber-scam-operations-2026.md)
+  - Source file: [`docs/investigations/policy-commentary/osce-trafficking-cyber-scam-operations-2026.pdf`](docs/investigations/policy-commentary/osce-trafficking-cyber-scam-operations-2026.pdf)
 
 **UK**
 
@@ -3018,12 +3172,27 @@
 
 **ASEAN**
 
+- 🔓 **[IJM: Cross Border Responses of Justice Systems to Forced Labor and Labor Trafficking in Thailand, Cambodia and Myanmar (December 2022)](https://ijmstoragelive.blob.core.windows.net/ijmna/documents/IJM-Crossborder-PJS-Study-Thailand-Cambodia-Myanmar.pdf)** (report, 2022-12)
+  - *Study of how well the justice systems of Thailand, Cambodia and Myanmar work together on forced labour and labour trafficking. It finds that cooperation happens mainly between senior officials, that formal legal assistance is too slow for live investigations, and that migrant workers can rarely use the Thai justice system in practice. It recommends a joint Thai-Cambodian investigation taskforce, shared data rules and more support for victims going through court.
+*
+  - Tags: `mutual-legal-assistance`, `multi-agency-cooperation`, `joint-investigation-team`, `cross-border-referral-return`
+  - Entry: [`international-cooperation/policy-commentary/asean-ijm-cross-border-justice-2022.md`](international-cooperation/policy-commentary/asean-ijm-cross-border-justice-2022.md)
+
 - 🔓 **[1st ASEAN Regional Trafficking in Persons Report: ASEAN Counter-Trafficking Overall Report (ACTOR) 2024-2025](https://asean.org/wp-content/uploads/2026/12/ASEAN-1st-TIP-Report-V5-FINAL-27.11.pdf)** (report, 2026-10-20)
   - *ASEAN's first regional trafficking report, on what its eleven member states did in 2024 and 2025 under the 2023-2028 work plan. Country chapters give figures and examples on laws, victims helped, investigations and prosecutions, and a separate section covers online child sexual abuse. Governments report on themselves, so read it alongside independent sources.
 *
   - Tags: `country-assessment`, `multi-agency-cooperation`, `child-victim-identification`
   - Entry: [`international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.md`](international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.md)
   - Source file: [`docs/international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf`](docs/international-cooperation/policy-commentary/asean-regional-tip-report-2024-2025.pdf)
+
+**EU**
+
+- 🔓 **[Focus Group of Specialised Prosecutors against Trafficking in Human Beings: Outcome Report of the 4th Meeting (24-25 September 2025)](https://www.eurojust.europa.eu/publication/focus-group-specialised-prosecutors-against-human-trafficking-outcome-report-4th)** (report, 2026-04-02)
+  - *Short report of a meeting of specialist prosecutors from 23 EU and 8 non-EU countries. It covers organ removal, victims who do not see themselves as victims, benefit fraud, child victims across borders, and artificial intelligence. Prosecutors stressed that apparent consent is legally irrelevant, that cases should rest on financial, travel and electronic evidence rather than only on victims' testimony, and that different national non-punishment rules complicate joint cases.
+*
+  - Tags: `multi-agency-cooperation`, `evidence-corroboration`, `consent-irrelevance`, `joint-investigation-team`, `non-punishment-link`
+  - Entry: [`international-cooperation/policy-commentary/eu-eurojust-prosecutors-focus-group-2026.md`](international-cooperation/policy-commentary/eu-eurojust-prosecutors-focus-group-2026.md)
+  - Source file: [`docs/international-cooperation/policy-commentary/eu-eurojust-prosecutors-focus-group-2026.pdf`](docs/international-cooperation/policy-commentary/eu-eurojust-prosecutors-focus-group-2026.pdf)
 
 ### Global & Regional Instruments
 
@@ -3139,6 +3308,20 @@
   - Entry: [`sentencing/case-law/nz-matamata-v-r-2022.md`](sentencing/case-law/nz-matamata-v-r-2022.md)
   - Source file: [`docs/sentencing/case-law/nz-matamata-v-r-2022.pdf`](docs/sentencing/case-law/nz-matamata-v-r-2022.pdf)
 
+**SG**
+
+- 🔓 **[BSR v Public Prosecutor [2020] SGCA 71 (Court of Appeal of Singapore, 15 July 2020)](https://www.elitigation.sg/gd/s/2020_SGCA_71)** (judgment-opinion, 2020-07-15)
+  - *Singapore's highest court dismissed a sentence appeal by a man who used violence to force his wife into prostitution. It held that the Prevention of Human Trafficking Act covers trafficking within Singapore as well as across borders. It upheld six years' imprisonment, three strokes of the cane and a fine on the trafficking charge, treating the marriage and the use of a weapon as aggravating factors.
+*
+  - Tags: `sentencing-principles`, `sentencing-penalty`, `element-means`, `definition-scope`
+  - Entry: [`sentencing/case-law/sg-bsr-v-pp-2020.md`](sentencing/case-law/sg-bsr-v-pp-2020.md)
+
+- 🔓 **[Public Prosecutor v Achraf Arjaouy, DAC 902335/2025, oral remarks on sentence (State Courts of Singapore, 7 October 2026)](https://www.judiciary.gov.sg/docs/default-source/judgments-docs/pp-v-achraf-arjaouy---oral-remarks-on-sentence.pdf?sfvrsn=4109a9bc_1)** (judgment-opinion, 2026-10-07)
+  - *Two-page sentencing remarks after a conviction for trafficking by fraud or deception under section 3(1)(c) of the Prevention of Human Trafficking Act. The judge imposed eight years' imprisonment, six strokes of the cane and a S$9,000 fine representing the profit made, close to the ten-year maximum. The earlier BSR case was used for comparison, the main difference being that this offender had not taken responsibility.
+*
+  - Tags: `sentencing-principles`, `sentencing-penalty`, `element-means`
+  - Entry: [`sentencing/case-law/sg-pp-v-arjaouy-2026.md`](sentencing/case-law/sg-pp-v-arjaouy-2026.md)
+
 **UK**
 
 - 🔓 **[Attorney General's References Nos 37, 38 and 65 of 2010 (R v Khan and Others) [2010] EWCA Crim 2880](https://caselaw.nationalarchives.gov.uk/ewca/crim/2010/2880)** (judgment-opinion, 2010-12-09)
@@ -3183,6 +3366,12 @@
 *
   - Tags: `sentencing-guidelines`, `sentencing-principles`, `sex-trafficking-indicators`
   - Entry: [`sentencing/case-law/uk-r-v-maccormack-2025.md`](sentencing/case-law/uk-r-v-maccormack-2025.md)
+
+- 🔓 **[R v German, Doneley-Wint and Smith [2026] EWCA Crim 1550 (Court of Appeal, England and Wales, 12 November 2026)](https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1550)** (judgment-opinion, 2026-11-12)
+  - *The Attorney General challenged three sentences for offences against a 14-year-old girl as too lenient, and the court increased all three. The main offender's custodial term rose from 15 to 18 years, to reflect repeated rapes and the separate crime of arranging her travel for exploitation under section 2 of the Modern Slavery Act 2015. Two co-defendants, convicted of rape but not of trafficking, were raised to eight and a half and nine years.
+*
+  - Tags: `sentencing-principles`, `sentencing-penalty`, `sex-trafficking-indicators`
+  - Entry: [`sentencing/case-law/uk-r-v-german-2026.md`](sentencing/case-law/uk-r-v-german-2026.md)
 
 **VU**
 
@@ -3312,7 +3501,7 @@
 **KE**
 
 - 🔓 **[Kenya Judicial Bench Book on Trafficking for Sexual Exploitation (July 2024)](https://equalitynow.org/resource/preview-kenya-judicial-bench-book-on-trafficking-for-sexual-exploitation/)** (guideline-sop, 2024-07-29)
-  - *Partly verified: based on the publisher's page, because the book itself is sent only after signing up by email. A 102-page guide for judges, magistrates and prosecutors on the elements of the crime, common misconceptions about victims, and a trauma-informed way of handling these cases. A longer training manual based on it came out in December 2026.
+  - *A 102-page guide for Kenyan judges, magistrates and other justice officials on trafficking for sexual exploitation, from the elements of the crime to sentencing. It explains how to handle victims' evidence in a trauma-informed way, including delayed reports, inconsistent statements, not escaping, and evidence without corroboration. It also covers special measures, restitution and compensation, and victims' immunity from prosecution; a longer training manual based on it came out in December 2026.
 *
   - Tags: `trauma-informed-approach`, `judicial-directions`, `sex-trafficking-indicators`, `special-measures`
   - Entry: [`trauma-informed-courtroom-practice/operational-guidance/ke-bench-book-sexual-exploitation-2024.md`](trauma-informed-courtroom-practice/operational-guidance/ke-bench-book-sexual-exploitation-2024.md)
