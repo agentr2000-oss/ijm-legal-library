@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-31 05:45:35*
+*Last run: 2026-12-31 07:37:02*
 
 | Entry | File | Size |
 |---|---|---|
@@ -52,6 +52,7 @@
 | `prosecution/legislation/et-proclamation-1178-2020-trafficking.pdf` | .pdf | 403 KB |
 | `prosecution/legislation/gh-human-trafficking-act-2005.pdf` | .pdf | 142 KB |
 | `prosecution/legislation/gt-decreto-9-2009-trafficking.pdf` | .pdf | 1348 KB |
+| `prosecution/legislation/hn-decree-59-2012-trafficking.pdf` | .pdf | 3381 KB |
 | `prosecution/legislation/id-law-21-2007-trafficking.pdf` | .pdf | 2120 KB |
 | `prosecution/legislation/ke-counter-trafficking-in-persons-act-2010.pdf` | .pdf | 215 KB |
 | `prosecution/legislation/kh-suppression-human-trafficking-2008.pdf` | .pdf | 154 KB |
@@ -174,6 +175,7 @@
 | `victim-identification/operational-guidance/uk-modern-slavery-statutory-guidance.pdf` | .pdf | 1699 KB |
 | `victim-identification/operational-guidance/uk-nrm-first-responder-guidance.html` | .html | 94 KB |
 | `victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf` | .pdf | 263 KB |
+| `victim-identification/operational-guidance/unodc-making-each-case-count-2025.pdf` | .pdf | 4238 KB |
 | `victim-identification/operational-guidance/unodc-manual-investigators-2009.html` | .html | 37 KB |
 | `victim-identification/operational-guidance/unodc-toolkit-combating-tip-2008.pdf` | .pdf | 4334 KB |
 | `victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.html` | .html | 104 KB |

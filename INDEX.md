@@ -2,17 +2,17 @@
 
 *Auto-generated on 2026-12-31 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 472**
+**Total entries: 480**
 
 | Jurisdiction | Count |
 |---|---|
 | UK | 81 |
-| US | 59 |
+| US | 60 |
 | EU | 36 |
-| ECHR | 28 |
-| UNODC | 28 |
+| ECHR | 29 |
+| UNODC | 29 |
 | ASEAN | 26 |
-| AU | 22 |
+| AU | 23 |
 | UN | 22 |
 | IN | 19 |
 | Global | 19 |
@@ -26,16 +26,18 @@
 | NL | 4 |
 | SG | 4 |
 | VN | 4 |
+| KH | 4 |
 | MM | 4 |
 | BR | 3 |
 | HK | 3 |
 | MY | 3 |
 | KE | 3 |
-| KH | 3 |
 | LA | 3 |
 | ZA | 3 |
+| UG | 2 |
 | NZ | 2 |
 | MR | 1 |
+| BE | 1 |
 | DE | 1 |
 | NE | 1 |
 | NO | 1 |
@@ -50,6 +52,7 @@
 | FR | 1 |
 | GH | 1 |
 | GT | 1 |
+| HN | 1 |
 | LK | 1 |
 | MW | 1 |
 | NG | 1 |
@@ -57,7 +60,6 @@
 | PK | 1 |
 | TL | 1 |
 | TW | 1 |
-| UG | 1 |
 | ZM | 1 |
 | EC | 1 |
 | IE | 1 |
@@ -740,6 +742,13 @@
   - Entry: [`victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.md`](victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.md)
   - Source file: [`docs/victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf`](docs/victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.pdf)
 
+- 🔓 **[Making Each Case Count: Leveraging Administrative Data on Trafficking in Persons (IOM and UNODC, 2025)](https://www.unodc.org/documents/data-and-analysis/glotip/2026/IC-TIP-Manual.pdf)** (toolkit-manual, 2025)
+  - *Manual for governments on collecting, protecting, sharing and using the trafficking data that police, courts and support organisations already hold. It is the companion to the international standard for classifying trafficking data (IC-TIP), which the United Nations Statistical Commission endorsed in March 2025. It covers ethics and data protection, who should be responsible for what, and ways of removing details that could identify victims.
+*
+  - Tags: `data-protection-confidentiality`, `multi-agency-cooperation`, `transparency-reporting`
+  - Entry: [`victim-identification/operational-guidance/unodc-making-each-case-count-2025.md`](victim-identification/operational-guidance/unodc-making-each-case-count-2025.md)
+  - Source file: [`docs/victim-identification/operational-guidance/unodc-making-each-case-count-2025.pdf`](docs/victim-identification/operational-guidance/unodc-making-each-case-count-2025.pdf)
+
 **US**
 
 - 🔓 **[Shared Hope International — Intervene Practitioner Guide and Intake Tool](https://store.sharedhope.org/product/intervene-identifying-and-responding-to-americas-prostituted-youth/)** (toolkit-manual, 2010)
@@ -798,6 +807,14 @@
   - Tags: `child-victim-identification`, `indicators-screening`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/au-anti-slavery-australia-research.md`](victim-identification/policy-commentary/au-anti-slavery-australia-research.md)
   - Source file: [`docs/victim-identification/policy-commentary/au-anti-slavery-australia-research.html`](docs/victim-identification/policy-commentary/au-anti-slavery-australia-research.html)
+
+**BE**
+
+- 🔓 **[GRETA Fourth Evaluation Report on Belgium, GRETA(2026)16 (published 6 October 2026)](https://rm.coe.int/greta-evaluation-report-on-belgium-4th-evaluation-round/48802e265a)** (report, 2026-10-06)
+  - *Checks how Belgium applied the Council of Europe trafficking convention between July 2022 and June 2026. It welcomes a Criminal Code reform in force since 1 September 2026, which added new forms of trafficking and a separate non-punishment article, and a significant number of prosecutions and convictions. It urges Belgium to house asylum seekers, stop making help depend on cooperating with the authorities, and open up free legal aid and state compensation to all trafficking victims.
+*
+  - Tags: `country-assessment`, `assistance-entitlements`, `reflection-period-temporary-stay`, `non-punishment-link`, `compensation-fund`
+  - Entry: [`victim-identification/policy-commentary/be-greta-evaluation-belgium-2026.md`](victim-identification/policy-commentary/be-greta-evaluation-belgium-2026.md)
 
 **DE**
 
@@ -1347,6 +1364,15 @@
   - Entry: [`prosecution/legislation/gt-decreto-9-2009-trafficking.md`](prosecution/legislation/gt-decreto-9-2009-trafficking.md)
   - Source file: [`docs/prosecution/legislation/gt-decreto-9-2009-trafficking.pdf`](docs/prosecution/legislation/gt-decreto-9-2009-trafficking.pdf)
 
+**HN**
+
+- 🔓 **[Honduras: Law against Trafficking in Persons (Ley contra la Trata de Personas, Decree 59-2012), as amended in 2026](https://www.warnathgroup.com/wp-content/uploads/2015/03/Honduras-TIP-Law-2012-Spanish.pdf)** (act-statute, 2012-07-06)
+  - *Honduras's main anti-trafficking law, in Spanish, on victims' rights, assistance and the national commission (CICESCT), whose membership and management rules changed in July 2026. Its crime article (Article 52) was repealed by the new Criminal Code, so trafficking is now punished under Article 219 of that Code, with 10 to 15 years in prison since a 2021 reform. Victims may not be punished for offences committed during and because of the trafficking, foreign victims can get at least 90 days' temporary stay, and courts must order convicted traffickers to compensate victims.
+*
+  - Tags: `non-punishment-link`, `assistance-entitlements`, `reflection-period-temporary-stay`, `reparation-order`, `element-purpose`
+  - Entry: [`prosecution/legislation/hn-decree-59-2012-trafficking.md`](prosecution/legislation/hn-decree-59-2012-trafficking.md)
+  - Source file: [`docs/prosecution/legislation/hn-decree-59-2012-trafficking.pdf`](docs/prosecution/legislation/hn-decree-59-2012-trafficking.pdf)
+
 **ID**
 
 - 🔓 **[Indonesia: Law No. 21 of 2007 on the Eradication of the Criminal Act of Trafficking in Persons](https://www.warnathgroup.com/wp-content/uploads/2015/03/Indonesia-TIP-Law-2007.pdf)** (act-statute, 2007)
@@ -1649,6 +1675,12 @@
 *
   - Tags: `definition-scope`, `sex-trafficking-indicators`, `element-purpose`
   - Entry: [`prosecution/case-law/au-mcivor-tanuchit-2009.md`](prosecution/case-law/au-mcivor-tanuchit-2009.md)
+
+- 🔓 **[Farshchi v The King [2025] HCA 46 (High Court of Australia, 3 December 2025)](https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/farshchi-v-king)** (judgment-opinion, 2025-12-03)
+  - *Partly verified: based on extracts from the High Court's own summary shown in search results, because the court's website refused the connection. The court unanimously dismissed an appeal by a man convicted of two forced labour offences under section 270.6A of the Criminal Code. The appeal was about whether the way the jury was told about 'beyond reasonable doubt' weakened that standard of proof, not about the meaning of forced labour.
+*
+  - Tags: `judicial-directions`
+  - Entry: [`prosecution/case-law/au-farshchi-v-the-king-2025.md`](prosecution/case-law/au-farshchi-v-the-king-2025.md)
 
 **BR**
 
@@ -2062,6 +2094,14 @@
   - Entry: [`prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md`](prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md)
   - Source file: [`docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf`](docs/prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf)
 
+**UG**
+
+- 🔓 **[TIPMAP: Trafficking in Persons Case Law Library and Data (Office of the Director of Public Prosecutions, Uganda)](https://www.tipmap.ug/uganda-law-library)** (database-portal, 2023-07)
+  - *Free online collection of trafficking judgments kept by Uganda's public prosecutors, with rulings up to September 2025 when checked. A separate section has rulings from other countries, including Kenya, Malawi, Namibia, South Africa and Zambia; many entries carry a short note of the facts and a copy of the judgment. The site also shows figures on trafficking cases reported by Ugandan prosecutors since January 2020.
+*
+  - Tags: `evidence-corroboration`, `child-victim-identification`, `sentencing-penalty`, `transparency-reporting`
+  - Entry: [`prosecution/operational-guidance/ug-dpp-tipmap-case-law-library.md`](prosecution/operational-guidance/ug-dpp-tipmap-case-law-library.md)
+
 **UK**
 
 - 🔓 **[Policy for Prosecuting Cases of Modern Slavery and Human Trafficking (Northern Ireland, updated May 2022)](https://www.ppsni.gov.uk/publications/policy-prosecuting-cases-modern-slavery-and-human-trafficking)** (guideline-sop, 2022-05-26)
@@ -2146,6 +2186,14 @@
 *
   - Tags: `sentencing-penalty`, `mandatory-restitution`, `trauma-informed-approach`, `child-victim-identification`, `country-assessment`
   - Entry: [`prosecution/policy-commentary/id-asean-act-trafficking-decisions-analysis-2023.md`](prosecution/policy-commentary/id-asean-act-trafficking-decisions-analysis-2023.md)
+
+**KH**
+
+- 🔓 **[IJM: Labor Trafficking in Cambodia - A Review of the Public Justice System's Response (November 2016)](https://www.ijm.org/studies/labor-trafficking-in-cambodia)** (report, 2016-11-01)
+  - *Review of how Cambodia's police, courts and social services dealt with labour trafficking in 2016, based on interviews with 27 people from 11 organisations, IJM's own casework and earlier studies. It finds that the law was strong but cases often stalled because police and prosecutors worked poorly together, victims were paid privately to drop complaints, and few received proper compensation. The findings are ten years old, so they show the background and not the current position.
+*
+  - Tags: `country-assessment`, `multi-agency-cooperation`, `trauma-informed-approach`, `compensation-fund`, `labour-exploitation-indicators`
+  - Entry: [`prosecution/policy-commentary/kh-ijm-labor-trafficking-justice-response-2016.md`](prosecution/policy-commentary/kh-ijm-labor-trafficking-justice-response-2016.md)
 
 **OSCE**
 
@@ -2328,6 +2376,12 @@
   - Tags: `element-means`, `digital-forensics`, `labour-exploitation-indicators`, `civil-remedy`
   - Entry: [`prosecution/journal-articles/us-dahlstrom-digital-servitude-2025.md`](prosecution/journal-articles/us-dahlstrom-digital-servitude-2025.md)
 
+- 🔓 **[Albanese, 'The Nature of Human Trafficking Enterprises: An Analysis of the U.S. and International Prosecutions - And the Path Forward' (2026) 11(2) Dignity: A Journal of Analysis of Exploitation and Violence, article 4](https://doi.org/10.23860/dignity.2026.11.02.04)** (journal-article, 2026-08)
+  - *Studies serious trafficking cases prosecuted in the United States between 2021 and 2024, together with a sample from other countries, to describe how trafficking operations are organised, from recruitment through transport to exploitation. It argues that two things get too little attention: reducing the number of people at high risk, and reducing demand from those who exploit them. Based on the published abstract.
+*
+  - Tags: `element-act`, `element-purpose`, `threat-assessment`
+  - Entry: [`prosecution/journal-articles/us-albanese-trafficking-enterprises-2026.md`](prosecution/journal-articles/us-albanese-trafficking-enterprises-2026.md)
+
 - 🔓 **[Simpson, Dykstra, Redlich and Quas, 'Challenges in Sex Trafficking Cases: Views from Expert Prosecutors' (2026) Journal of Human Trafficking](https://doi.org/10.1080/23322705.2026.2754926)** (journal-article, 2026-10-27)
   - *Interviews with attorneys experienced in prosecuting trafficking, grouped into five themes: the adversity victims face, greater reliance on digital evidence, the need for proactive investigations, what makes trafficking different, and educating both the public and professionals. It points to ways to improve investigations and to where resources are most needed. Based on the published abstract.
 *
@@ -2454,6 +2508,14 @@
 *
   - Tags: `financial-investigation`, `sex-trafficking-indicators`, `indicators-screening`
   - Entry: [`investigations/operational-guidance/au-austrac-forced-sexual-servitude-2022.md`](investigations/operational-guidance/au-austrac-forced-sexual-servitude-2022.md)
+
+**ECHR**
+
+- 🔓 **[Council of Europe: Trafficking in Human Beings for the Purpose of Labour Exploitation on Digital Platforms and in Informal Sectors (July 2026)](https://rm.coe.int/09125948802f47c1)** (toolkit-manual, 2026-07)
+  - *Manual for police, prosecutors and labour inspectors on spotting and proving labour trafficking that involves app-based work, online recruitment or undeclared work. It was written for Bosnia and Herzegovina, but the practical part can be used more widely: warning signs, checklists for each profession, an interview questionnaire, and advice on asking social media companies for data. It also covers financial investigations and summarises key European Court of Human Rights judgments on labour exploitation.
+*
+  - Tags: `labour-exploitation-indicators`, `digital-forensics`, `financial-investigation`, `multi-agency-cooperation`, `proactive-intelligence`
+  - Entry: [`investigations/operational-guidance/echr-labour-exploitation-digital-platforms-2026.md`](investigations/operational-guidance/echr-labour-exploitation-digital-platforms-2026.md)
 
 **Global**
 

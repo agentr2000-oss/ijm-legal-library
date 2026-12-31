@@ -2593,6 +2593,28 @@
     "file": "victim-identification/operational-guidance/unodc-first-aid-kit-first-responders.md"
   },
   {
+    "title": "Making Each Case Count: Leveraging Administrative Data on Trafficking in Persons (IOM and UNODC, 2025)",
+    "jurisdiction": "UNODC",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "International Organization for Migration and UNODC",
+    "date_issued": 2025,
+    "status": "current",
+    "source_url": "https://www.unodc.org/documents/data-and-analysis/glotip/2026/IC-TIP-Manual.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/operational-guidance/unodc-making-each-case-count-2025.pdf",
+    "summary": "Manual for governments on collecting, protecting, sharing and using the trafficking data that police, courts and support organisations already hold. It is the companion to the international standard for classifying trafficking data (IC-TIP), which the United Nations Statistical Commission endorsed in March 2025. It covers ethics and data protection, who should be responsible for what, and ways of removing details that could identify victims.\n",
+    "key_pinpoint": "Chapter 3 (collecting data, page 11), Chapter 4 (data governance, page 37), Chapter 5 (sharing data and removing identifying details, page 53)",
+    "tags": [
+      "data-protection-confidentiality",
+      "multi-agency-cooperation",
+      "transparency-reporting"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "victim-identification/operational-guidance/unodc-making-each-case-count-2025.md"
+  },
+  {
     "title": "UNODC Anti-Human Trafficking Manual for Criminal Justice Practitioners",
     "jurisdiction": "UNODC",
     "bucket": "operational-guidance",
@@ -2811,6 +2833,29 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/policy-commentary/au-jcle-trafficking-report.md"
+  },
+  {
+    "title": "GRETA Fourth Evaluation Report on Belgium, GRETA(2026)16 (published 6 October 2026)",
+    "jurisdiction": "BE",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "Group of Experts on Action against Trafficking in Human Beings (GRETA), Council of Europe",
+    "date_issued": "2026-10-06",
+    "status": "current",
+    "source_url": "https://rm.coe.int/greta-evaluation-report-on-belgium-4th-evaluation-round/48802e265a",
+    "access": "public",
+    "summary": "Checks how Belgium applied the Council of Europe trafficking convention between July 2022 and June 2026. It welcomes a Criminal Code reform in force since 1 September 2026, which added new forms of trafficking and a separate non-punishment article, and a significant number of prosecutions and convictions. It urges Belgium to house asylum seekers, stop making help depend on cooperating with the authorities, and open up free legal aid and state compensation to all trafficking victims.\n",
+    "key_pinpoint": "Executive summary (pages 5-8), Part III.2 (protecting victims, from page 34), Part III.3 (criminal law and procedure, from page 41), Part V (legal aid and compensation)",
+    "tags": [
+      "country-assessment",
+      "assistance-entitlements",
+      "reflection-period-temporary-stay",
+      "non-punishment-link",
+      "compensation-fund"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "victim-identification/policy-commentary/be-greta-evaluation-belgium-2026.md"
   },
   {
     "title": "Monitoring Report 2026: Human Trafficking in Germany, Second Periodic Report (Summary)",
@@ -3591,6 +3636,25 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/prosecution-procedure/us-ag-guidelines-victim-witness-2022.md"
+  },
+  {
+    "title": "Farshchi v The King [2025] HCA 46 (High Court of Australia, 3 December 2025)",
+    "jurisdiction": "AU",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "High Court of Australia",
+    "date_issued": "2025-12-03",
+    "status": "current",
+    "source_url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/farshchi-v-king",
+    "access": "public",
+    "summary": "Partly verified: based on extracts from the High Court's own summary shown in search results, because the court's website refused the connection. The court unanimously dismissed an appeal by a man convicted of two forced labour offences under section 270.6A of the Criminal Code. The appeal was about whether the way the jury was told about 'beyond reasonable doubt' weakened that standard of proof, not about the meaning of forced labour.\n",
+    "key_pinpoint": "Section 64(1)(e) Jury Directions Act 2015 (Vic) and section 13.2 Criminal Code (Cth); paragraph numbers not checked",
+    "tags": [
+      "judicial-directions"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "prosecution/case-law/au-farshchi-v-the-king-2025.md"
   },
   {
     "title": "McIvor v R; Tanuchit v R [2009] NSWCCA 264",
@@ -5071,6 +5135,27 @@
     "file": "prosecution/journal-articles/uk-davy-section-45-scoping-review-2026.md"
   },
   {
+    "title": "Albanese, 'The Nature of Human Trafficking Enterprises: An Analysis of the U.S. and International Prosecutions - And the Path Forward' (2026) 11(2) Dignity: A Journal of Analysis of Exploitation and Violence, article 4",
+    "jurisdiction": "US",
+    "bucket": "journal-articles",
+    "document_type": "journal-article",
+    "issuing_body": "Dignity: A Journal of Analysis of Exploitation and Violence",
+    "date_issued": "2026-08",
+    "status": "current",
+    "source_url": "https://doi.org/10.23860/dignity.2026.11.02.04",
+    "access": "public",
+    "summary": "Studies serious trafficking cases prosecuted in the United States between 2021 and 2024, together with a sample from other countries, to describe how trafficking operations are organised, from recruitment through transport to exploitation. It argues that two things get too little attention: reducing the number of people at high risk, and reducing demand from those who exploit them. Based on the published abstract.\n",
+    "key_pinpoint": "Free to read online (CC BY-NC-ND); page numbers not checked",
+    "tags": [
+      "element-act",
+      "element-purpose",
+      "threat-assessment"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "prosecution/journal-articles/us-albanese-trafficking-enterprises-2026.md"
+  },
+  {
     "title": "Dahlstrom, Digital Servitude (Boston College Law Review, 2025)",
     "jurisdiction": "US",
     "bucket": "journal-articles",
@@ -5444,6 +5529,30 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-30",
     "file": "prosecution/legislation/gt-decreto-9-2009-trafficking.md"
+  },
+  {
+    "title": "Honduras: Law against Trafficking in Persons (Ley contra la Trata de Personas, Decree 59-2012), as amended in 2026",
+    "jurisdiction": "HN",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Congress of Honduras",
+    "date_issued": "2012-07-06",
+    "status": "current",
+    "source_url": "https://www.warnathgroup.com/wp-content/uploads/2015/03/Honduras-TIP-Law-2012-Spanish.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/hn-decree-59-2012-trafficking.pdf",
+    "summary": "Honduras's main anti-trafficking law, in Spanish, on victims' rights, assistance and the national commission (CICESCT), whose membership and management rules changed in July 2026. Its crime article (Article 52) was repealed by the new Criminal Code, so trafficking is now punished under Article 219 of that Code, with 10 to 15 years in prison since a 2021 reform. Victims may not be punished for offences committed during and because of the trafficking, foreign victims can get at least 90 days' temporary stay, and courts must order convicted traffickers to compensate victims.\n",
+    "key_pinpoint": "In the 2012 text (the saved copy): Articles 25-28 (rights and assistance), 31 (temporary stay), 47 (non-punishment), 49 (early evidence and video link), 50 (compensation). Later changes: Criminal Code (Decree 130-2017) Article 219, as amended by Decree 93-2021; Decree 119-2026 (Articles 8, 13 and 14)",
+    "tags": [
+      "non-punishment-link",
+      "assistance-entitlements",
+      "reflection-period-temporary-stay",
+      "reparation-order",
+      "element-purpose"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "prosecution/legislation/hn-decree-59-2012-trafficking.md"
   },
   {
     "title": "Indonesia: Criminal Code (Law No. 1 of 2023), Article 455 on Trafficking in Persons, as amended by Law No. 1 of 2026",
@@ -6389,6 +6498,28 @@
     "file": "prosecution/operational-guidance/ilo-forced-labour-casebook-2026.md"
   },
   {
+    "title": "TIPMAP: Trafficking in Persons Case Law Library and Data (Office of the Director of Public Prosecutions, Uganda)",
+    "jurisdiction": "UG",
+    "bucket": "operational-guidance",
+    "document_type": "database-portal",
+    "issuing_body": "Office of the Director of Public Prosecutions, Uganda, with the Human Trafficking Institute",
+    "date_issued": "2023-07",
+    "status": "current",
+    "source_url": "https://www.tipmap.ug/uganda-law-library",
+    "access": "public",
+    "summary": "Free online collection of trafficking judgments kept by Uganda's public prosecutors, with rulings up to September 2025 when checked. A separate section has rulings from other countries, including Kenya, Malawi, Namibia, South Africa and Zambia; many entries carry a short note of the facts and a copy of the judgment. The site also shows figures on trafficking cases reported by Ugandan prosecutors since January 2020.\n",
+    "key_pinpoint": "Menu 'TIP Case Law': Uganda Case Law and International Case Law; 'Dashboards' for the figures",
+    "tags": [
+      "evidence-corroboration",
+      "child-victim-identification",
+      "sentencing-penalty",
+      "transparency-reporting"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "prosecution/operational-guidance/ug-dpp-tipmap-case-law-library.md"
+  },
+  {
     "title": "Policy for Prosecuting Cases of Modern Slavery and Human Trafficking (Northern Ireland, updated May 2022)",
     "jurisdiction": "UK",
     "bucket": "operational-guidance",
@@ -6634,6 +6765,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "prosecution/policy-commentary/id-asean-act-trafficking-decisions-analysis-2023.md"
+  },
+  {
+    "title": "IJM: Labor Trafficking in Cambodia - A Review of the Public Justice System's Response (November 2016)",
+    "jurisdiction": "KH",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "International Justice Mission",
+    "date_issued": "2016-11-01",
+    "status": "current",
+    "source_url": "https://www.ijm.org/studies/labor-trafficking-in-cambodia",
+    "access": "public",
+    "summary": "Review of how Cambodia's police, courts and social services dealt with labour trafficking in 2016, based on interviews with 27 people from 11 organisations, IJM's own casework and earlier studies. It finds that the law was strong but cases often stalled because police and prosecutors worked poorly together, victims were paid privately to drop complaints, and few received proper compensation. The findings are ten years old, so they show the background and not the current position.\n",
+    "key_pinpoint": "Sections 3.2 (criminal investigations), 3.3 (prosecuting offenders, page 19), 3.6 (cross-border work, page 31), 3.7 (victim compensation, page 34), 5 (recommendations, page 36)",
+    "tags": [
+      "country-assessment",
+      "multi-agency-cooperation",
+      "trauma-informed-approach",
+      "compensation-fund",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "prosecution/policy-commentary/kh-ijm-labor-trafficking-justice-response-2016.md"
   },
   {
     "title": "OSCE: Policy and Legislative Recommendations towards the Effective Implementation of the Non-Punishment Provision with regard to Victims of Trafficking (2013)",
@@ -7471,6 +7625,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-30",
     "file": "investigations/operational-guidance/bali-process-following-the-money-2026.md"
+  },
+  {
+    "title": "Council of Europe: Trafficking in Human Beings for the Purpose of Labour Exploitation on Digital Platforms and in Informal Sectors (July 2026)",
+    "jurisdiction": "ECHR",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "Council of Europe (Mancini, Me\u0161i\u0107, Milovi\u0107 and Zimonja)",
+    "date_issued": "2026-07",
+    "status": "current",
+    "source_url": "https://rm.coe.int/09125948802f47c1",
+    "access": "public",
+    "summary": "Manual for police, prosecutors and labour inspectors on spotting and proving labour trafficking that involves app-based work, online recruitment or undeclared work. It was written for Bosnia and Herzegovina, but the practical part can be used more widely: warning signs, checklists for each profession, an interview questionnaire, and advice on asking social media companies for data. It also covers financial investigations and summarises key European Court of Human Rights judgments on labour exploitation.\n",
+    "key_pinpoint": "Section 8 (investigation and prosecution, page 50), Part Three (indicators, checklists and tools, pages 66-92), Annex I (key judgments, page 93)",
+    "tags": [
+      "labour-exploitation-indicators",
+      "digital-forensics",
+      "financial-investigation",
+      "multi-agency-cooperation",
+      "proactive-intelligence"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2026-12-31",
+    "file": "investigations/operational-guidance/echr-labour-exploitation-digital-platforms-2026.md"
   },
   {
     "title": "Principles on Effective Interviewing for Investigations and Information Gathering (Mendez Principles, May 2021)",
