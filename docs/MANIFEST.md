@@ -1,12 +1,13 @@
 # Downloaded Documents Manifest
 
-*Last run: 2027-01-01 09:10:16*
+*Last run: 2027-01-01 09:31:15*
 
 | Entry | File | Size |
 |---|---|---|
 | `international-cooperation/global-regional/asean-declaration-cybercrime-online-scams-2025.pdf` | .pdf | 166 KB |
 | `international-cooperation/global-regional/asean-leaders-declaration-tip-technology-2023.pdf` | .pdf | 173 KB |
 | `international-cooperation/global-regional/asean-mlat-2004.pdf` | .pdf | 360 KB |
+| `international-cooperation/global-regional/un-convention-against-corruption-2003.pdf` | .pdf | 430 KB |
 | `international-cooperation/global-regional/un-convention-against-cybercrime-2024.pdf` | .pdf | 499 KB |
 | `international-cooperation/legislation/eu-jit-framework-decision-2002-465.html` | .html | 13 KB |
 | `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
@@ -31,6 +32,8 @@
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
 | `investigations/operational-guidance/osce-police-training-guide-trafficking-2013.pdf` | .pdf | 690 KB |
 | `investigations/operational-guidance/unodc-manual-module-7-crime-scene-2009.pdf` | .pdf | 912 KB |
+| `investigations/operational-guidance/unodc-manual-module-8-interviewing-victims-2009.pdf` | .pdf | 1020 KB |
+| `investigations/operational-guidance/unodc-manual-module-9-interviewing-children-2009.pdf` | .pdf | 864 KB |
 | `investigations/operational-guidance/unodc-ukraine-practical-tools-investigators-2025.pdf` | .pdf | 1013 KB |
 | `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
 | `investigations/operational-guidance/us-fincen-notice-world-cup-2026.pdf` | .pdf | 604 KB |
@@ -45,10 +48,12 @@
 | `investigations/policy-commentary/us-task-force-trafficking-fishing-2021.pdf` | .pdf | 933 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
+| `prosecution/case-law/echr-jasuitis-simaitis-v-lithuania-2023.html` | .html | 215 KB |
 | `prosecution/case-law/no-hr-2017-1124-a-garden-centres.pdf` | .pdf | 533 KB |
 | `prosecution/case-law/ph-people-v-casio-2014.html` | .html | 59 KB |
 | `prosecution/case-law/us-askarkhodjaev-2011.html` | .html | 35 KB |
 | `prosecution/case-law/us-chen-2026.pdf` | .pdf | 104 KB |
+| `prosecution/case-law/us-cooper-2026.pdf` | .pdf | 243 KB |
 | `prosecution/case-law/us-v-raniere-2022.pdf` | .pdf | 354 KB |
 | `prosecution/global-regional/icc-rome-statute-1998.pdf` | .pdf | 386 KB |
 | `prosecution/journal-articles/asean-fitzgerald-non-punishment-scam-centres-2024.pdf` | .pdf | 573 KB |
@@ -94,6 +99,7 @@
 | `prosecution/operational-guidance/ca-doj-handbook-tip.pdf` | .pdf | 2100 KB |
 | `prosecution/operational-guidance/ilo-forced-labour-casebook-2026.pdf` | .pdf | 1852 KB |
 | `prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf` | .pdf | 2589 KB |
+| `prosecution/operational-guidance/unodc-legislative-guide-tip-protocol-2020.pdf` | .pdf | 4960 KB |
 | `prosecution/operational-guidance/us-doj-journal-human-trafficking-2026.pdf` | .pdf | 2948 KB |
 | `prosecution/policy-commentary/eu-labour-exploitation-concept-study-2025.pdf` | .pdf | 1095 KB |
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
@@ -114,10 +120,13 @@
 | `sentencing/policy-commentary/us-ussc-sex-offenses-victims-fact-sheet-2025.pdf` | .pdf | 250 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-17-witness-protection.pdf` | .pdf | 92 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-toolkit-5-18-witness-trial.pdf` | .pdf | 97 KB |
+| `trauma-informed-courtroom-practice/global-regional/unodc-unicef-model-law-child-victims-witnesses-2009.pdf` | .pdf | 916 KB |
 | `trauma-informed-courtroom-practice/global-regional/unodc-witness-protection-good-practices-2008.pdf` | .pdf | 1126 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-achieving-best-evidence-2022.pdf` | .pdf | 2363 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/uk-criminal-practice-directions-6-3.pdf` | .pdf | 1108 KB |
+| `trauma-informed-courtroom-practice/operational-guidance/uk-victims-code-2020.pdf` | .pdf | 601 KB |
 | `trauma-informed-courtroom-practice/operational-guidance/un-victim-centred-evidence-paper-2025.pdf` | .pdf | 313 KB |
+| `trauma-informed-courtroom-practice/operational-guidance/unodc-manual-module-12-victim-witness-protection-2009.pdf` | .pdf | 899 KB |
 | `trauma-informed-courtroom-practice/policy-commentary/us-doj-national-strategy-2022.pdf` | .pdf | 900 KB |
 | `victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.html` | .html | 306 KB |
 | `victim-compensation/case-law/nz-top-produce-bhatia-2026.pdf` | .pdf | 305 KB |
@@ -131,6 +140,7 @@
 | `victim-compensation/global-regional/un-basic-principles-remedy-reparation-2005.pdf` | .pdf | 57 KB |
 | `victim-compensation/global-regional/un-declaration-justice-victims-crime-1985.pdf` | .pdf | 306 KB |
 | `victim-compensation/journal-articles/id-saodana-restitution-law-3-2026.pdf` | .pdf | 574 KB |
+| `victim-compensation/operational-guidance/unodc-manual-module-13-compensation-2009.pdf` | .pdf | 846 KB |
 | `victim-identification/case-law/echr-chowdury-v-greece-2017.html` | .html | 183 KB |
 | `victim-identification/case-law/echr-cn-v-uk-2012.html` | .html | 108 KB |
 | `victim-identification/case-law/echr-le-v-greece-2016.html` | .html | 129 KB |
@@ -157,12 +167,19 @@
 | `victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.pdf` | .pdf | 458 KB |
 | `victim-identification/global-regional/un-cedaw-1979.pdf` | .pdf | 163 KB |
 | `victim-identification/global-regional/un-convention-rights-of-the-child-1989.pdf` | .pdf | 311 KB |
+| `victim-identification/global-regional/un-convention-suppression-traffic-1949.pdf` | .pdf | 254 KB |
+| `victim-identification/global-regional/un-global-plan-of-action-trafficking-2010.pdf` | .pdf | 132 KB |
+| `victim-identification/global-regional/un-guiding-principles-business-human-rights-2011.pdf` | .pdf | 148 KB |
 | `victim-identification/global-regional/un-iccpr-1966.pdf` | .pdf | 259 KB |
 | `victim-identification/global-regional/un-migrant-workers-convention-1990.pdf` | .pdf | 512 KB |
 | `victim-identification/global-regional/un-optional-protocol-sale-of-children-2000.pdf` | .pdf | 3442 KB |
+| `victim-identification/global-regional/un-political-declaration-trafficking-2025.pdf` | .pdf | 235 KB |
+| `victim-identification/global-regional/un-security-council-resolution-2331-2016.pdf` | .pdf | 262 KB |
+| `victim-identification/global-regional/un-security-council-resolution-2388-2017.pdf` | .pdf | 273 KB |
 | `victim-identification/global-regional/un-slavery-convention-1926.pdf` | .pdf | 92 KB |
 | `victim-identification/global-regional/un-smuggling-protocol-2000.pdf` | .pdf | 61 KB |
 | `victim-identification/global-regional/un-supplementary-slavery-convention-1956.pdf` | .pdf | 512 KB |
+| `victim-identification/global-regional/un-universal-declaration-human-rights-1948.pdf` | .pdf | 566 KB |
 | `victim-identification/global-regional/un-untoc-2000.pdf` | .pdf | 399 KB |
 | `victim-identification/global-regional/unodc-model-law-thb-2009.pdf` | .pdf | 598 KB |
 | `victim-identification/journal-articles/asean-franceschini-imperfect-victims-2026.pdf` | .pdf | 771 KB |

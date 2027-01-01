@@ -7,12 +7,12 @@
 | **Document Type** | Model Law / Template |
 | **Issuing Body** | UNODC |
 | **Date Issued** | 2009 |
-| **Status** | current |
+| **Status** | superseded |
 | **Access** | public |
 
 ## Summary
 
-Model legislative provisions designed to assist States in drafting or amending national trafficking laws consistent with the Palermo Protocol. Includes detailed model provisions for victim identification procedures, assistance and protection of victims, and establishment of competent identification authorities.
+Older edition: UNODC published a revised version, the Model Legislative Provisions, in 2020. Model legislative provisions designed to assist States in drafting or amending national trafficking laws consistent with the Palermo Protocol. Includes detailed model provisions for victim identification procedures, assistance and protection of victims, and establishment of competent identification authorities.
 
 ## Key Provisions
 
@@ -38,14 +38,15 @@ bucket: global-regional
 document_type: model-law-template
 issuing_body: "UNODC"
 date_issued: 2009
-status: current
+status: superseded
 source_url: "https://www.unodc.org/documents/human-trafficking/UNODC_Model_Law_on_Trafficking_in_Persons.pdf"
 access: public
 local_file: "docs/victim-identification/global-regional/unodc-model-law-thb-2009.pdf"
 
 summary: >
-  Model legislative provisions designed to assist States in drafting or amending national
-  trafficking laws consistent with the Palermo Protocol. Includes detailed model
+  Older edition: UNODC published a revised version, the Model Legislative Provisions, in
+  2020. Model legislative provisions designed to assist States in drafting or amending
+  national trafficking laws consistent with the Palermo Protocol. Includes detailed model
   provisions for victim identification procedures, assistance and protection of victims,
   and establishment of competent identification authorities.
 
