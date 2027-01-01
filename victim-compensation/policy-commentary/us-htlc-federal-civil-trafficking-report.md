@@ -7,12 +7,12 @@
 | **Document Type** | Report |
 | **Issuing Body** | Human Trafficking Legal Center |
 | **Date Issued** | 2024 |
-| **Status** | current |
+| **Status** | superseded |
 | **Access** | public |
 
 ## Summary
 
-Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
+Older edition, replaced by the 2025 Data Update (July 2026): report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
 
 ## Key Provisions
 
@@ -36,16 +36,16 @@ bucket: policy-commentary
 document_type: report
 issuing_body: "Human Trafficking Legal Center"
 date_issued: 2024
-status: current
+status: superseded
 source_url: "https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf"
 access: public
 
 summary: >
-  Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It
-  counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about
-  942 million US dollars won through judgments and public settlements, not counting
-  confidential settlements. Sex trafficking cases made up 53 per cent of all filings and
-  labour cases 45 per cent.
+  Older edition, replaced by the 2025 Data Update (July 2026): report on civil trafficking
+  cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to
+  the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through
+  judgments and public settlements, not counting confidential settlements. Sex trafficking
+  cases made up 53 per cent of all filings and labour cases 45 per cent.
 
 key_pinpoint: "Part II (2024 cases), Part III (cases, outcomes and damages, 2003-2024)"
 

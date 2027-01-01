@@ -2,23 +2,23 @@
 
 *Auto-generated on 2027-01-01 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 480**
+**Total entries: 510**
 
 | Jurisdiction | Count |
 |---|---|
-| UK | 81 |
-| US | 60 |
-| EU | 36 |
-| ECHR | 29 |
+| UK | 85 |
+| US | 65 |
+| EU | 39 |
+| ECHR | 30 |
 | UNODC | 29 |
 | ASEAN | 26 |
+| UN | 24 |
 | AU | 23 |
-| UN | 22 |
-| IN | 19 |
-| Global | 19 |
-| PH | 14 |
-| ILO | 13 |
-| OSCE | 11 |
+| IN | 20 |
+| Global | 20 |
+| PH | 16 |
+| ILO | 14 |
+| OSCE | 13 |
 | CA | 11 |
 | ID | 7 |
 | ICC | 5 |
@@ -30,6 +30,7 @@
 | MM | 4 |
 | BR | 3 |
 | HK | 3 |
+| MX | 3 |
 | MY | 3 |
 | KE | 3 |
 | LA | 3 |
@@ -39,6 +40,9 @@
 | MR | 1 |
 | BE | 1 |
 | DE | 1 |
+| RO | 1 |
+| ES | 1 |
+| IT | 1 |
 | NE | 1 |
 | NO | 1 |
 | PE | 1 |
@@ -46,6 +50,7 @@
 | BD | 1 |
 | BN | 1 |
 | BO | 1 |
+| BW | 1 |
 | CO | 1 |
 | DO | 1 |
 | ET | 1 |
@@ -58,6 +63,7 @@
 | NG | 1 |
 | NP | 1 |
 | PK | 1 |
+| SV | 1 |
 | TL | 1 |
 | TW | 1 |
 | ZM | 1 |
@@ -379,6 +385,12 @@
   - Tags: `referral-pathway`, `sex-trafficking-indicators`, `assistance-entitlements`
   - Entry: [`victim-identification/case-law/in-prajwala-v-india-2015.md`](victim-identification/case-law/in-prajwala-v-india-2015.md)
 
+- 🔓 **[Rescue Foundation v Union of India, Writ Petition No. 3414 of 2025 (Bombay High Court, 15 April 2026)](https://www.livelaw.in/pdf_upload/2026/04/16/rescue-foundation-vs-union-of-indiafinalorder-668028.pdf)** (judgment-opinion, 2026-04-15)
+  - *An adult victim from Bangladesh could not go home because two courts each declined to deal with her request. The High Court held that no law requires a separate magistrate's order: once both governments have agreed, a 'no objection' from the court handling the case is enough. It ordered her return at once, with her to appear by video link in the trial if needed.
+*
+  - Tags: `cross-border-referral-return`, `assistance-entitlements`, `special-measures`
+  - Entry: [`victim-identification/case-law/in-rescue-foundation-v-union-of-india-2026.md`](victim-identification/case-law/in-rescue-foundation-v-union-of-india-2026.md)
+
 - 🔓 **[Prajwala v Union of India, 2026 INSC 609 (Supreme Court of India, 29 May 2026)](https://indiankanoon.org/doc/78990252/)** (judgment-opinion, 2026-05-29)
   - *Supreme Court of India held that victims of trafficking for commercial sexual exploitation have a right to rehabilitation under Articles 21 and 23 of the Constitution, and that existing State measures were inadequate. Using its Article 32 and 142 powers, it laid down a binding Victim Protection Plan covering rescue, magistrates' inquiries and protective homes, centred on the victim's consent and non-interference with voluntary adult sex workers.
 *
@@ -445,6 +457,18 @@
   - Tags: `competent-authority-nrm`, `detention-immigration-interface`, `cross-border-referral-return`
   - Entry: [`victim-identification/case-law/uk-aya-v-sshd-2026.md`](victim-identification/case-law/uk-aya-v-sshd-2026.md)
   - Source file: [`docs/victim-identification/case-law/uk-aya-v-sshd-2026.pdf`](docs/victim-identification/case-law/uk-aya-v-sshd-2026.pdf)
+
+- 🔓 **[LR (Male victims of trafficking) Albania CG [2026] UKUT 315 (IAC) (Upper Tribunal, 13 August 2026)](https://caselaw.nationalarchives.gov.uk/ukut/iac/2026/315)** (judgment-opinion, 2026-08-13)
+  - *Official country guidance for UK asylum cases involving men trafficked from Albania. There is no typical victim; risk of being trafficked again or of revenge depends on the person's vulnerabilities and on how organised and interested the traffickers are. Albania generally offers enough protection, but not in every case, and there is no shelter for men; the tribunal accepted that such victims can be recognised as a refugee group and allowed this appeal.
+*
+  - Tags: `cross-border-referral-return`, `detention-immigration-interface`, `assistance-entitlements`, `indicators-screening`
+  - Entry: [`victim-identification/case-law/uk-lr-v-sshd-2026.md`](victim-identification/case-law/uk-lr-v-sshd-2026.md)
+
+- 🔓 **[R (MB) v Secretary of State for the Home Department [2026] EWCA Civ 1132 (Court of Appeal, England and Wales, 26 August 2026)](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1132)** (judgment-opinion, 2026-08-26)
+  - *An Albanian man recognised as a victim of modern slavery had been forced to work on a cannabis farm, was convicted and was deported. The Court of Appeal held that the Home Office was entitled to treat his claim to protection as clearly unfounded, because he had given no evidence, beyond his own belief, that Albania could not protect him. It shows that being a recognised victim is not enough on its own to resist return.
+*
+  - Tags: `cross-border-referral-return`, `detention-immigration-interface`, `competent-authority-nrm`
+  - Entry: [`victim-identification/case-law/uk-r-mb-v-sshd-2026.md`](victim-identification/case-law/uk-r-mb-v-sshd-2026.md)
 
 - 🔓 **[R (AAM) v Secretary of State for the Home Department [2026] EWCA Civ 1411 (Court of Appeal, England and Wales, 4 November 2026)](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1411)** (judgment-opinion, 2026-11-04)
   - *A Syrian man was kidnapped in Libya, held for a month and forced to ask his family for a ransom. The Court of Appeal held that this can, depending on the facts, be exploitation under the UK's 2022 definition of a trafficking victim, and that countries may go further than the minimum list in the European trafficking convention. The Home Office was wrong not to consider the question, so its appeal was dismissed.
@@ -659,6 +683,13 @@
   - Tags: `indicators-screening`, `labour-exploitation-indicators`
   - Entry: [`victim-identification/operational-guidance/ilo-fair-recruitment-indicators.md`](victim-identification/operational-guidance/ilo-fair-recruitment-indicators.md)
   - Source file: [`docs/victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html`](docs/victim-identification/operational-guidance/ilo-fair-recruitment-indicators.html)
+
+- 🔓 **[ILO: Towards Freedom at Sea - Handbook for the Detection of Forced Labour in Commercial Fishing (2023)](https://www.ilo.org/node/639156)** (toolkit-manual, 2023)
+  - *Practical handbook for finding forced labour on commercial fishing vessels. It sets out the indicators with fishing examples and gives ready-made tools for choosing which vessels to check, reading crew lists and pay records, inspecting on board and interviewing fishers. It ends with steps for follow-up investigation and referral when forced labour is suspected.
+*
+  - Tags: `labour-exploitation-indicators`, `indicators-screening`, `victim-engagement-interview`, `referral-pathway`
+  - Entry: [`victim-identification/operational-guidance/ilo-towards-freedom-at-sea-2023.md`](victim-identification/operational-guidance/ilo-towards-freedom-at-sea-2023.md)
+  - Source file: [`docs/victim-identification/operational-guidance/ilo-towards-freedom-at-sea-2023.pdf`](docs/victim-identification/operational-guidance/ilo-towards-freedom-at-sea-2023.pdf)
 
 - 🔓 **[ILO Indicators of Forced Labour (2025 revised edition)](https://www.ilo.org/publications/ilo-indicators-forced-labour-1)** (guideline-sop, 2025-11-18)
   - *Revised edition of the ILO's indicators of forced labour, the current version for frontline use. It explains the most common signs of coercion and lack of consent with real cases, and is meant to support detection, referral, formal identification, prosecution and data collection.
@@ -877,6 +908,20 @@
   - Entry: [`victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.md`](victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.md)
   - Source file: [`docs/victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html`](docs/victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html)
 
+- 🔓 **[EUAA: Victims of Trafficking in Human Beings in Asylum and Reception (Situational Update No. 26, 30 July 2026)](https://www.euaa.europa.eu/sites/default/files/publications/2026-07/2026_victims_human_trafficking_EN.pdf)** (report, 2026-07-30)
+  - *Short yearly update on how European countries find and support trafficking victims among people seeking asylum, covering July 2025 to June 2026. It reports new laws, action plans, safe housing, staff training and digital tools in countries such as Cyprus, Denmark, Finland, France, Greece, Italy, the Netherlands and Poland. Useful for seeing what changed as the revised EU Anti-Trafficking Directive and the asylum Pact came into force.
+*
+  - Tags: `detention-immigration-interface`, `referral-pathway`, `assistance-entitlements`, `country-assessment`
+  - Entry: [`victim-identification/policy-commentary/eu-euaa-trafficking-asylum-update-2026.md`](victim-identification/policy-commentary/eu-euaa-trafficking-asylum-update-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/eu-euaa-trafficking-asylum-update-2026.pdf`](docs/victim-identification/policy-commentary/eu-euaa-trafficking-asylum-update-2026.pdf)
+
+- 🔓 **[EU Anti-Trafficking Hub: National Referral Mechanisms in the EU - Mapping, Analysis and Further Guidance (Policy Paper No. 2, September 2026)](https://home-affairs.ec.europa.eu/document/5d5684f8-c54a-4543-89c3-f6f0d69209a8_en)** (report, 2026-09-28)
+  - *Compares how all 27 EU countries identify, refer and support trafficking victims as they apply the revised Anti-Trafficking Directive. Systems are becoming more formal, but labour exploitation, child trafficking and forced criminality are still under-detected, and longer-term help often depends in practice on cooperating with the authorities. It offers model provisions for national laws, including on early identification, unconditional support and contact points for cross-border referral.
+*
+  - Tags: `referral-pathway`, `cross-border-referral-return`, `assistance-entitlements`, `indicators-screening`, `multi-agency-cooperation`
+  - Entry: [`victim-identification/policy-commentary/eu-national-referral-mechanisms-mapping-2026.md`](victim-identification/policy-commentary/eu-national-referral-mechanisms-mapping-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/eu-national-referral-mechanisms-mapping-2026.pdf`](docs/victim-identification/policy-commentary/eu-national-referral-mechanisms-mapping-2026.pdf)
+
 - 🔓 **[European Commission: Sixth Report on Combating Trafficking in Human Beings and Renewed EU Strategy (COM(2026) 557)](https://home-affairs.ec.europa.eu/document/communication-commission-progress-made-eu-combating-trafficking-human-beings-and-setting-out-renewed_en)** (report, 2026-10-16)
   - *The current EU strategy on trafficking, published together with the sixth progress report on 16 October 2026. In 2023 and 2024 EU countries registered 20,022 victims, 16.1 per cent more than in the two years before; 63 per cent were women and girls and 15 per cent were children. The strategy has six pillars, including using technology, working with the private sector and disrupting organised crime.
 *
@@ -914,6 +959,14 @@
   - Tags: `country-assessment`, `competent-authority-nrm`, `referral-pathway`, `assistance-entitlements`
   - Entry: [`victim-identification/policy-commentary/osce-survey-report-2026.md`](victim-identification/policy-commentary/osce-survey-report-2026.md)
   - Source file: [`docs/victim-identification/policy-commentary/osce-survey-report-2026.pdf`](docs/victim-identification/policy-commentary/osce-survey-report-2026.pdf)
+
+**RO**
+
+- 🔓 **[GRETA Fourth Evaluation Report on Romania, GRETA(2025)13 (published November 2025)](https://rm.coe.int/greta-2025-13-fgr-rom-en/488029496a)** (report, 2025-11)
+  - *Partly verified: the Council of Europe website blocked automated access, so this is based on search extracts. Checks how Romania applied the Council of Europe trafficking convention from 2020 to 2024, with a focus on people at risk and on traffickers' use of technology. It is reported to find significant progress, but to ask for more to protect vulnerable groups, identify and help victims, and punish offenders.
+*
+  - Tags: `country-assessment`, `indicators-screening`, `assistance-entitlements`
+  - Entry: [`victim-identification/policy-commentary/ro-greta-evaluation-romania-2025.md`](victim-identification/policy-commentary/ro-greta-evaluation-romania-2025.md)
 
 **UK**
 
@@ -1050,6 +1103,13 @@
 *
   - Tags: `indicators-screening`, `competent-authority-nrm`, `country-assessment`
   - Entry: [`victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md`](victim-identification/policy-commentary/us-state-dept-tip-report-methodology.md)
+
+- 🔓 **[US Department of Labor: Assessing Forced Labor in the Distant Water Fishing Supply Chain (ICF, April 2026)](https://www.dol.gov/sites/dolgov/files/ILAB/Distant%20Water%20Fishing_final%20report_508%20compliant.pdf)** (report, 2026-04)
+  - *Study based on interviews with 125 Indonesian fishers and 39 experts in 2025. It found that 77 per cent of the fishers had experiences consistent with forced labour, with higher rates on longline vessels and where catch was moved between ships at sea; the sample was not designed to be statistically representative. It also shows how catch is mixed in ports and factories until forced labour can no longer be traced.
+*
+  - Tags: `labour-exploitation-indicators`, `supply-chain-due-diligence`, `threat-assessment`
+  - Entry: [`victim-identification/policy-commentary/us-dol-distant-water-fishing-2026.md`](victim-identification/policy-commentary/us-dol-distant-water-fishing-2026.md)
+  - Source file: [`docs/victim-identification/policy-commentary/us-dol-distant-water-fishing-2026.pdf`](docs/victim-identification/policy-commentary/us-dol-distant-water-fishing-2026.pdf)
 
 ### Journal Articles
 
@@ -1250,6 +1310,12 @@
   - Entry: [`victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.md`](victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.md)
   - Source file: [`docs/victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.pdf`](docs/victim-identification/global-regional/un-ccpcj-resolution-35-2-forced-criminality-2026.pdf)
 
+- 🔓 **[ICAT: Forced into Crime - A Call for Protection, not Punishment (joint statement for the World Day against Trafficking in Persons, 30 July 2026)](https://www.unwomen.org/en/news-stories/statement/2026/07/joint-statement-on-the-world-day-against-trafficking-in-persons-forced-into-crime-a-call-for-protection-not-punishment)** (declaration, 2026-07-30)
+  - *Joint statement by the group of UN and other international bodies that work on trafficking, about people forced to commit crimes, above all in online scam centres. It asks countries to make forced criminality a recognised form of exploitation, write the non-punishment principle into law and clear the records of victims already punished. It also calls for a recovery period before legal proceedings, and for investigations aimed at those who organise and profit.
+*
+  - Tags: `non-punishment-link`, `element-purpose`, `assistance-entitlements`, `reflection-period-temporary-stay`, `financial-investigation`
+  - Entry: [`victim-identification/global-regional/un-icat-forced-into-crime-statement-2026.md`](victim-identification/global-regional/un-icat-forced-into-crime-statement-2026.md)
+
 **UNODC**
 
 - 🔓 **[UNODC Model Law against Trafficking in Persons (2009)](https://www.unodc.org/documents/human-trafficking/UNODC_Model_Law_on_Trafficking_in_Persons.pdf)** (model-law-template, 2009)
@@ -1297,6 +1363,15 @@
 *
   - Tags: `definition-scope`, `element-act`, `element-means`, `element-purpose`, `assistance-entitlements`
   - Entry: [`prosecution/legislation/br-lei-13344-2016.md`](prosecution/legislation/br-lei-13344-2016.md)
+
+**BW**
+
+- 🔓 **[Botswana: Anti-Human Trafficking Act (No. 32 of 2014, amended by Act No. 2 of 2024)](https://www.warnathgroup.com/wp-content/uploads/2017/10/Botswana-Anti-Human-Trafficking-Act-32-of-2014.pdf)** (act-statute, 2014-08-27)
+  - *Partly verified: the original 2014 Act was read, but the 2024 amendments are behind a subscription. The Act defines trafficking in line with the UN Protocol, makes consent irrelevant where unlawful means are used, and protects victims from liability for offences that directly result from being trafficked. Penalties in the saved 2014 copy are out of date: the 2024 Act, in force since 12 February 2024, is reported to widen the definition, raise sentences and remove fines as an alternative to prison.
+*
+  - Tags: `element-act`, `consent-irrelevance`, `non-punishment-link`, `compensation-fund`, `sentencing-penalty`
+  - Entry: [`prosecution/legislation/bw-anti-human-trafficking-act-2014.md`](prosecution/legislation/bw-anti-human-trafficking-act-2014.md)
+  - Source file: [`docs/prosecution/legislation/bw-anti-human-trafficking-act-2014.pdf`](docs/prosecution/legislation/bw-anti-human-trafficking-act-2014.pdf)
 
 **CA**
 
@@ -1474,6 +1549,15 @@
   - Entry: [`prosecution/legislation/mw-trafficking-in-persons-act-2015.md`](prosecution/legislation/mw-trafficking-in-persons-act-2015.md)
   - Source file: [`docs/prosecution/legislation/mw-trafficking-in-persons-act-2015.pdf`](docs/prosecution/legislation/mw-trafficking-in-persons-act-2015.pdf)
 
+**MX**
+
+- 🔓 **[Mexico: General Law to Prevent, Punish and Eradicate Crimes of Trafficking in Persons and to Protect and Assist Victims (2012, as amended to 14 November 2025)](https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPSEDMTP.pdf)** (act-statute, 2012-06-14)
+  - *Mexico's main trafficking law, in Spanish and up to date to November 2025. Trafficking carries 5 to 15 years in prison, with separate and often heavier penalties for each form of exploitation, such as 15 to 30 years for slavery or sexual exploitation by force or deception and 10 to 20 years for forced labour. Consent is no defence, victims are not prosecuted for crimes committed under a trafficker's control, and courts must order full reparation in every conviction.
+*
+  - Tags: `element-act`, `element-purpose`, `consent-irrelevance`, `non-punishment-link`, `reparation-order`
+  - Entry: [`prosecution/legislation/mx-general-law-trafficking-2012.md`](prosecution/legislation/mx-general-law-trafficking-2012.md)
+  - Source file: [`docs/prosecution/legislation/mx-general-law-trafficking-2012.pdf`](docs/prosecution/legislation/mx-general-law-trafficking-2012.pdf)
+
 **MY**
 
 - 🔓 **[Malaysia: Anti-Trafficking in Persons and Anti-Smuggling of Migrants Act 2007 (Act 670)](https://sherloc.unodc.org/cld/uploads/res/anti-trafficking-in-persons-amendment-act-2022_html/Anti-Trafficking_in_Persons_Amendment_Act_2022.pdf)** (act-statute, 2007-07-26)
@@ -1565,6 +1649,15 @@
   - Tags: `element-act`, `element-means`, `consent-irrelevance`, `assistance-entitlements`
   - Entry: [`prosecution/legislation/sg-prevention-human-trafficking-act-2014.md`](prosecution/legislation/sg-prevention-human-trafficking-act-2014.md)
   - Source file: [`docs/prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf`](docs/prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf)
+
+**SV**
+
+- 🔓 **[El Salvador: Special Law against Trafficking in Persons (Decree No. 824 of 2014, Ley Especial contra la Trata de Personas)](https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2014/11/AAF74.PDF)** (act-statute, 2014-10-16)
+  - *El Salvador's trafficking law, in Spanish, with 10 to 14 years in prison for trafficking, 16 to 20 years in aggravated cases such as child victims, and 20 to 25 years for organisers of criminal groups. A victim's consent is never a defence, victims are not liable for offences that result from being trafficked, and courts must set compensation in every conviction. Searches found no later amendments, but check before relying on it.
+*
+  - Tags: `element-act`, `element-purpose`, `consent-irrelevance`, `non-punishment-link`, `compensation-fund`
+  - Entry: [`prosecution/legislation/sv-decree-824-2014-trafficking.md`](prosecution/legislation/sv-decree-824-2014-trafficking.md)
+  - Source file: [`docs/prosecution/legislation/sv-decree-824-2014-trafficking.pdf`](docs/prosecution/legislation/sv-decree-824-2014-trafficking.pdf)
 
 **TH**
 
@@ -1751,6 +1844,14 @@
   - Entry: [`prosecution/case-law/echr-ic-v-moldova-2025.md`](prosecution/case-law/echr-ic-v-moldova-2025.md)
   - Source file: [`docs/prosecution/case-law/echr-ic-v-moldova-2025.html`](docs/prosecution/case-law/echr-ic-v-moldova-2025.html)
 
+**ES**
+
+- 🔓 **[Judgment 960/2023 (Supreme Court of Spain, Criminal Chamber, 21 December 2023)](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-no-considera-aplicable-la-excusa-absolutoria-para-victimas-de-trata-a-una-mujer-vulnerable-que-hizo-un-vuelo-con-droga-en-su-cuerpo-para-una-organizacion)** (judgment-opinion, 2023-12-21)
+  - *Partly verified: based on the Spanish judiciary's own summary, not the full judgment. A very poor woman from Peru was recruited to fly to Spain with cocaine in her body, and lower courts acquitted her as a trafficking victim. The Supreme Court held that the non-punishment rule in Article 177 bis.11 of the Criminal Code did not cover a one-off drug offence, and sent the case back to consider necessity instead; one judge disagreed.
+*
+  - Tags: `non-punishment-link`, `defences`, `element-purpose`
+  - Entry: [`prosecution/case-law/es-sts-960-2023-non-punishment.md`](prosecution/case-law/es-sts-960-2023-non-punishment.md)
+
 **HK**
 
 - 🔓 **[ZN v Secretary for Justice [2019] HKCFA 53, (2020) 23 HKCFAR 15 (Hong Kong Court of Final Appeal, 10 January 2020)](https://www.doj.gov.hk/en/notable_judgments/pdf/FACV_4_2019e.pdf)** (judgment-opinion, 2020-01-10)
@@ -1817,6 +1918,28 @@
   - Tags: `evidence-corroboration`, `child-victim-identification`, `sex-trafficking-indicators`, `judicial-directions`
   - Entry: [`prosecution/case-law/in-kp-kirankumar-2025.md`](prosecution/case-law/in-kp-kirankumar-2025.md)
 
+**IT**
+
+- 🔓 **[Judgment No. 21876 of 10 June 2025 (Court of Cassation of Italy, Second Criminal Section), following Judgment No. 2319 of 18 January 2024 (Sixth Criminal Section)](https://www.sistemapenale.it/pdf_contenuti/1779432807_-daoscurare-20250610-snpens20a2025n21876tsoy.pdf)** (judgment-opinion, 2025-06-10)
+  - *A trafficking victim was convicted of carrying drugs in Italy. In 2024 the Court of Cassation (No. 2319) ordered a new look at whether she had acted out of necessity, and in 2025 it ended the case by quashing the conviction: her long history of exploitation, violence and debt meant she could not be blamed. It is a clear example of an ordinary defence being used to avoid punishing a victim.
+*
+  - Tags: `defences`, `non-punishment-link`, `evidence-corroboration`
+  - Entry: [`prosecution/case-law/it-cassazione-21876-2025-necessity.md`](prosecution/case-law/it-cassazione-21876-2025-necessity.md)
+
+**MX**
+
+- 🔓 **[Binding Precedent 1a./J. 193/2025 (11a.) on Judging with a Gender Perspective (Supreme Court of Justice of Mexico, First Chamber, published 22 August 2025)](https://www.scjn.gob.mx/sites/default/files/comunicacion_digital/2025-08/Tesis_publicacion_semanal_22_08_2025.pdf)** (decision, 2025-08-22)
+  - *A mother was convicted of trafficking her own child for begging, although there were signs that her partner was abusing her and was the one making the child beg. The Court held that judges must look into possible violence against the accused woman, and gather evidence on it if needed, before deciding her responsibility. The best interests of the child victim do not cancel that duty; both must be weighed together.
+*
+  - Tags: `judicial-directions`, `defences`, `non-punishment-link`, `element-purpose`
+  - Entry: [`prosecution/case-law/mx-jurisprudencia-193-2025-gender-perspective.md`](prosecution/case-law/mx-jurisprudencia-193-2025-gender-perspective.md)
+
+- 🔓 **[Amparo Directo 29/2025 (Supreme Court of Justice of Mexico, full court, 6 May 2026)](https://www.scjn.gob.mx/sites/default/files/boletin-mensual-resoluciones-pleno/2026-06/boletin-mensual-resoluciones-pleno-mayo-2026.pdf)** (judgment-opinion, 2026-05-06)
+  - *Partly verified: based on the Court's own monthly bulletin, not the full judgment. The Court upheld the offence of benefiting from another person's paid sexual exploitation in Mexico's trafficking law, which applies where there is coercion such as deception, abuse of vulnerability or threats about immigration status. It also held that a sentence cannot be increased because there were several victims when that is already part of the offence.
+*
+  - Tags: `element-means`, `element-purpose`, `sentencing-penalty`
+  - Entry: [`prosecution/case-law/mx-amparo-directo-29-2025.md`](prosecution/case-law/mx-amparo-directo-29-2025.md)
+
 **MY**
 
 - 🔓 **[Ketheeswaran Kanagaratnam & Anor v Public Prosecutor (Federal Court of Malaysia, 5 January 2024)](https://www.elaw.my/JE/01/JE_2024_2.pdf)** (judgment-opinion, 2024-01-05)
@@ -1876,6 +1999,18 @@
 *
   - Tags: `element-act`, `element-purpose`, `consent-irrelevance`, `child-victim-identification`, `sentencing-penalty`
   - Entry: [`prosecution/case-law/ph-people-v-peek-2025.md`](prosecution/case-law/ph-people-v-peek-2025.md)
+
+- 🔓 **[People v Cook, G.R. No. 271526 (Supreme Court of the Philippines, 11 November 2025)](https://lawphil.net/judjuris/juri2025/nov2025/gr_271526_2025.html)** (judgment-opinion, 2025-11-11)
+  - *A man who paid boys aged 11 to 13 for sex at his home, some of whom he had met on Facebook, was convicted of qualified trafficking for harbouring and receiving them. The Court upheld life imprisonment and a fine of two million pesos: the prosecution does not have to prove force or deception when the victim is a child, and a child's apparent consent is no defence. It also held that his age could not reduce the sentence, because the trafficking law sets its own penalties.
+*
+  - Tags: `element-act`, `element-means`, `consent-irrelevance`, `child-victim-identification`, `sentencing-principles`
+  - Entry: [`prosecution/case-law/ph-people-v-cook-2025.md`](prosecution/case-law/ph-people-v-cook-2025.md)
+
+- 🔓 **[People v Dela Torre, G.R. No. 268971 (Supreme Court of the Philippines, 19 February 2026)](https://lawphil.net/judjuris/juri2026/feb2026/gr_268971_2026.html)** (judgment-opinion, 2026-02-19)
+  - *A 13-year-old girl signed a statement withdrawing her complaint in return for 30,000 pesos offered by the accused. The Court gave the statement no weight and upheld life imprisonment for qualified trafficking: the law says trafficking cases should not be dismissed because a victim or parent withdraws, and such statements are highly suspect when they come from an exploited person. Calling and persuading the child was enough to be recruitment, even though she first refused.
+*
+  - Tags: `evidence-corroboration`, `element-act`, `consent-irrelevance`, `sentencing-penalty`
+  - Entry: [`prosecution/case-law/ph-people-v-dela-torre-2026.md`](prosecution/case-law/ph-people-v-dela-torre-2026.md)
 
 - 🔓 **[People v WWW, XXX, YYY, VVV and ZZZ, G.R. No. 281201 (Supreme Court of the Philippines, 19 August 2026)](https://lawphil.net/judjuris/juri2026/aug2026/gr_281201_2026.html)** (judgment-opinion, 2026-08-19)
   - *Two girls aged 17 were promised work in a shop and then exploited in prostitution. The Court upheld life sentences for four people, including those who had not recruited the girls themselves but housed them, presented them to customers or collected the money: once a conspiracy is proved, each member answers for the acts of all. The crime was 'qualified', or more serious, because the victims were children and three or more people acted together.
@@ -2204,6 +2339,13 @@
   - Entry: [`prosecution/policy-commentary/osce-non-punishment-recommendations-2013.md`](prosecution/policy-commentary/osce-non-punishment-recommendations-2013.md)
   - Source file: [`docs/prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf`](docs/prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf)
 
+- 🔓 **[OSCE: The Human Cost of Crime - The Harrowing Link Between Drug Trafficking and Human Trafficking (Occasional Paper No. 12, April 2026)](https://cthb.osce.org/sites/default/files/documents/publications/2026/04/OP12_Nexus%20Drugs_Draft_260420.pdf)** (issue-paper, 2026-04)
+  - *Looks at people, often boys and young people, who are recruited or coerced into carrying, storing, growing or selling drugs. It goes through the act, means and purpose of trafficking in these cases, and explains why victims are often treated as offenders. Its main message is that the non-punishment principle is applied inconsistently and should be used from the earliest stage of an investigation.
+*
+  - Tags: `non-punishment-link`, `element-means`, `element-purpose`, `child-victim-identification`
+  - Entry: [`prosecution/policy-commentary/osce-drug-trafficking-human-trafficking-2026.md`](prosecution/policy-commentary/osce-drug-trafficking-human-trafficking-2026.md)
+  - Source file: [`docs/prosecution/policy-commentary/osce-drug-trafficking-human-trafficking-2026.pdf`](docs/prosecution/policy-commentary/osce-drug-trafficking-human-trafficking-2026.pdf)
+
 **UK**
 
 - 🔓 **[Independent Anti-Slavery Commissioner: The Modern Slavery Act 2015 Statutory Defence - A Call for Evidence (2020)](https://www.antislaverycommissioner.co.uk/media/tlnpkzlt/the-modern-slavery-act-2015-statutory-defence-a-call-for-evidence.pdf)** (report, 2020-10)
@@ -2511,6 +2653,12 @@
 
 **ECHR**
 
+- 🔓 **[Council of Europe: Guide for Conducting Financial Investigations, Asset Confiscation and Management, and Compensation of Victims in Cases of Trafficking in Human Beings (2026)](https://rm.coe.int/09125948802f47c3)** (guideline-sop, 2026)
+  - *Partly verified: the Council of Europe website blocked automated access, so this is based on search extracts and the date is approximate. A guide written for Bosnia and Herzegovina on following the money in trafficking cases, confiscating and managing traffickers' assets, and compensating victims. It is reported to include a section on that country's institutions and an annex showing which body holds which financial data.
+*
+  - Tags: `financial-investigation`, `confiscation-forfeiture`, `compensation-fund`, `multi-agency-cooperation`
+  - Entry: [`investigations/operational-guidance/echr-guide-financial-investigations-compensation-2026.md`](investigations/operational-guidance/echr-guide-financial-investigations-compensation-2026.md)
+
 - 🔓 **[Council of Europe: Trafficking in Human Beings for the Purpose of Labour Exploitation on Digital Platforms and in Informal Sectors (July 2026)](https://rm.coe.int/09125948802f47c1)** (toolkit-manual, 2026-07)
   - *Manual for police, prosecutors and labour inspectors on spotting and proving labour trafficking that involves app-based work, online recruitment or undeclared work. It was written for Bosnia and Herzegovina, but the practical part can be used more widely: warning signs, checklists for each profession, an interview questionnaire, and advice on asking social media companies for data. It also covers financial investigations and summarises key European Court of Human Rights judgments on labour exploitation.
 *
@@ -2518,6 +2666,12 @@
   - Entry: [`investigations/operational-guidance/echr-labour-exploitation-digital-platforms-2026.md`](investigations/operational-guidance/echr-labour-exploitation-digital-platforms-2026.md)
 
 **Global**
+
+- 🔓 **[ICMPD: Human Trafficking - How to Investigate It. Training Manual for Law Enforcement Officers (2015)](https://www.icmpd.org/file/download/48351/file/Human%2520Trafficking%2520-%2520How%2520to%2520investigate%2520it.Training%2520Manual%2520for%2520Law%2520Enforcement%2520Officers%2520EN.pdf)** (toolkit-manual, 2015)
+  - *Trainer's manual for police with nine lesson plans, case studies and role plays, tested in Azerbaijan, Bosnia and Herzegovina, Moldova and Turkey. It covers spotting victims, screening and evidential interviews, risk assessment, special investigative techniques, decision logs and crime scene examination. It includes a full lesson on handling a trafficking crime scene.
+*
+  - Tags: `crime-scene-evidence`, `victim-engagement-interview`, `indicators-screening`, `proactive-intelligence`
+  - Entry: [`investigations/operational-guidance/global-icmpd-how-to-investigate-trafficking-2015.md`](investigations/operational-guidance/global-icmpd-how-to-investigate-trafficking-2015.md)
 
 - 🔓 **[Principles on Effective Interviewing for Investigations and Information Gathering (Mendez Principles, May 2021)](https://www.apt.ch/sites/default/files/publications/apt_PoEI_EN_11.pdf)** (guideline-sop, 2021-05)
   - *Six principles for interviewing without pressure or threats, based on research, law and professional ethics. They are written mainly for interviews with suspects, but also apply to victims and witnesses, and explain how to build trust, get reliable information and respond to people in vulnerable situations. They are not specific to trafficking.
@@ -2546,6 +2700,13 @@
   - Entry: [`investigations/operational-guidance/ilo-ioe-employers-handbook-3rd-ed-2025.md`](investigations/operational-guidance/ilo-ioe-employers-handbook-3rd-ed-2025.md)
 
 **OSCE**
+
+- 🔓 **[OSCE Resource Police Training Guide: Trafficking in Human Beings (TNTD/SPMU Publication Series Vol. 12, July 2013)](https://www.osce.org/files/f/documents/8/9/109935.pdf)** (toolkit-manual, 2013-07)
+  - *Training guide for police on trafficking for sexual and labour exploitation, forced begging, forced crime and other purposes. It covers how traffickers control victims, interviewing and protecting victims, planning an investigation, special techniques such as surveillance, and following the money. It is from 2013, so check legal references against current law.
+*
+  - Tags: `proactive-intelligence`, `victim-engagement-interview`, `financial-investigation`, `labour-exploitation-indicators`, `joint-investigation-team`
+  - Entry: [`investigations/operational-guidance/osce-police-training-guide-trafficking-2013.md`](investigations/operational-guidance/osce-police-training-guide-trafficking-2013.md)
+  - Source file: [`docs/investigations/operational-guidance/osce-police-training-guide-trafficking-2013.pdf`](docs/investigations/operational-guidance/osce-police-training-guide-trafficking-2013.pdf)
 
 - 🔓 **[OSCE: Following the Money - Compendium of Resources and Step-by-Step Guide to Financial Investigations Related to Trafficking in Human Beings (2019)](https://www.osce.org/files/f/documents/f/5/438323_0.pdf)** (toolkit-manual, 2019)
   - *Part I reviews 23 publications on trafficking and financial crime and brings their warning signs together in one list. Part II is an 11-step guide to setting up and running financial investigations, from deciding who is in charge to working with banks and helping survivors open bank accounts.
@@ -2600,6 +2761,13 @@
   - Entry: [`investigations/operational-guidance/unodc-organ-removal-toolkit-2022.md`](investigations/operational-guidance/unodc-organ-removal-toolkit-2022.md)
 
 **US**
+
+- 🔓 **[FinCEN Notice FIN-2026-NTC1 on the Threat of Human Trafficking During the 2026 FIFA World Cup (11 May 2026)](https://www.fincen.gov/system/files/2026-05/FinCEN-WCHT-Notice.pdf)** (guideline-sop, 2026-05-11)
+  - *Notice asking banks to watch for and report payments linked to sex and labour trafficking around the 2026 World Cup. It describes how traffickers use cash, payment apps, prepaid cards and digital assets, and lists financial warning signs. The event is over, but the warning signs are useful for other large events.
+*
+  - Tags: `financial-investigation`, `indicators-screening`, `sex-trafficking-indicators`
+  - Entry: [`investigations/operational-guidance/us-fincen-notice-world-cup-2026.md`](investigations/operational-guidance/us-fincen-notice-world-cup-2026.md)
+  - Source file: [`docs/investigations/operational-guidance/us-fincen-notice-world-cup-2026.pdf`](docs/investigations/operational-guidance/us-fincen-notice-world-cup-2026.pdf)
 
 - 🔓 **[FinCEN Alert FIN-2026-Alert005 on Money Laundering Activity Associated with Digital Asset Investment Scam Centers (3 September 2026)](https://www.fincen.gov/system/files/2026-08/FinCEN-Alert-Scam-Centers.pdf)** (guideline-sop, 2026-09-03)
   - *Tells banks and crypto firms how money from scam centres in Southeast Asia moves and what warning signs to report. It notes that criminal gangs have trafficked hundreds of thousands of people into these centres and forced them to commit fraud. The warning signs focus on payments and online marketplaces used for laundering, not on identifying trafficked workers.
@@ -2715,6 +2883,22 @@
 *
   - Tags: `threat-assessment`, `indicators-screening`, `non-punishment-link`, `multi-agency-cooperation`, `country-assessment`
   - Entry: [`investigations/policy-commentary/unodc-trafficked-to-scam-south-asia-2026.md`](investigations/policy-commentary/unodc-trafficked-to-scam-south-asia-2026.md)
+
+**US**
+
+- 🔓 **[US Task Force on Human Trafficking in Fishing in International Waters: Report to Congress (January 2021)](https://www.justice.gov/crt/page/file/1360366/download)** (report, 2021-01)
+  - *Explains which US laws can be used against trafficking on fishing vessels on the high seas, and where they fall short. Powers are strongest over US vessels, weaker over foreign vessels whose catch is sold in the United States, and weakest over the rest. Its 27 recommendations include extending US criminal jurisdiction at sea to forced labour and allowing vessels used for it to be forfeited.
+*
+  - Tags: `multi-agency-cooperation`, `labour-exploitation-indicators`, `supply-chain-due-diligence`, `confiscation-forfeiture`
+  - Entry: [`investigations/policy-commentary/us-task-force-trafficking-fishing-2021.md`](investigations/policy-commentary/us-task-force-trafficking-fishing-2021.md)
+  - Source file: [`docs/investigations/policy-commentary/us-task-force-trafficking-fishing-2021.pdf`](docs/investigations/policy-commentary/us-task-force-trafficking-fishing-2021.pdf)
+
+- 🔓 **[US Department of Justice: Livestreaming and Virtual Child Sex Trafficking (2023)](https://www.justice.gov/d9/2023-06/livestreaming_and_virtual_child_sex_trafficking_2.pdf)** (issue-paper, 2023-06)
+  - *Short paper on offenders who pay to watch children being abused live online, often with a relative abroad arranging the abuse. It explains why some US prosecutors charge this as child sex trafficking, and why it is hard to detect: there is usually no recording, and payments are small. It recommends better detection technology, specialist training, evidence sharing between countries and help for victims to claim restitution.
+*
+  - Tags: `child-victim-identification`, `sex-trafficking-indicators`, `digital-forensics`, `multi-agency-cooperation`
+  - Entry: [`investigations/policy-commentary/us-doj-livestreaming-virtual-child-sex-trafficking-2023.md`](investigations/policy-commentary/us-doj-livestreaming-virtual-child-sex-trafficking-2023.md)
+  - Source file: [`docs/investigations/policy-commentary/us-doj-livestreaming-virtual-child-sex-trafficking-2023.pdf`](docs/investigations/policy-commentary/us-doj-livestreaming-virtual-child-sex-trafficking-2023.pdf)
 
 ### Journal Articles
 
@@ -2947,6 +3131,12 @@
   - Tags: `civil-remedy`, `supply-chain-due-diligence`, `labour-exploitation-indicators`
   - Entry: [`victim-compensation/case-law/uk-limbu-v-dyson-2024.md`](victim-compensation/case-law/uk-limbu-v-dyson-2024.md)
 
+- 🔓 **[Limbu and others v Dyson Technology Ltd and others [2026] EWHC 38 (KB) (High Court, 14 January 2026)](https://caselaw.nationalarchives.gov.uk/ewhc/kb/2026/38)** (judgment-opinion, 2026-01-14)
+  - *Decides how the forced labour claims by 24 migrant workers against Dyson would be tried, after the 2024 Court of Appeal ruling that they could be heard in England. The judge ordered a first trial on whether Dyson was legally responsible, using a small group of lead claimants, and early disclosure of key Dyson documents because the workers could not know what the company knew. The case was settled in February 2026 without any admission of liability, so responsibility was never decided.
+*
+  - Tags: `civil-remedy`, `supply-chain-due-diligence`
+  - Entry: [`victim-compensation/case-law/uk-limbu-v-dyson-2026.md`](victim-compensation/case-law/uk-limbu-v-dyson-2026.md)
+
 **US**
 
 - 🔓 **[David v. Signal International, LLC, No. 08-1220 (E.D. La. 2015)](https://www.govinfo.gov/content/pkg/USCOURTS-laed-2_08-cv-01220/pdf/USCOURTS-laed-2_08-cv-01220-37.pdf)** (judgment-opinion, 2015-03-20)
@@ -3064,6 +3254,22 @@
   - Tags: `compensation-fund`, `civil-remedy`, `labour-exploitation-indicators`, `supply-chain-due-diligence`
   - Entry: [`victim-compensation/policy-commentary/th-mmn-accessing-remedies-2026.md`](victim-compensation/policy-commentary/th-mmn-accessing-remedies-2026.md)
 
+**UK**
+
+- 🔓 **[Mrs Justice Eady: Modern Slavery in 2026 (Bar Council Law Reform Lecture, 2 July 2026)](https://www.judiciary.uk/speech-by-mrs-justice-eady-dbe-bar-council-law-reform-lecture-2026-modern-slavery-in-2026/)** (commentary-analysis, 2026-07-02)
+  - *A High Court judge explains how employment law has been used by exploited workers, through four cases: Hounga v Allen, Onu v Akwiwu and Taiwo v Olaigbe, Mruke v Khan, and Basfar v Wong. Courts will not let defences such as illegality or diplomatic immunity defeat these claims easily, but they cannot create new protection, which is for Parliament. She notes that reparation orders are only available after a conviction, and that rights mean little without access to justice.
+*
+  - Tags: `civil-remedy`, `reparation-order`, `labour-exploitation-indicators`
+  - Entry: [`victim-compensation/policy-commentary/uk-eady-modern-slavery-lecture-2026.md`](victim-compensation/policy-commentary/uk-eady-modern-slavery-lecture-2026.md)
+
+**UN**
+
+- 🔓 **[UNU-CPR: Asset Recovery and Restitution - Leveraging Inter-agency and Multi-stakeholder Cooperation to Facilitate Compensation for Victims and Survivors of Forced Labour and Human Trafficking (November 2023)](https://unu.edu/publication/asset-recovery-and-restitution)** (report, 2023-11-21)
+  - *Partly verified: based on the publisher's summary page, because the full report could not be opened. It looks at how money taken from traffickers could be used to compensate victims, drawing on consultations with governments, banks and civil society. Its main proposal is to make knowingly benefiting from trafficking or forced labour a basis for money laundering charges, so that profits can be seized from people and companies that gain from it.
+*
+  - Tags: `confiscation-forfeiture`, `financial-investigation`, `compensation-fund`
+  - Entry: [`victim-compensation/policy-commentary/un-unu-asset-recovery-restitution-2023.md`](victim-compensation/policy-commentary/un-unu-asset-recovery-restitution-2023.md)
+
 **US**
 
 - 🔓 **[United States Federal Courts' Continuing Failure to Order Mandatory Criminal Restitution for Human Trafficking Victims (Human Trafficking Legal Center and WilmerHale, 2018)](https://htlegalcenter.org/wp-content/uploads/2018-Mandatory-Restitution-Report.pdf)** (report, 2018)
@@ -3073,10 +3279,16 @@
   - Entry: [`victim-compensation/policy-commentary/us-htlc-mandatory-restitution-2018.md`](victim-compensation/policy-commentary/us-htlc-mandatory-restitution-2018.md)
 
 - 🔓 **[Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking (2024 report)](https://htlegalcenter.org/wp-content/uploads/2024-Civil-Litigation-Report-FINAL.pdf)** (report, 2024)
-  - *Report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
+  - *Older edition, replaced by the 2025 Data Update (July 2026): report on civil trafficking cases brought in US federal courts under 18 USC 1595. It counts 1,212 cases from 2003 to the end of 2024, 280 of them filed in 2024, and about 942 million US dollars won through judgments and public settlements, not counting confidential settlements. Sex trafficking cases made up 53 per cent of all filings and labour cases 45 per cent.
 *
   - Tags: `civil-remedy`, `mandatory-restitution`
   - Entry: [`victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md`](victim-compensation/policy-commentary/us-htlc-federal-civil-trafficking-report.md)
+
+- 🔓 **[Human Trafficking Legal Center: Using Civil Litigation to Combat Human Trafficking - 2025 Data Update (July 2026)](https://htlegalcenter.org/wp-content/uploads/HTLC_Civil-Litigation-Report_2025-Update_PRINT.pdf)** (report, 2026-07)
+  - *Yearly count of civil trafficking cases in US federal courts under 18 USC 1595. Victims filed 1,629 cases from 2003 to the end of 2025, with a record 371 in 2025, and known awards and public settlements passed one billion US dollars for the first time. Settlements were the most common outcome, but the terms of more than 80 per cent of them are confidential.
+*
+  - Tags: `civil-remedy`, `labour-exploitation-indicators`, `sex-trafficking-indicators`
+  - Entry: [`victim-compensation/policy-commentary/us-htlc-civil-litigation-2025-update.md`](victim-compensation/policy-commentary/us-htlc-civil-litigation-2025-update.md)
 
 - 🔓 **[Human Trafficking Legal Center: Research and Case Data](https://htlegalcenter.org/our-work/data-driven-research/)** (database-portal, unknown)
   - *Web page with key figures from the Center's databases of civil and criminal trafficking cases in US federal courts. By the end of 2024 it had counted 1,212 civil cases under 18 USC 1595, growing from six filed in 2004 to 280 in 2024, and nearly half included allegations of forced labour.
@@ -3208,6 +3420,13 @@
   - Tags: `joint-investigation-team`, `mutual-legal-assistance`, `evidence-corroboration`
   - Entry: [`international-cooperation/operational-guidance/eu-jits-practical-guide-2021.md`](international-cooperation/operational-guidance/eu-jits-practical-guide-2021.md)
   - Source file: [`docs/international-cooperation/operational-guidance/eu-jits-practical-guide-2021.pdf`](docs/international-cooperation/operational-guidance/eu-jits-practical-guide-2021.pdf)
+
+- 🔓 **[Eurojust: Practical Guide on Joint Investigation Teams for Western Balkan Practitioners (May 2026)](https://www.eurojust.europa.eu/publication/practical-guide-joint-investigation-teams-western-balkan-practitioners)** (toolkit-manual, 2026-05-19)
+  - *Question-and-answer guide to setting up and running joint investigation teams between EU countries and Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia. It covers whether a case is suitable, who signs the agreement, funding, sharing evidence and keeping it admissible in court, using a worked example. It is about cross-border crime in general, not only trafficking, and its annex lists the legal basis and authorities for each country.
+*
+  - Tags: `joint-investigation-team`, `mutual-legal-assistance`, `multi-agency-cooperation`
+  - Entry: [`international-cooperation/operational-guidance/eu-eurojust-jit-guide-western-balkans-2026.md`](international-cooperation/operational-guidance/eu-eurojust-jit-guide-western-balkans-2026.md)
+  - Source file: [`docs/international-cooperation/operational-guidance/eu-eurojust-jit-guide-western-balkans-2026.pdf`](docs/international-cooperation/operational-guidance/eu-eurojust-jit-guide-western-balkans-2026.pdf)
 
 - 🔓 **[Eurojust: Trafficking in Human Beings (Role and Casework Page)](https://www.eurojust.europa.eu/crime-types-and-cases/crime-types/trafficking-human-beings)** (guideline-sop, unknown)
   - *Eurojust's page on how it supports cross-border trafficking cases. It helps national authorities coordinate parallel investigations in the countries where victims are recruited, moved and exploited, supports joint investigation teams, and links to its trafficking report and focus group.

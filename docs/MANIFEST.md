@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2026-12-31 07:37:02*
+*Last run: 2027-01-01 08:35:50*
 
 | Entry | File | Size |
 |---|---|---|
@@ -12,6 +12,7 @@
 | `international-cooperation/operational-guidance/asean-how-to-mla-2025.pdf` | .pdf | 2233 KB |
 | `international-cooperation/operational-guidance/asean-ilc-compendium-2025.pdf` | .pdf | 10775 KB |
 | `international-cooperation/operational-guidance/asean-ilc-handbook-country-summaries-2025.pdf` | .pdf | 776 KB |
+| `international-cooperation/operational-guidance/eu-eurojust-jit-guide-western-balkans-2026.pdf` | .pdf | 3997 KB |
 | `international-cooperation/operational-guidance/eu-eurojust-thb-casework-report.pdf` | .pdf | 4678 KB |
 | `international-cooperation/operational-guidance/eu-jits-practical-guide-2021.pdf` | .pdf | 3743 KB |
 | `international-cooperation/operational-guidance/unodc-model-law-mutual-assistance-2022.pdf` | .pdf | 466 KB |
@@ -28,13 +29,17 @@
 | `investigations/journal-articles/kh-lazarus-survivor-narratives-2025.pdf` | .pdf | 1050 KB |
 | `investigations/operational-guidance/osce-following-the-money-2-virtual-assets-2026.pdf` | .pdf | 2020 KB |
 | `investigations/operational-guidance/osce-following-the-money-2019.pdf` | .pdf | 2000 KB |
+| `investigations/operational-guidance/osce-police-training-guide-trafficking-2013.pdf` | .pdf | 690 KB |
 | `investigations/operational-guidance/us-fincen-alert-scam-centers-2026.pdf` | .pdf | 1185 KB |
+| `investigations/operational-guidance/us-fincen-notice-world-cup-2026.pdf` | .pdf | 604 KB |
 | `investigations/policy-commentary/ilo-profits-and-poverty-2024.pdf` | .pdf | 582 KB |
 | `investigations/policy-commentary/osce-trafficking-cyber-scam-operations-2026.pdf` | .pdf | 1499 KB |
 | `investigations/policy-commentary/un-artificial-intelligence-trafficking-paper-2026.pdf` | .pdf | 318 KB |
 | `investigations/policy-commentary/un-scam-centres-background-paper-2026.pdf` | .pdf | 341 KB |
 | `investigations/policy-commentary/unodc-casinos-cyber-fraud-trafficking-2023.pdf` | .pdf | 5379 KB |
 | `investigations/policy-commentary/unodc-corruption-human-trafficking-2025.pdf` | .pdf | 11084 KB |
+| `investigations/policy-commentary/us-doj-livestreaming-virtual-child-sex-trafficking-2023.pdf` | .pdf | 249 KB |
+| `investigations/policy-commentary/us-task-force-trafficking-fishing-2021.pdf` | .pdf | 933 KB |
 | `prosecution/case-law/echr-fm-v-russia-2024.html` | .html | 425 KB |
 | `prosecution/case-law/echr-ic-v-moldova-2025.html` | .html | 310 KB |
 | `prosecution/case-law/no-hr-2017-1124-a-garden-centres.pdf` | .pdf | 533 KB |
@@ -48,6 +53,7 @@
 | `prosecution/legislation/bd-human-trafficking-migrant-smuggling-act-2026.html` | .html | 246 KB |
 | `prosecution/legislation/bn-anti-trafficking-order-2019.pdf` | .pdf | 660 KB |
 | `prosecution/legislation/bo-ley-263-trafficking-2012.pdf` | .pdf | 98 KB |
+| `prosecution/legislation/bw-anti-human-trafficking-act-2014.pdf` | .pdf | 12809 KB |
 | `prosecution/legislation/do-ley-137-03-trafficking.pdf` | .pdf | 94 KB |
 | `prosecution/legislation/et-proclamation-1178-2020-trafficking.pdf` | .pdf | 403 KB |
 | `prosecution/legislation/gh-human-trafficking-act-2005.pdf` | .pdf | 142 KB |
@@ -60,12 +66,14 @@
 | `prosecution/legislation/la-penal-code-2017-art-215-trafficking.pdf` | .pdf | 688 KB |
 | `prosecution/legislation/mm-anti-trafficking-law-2005.pdf` | .pdf | 685 KB |
 | `prosecution/legislation/mw-trafficking-in-persons-act-2015.pdf` | .pdf | 8748 KB |
+| `prosecution/legislation/mx-general-law-trafficking-2012.pdf` | .pdf | 652 KB |
 | `prosecution/legislation/my-atipsom-act-2007.pdf` | .pdf | 817 KB |
 | `prosecution/legislation/ng-trafficking-in-persons-act-2015.pdf` | .pdf | 369 KB |
 | `prosecution/legislation/nl-wetboek-sr-273f.pdf` | .pdf | 58 KB |
 | `prosecution/legislation/np-human-trafficking-transportation-act-2007.pdf` | .pdf | 49 KB |
 | `prosecution/legislation/pk-prevention-trafficking-in-persons-act-2018.pdf` | .pdf | 946 KB |
 | `prosecution/legislation/sg-prevention-human-trafficking-act-2014.pdf` | .pdf | 81 KB |
+| `prosecution/legislation/sv-decree-824-2014-trafficking.pdf` | .pdf | 189 KB |
 | `prosecution/legislation/th-anti-human-trafficking-act-2008.pdf` | .pdf | 628 KB |
 | `prosecution/legislation/th-emergency-decree-forced-labour-2019.pdf` | .pdf | 112 KB |
 | `prosecution/legislation/tl-law-3-2017-trafficking.pdf` | .pdf | 684 KB |
@@ -82,6 +90,7 @@
 | `prosecution/operational-guidance/unodc-case-digest-evidential-issues.pdf` | .pdf | 2589 KB |
 | `prosecution/operational-guidance/us-doj-journal-human-trafficking-2026.pdf` | .pdf | 2948 KB |
 | `prosecution/policy-commentary/icc-otp-slavery-policy-2024.pdf` | .pdf | 1497 KB |
+| `prosecution/policy-commentary/osce-drug-trafficking-human-trafficking-2026.pdf` | .pdf | 6839 KB |
 | `prosecution/policy-commentary/osce-non-punishment-recommendations-2013.pdf` | .pdf | 668 KB |
 | `prosecution/policy-commentary/uk-hmcpsi-nrm-inspection-2023.pdf` | .pdf | 587 KB |
 | `prosecution/policy-commentary/uk-iasc-s45-defence-call-for-evidence.pdf` | .pdf | 682 KB |
@@ -169,6 +178,7 @@
 | `victim-identification/operational-guidance/ilo-indicators-forced-labour-2012.html` | .html | 52 KB |
 | `victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.html` | .html | 49 KB |
 | `victim-identification/operational-guidance/ilo-state-imposed-forced-labour-guidance-2026.pdf` | .pdf | 376 KB |
+| `victim-identification/operational-guidance/ilo-towards-freedom-at-sea-2023.pdf` | .pdf | 853 KB |
 | `victim-identification/operational-guidance/osce-frontline-responders-guide-2011.pdf` | .pdf | 492 KB |
 | `victim-identification/operational-guidance/osce-nrm-handbook-2004.pdf` | .pdf | 574 KB |
 | `victim-identification/operational-guidance/uk-fwa-labour-exploitation-indicators.html` | .html | 72 KB |
@@ -188,7 +198,9 @@
 | `victim-identification/policy-commentary/eu-ec-progress-report-thb-2020.html` | .html | 98 KB |
 | `victim-identification/policy-commentary/eu-ec-sixth-report-renewed-strategy-2026.html` | .html | 207 KB |
 | `victim-identification/policy-commentary/eu-ec-strategy-thb-2021-2025.html` | .html | 328 KB |
+| `victim-identification/policy-commentary/eu-euaa-trafficking-asylum-update-2026.pdf` | .pdf | 473 KB |
 | `victim-identification/policy-commentary/eu-fra-rights-suspected-trafficked-2014.html` | .html | 172 KB |
+| `victim-identification/policy-commentary/eu-national-referral-mechanisms-mapping-2026.pdf` | .pdf | 1977 KB |
 | `victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.html` | .html | 55 KB |
 | `victim-identification/policy-commentary/osce-survey-nrm-participating-states.pdf` | .pdf | 11073 KB |
 | `victim-identification/policy-commentary/osce-survey-report-2026.pdf` | .pdf | 1747 KB |
@@ -205,6 +217,7 @@
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
 | `victim-identification/policy-commentary/unodc-trafficking-marriage-2020.pdf` | .pdf | 5844 KB |
 | `victim-identification/policy-commentary/us-ag-annual-report-trafficking-fy2015.pdf` | .pdf | 2152 KB |
+| `victim-identification/policy-commentary/us-dol-distant-water-fishing-2026.pdf` | .pdf | 5099 KB |
 | `victim-identification/policy-commentary/us-polaris-typology-2017.html` | .html | 112 KB |
 | `victim-identification/prosecution-procedure/eu-eurojust-prosecution-guidance.html` | .html | 148 KB |
 | `victim-identification/prosecution-procedure/uk-cps-modern-slavery-guidance.html` | .html | 114 KB |
