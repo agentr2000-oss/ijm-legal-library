@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2027-01-01 08:35:50*
+*Last run: 2027-01-01 08:47:13*
 
 | Entry | File | Size |
 |---|---|---|
@@ -55,6 +55,7 @@
 | `prosecution/legislation/bo-ley-263-trafficking-2012.pdf` | .pdf | 98 KB |
 | `prosecution/legislation/bw-anti-human-trafficking-act-2014.pdf` | .pdf | 12809 KB |
 | `prosecution/legislation/do-ley-137-03-trafficking.pdf` | .pdf | 94 KB |
+| `prosecution/legislation/ec-trafficking-law-reform-2026.pdf` | .pdf | 1300 KB |
 | `prosecution/legislation/et-proclamation-1178-2020-trafficking.pdf` | .pdf | 403 KB |
 | `prosecution/legislation/gh-human-trafficking-act-2005.pdf` | .pdf | 142 KB |
 | `prosecution/legislation/gt-decreto-9-2009-trafficking.pdf` | .pdf | 1348 KB |
@@ -148,6 +149,7 @@
 | `victim-identification/legislation/au-criminal-code-div-270-271.html` | .html | 772 KB |
 | `victim-identification/legislation/au-migration-act-bridging-visa-f.html` | .html | 564 KB |
 | `victim-identification/legislation/au-modern-slavery-act-2018.html` | .html | 183 KB |
+| `victim-identification/legislation/ec-trafficking-law-2023.pdf` | .pdf | 4368 KB |
 | `victim-identification/legislation/eu-directive-2004-81.html` | .html | 57 KB |
 | `victim-identification/legislation/eu-directive-2011-36.html` | .html | 114 KB |
 | `victim-identification/legislation/eu-directive-2012-29.html` | .html | 184 KB |

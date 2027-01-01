@@ -12,7 +12,7 @@
 
 ## Summary
 
-Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish; an English commentary is free to read in the American Journal of International Law.
+Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish, with a free English commentary in the American Journal of International Law; Ecuador's November 2026 trafficking law reform cites it and adds serfdom to the listed forms of exploitation.
 
 ## Key Provisions
 
@@ -44,8 +44,10 @@ summary: >
   Found that a plantation company kept workers in serfdom, a practice similar to slavery,
   for more than fifty years, in camps without electricity, clean water or toilets. The
   company must pay each victim at least USD 120,000 and apologise in public, and five
-  ministries were held responsible for failing to prevent it. The judgment is in Spanish;
-  an English commentary is free to read in the American Journal of International Law.
+  ministries were held responsible for failing to prevent it. The judgment is in Spanish,
+  with a free English commentary in the American Journal of International Law; Ecuador's
+  November 2026 trafficking law reform cites it and adds serfdom to the listed forms of
+  exploitation.
 
 key_pinpoint: "Decision, points 2-3 (company and ministries responsible), 4 (payments and apology), 5 (measures by the state); commentary: https://doi.org/10.1017/ajil.2025.10138"
 

@@ -2,7 +2,7 @@
 
 *Auto-generated on 2027-01-01 by `scripts/build-index.py`. Do not edit manually.*
 
-**Total entries: 510**
+**Total entries: 512**
 
 | Jurisdiction | Count |
 |---|---|
@@ -28,6 +28,7 @@
 | VN | 4 |
 | KH | 4 |
 | MM | 4 |
+| EC | 3 |
 | BR | 3 |
 | HK | 3 |
 | MX | 3 |
@@ -67,7 +68,6 @@
 | TL | 1 |
 | TW | 1 |
 | ZM | 1 |
-| EC | 1 |
 | IE | 1 |
 | VU | 1 |
 
@@ -111,6 +111,15 @@
 *
   - Tags: `supply-chain-due-diligence`, `transparency-reporting`
   - Entry: [`victim-identification/legislation/ca-supply-chains-act-2023.md`](victim-identification/legislation/ca-supply-chains-act-2023.md)
+
+**EC**
+
+- 🔓 **[Ecuador: Organic Law against Trafficking in Persons and Smuggling of Migrants (16 February 2023, amended 9 November 2026)](https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Leyes%202013-2017/1428-jflores/ro-252-2do-supl-16-02-2023_compressed.pdf)** (act-statute, 2023-02-16)
+  - *Ecuador's main law on preventing trafficking and protecting victims; the crime itself is in the Criminal Code. Victims must not be detained, charged or punished for acts that directly result from being trafficked, have a reflection period, and since the 2026 changes get help whether or not they report the crime or cooperate. The saved copy is the original 2023 text, so read it together with the 2026 reform, which replaced many articles and repealed eleven.
+*
+  - Tags: `non-punishment-link`, `assistance-entitlements`, `reflection-period-temporary-stay`, `referral-pathway`, `cross-border-referral-return`
+  - Entry: [`victim-identification/legislation/ec-trafficking-law-2023.md`](victim-identification/legislation/ec-trafficking-law-2023.md)
+  - Source file: [`docs/victim-identification/legislation/ec-trafficking-law-2023.pdf`](docs/victim-identification/legislation/ec-trafficking-law-2023.pdf)
 
 **EU**
 
@@ -1403,6 +1412,15 @@
   - Tags: `element-means`, `assistance-entitlements`, `non-punishment-link`, `sentencing-penalty`
   - Entry: [`prosecution/legislation/do-ley-137-03-trafficking.md`](prosecution/legislation/do-ley-137-03-trafficking.md)
   - Source file: [`docs/prosecution/legislation/do-ley-137-03-trafficking.pdf`](docs/prosecution/legislation/do-ley-137-03-trafficking.pdf)
+
+**EC**
+
+- 🔓 **[Ecuador: Organic Law Reforming the Law against Trafficking in Persons and Smuggling of Migrants, with changes to the Criminal Code (9 November 2026)](https://www.asambleanacional.gob.ec/es/system/files/ro_trata.pdf)** (act-statute, 2026-11-09)
+  - *In force since 9 November 2026, this law raises Ecuador's basic trafficking penalty from 13-16 to 19-22 years in prison, and to 30-35 years if the victim dies. It rewrites the offence in Article 91 of the Criminal Code: when the victim is a child, there is no longer any need to prove threats, force or deception, and serfdom is added as a form of exploitation. It also makes forced marriage a separate crime and calls for financial investigations in trafficking cases.
+*
+  - Tags: `element-means`, `element-purpose`, `sentencing-penalty`, `financial-investigation`, `child-victim-identification`
+  - Entry: [`prosecution/legislation/ec-trafficking-law-reform-2026.md`](prosecution/legislation/ec-trafficking-law-reform-2026.md)
+  - Source file: [`docs/prosecution/legislation/ec-trafficking-law-reform-2026.pdf`](docs/prosecution/legislation/ec-trafficking-law-reform-2026.pdf)
 
 **ET**
 
@@ -3063,7 +3081,7 @@
 **EC**
 
 - 🔓 **[Furukawa Plantations, Judgment 1072-21-JP/24 (Constitutional Court of Ecuador, 21 November 2024)](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlM2UwNzJjYS1jNTM2LTRhY2MtYmJmOC00YTJmMTVmMzUxOTMucGRmJ30=)** (judgment-opinion, 2024-11-21)
-  - *Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish; an English commentary is free to read in the American Journal of International Law.
+  - *Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish, with a free English commentary in the American Journal of International Law; Ecuador's November 2026 trafficking law reform cites it and adds serfdom to the listed forms of exploitation.
 *
   - Tags: `reparation-order`, `civil-remedy`, `definition-scope`, `labour-exploitation-indicators`
   - Entry: [`victim-compensation/case-law/ec-furukawa-1072-21-jp-2024.md`](victim-compensation/case-law/ec-furukawa-1072-21-jp-2024.md)

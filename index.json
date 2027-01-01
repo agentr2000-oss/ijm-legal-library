@@ -1505,6 +1505,30 @@
     "file": "victim-identification/legislation/ca-supply-chains-act-2023.md"
   },
   {
+    "title": "Ecuador: Organic Law against Trafficking in Persons and Smuggling of Migrants (16 February 2023, amended 9 November 2026)",
+    "jurisdiction": "EC",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Assembly of Ecuador",
+    "date_issued": "2023-02-16",
+    "status": "current",
+    "source_url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Leyes%202013-2017/1428-jflores/ro-252-2do-supl-16-02-2023_compressed.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/legislation/ec-trafficking-law-2023.pdf",
+    "summary": "Ecuador's main law on preventing trafficking and protecting victims; the crime itself is in the Criminal Code. Victims must not be detained, charged or punished for acts that directly result from being trafficked, have a reflection period, and since the 2026 changes get help whether or not they report the crime or cooperate. The saved copy is the original 2023 text, so read it together with the 2026 reform, which replaced many articles and repealed eleven.\n",
+    "key_pinpoint": "Art. 4(j) (no detention or punishment of victims), Art. 26 (reflection period), Arts. 42-43 (shelter); as replaced in 2026: Art. 25 (identification), Art. 27 (protection), Art. 29 (risk assessment before return), Art. 33 (reparation)",
+    "tags": [
+      "non-punishment-link",
+      "assistance-entitlements",
+      "reflection-period-temporary-stay",
+      "referral-pathway",
+      "cross-border-referral-return"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/legislation/ec-trafficking-law-2023.md"
+  },
+  {
     "title": "Directive (EU) 2024/1760 on Corporate Sustainability Due Diligence (CSDDD), as amended by Directive (EU) 2026/470",
     "jurisdiction": "EU",
     "bucket": "legislation",
@@ -5789,6 +5813,30 @@
     "file": "prosecution/legislation/do-ley-137-03-trafficking.md"
   },
   {
+    "title": "Ecuador: Organic Law Reforming the Law against Trafficking in Persons and Smuggling of Migrants, with changes to the Criminal Code (9 November 2026)",
+    "jurisdiction": "EC",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "National Assembly of Ecuador",
+    "date_issued": "2026-11-09",
+    "status": "current",
+    "source_url": "https://www.asambleanacional.gob.ec/es/system/files/ro_trata.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/ec-trafficking-law-reform-2026.pdf",
+    "summary": "In force since 9 November 2026, this law raises Ecuador's basic trafficking penalty from 13-16 to 19-22 years in prison, and to 30-35 years if the victim dies. It rewrites the offence in Article 91 of the Criminal Code: when the victim is a child, there is no longer any need to prove threats, force or deception, and serfdom is added as a form of exploitation. It also makes forced marriage a separate crime and calls for financial investigations in trafficking cases.\n",
+    "key_pinpoint": "Pages with the 'Disposiciones Reformatorias': first (new Art. 91, Criminal Code), second (penalties, Art. 92), third (forced marriage, Art. 163.2; a separate law of 11 November 2026 gives the same number to a different crime, forced displacement). Arts. 16-22 (identification, protection, risk assessment before return, financial investigation, reparation)",
+    "tags": [
+      "element-means",
+      "element-purpose",
+      "sentencing-penalty",
+      "financial-investigation",
+      "child-victim-identification"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/ec-trafficking-law-reform-2026.md"
+  },
+  {
     "title": "Ethiopia: Proclamation No. 1178/2020 on the Prevention and Suppression of Trafficking in Persons and Smuggling of Persons",
     "jurisdiction": "ET",
     "bucket": "legislation",
@@ -8811,7 +8859,7 @@
     "status": "current",
     "source_url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlM2UwNzJjYS1jNTM2LTRhY2MtYmJmOC00YTJmMTVmMzUxOTMucGRmJ30=",
     "access": "public",
-    "summary": "Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish; an English commentary is free to read in the American Journal of International Law.\n",
+    "summary": "Found that a plantation company kept workers in serfdom, a practice similar to slavery, for more than fifty years, in camps without electricity, clean water or toilets. The company must pay each victim at least USD 120,000 and apologise in public, and five ministries were held responsible for failing to prevent it. The judgment is in Spanish, with a free English commentary in the American Journal of International Law; Ecuador's November 2026 trafficking law reform cites it and adds serfdom to the listed forms of exploitation.\n",
     "key_pinpoint": "Decision, points 2-3 (company and ministries responsible), 4 (payments and apology), 5 (measures by the state); commentary: https://doi.org/10.1017/ajil.2025.10138",
     "tags": [
       "reparation-order",
