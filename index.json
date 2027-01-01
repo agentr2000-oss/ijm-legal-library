@@ -1,5 +1,26 @@
 [
   {
+    "title": "Faure v Australia, CCPR/C/85/D/1036/2001 (UN Human Rights Committee, 31 October 2005)",
+    "jurisdiction": "AU",
+    "bucket": "case-law",
+    "document_type": "decision",
+    "issuing_body": "UN Human Rights Committee",
+    "date_issued": "2005-10-31",
+    "status": "current",
+    "source_url": "https://documents.un.org/api/symbol/access?s=CCPR/C/85/D/1036/2001&l=en",
+    "access": "public",
+    "local_file": "docs/victim-identification/case-law/au-faure-v-australia-2005.pdf",
+    "summary": "The UN Human Rights Committee explained what forced or compulsory labour means under the UN civil rights treaty. It ranges from work imposed as a criminal punishment in harsh conditions to work done under threat of a similar punishment. Making a young jobseeker take part in a work scheme or lose benefits was not forced labour, but Australia broke the treaty by giving her no way to challenge it.\n",
+    "key_pinpoint": "Paras 7.2-7.4 (no way to challenge the scheme, Article 2(3)), 7.5 (meaning of forced or compulsory labour; normal civil obligations), 8 (result)",
+    "tags": [
+      "definition-scope",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/au-faure-v-australia-2005.md"
+  },
+  {
     "title": "R v Kovacs [2008] QCA 417",
     "jurisdiction": "AU",
     "bucket": "case-law",
@@ -40,6 +61,27 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/case-law/au-r-v-tang-2008.md"
+  },
+  {
+    "title": "A.I. v. Italy, App. No. 70896/17 (ECtHR, 1 April 2021)",
+    "jurisdiction": "ECHR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "European Court of Human Rights",
+    "date_issued": "2021-04-01",
+    "status": "current",
+    "source_url": "https://hudoc.echr.coe.int/eng?i=001-208880",
+    "access": "public",
+    "local_file": "docs/victim-identification/case-law/echr-ai-v-italy-2021.html",
+    "summary": "Italian courts stopped a Nigerian trafficking victim from seeing her two children while deciding whether they could be adopted. The Court found a breach of her right to family life: there was no sign of violence, an expert had advised keeping contact, and the judges did not consider how being trafficked had affected her. Courts must look carefully at a victim's vulnerability when judging them as a parent.\n",
+    "key_pinpoint": "[91]-[101] (contact stopped against expert advice), [102]-[103] (duty to consider the mother's vulnerability as a trafficking victim), [111] (award); judgment in French, English summary at hudoc.echr.coe.int/eng?i=002-13204",
+    "tags": [
+      "assistance-entitlements",
+      "trauma-informed-approach"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/echr-ai-v-italy-2021.md"
   },
   {
     "title": "Chowdury and Others v. Greece [2017] ECHR 21884/15",
@@ -179,6 +221,27 @@
     "file": "victim-identification/case-law/echr-siliadin-v-france-2005.md"
   },
   {
+    "title": "Van der Mussele v. Belgium, App. No. 8919/80 (ECtHR, 23 November 1983)",
+    "jurisdiction": "ECHR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "European Court of Human Rights",
+    "date_issued": "1983-11-23",
+    "status": "current",
+    "source_url": "https://hudoc.echr.coe.int/eng?i=001-57591",
+    "access": "public",
+    "local_file": "docs/victim-identification/case-law/echr-van-der-mussele-v-belgium-1983.html",
+    "summary": "The case where the European Court first worked out what forced labour means. It started from the ILO definition: work done under threat of a penalty and not offered voluntarily. A trainee lawyer who had to defend a poor client without pay was not doing forced labour, because the burden was not out of proportion to the benefits of joining the profession.\n",
+    "key_pinpoint": "[32]-[36] (ILO definition, penalty and voluntary offer), [37]-[40] (looking at all the circumstances; disproportionate burden)",
+    "tags": [
+      "definition-scope",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/echr-van-der-mussele-v-belgium-1983.md"
+  },
+  {
     "title": "CJEU Case C-66/21, O.T.E. v Staatssecretaris van Justitie en Veiligheid \u2014 Reflection Period under Directive 2004/81/EC",
     "jurisdiction": "EU",
     "bucket": "case-law",
@@ -199,6 +262,27 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/case-law/eu-cjeu-c-66-21-2022.md"
+  },
+  {
+    "title": "P v Chief Superintendent of the Garda National Immigration Bureau and others [2015] IEHC 222",
+    "jurisdiction": "IE",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "High Court of Ireland",
+    "date_issued": "2015-04-15",
+    "status": "current",
+    "source_url": "https://sherloc.unodc.org/cld/uploads/res/case-law-doc/traffickingpersonscrimetype/irl/2015/p_v_chief_superintendent_garda_national_immigration_bureau_ors_html/2015_IEHC_222.pdf",
+    "access": "public",
+    "summary": "A Vietnamese woman found locked in a cannabis grow house was charged with drug crimes while she was asking to be recognised as a trafficking victim. The High Court held that Ireland's informal way of identifying victims did not meet the EU trafficking directive, because there were no clear rules for people who are both possible victims and suspects. Victims have a right to a proper identification process, but not a right never to be prosecuted.\n",
+    "key_pinpoint": "[191]-[196] (gaps in the process), [200] (no enforceable right not to be prosecuted), [201]-[205] (right to an appropriate mechanism; system inadequate)",
+    "tags": [
+      "competent-authority-nrm",
+      "non-punishment-link",
+      "referral-pathway"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/ie-p-v-chief-superintendent-gnib-2015.md"
   },
   {
     "title": "Bachpan Bachao Andolan v Union of India (Supreme Court of India, 18 April 2011): children in circuses",
@@ -509,6 +593,27 @@
     "file": "victim-identification/case-law/uk-aya-v-sshd-2026.md"
   },
   {
+    "title": "Begum v Secretary of State for the Home Department [2024] EWCA Civ 152",
+    "jurisdiction": "UK",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Appeal (Civil Division), England and Wales",
+    "date_issued": "2024-02-23",
+    "status": "current",
+    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/152",
+    "access": "public",
+    "summary": "There was a credible suspicion that a girl who travelled to Syria at 15 had been recruited and moved for sexual exploitation. The Court of Appeal held that this did not stop the government from taking away her British citizenship on national security grounds, and that the UK had no duty to bring her home. Her case is now before the European Court of Human Rights (No. 36427/24).\n",
+    "key_pinpoint": "[34] (finding of credible suspicion), [73]-[76] (duties under Article 4), [77]-[86] (protection, recovery and investigation), [91]-[92], [99] (conclusions)",
+    "tags": [
+      "non-punishment-link",
+      "child-victim-identification",
+      "cross-border-referral-return"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/uk-begum-v-sshd-2024.md"
+  },
+  {
     "title": "R (EOG and KTT) v Secretary of State for the Home Department [2022] EWCA Civ 307 (Court of Appeal of England and Wales, 17 March 2022)",
     "jurisdiction": "UK",
     "bucket": "case-law",
@@ -638,6 +743,27 @@
     "file": "victim-identification/case-law/uk-ms-pakistan-v-sshd-2020.md"
   },
   {
+    "title": "R (PK (Ghana)) v Secretary of State for the Home Department [2018] EWCA Civ 98",
+    "jurisdiction": "UK",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Appeal (Civil Division), England and Wales",
+    "date_issued": "2018-02-08",
+    "status": "current",
+    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/98",
+    "access": "public",
+    "summary": "The Home Office told staff to let trafficking victims stay in the UK only if their situation was compelling. The Court of Appeal held that this policy was unlawful, because the European trafficking convention asks a different question: does the person need to stay so that they can be protected and helped? Since January 2023 the test has been set by section 65 of the Nationality and Borders Act 2022.\n",
+    "key_pinpoint": "[42]-[44] (meaning of necessary), [49]-[51] (policy ignored the convention's purpose), [52]-[57] (compelling was too high a test), [61]-[62] (result)",
+    "tags": [
+      "reflection-period-temporary-stay",
+      "competent-authority-nrm",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/uk-pk-ghana-v-sshd-2018.md"
+  },
+  {
     "title": "R (ABW) v Secretary of State for the Home Department [2026] EWCA Civ 1644 (Court of Appeal, England and Wales, 16 December 2026)",
     "jurisdiction": "UK",
     "bucket": "case-law",
@@ -720,6 +846,26 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/case-law/uk-r-v-n-r-v-l-2012.md"
+  },
+  {
+    "title": "Secretary of State for the Home Department v Minh [2016] EWCA Civ 565",
+    "jurisdiction": "UK",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Appeal (Civil Division), England and Wales",
+    "date_issued": "2016-06-20",
+    "status": "current",
+    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2016/565",
+    "access": "public",
+    "summary": "The Home Office made a mistake when it decided a man was not a possible trafficking victim. The Court of Appeal held that such a mistake does not by itself break the ban on slavery in Article 4 of the human rights convention. The duty to investigate starts only when there is a credible suspicion of trafficking, and its aim is to find and prosecute traffickers.\n",
+    "key_pinpoint": "[29]-[33] (two different duties), [35]-[37] (credible suspicion and reasonable grounds), [42] (result)",
+    "tags": [
+      "competent-authority-nrm",
+      "definition-scope"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/case-law/uk-sshd-v-minh-2016.md"
   },
   {
     "title": "R (TDT) v Secretary of State for the Home Department [2018] EWCA Civ 1395",
@@ -1377,6 +1523,28 @@
     "file": "victim-identification/global-regional/un-convention-suppression-traffic-1949.md"
   },
   {
+    "title": "Improving the coordination of efforts against trafficking in persons, UN General Assembly Resolution 78/228 (19 December 2023)",
+    "jurisdiction": "UN",
+    "bucket": "global-regional",
+    "document_type": "declaration",
+    "issuing_body": "United Nations General Assembly",
+    "date_issued": "2023-12-19",
+    "status": "current",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/78/228&l=en",
+    "access": "public",
+    "local_file": "docs/victim-identification/global-regional/un-ga-resolution-78-228-trafficking-2023.pdf",
+    "summary": "The UN General Assembly's broad statement on how countries should work together against trafficking. It urges countries to join the main treaties, work with each other on investigations, protect victims and avoid punishing them, and use public spending to prevent trafficking. Resolutions like this are not binding, but they show what countries have agreed on.\n",
+    "key_pinpoint": "Para. 1 (joining the treaties), 31 (UNODC Global Report) and the other operative paragraphs on victims, technology and public procurement",
+    "tags": [
+      "multi-agency-cooperation",
+      "non-punishment-link",
+      "supply-chain-due-diligence"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/global-regional/un-ga-resolution-78-228-trafficking-2023.md"
+  },
+  {
     "title": "United Nations Global Plan of Action to Combat Trafficking in Persons (General Assembly Resolution 64/293, 30 July 2010)",
     "jurisdiction": "UN",
     "bucket": "global-regional",
@@ -1465,6 +1633,28 @@
     "added_by": "Claude Code",
     "date_added": "2027-01-01",
     "file": "victim-identification/global-regional/un-iccpr-1966.md"
+  },
+  {
+    "title": "International Covenant on Economic, Social and Cultural Rights (16 December 1966)",
+    "jurisdiction": "UN",
+    "bucket": "global-regional",
+    "document_type": "convention-treaty",
+    "issuing_body": "United Nations General Assembly",
+    "date_issued": "1966-12-16",
+    "status": "current",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/2200%28XXI%29&l=en",
+    "access": "public",
+    "local_file": "docs/victim-identification/global-regional/un-icescr-1966.pdf",
+    "summary": "One of the two main UN human rights treaties. It protects the right to freely chosen work, to fair pay and safe conditions, and to an adequate standard of living, and says children must be protected from economic exploitation. These rights are often used to explain what victims of forced labour were denied and what support they should get.\n",
+    "key_pinpoint": "Articles 6 (freely chosen work), 7 (fair and safe conditions), 8 (trade unions), 10(3) (children and exploitation), 11 (standard of living), 12 (health)",
+    "tags": [
+      "definition-scope",
+      "labour-exploitation-indicators",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/global-regional/un-icescr-1966.md"
   },
   {
     "title": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (18 December 1990)",
@@ -2248,6 +2438,29 @@
     "file": "victim-identification/legislation/eu-framework-decision-2002-629.md"
   },
   {
+    "title": "Directive (EU) 2024/1346 laying down standards for the reception of applicants for international protection (recast)",
+    "jurisdiction": "EU",
+    "bucket": "legislation",
+    "document_type": "directive",
+    "issuing_body": "European Parliament and Council of the European Union",
+    "date_issued": "2024-05-14",
+    "status": "current",
+    "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1346/oj",
+    "access": "public",
+    "local_file": "docs/victim-identification/legislation/eu-reception-conditions-directive-2024-1346.html",
+    "summary": "EU rules on how people seeking asylum must be housed and supported, in use since 12 June 2026. Trafficking victims are listed among those likely to have special needs, and staff must check for such needs as early as possible. People who have been trafficked must get the medical and psychological care they need.\n",
+    "key_pinpoint": "Articles 24 (special needs, including trafficking victims), 25 (assessment), 26-27 (children), 28 (care for victims of trafficking, torture and violence), 35-36 (dates)",
+    "tags": [
+      "indicators-screening",
+      "assistance-entitlements",
+      "child-victim-identification",
+      "detention-immigration-interface"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/legislation/eu-reception-conditions-directive-2024-1346.md"
+  },
+  {
     "title": "Criminal Law (Sexual Offences and Human Trafficking) Act 2024 (No. 28 of 2024), Ireland",
     "jurisdiction": "IE",
     "bucket": "legislation",
@@ -2529,6 +2742,28 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/legislation/us-8-cfr-214-11.md"
+  },
+  {
+    "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2018, Pub. L. 115-425",
+    "jurisdiction": "US",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "US Congress",
+    "date_issued": "2019-01-08",
+    "status": "current",
+    "source_url": "https://www.govinfo.gov/content/pkg/PLAW-115publ425/pdf/PLAW-115publ425.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/legislation/us-frederick-douglass-tvppra-2018.pdf",
+    "summary": "Renews and adds to the main US trafficking law, with a focus on prevention. It pays for training in schools to recognise trafficking, tightens checks that government contracts do not fund it, and stops visas for an embassy's domestic workers for at least a year if it leaves a trafficking judgment unpaid or blocks a prosecution. It also widened the US list of goods made with forced or child labour to include goods made with such inputs.\n",
+    "key_pinpoint": "s. 101 (schools), 111-113 (airlines and government contracts), 123 (diplomatic households), 132-133 (import ban report; list of goods), 201-206 (foreign policy)",
+    "tags": [
+      "supply-chain-due-diligence",
+      "indicators-screening",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/legislation/us-frederick-douglass-tvppra-2018.md"
   },
   {
     "title": "Justice for Victims of Trafficking Act (JVTA) 2015",
@@ -3128,6 +3363,29 @@
     "file": "victim-identification/operational-guidance/ilo-indicators-forced-labour-2025.md"
   },
   {
+    "title": "Operational indicators of trafficking in human beings: results from a Delphi survey (ILO and European Commission, revised September 2009)",
+    "jurisdiction": "ILO",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "International Labour Organization and European Commission",
+    "date_issued": "2009-09",
+    "status": "current",
+    "source_url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_norm/@declaration/documents/publication/wcms_105023.pdf",
+    "access": "public",
+    "summary": "Lists 67 signs of trafficking, agreed by experts from 27 EU countries, with separate lists for adults and children and for labour and sexual exploitation. Each sign is marked strong, medium or weak. It then shows how to combine them to decide whether recruitment by deception, coercion or exploitation is present.\n",
+    "key_pinpoint": "8 pages: the Delphi method, four sets of indicators under six headings, and the rules for combining strong, medium and weak indicators",
+    "tags": [
+      "indicators-screening",
+      "labour-exploitation-indicators",
+      "sex-trafficking-indicators",
+      "child-victim-identification",
+      "element-means"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/operational-guidance/ilo-operational-indicators-trafficking-2009.md"
+  },
+  {
     "title": "ILO: Identification of State-imposed forced labour: Guidance for practitioners (May 2026)",
     "jurisdiction": "ILO",
     "bucket": "operational-guidance",
@@ -3195,6 +3453,28 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/operational-guidance/osce-frontline-responders-guide-2011.md"
+  },
+  {
+    "title": "Guiding Principles on Human Rights in the Return of Trafficked Persons (OSCE/ODIHR, 2014)",
+    "jurisdiction": "OSCE",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "OSCE Office for Democratic Institutions and Human Rights (ODIHR)",
+    "date_issued": 2014,
+    "status": "current",
+    "source_url": "https://www.osce.org/sites/default/files/f/documents/c/8/124268.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/operational-guidance/osce-guiding-principles-return-2014.pdf",
+    "summary": "Seven principles for deciding whether, and how, a trafficking victim can safely go back to their home country. They cover a safety check first, a fair process, what to do when return is not possible, extra care for children, and the right to compensation. The second half explains each principle with examples from different countries.\n",
+    "key_pinpoint": "Principles 1-7 (pp. 18-30) with commentary (pp. 34-90); 1 (safe return), 3 (when return is not an option), 4 (children), 6 (remedies)",
+    "tags": [
+      "cross-border-referral-return",
+      "assistance-entitlements",
+      "child-victim-identification"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/operational-guidance/osce-guiding-principles-return-2014.md"
   },
   {
     "title": "OSCE/ODIHR National Referral Mechanisms: Joining Efforts to Protect the Rights of Trafficked Persons \u2014 A Practical Handbook (2004)",
@@ -3285,6 +3565,29 @@
     "file": "victim-identification/operational-guidance/osce-uniform-guidelines-migrant-reception-2019.md"
   },
   {
+    "title": "Interim Guidance for Independent Child Trafficking Guardians (UK Home Office, May 2024)",
+    "jurisdiction": "UK",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "UK Home Office",
+    "date_issued": "2024-05",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/child-trafficking-advocates-early-adopter-sites",
+    "access": "public",
+    "local_file": "docs/victim-identification/operational-guidance/uk-child-trafficking-guardians-guidance-2024.pdf",
+    "summary": "Explains the service that gives trafficked children in England and Wales an independent adult to speak up for them. It says how to refer a child, when the child gets one-to-one support, and what councils, police and others must do to work with the guardian. It also covers age, interpreters, lawyers and children who go missing.\n",
+    "key_pinpoint": "pp. 11-12 (referral), 14-20 (direct and indirect support), 21 (age), 23-29 (duties of public bodies, legal help and NRM), 33 (missing children), annex C (who qualifies)",
+    "tags": [
+      "child-victim-identification",
+      "first-responder-duties",
+      "referral-pathway",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/operational-guidance/uk-child-trafficking-guardians-guidance-2024.md"
+  },
+  {
     "title": "Fair Work Agency: Spot the Signs of Labour Exploitation",
     "jurisdiction": "UK",
     "bucket": "operational-guidance",
@@ -3351,6 +3654,27 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/operational-guidance/uk-nrm-first-responder-guidance.md"
+  },
+  {
+    "title": "Transparency in Supply Chains: statutory guidance under section 54 of the Modern Slavery Act 2015 (UK Home Office, 2025)",
+    "jurisdiction": "UK",
+    "bucket": "operational-guidance",
+    "document_type": "guideline-sop",
+    "issuing_body": "UK Home Office",
+    "date_issued": "2025-03",
+    "status": "current",
+    "source_url": "https://www.gov.uk/government/publications/transparency-in-supply-chains-a-practical-guide",
+    "access": "public",
+    "local_file": "docs/victim-identification/operational-guidance/uk-transparency-supply-chains-guidance-2025.pdf",
+    "summary": "Official advice for companies that must publish a yearly modern slavery statement. It explains who has to do this, what a good statement says about policies, risks, checks and training, and how to respond when abuse is found. In November 2026 the government was reported to be planning a law that would require companies to do human rights checks, so look for changes.\n",
+    "key_pinpoint": "Part 4 (what to report, section 54(5)), part 5 (who must comply, approval and publication, from p. 59), annex C (responding to an incident, p. 74)",
+    "tags": [
+      "supply-chain-due-diligence",
+      "transparency-reporting"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/operational-guidance/uk-transparency-supply-chains-guidance-2025.md"
   },
   {
     "title": "UNODC First Aid Kit for Use by Law Enforcement First Responders in Addressing Human Trafficking",
@@ -3465,6 +3789,28 @@
     "added_by": "Claude Code (initial build)",
     "date_added": "2026-03-09",
     "file": "victim-identification/operational-guidance/us-dhs-blue-campaign-indicators.md"
+  },
+  {
+    "title": "Continued Presence Resource Guide (DHS Center for Countering Human Trafficking, September 2023, reissued February 2025)",
+    "jurisdiction": "US",
+    "bucket": "operational-guidance",
+    "document_type": "toolkit-manual",
+    "issuing_body": "US Department of Homeland Security, Center for Countering Human Trafficking",
+    "date_issued": "2023-09",
+    "status": "current",
+    "source_url": "https://www.dhs.gov/publication/continued-presence-resource-guide",
+    "access": "public",
+    "local_file": "docs/victim-identification/operational-guidance/us-dhs-continued-presence-guide-2023.pdf",
+    "summary": "Explains continued presence, a temporary permission that lets trafficking victims stay and work lawfully in the United States while a case goes on. Only law enforcement can ask for it, including for a victim who is suing the trafficker, and it is first given for two years. The guide shows how to apply quickly and how to protect the victim's information.\n",
+    "key_pinpoint": "pp. 6-10 (what it is and how to apply), 9 (civil cases), 11-13 (length, approval, refusal, cancellation), 14-15 (longer-term options, confidentiality, family members)",
+    "tags": [
+      "reflection-period-temporary-stay",
+      "assistance-entitlements",
+      "victim-engagement-interview"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/operational-guidance/us-dhs-continued-presence-guide-2023.md"
   },
   {
     "title": "DOL Wage and Hour Division Guidance on Identifying Trafficking in Labor Cases",
@@ -3936,6 +4282,27 @@
     "file": "victim-identification/policy-commentary/ilo-global-estimates-modern-slavery-2022.md"
   },
   {
+    "title": "Model Guidelines on Government Measures to Prevent Trafficking for Labour Exploitation in Supply Chains (OSCE, February 2018)",
+    "jurisdiction": "OSCE",
+    "bucket": "policy-commentary",
+    "document_type": "guideline-sop",
+    "issuing_body": "OSCE Office of the Special Representative and Co-ordinator for Combating Trafficking in Human Beings",
+    "date_issued": "2018-02",
+    "status": "current",
+    "source_url": "https://cdn.osce.org/sites/default/files/f/documents/1/9/371771.pdf",
+    "access": "public",
+    "summary": "Practical advice for governments on keeping forced labour out of what they buy and what companies sell. It covers rules for public contracts, making companies report on their supply chains, and fair recruitment with stronger labour inspection. Each topic has step-by-step recommendations that a ministry can adapt.\n",
+    "key_pinpoint": "Guidance and Guidelines: part b (public procurement, recommendations 1-5), c (transparency, recommendations 1-5), d (recruitment and labour market protection)",
+    "tags": [
+      "supply-chain-due-diligence",
+      "transparency-reporting",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/osce-model-guidelines-supply-chains-2018.md"
+  },
+  {
     "title": "OSCE: Putting Victims First - The 'Social Path' to Identification and Assistance (2023)",
     "jurisdiction": "OSCE",
     "bucket": "policy-commentary",
@@ -4001,6 +4368,29 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-31",
     "file": "victim-identification/policy-commentary/osce-survey-report-2026.md"
+  },
+  {
+    "title": "Trafficking in Human Beings Amounting to Torture and other Forms of Ill-treatment (OSCE Occasional Paper No. 5, June 2013)",
+    "jurisdiction": "OSCE",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "OSCE Office of the Special Representative and Co-ordinator for Combating Trafficking in Human Beings, with the Ludwig Boltzmann Institute of Human Rights and the Helen Bamber Foundation",
+    "date_issued": "2013-06",
+    "status": "current",
+    "source_url": "https://www.osce.org/sites/default/files/f/documents/d/b/103085.pdf",
+    "access": "public",
+    "local_file": "docs/victim-identification/policy-commentary/osce-trafficking-amounting-to-torture-2013.pdf",
+    "summary": "Explains when trafficking can also be torture or cruel treatment in law, and what that changes, such as not sending a victim back to danger. The second half, by doctors and therapists, describes the physical and mental harm victims suffer. It shows why trauma can stop a victim from giving a clear and complete account.\n",
+    "key_pinpoint": "Part I, chapters 3-5 (legal analysis, from p. 20); Part II, chapter 4 (why victims struggle to give an account, p. 66), 5-6 (trauma, p. 74), 7-10 (therapy and recovery, from p. 89)",
+    "tags": [
+      "trauma-informed-approach",
+      "definition-scope",
+      "interviewing-trauma-informed",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/osce-trafficking-amounting-to-torture-2013.md"
   },
   {
     "title": "GRETA Fourth Evaluation Report on Romania, GRETA(2025)13 (published November 2025)",
@@ -4270,6 +4660,52 @@
     "file": "victim-identification/policy-commentary/un-crc-general-comment-6-trafficking.md"
   },
   {
+    "title": "Guidelines on the Optional Protocol on the sale of children, child prostitution and child pornography, CRC/C/156 (UN Committee on the Rights of the Child, 10 September 2019)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "guideline-sop",
+    "issuing_body": "UN Committee on the Rights of the Child",
+    "date_issued": "2019-09-10",
+    "status": "current",
+    "source_url": "https://documents.un.org/api/symbol/access?s=CRC/C/156&l=en",
+    "access": "public",
+    "local_file": "docs/victim-identification/policy-commentary/un-crc-guidelines-sale-of-children-2019.pdf",
+    "summary": "Explains how countries should apply the UN treaty on the sale and sexual exploitation of children today, including online. It shows how selling a child differs from trafficking: a sale always involves some kind of payment or exchange, while trafficking always aims at exploitation. It also covers children's rights in court, compensation and cases that cross borders.\n",
+    "key_pinpoint": "Paras 15, 49 (sale and trafficking compared), 37-42 (online abuse), 43-73 (offences), 80-89 (jurisdiction), 90-99 (children in legal proceedings), 100-107 (recovery and compensation)",
+    "tags": [
+      "child-victim-identification",
+      "definition-scope",
+      "element-purpose",
+      "special-measures"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/un-crc-guidelines-sale-of-children-2019.md"
+  },
+  {
+    "title": "Prevent. Combat. Protect: Joint UN Commentary on the EU Directive - A Human Rights-Based Approach (November 2011)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "commentary-analysis",
+    "issuing_body": "OHCHR, UNHCR, UNICEF, UNODC, UN Women and ILO",
+    "date_issued": "2011-11",
+    "status": "current",
+    "source_url": "https://www.ilo.org/media/22676/download",
+    "access": "public",
+    "local_file": "docs/victim-identification/policy-commentary/un-joint-commentary-eu-directive-2011.pdf",
+    "summary": "Six UN agencies explain, article by article, how EU countries should apply the 2011 trafficking directive. It covers not prosecuting or detaining victims, finding victims early, help that does not depend on working with the police, asylum, children and compensation. It was written before the 2024 changes to the directive.\n",
+    "key_pinpoint": "Recommendations (from p. 10); Article 8 (non-punishment, p. 35), 11 (assistance, from p. 41), 12 (criminal proceedings, p. 64), 13-16 (children, from p. 69)",
+    "tags": [
+      "non-punishment-link",
+      "assistance-entitlements",
+      "child-victim-identification",
+      "competent-authority-nrm"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/un-joint-commentary-eu-directive-2011.md"
+  },
+  {
     "title": "OHCHR Commentary on the Recommended Principles and Guidelines on Human Rights and Human Trafficking (2010)",
     "jurisdiction": "UN",
     "bucket": "policy-commentary",
@@ -4426,6 +4862,49 @@
     "added_by": "Claude Code",
     "date_added": "2027-01-01",
     "file": "victim-identification/policy-commentary/un-sr-trafficking-protection-at-sea-2024.md"
+  },
+  {
+    "title": "Worst forms of child labour: assessing progress and persisting challenges, A/HRC/60/28 (UN Special Rapporteur, 22 July 2025)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "report",
+    "issuing_body": "UN Special Rapporteur on contemporary forms of slavery, including its causes and consequences",
+    "date_issued": "2025-07-22",
+    "status": "current",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/HRC/60/28&l=en",
+    "access": "public",
+    "local_file": "docs/victim-identification/policy-commentary/un-sr-worst-forms-child-labour-2025.pdf",
+    "summary": "UN report on children in the most dangerous and abusive kinds of work, including in war, online and in crime. The world missed its target of ending child labour by 2025. It asks countries to enforce their laws, control technology used to recruit and exploit children, and make sure trafficked children are not prosecuted or punished.\n",
+    "key_pinpoint": "Paras 6-20 (international standards), 21-29 (where it happens), 30-39 (obstacles), 40 onwards (promising practice), section VII.B (recommendations; non-punishment at 1(h))",
+    "tags": [
+      "child-victim-identification",
+      "labour-exploitation-indicators",
+      "non-punishment-link"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/un-sr-worst-forms-child-labour-2025.md"
+  },
+  {
+    "title": "UNHCR Guidelines on International Protection No. 7: victims of trafficking and persons at risk of being trafficked, HCR/GIP/06/07 (7 April 2006)",
+    "jurisdiction": "UN",
+    "bucket": "policy-commentary",
+    "document_type": "guideline-sop",
+    "issuing_body": "UN High Commissioner for Refugees (UNHCR)",
+    "date_issued": "2006-04-07",
+    "status": "current",
+    "source_url": "https://www.refworld.org/policy/legalguidance/unhcr/2006/38446",
+    "access": "public",
+    "summary": "Partly verified: UNHCR's sites could not be opened, so this is based on published descriptions. Explains when a trafficking victim, or someone at risk of being trafficked, can be a refugee. Not every victim qualifies, but some do, for example when they face serious harm or rejection at home and their own country will not protect them.\n",
+    "key_pinpoint": "Not checked against the document; it applies each part of the refugee definition (Article 1A(2) of the 1951 Convention) to trafficking",
+    "tags": [
+      "detention-immigration-interface",
+      "assistance-entitlements",
+      "definition-scope"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-identification/policy-commentary/un-unhcr-guidelines-trafficking-refugees-2006.md"
   },
   {
     "title": "UNODC Global Report on Trafficking in Persons 2026",
@@ -4965,6 +5444,28 @@
     "file": "prosecution/case-law/echr-jasuitis-simaitis-v-lithuania-2023.md"
   },
   {
+    "title": "Schatschaschwili v. Germany [GC], App. No. 9154/10 (ECtHR, Grand Chamber, 15 December 2015)",
+    "jurisdiction": "ECHR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "European Court of Human Rights",
+    "date_issued": "2015-12-15",
+    "status": "current",
+    "source_url": "https://hudoc.echr.coe.int/eng?i=001-159566",
+    "access": "public",
+    "local_file": "docs/prosecution/case-law/echr-schatschaschwili-v-germany-2015.html",
+    "summary": "Explains when a court may convict someone using statements from witnesses who do not come to the trial. Two victims of a robbery had gone home to Latvia and were too traumatised to return. The Court accepted that reason but found the trial unfair, because the defence never had a chance to question them, even before the trial; this matters for trafficking cases where victims leave the country.\n",
+    "key_pinpoint": "[107] (three-step test), [119]-[122] (good reason for absence), [123]-[124] (sole or decisive evidence), [125]-[131] (safeguards such as video and early questioning), [157]-[165] (result)",
+    "tags": [
+      "evidence-corroboration",
+      "victimless-prosecution",
+      "witness-protection"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/case-law/echr-schatschaschwili-v-germany-2015.md"
+  },
+  {
     "title": "S.M. v. Croatia [2020] ECHR (Grand Chamber) 60561/14",
     "jurisdiction": "ECHR",
     "bucket": "case-law",
@@ -5052,6 +5553,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "prosecution/case-law/hk-zn-v-secretary-for-justice-2020.md"
+  },
+  {
+    "title": "Prosecutor v Joseph Kony, confirmation of charges, ICC-02/04-01/05 (ICC Pre-Trial Chamber III, 6 November 2025)",
+    "jurisdiction": "ICC",
+    "bucket": "case-law",
+    "document_type": "decision",
+    "issuing_body": "International Criminal Court",
+    "date_issued": "2025-11-06",
+    "status": "current",
+    "source_url": "https://www.icc-cpi.int/news/kony-case-icc-pre-trial-chamber-iii-confirms-charges-war-crimes-and-crimes-against-humanity",
+    "access": "public",
+    "summary": "Partly verified: based on the court's press release, because the decision itself could not be opened. ICC judges confirmed 39 charges against the leader of the Lord's Resistance Army, including enslavement, sexual slavery, forced marriage and using child soldiers. He is still free, and there can be no trial until he is in court.\n",
+    "key_pinpoint": "ICC press release of 6 November 2025 (list of charges); decision ICC-02/04-01/05-633",
+    "tags": [
+      "element-purpose",
+      "definition-scope",
+      "child-victim-identification"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/case-law/icc-kony-confirmation-charges-2025.md"
   },
   {
     "title": "Prosecutor v Kunarac, Kovac and Vukovic, IT-96-23 & IT-96-23/1-A (ICTY Appeals Chamber, 2002)",
@@ -6232,6 +6754,27 @@
     "file": "prosecution/case-law/us-askarkhodjaev-2011.md"
   },
   {
+    "title": "Bailey v Alabama, 219 U.S. 219 (1911)",
+    "jurisdiction": "US",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Supreme Court of the United States",
+    "date_issued": "1911-01-03",
+    "status": "current",
+    "source_url": "https://static.case.law/us/219/html/0219-01.html",
+    "access": "public",
+    "summary": "Alabama treated a worker who took an advance and then left the job as a fraudster, unless he could prove otherwise. The Supreme Court struck the law down: a state may not use the threat of prison to make someone work off a debt. It remains a key ruling on debt bondage under the US ban on slavery.\n",
+    "key_pinpoint": "219 U.S. at 241-245 (ban on forced service for debt; what a state cannot do directly it cannot do indirectly)",
+    "tags": [
+      "definition-scope",
+      "element-means",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/case-law/us-bailey-v-alabama-1911.md"
+  },
+  {
     "title": "United States v. Calimlim, 538 F.3d 706 (7th Cir. 2008)",
     "jurisdiction": "US",
     "bucket": "case-law",
@@ -6383,6 +6926,27 @@
     "added_by": "Claude Code",
     "date_added": "2027-01-01",
     "file": "prosecution/case-law/us-toviave-2014.md"
+  },
+  {
+    "title": "United States v Bradley, 390 F.3d 145 (1st Cir. 2004)",
+    "jurisdiction": "US",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "US Court of Appeals for the First Circuit",
+    "date_issued": "2004-12-08",
+    "status": "current",
+    "source_url": "https://static.case.law/f3d/390/html/0145-01.html",
+    "access": "public",
+    "summary": "The owners of a tree-cutting business in New Hampshire tricked workers from Jamaica about pay and housing, took their passports and used threats to keep them. The court upheld the forced labour convictions: serious harm does not have to be physical, and a worker can be a victim even if there was a chance to run away. The Supreme Court later sent the case back in 2005, but only because of a change in sentencing law.\n",
+    "key_pinpoint": "390 F.3d at 148-149 (facts), 150-153 (meaning of serious harm; the workers' special vulnerability), 153-154 (chance to escape); sent back on other grounds, 545 U.S. 1101 (2005)",
+    "tags": [
+      "element-means",
+      "labour-exploitation-indicators",
+      "judicial-directions"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/case-law/us-v-bradley-2004.md"
   },
   {
     "title": "United States v Farrell, 563 F.3d 364 (8th Cir. 2009)",
@@ -7238,6 +7802,28 @@
     "file": "prosecution/legislation/eu-child-sexual-abuse-directive-2011-93.md"
   },
   {
+    "title": "Regulation (EU) 2022/2065 on a Single Market for Digital Services (Digital Services Act)",
+    "jurisdiction": "EU",
+    "bucket": "legislation",
+    "document_type": "regulation-rule",
+    "issuing_body": "European Parliament and Council of the European Union",
+    "date_issued": "2022-10-19",
+    "status": "current",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/eu-digital-services-act-2022-2065.html",
+    "summary": "EU rules for websites, social media and online marketplaces. Companies that host content must give people an easy way to report illegal content and must tell the police if they suspect a crime that threatens someone's life or safety; the law's own notes give human trafficking as an example. Very large platforms must also check and reduce the risk that their services spread illegal content.\n",
+    "key_pinpoint": "Articles 6 (when a host is liable), 9-10 (orders from authorities), 16 (reporting illegal content), 18 and recital 56 (telling the police; trafficking), 30 (checking traders), 34-35 (very large platforms)",
+    "tags": [
+      "digital-forensics",
+      "multi-agency-cooperation",
+      "transparency-reporting"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/eu-digital-services-act-2022-2065.md"
+  },
+  {
     "title": "Directive 2009/52/EC on sanctions against employers of illegally staying third-country nationals",
     "jurisdiction": "EU",
     "bucket": "legislation",
@@ -7259,6 +7845,29 @@
     "added_by": "Claude Code",
     "date_added": "2027-01-01",
     "file": "prosecution/legislation/eu-employer-sanctions-directive-2009-52.md"
+  },
+  {
+    "title": "Directive (EU) 2024/1385 on combating violence against women and domestic violence",
+    "jurisdiction": "EU",
+    "bucket": "legislation",
+    "document_type": "directive",
+    "issuing_body": "European Parliament and Council of the European Union",
+    "date_issued": "2024-05-14",
+    "status": "current",
+    "source_url": "https://eur-lex.europa.eu/eli/dir/2024/1385/oj",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/eu-violence-against-women-directive-2024-1385.html",
+    "summary": "EU minimum rules that make forced marriage, and tricking someone into going abroad to be married by force, a crime in every member state. They also cover online abuse such as sharing intimate images without consent. Victims must get an early check of their safety needs, specialist support and a way to claim compensation from the offender; countries have until 14 June 2027 to apply the rules.\n",
+    "key_pinpoint": "Articles 4 (forced marriage), 5-8 (online offences), 16-18 (needs assessment and referral), 20 (limits on evidence about past sexual conduct), 24 (compensation), 25 onwards (support)",
+    "tags": [
+      "element-purpose",
+      "assistance-entitlements",
+      "special-measures",
+      "civil-remedy"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/eu-violence-against-women-directive-2024-1385.md"
   },
   {
     "title": "France: Code P\u00e9nal, Articles 225-4-1 to 225-4-9 (Traite des \u00eatres humains)",
@@ -7400,6 +8009,53 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-26",
     "file": "prosecution/legislation/id-law-21-2007-trafficking.md"
+  },
+  {
+    "title": "Criminal Law (Human Trafficking) Act 2008 (No. 8 of 2008), Ireland",
+    "jurisdiction": "IE",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Oireachtas (Parliament of Ireland)",
+    "date_issued": "2008-05-07",
+    "status": "current",
+    "source_url": "https://www.irishstatutebook.ie/eli/2008/act/8/enacted/en/html",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/ie-criminal-law-human-trafficking-act-2008.pdf",
+    "summary": "Ireland's main law making human trafficking a crime, with a maximum sentence of life in prison. For adults there must be force, deception or abuse of power or vulnerability, and it is no defence that the victim agreed; for children none of these is needed. It also keeps victims' names out of the news; this is the original text, widened in 2013, and a 2024 law will change section 4 once those parts are brought into force.\n",
+    "key_pinpoint": "s. 1 (meaning of trafficking and exploitation), 2-3 (children), 4 (adults; 4(2) consent), 5 (paying for sex with a trafficked person), 7 (acts abroad), 10-11 (closed court and anonymity), 12 (video evidence)",
+    "tags": [
+      "element-act",
+      "element-means",
+      "element-purpose",
+      "consent-irrelevance",
+      "child-victim-identification"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/ie-criminal-law-human-trafficking-act-2008.md"
+  },
+  {
+    "title": "Criminal Law (Human Trafficking) (Amendment) Act 2013 (No. 24 of 2013), Ireland",
+    "jurisdiction": "IE",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "Oireachtas (Parliament of Ireland)",
+    "date_issued": "2013-07-09",
+    "status": "current",
+    "source_url": "https://www.irishstatutebook.ie/eli/2013/act/24/enacted/en/html",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/ie-human-trafficking-amendment-act-2013.pdf",
+    "summary": "Brings Ireland's 2008 trafficking law into line with the 2011 EU trafficking directive. It adds forced begging and being forced to commit crimes for someone else's profit, and defines forced labour in the same way as the ILO. Public officials who traffic someone while on duty must normally get a longer sentence, and more children can give evidence through a recorded interview.\n",
+    "key_pinpoint": "s. 1 (exploitation, labour exploitation, begging, forced labour), 2-3 (public officials: higher sentence), 4 (recorded evidence of children under 18)",
+    "tags": [
+      "element-purpose",
+      "labour-exploitation-indicators",
+      "sentencing-penalty",
+      "special-measures"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/ie-human-trafficking-amendment-act-2013.md"
   },
   {
     "title": "Bharatiya Nyaya Sanhita 2023, sections 143-146 (India: trafficking, exploitation of a trafficked person, slavery and compulsory labour)",
@@ -8136,6 +8792,51 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-26",
     "file": "prosecution/legislation/uk-crime-and-policing-act-2026-part-4.md"
+  },
+  {
+    "title": "Abolish Human Trafficking Act of 2017, Pub. L. 115-392",
+    "jurisdiction": "US",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "US Congress",
+    "date_issued": "2018-12-21",
+    "status": "current",
+    "source_url": "https://www.govinfo.gov/content/pkg/PLAW-115publ392/pdf/PLAW-115publ392.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/us-abolish-human-trafficking-act-2017.pdf",
+    "summary": "Requires US courts to order full payment to victims in cases of moving people for prostitution, as they already had to do in trafficking cases. It raises some maximum prison sentences and puts a human trafficking coordinator in every federal prosecution district. It also calls for training and guidance so that victims are treated as victims and not as criminals.\n",
+    "key_pinpoint": "s. 3 (mandatory restitution, 18 U.S.C. \u00a7 2429), 7-8 (training and guidance), 11 (higher penalties), 12 (gangs), 15 (coordinators)",
+    "tags": [
+      "mandatory-restitution",
+      "sentencing-penalty",
+      "multi-agency-cooperation"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/us-abolish-human-trafficking-act-2017.md"
+  },
+  {
+    "title": "Allow States and Victims to Fight Online Sex Trafficking Act of 2017 (FOSTA), Pub. L. 115-164",
+    "jurisdiction": "US",
+    "bucket": "legislation",
+    "document_type": "act-statute",
+    "issuing_body": "US Congress",
+    "date_issued": "2018-04-11",
+    "status": "current",
+    "source_url": "https://www.govinfo.gov/content/pkg/PLAW-115publ164/pdf/PLAW-115publ164.pdf",
+    "access": "public",
+    "local_file": "docs/prosecution/legislation/us-fosta-2018.pdf",
+    "summary": "Lets victims and state prosecutors take action against websites that take part in sex trafficking, which an earlier law on internet companies had often blocked. It also makes it a crime to run a website meant to promote prostitution, with up to 25 years in prison in the worst cases. It was passed after courts had turned away cases such as Doe v Backpage.\n",
+    "key_pinpoint": "s. 3 (new offence, 18 U.S.C. \u00a7 2421A, including restitution), 4 (change to 47 U.S.C. \u00a7 230: trafficking claims under \u00a7\u00a7 1591 and 1595), 5 (meaning of taking part in a venture), 6 (state attorneys general)",
+    "tags": [
+      "civil-remedy",
+      "sex-trafficking-indicators",
+      "mandatory-restitution",
+      "element-act"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "prosecution/legislation/us-fosta-2018.md"
   },
   {
     "title": "Trafficking Survivors Relief Act (Pub. L. 119-73)",
@@ -10716,6 +11417,26 @@
     "file": "victim-compensation/case-law/echr-krachunova-v-bulgaria-2023.md"
   },
   {
+    "title": "CJEU Case C-129/19, Presidenza del Consiglio dei Ministri v BV (Grand Chamber, 16 July 2020)",
+    "jurisdiction": "EU",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Justice of the European Union",
+    "date_issued": "2020-07-16",
+    "status": "current",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0129",
+    "access": "public",
+    "local_file": "docs/victim-compensation/case-law/eu-cjeu-c-129-19-bv-2020.html",
+    "summary": "Every EU country must have a state fund that pays fair compensation to victims of violent crime, including victims who live in that country. Italy offered a fixed 4,800 euros to victims of sexual violence. The court said a fixed sum is not fair if it ignores how seriously the victim was harmed, although it does not have to cover the whole loss.\n",
+    "key_pinpoint": "Paras 56 (victims living in the country are covered), 58-60 (fair and appropriate, not full, compensation), 63-69 (purely symbolic or fixed sums); Directive 2004/80/EC, Article 12(2)",
+    "tags": [
+      "compensation-fund"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-compensation/case-law/eu-cjeu-c-129-19-bv-2020.md"
+  },
+  {
     "title": "Kamalawathi v Ng Fan Ying and others [2026] HKDC 2415, DCCJ 2861/2025 (District Court of Hong Kong, 21 December 2026)",
     "jurisdiction": "HK",
     "bucket": "case-law",
@@ -10757,6 +11478,27 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "victim-compensation/case-law/icc-ongwen-reparations-2024.md"
+  },
+  {
+    "title": "Delhi Domestic Working Women's Forum v Union of India (Supreme Court of India, 19 October 1994)",
+    "jurisdiction": "IN",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Supreme Court of India",
+    "date_issued": "1994-10-19",
+    "status": "current",
+    "source_url": "https://indiankanoon.org/doc/1765970/",
+    "access": "public",
+    "summary": "After four domestic workers were raped on a train, India's Supreme Court set out what rape victims should receive. This includes a lawyer from the police station onwards, privacy, and compensation even if no one is convicted. It told the National Commission for Women to draw up a compensation scheme; later laws now provide state schemes for crime victims.\n",
+    "key_pinpoint": "Para. 15 (legal help, anonymity and compensation board), 16 (compensation), 18 (scheme to be prepared)",
+    "tags": [
+      "compensation-fund",
+      "trauma-informed-approach",
+      "assistance-entitlements"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-compensation/case-law/in-delhi-domestic-working-womens-forum-1994.md"
   },
   {
     "title": "Suresh v State of Haryana (Supreme Court of India, 28 November 2014)",
@@ -11031,6 +11773,26 @@
     "file": "victim-compensation/case-law/us-ab-v-marriott-2020.md"
   },
   {
+    "title": "Bistline v Parker, 918 F.3d 849 (10th Cir. 2019)",
+    "jurisdiction": "US",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "US Court of Appeals for the Tenth Circuit",
+    "date_issued": "2019-03-14",
+    "status": "current",
+    "source_url": "https://static.case.law/f3d/918/html/0849-01.html",
+    "access": "public",
+    "summary": "Former members of a religious group sued a law firm for helping its leader set up a system of forced labour and abuse. The appeal court let the forced labour claim go ahead for many of them: lawyers can be liable if they knowingly profit from taking part in such a scheme. This was a decision about whether the case could continue, not a finding that the lawyers did wrong.\n",
+    "key_pinpoint": "918 F.3d at 870-873 (forced labour claim), 873-876 (profiting from a venture), 878 onwards (time limits); one judge partly disagreed",
+    "tags": [
+      "civil-remedy",
+      "labour-exploitation-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-compensation/case-law/us-bistline-v-parker-2019.md"
+  },
+  {
     "title": "C.B. v. Naseeb Investments, Inc. (with A.G. and G.W. v. Northbrook Industries, Inc.), Nos. 24-13294, 25-10816, 25-10829 (11th Cir. 30 March 2026)",
     "jurisdiction": "US",
     "bucket": "case-law",
@@ -11134,6 +11896,26 @@
     "added_by": "Claude (import from resources.json)",
     "date_added": "2026-03-18",
     "file": "victim-compensation/case-law/us-doe-v-apple-2024.md"
+  },
+  {
+    "title": "Doe No. 1 v Backpage.com, LLC, 817 F.3d 12 (1st Cir. 2016)",
+    "jurisdiction": "US",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "US Court of Appeals for the First Circuit",
+    "date_issued": "2016-03-14",
+    "status": "current",
+    "source_url": "https://static.case.law/f3d/817/html/0012-01.html",
+    "access": "public",
+    "summary": "Three young women who were sold for sex as children through online adverts could not sue the website. The court said a 1996 law, section 230 of the Communications Decency Act, protected the site because the adverts were written by others, and that only Congress could change this. Congress did so in 2018 with FOSTA, so this ruling is no longer the last word.\n",
+    "key_pinpoint": "817 F.3d at 18-24 (section 230 and the trafficking claim), 29 (remedy is for Congress)",
+    "tags": [
+      "civil-remedy",
+      "sex-trafficking-indicators"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "victim-compensation/case-law/us-doe-v-backpage-2016.md"
   },
   {
     "title": "Doe v. Grindr Inc., No. 24-475, 128 F.4th 1148 (9th Cir. 18 February 2025)",
@@ -13034,6 +13816,73 @@
     "file": "trauma-informed-courtroom-practice/case-law/ca-r-v-am-2026.md"
   },
   {
+    "title": "N.\u00c7. v. Turkey, App. No. 40591/11 (ECtHR, 9 February 2021)",
+    "jurisdiction": "ECHR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "European Court of Human Rights",
+    "date_issued": "2021-02-09",
+    "status": "current",
+    "source_url": "https://hudoc.echr.coe.int/eng?i=001-207811",
+    "access": "public",
+    "local_file": "docs/trauma-informed-courtroom-practice/case-law/echr-nc-v-turkey-2021.html",
+    "summary": "A girl was forced into prostitution at the age of 12, and the trial that followed harmed her again. She had no support, had to face the accused and act out the assaults in front of them, and was medically examined ten times. The Court found that Turkey failed to protect her, and said a child's supposed consent can never be given the same weight as an adult's.\n",
+    "key_pinpoint": "[105]-[112] (no support, facing the accused, re-enactment, ten examinations, safety), [113]-[119] (consent of a child), [123]-[125] (delay); judgment in French, English summary at hudoc.echr.coe.int/eng?i=002-13122",
+    "tags": [
+      "trauma-informed-approach",
+      "special-measures",
+      "child-victim-identification",
+      "consent-irrelevance"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "trauma-informed-courtroom-practice/case-law/echr-nc-v-turkey-2021.md"
+  },
+  {
+    "title": "Y. v. Slovenia, App. No. 41107/10 (ECtHR, 28 May 2015)",
+    "jurisdiction": "ECHR",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "European Court of Human Rights",
+    "date_issued": "2015-05-28",
+    "status": "current",
+    "source_url": "https://hudoc.echr.coe.int/eng?i=001-154728",
+    "access": "public",
+    "local_file": "docs/trauma-informed-courtroom-practice/case-law/echr-y-v-slovenia-2015.html",
+    "summary": "A young woman who said she was sexually assaulted at 14 was questioned in court by the accused himself, over four hearings in seven months. The Court held that the judge should have stepped in to stop offensive and repeated questions, and that the trial did not protect her dignity. An accused person has the right to test the evidence, but that does not allow them to humiliate the witness.\n",
+    "key_pinpoint": "[103]-[106] (balancing victim and defence), [107]-[109] (questioning by the accused; duty of the judge), [112]-[113] (behaviour of the expert), [114]-[116] (result under Article 8)",
+    "tags": [
+      "judicial-directions",
+      "special-measures",
+      "trauma-informed-approach"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "trauma-informed-courtroom-practice/case-law/echr-y-v-slovenia-2015.md"
+  },
+  {
+    "title": "CJEU Case C-105/03, Criminal proceedings against Maria Pupino (Grand Chamber, 16 June 2005)",
+    "jurisdiction": "EU",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Court of Justice of the European Union",
+    "date_issued": "2005-06-16",
+    "status": "current",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62003CJ0105",
+    "access": "public",
+    "local_file": "docs/trauma-informed-courtroom-practice/case-law/eu-cjeu-c-105-03-pupino-2005.html",
+    "summary": "Judges must be able to let very young children who say they were mistreated give evidence in a protected way, for example before the trial and outside the courtroom. National judges should read their own law in line with EU victims' rights as far as they can, while keeping the trial fair for the accused. It was decided under older EU rules that Directive 2012/29/EU has since replaced.\n",
+    "key_pinpoint": "Paras 53-56 (vulnerable victims and special hearings), 57-60 (fair trial), 61 (answer)",
+    "tags": [
+      "special-measures",
+      "child-victim-identification",
+      "judicial-directions"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "trauma-informed-courtroom-practice/case-law/eu-cjeu-c-105-03-pupino-2005.md"
+  },
+  {
     "title": "Mahender Chawla v Union of India (Supreme Court of India, 5 December 2018): Witness Protection Scheme 2018",
     "jurisdiction": "IN",
     "bucket": "case-law",
@@ -13116,6 +13965,28 @@
     "added_by": "Claude Code",
     "date_added": "2026-12-29",
     "file": "trauma-informed-courtroom-practice/case-law/in-smruti-badade-2022.md"
+  },
+  {
+    "title": "State of Punjab v Gurmit Singh (Supreme Court of India, 16 January 1996)",
+    "jurisdiction": "IN",
+    "bucket": "case-law",
+    "document_type": "judgment-opinion",
+    "issuing_body": "Supreme Court of India",
+    "date_issued": "1996-01-16",
+    "status": "current",
+    "source_url": "https://indiankanoon.org/doc/1046545/",
+    "access": "public",
+    "summary": "A leading Indian ruling on how courts should treat victims of sexual violence. A court can convict on the victim's word alone if it is believable, and the judge must not stay silent while the victim is harassed in questioning. Rape trials should normally be held in private and judgments should not name the victim.\n",
+    "key_pinpoint": "Discussion of the victim's evidence (no need for corroboration) and the closing part of the judgment (questioning, closed trials under s. 327 of the criminal procedure code, anonymity)",
+    "tags": [
+      "trauma-informed-approach",
+      "judicial-directions",
+      "special-measures",
+      "evidence-corroboration"
+    ],
+    "added_by": "Claude Code",
+    "date_added": "2027-01-01",
+    "file": "trauma-informed-courtroom-practice/case-law/in-state-of-punjab-v-gurmit-singh-1996.md"
   },
   {
     "title": "UN Guidelines on Justice in Matters involving Child Victims and Witnesses of Crime (ECOSOC Resolution 2005/20, 22 July 2005)",
