@@ -1,6 +1,6 @@
 # IJM Legal & Policy Resource Library — Index
 
-*Auto-generated on 2026-12-31 by `scripts/build-index.py`. Do not edit manually.*
+*Auto-generated on 2027-01-01 by `scripts/build-index.py`. Do not edit manually.*
 
 **Total entries: 480**
 
