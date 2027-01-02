@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the information ministry confirms the law was enacted on 31 July 2026, but its full text could not be opened, so the rest comes from search summaries of press reports and one published analysis. It is reported to carry 10 years to life for running scam centres or for trafficking or forcing people into them, and death where the abuse kills someone. The analysis says it does not protect people forced to run scams from being punished, so read it with the 2022 trafficking law.
+Partly verified: the law was enacted on 31 July 2026, but only an unofficial English translation of the May 2026 draft could be read. The draft bans running scam centres, recruiting people for them, and trafficking or forcing people into scam work; the final law is reported to punish this with 10 years to life, and with death where the abuse kills someone. The draft provides for rescuing people forced into scam centres but has no rule protecting them from being punished, so read it with the 2022 trafficking law.
 
 ## Key Provisions
 
-To be checked against the official text (12 chapters, 63 sections, including chapters on prohibitions and penalties)
+In the May 2026 draft (https://humanrightsmyanmar.org/wp-content/uploads/HRM-Anti-online-fraud-bill.pdf): Articles 6(m) (rescue), 44-48 (scam centres, recruitment, violence, forced labour and trafficking), 53-54 (penalties), 56 (confiscation), 62 (only this law applies). Check against the enacted text
 
 ## Tags
 
@@ -41,14 +41,14 @@ source_url: "https://www.moi.gov.mm/moi:eng/news/21718"
 access: public
 
 summary: >
-  Partly verified: the information ministry confirms the law was enacted on 31 July 2026,
-  but its full text could not be opened, so the rest comes from search summaries of press
-  reports and one published analysis. It is reported to carry 10 years to life for running
-  scam centres or for trafficking or forcing people into them, and death where the abuse
-  kills someone. The analysis says it does not protect people forced to run scams from
-  being punished, so read it with the 2022 trafficking law.
+  Partly verified: the law was enacted on 31 July 2026, but only an unofficial English
+  translation of the May 2026 draft could be read. The draft bans running scam centres,
+  recruiting people for them, and trafficking or forcing people into scam work; the final
+  law is reported to punish this with 10 years to life, and with death where the abuse
+  kills someone. The draft provides for rescuing people forced into scam centres but has
+  no rule protecting them from being punished, so read it with the 2022 trafficking law.
 
-key_pinpoint: "To be checked against the official text (12 chapters, 63 sections, including chapters on prohibitions and penalties)"
+key_pinpoint: "In the May 2026 draft (https://humanrightsmyanmar.org/wp-content/uploads/HRM-Anti-online-fraud-bill.pdf): Articles 6(m) (rescue), 44-48 (scam centres, recruitment, violence, forced labour and trafficking), 53-54 (penalties), 56 (confiscation), 62 (only this law applies). Check against the enacted text"
 
 tags:
   - element-purpose

@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on the court's press release, because the decision itself could not be opened. ICC judges confirmed 39 charges against the leader of the Lord's Resistance Army, including enslavement, sexual slavery, forced marriage and using child soldiers. He is still free, and there can be no trial until he is in court.
+ICC judges confirmed 39 charges against the leader of the Lord's Resistance Army while he was still on the run. They found enough evidence that thousands of children, women and girls were abducted and enslaved in northern Uganda between 2002 and 2005, many of them as forced 'wives', and the charges include enslavement, sexual slavery and forced marriage. There can be no trial in his absence, so the case waits until he is in the Court's custody.
 
 ## Key Provisions
 
-ICC press release of 6 November 2025 (list of charges); decision ICC-02/04-01/05-633
+ICC-02/04-01/05-633, 103 pages: paras. 32-34 (why sexual slavery was not also charged as a crime against humanity), 202-220 (children), 221-241 (girls and women), 258 (no trial in absence), 260 and following (the charges: enslavement, counts 10, 15 and 30; forced marriage, 16 and 31; sexual slavery, 27 and 36)
 
 ## Tags
 
@@ -24,7 +24,7 @@ ICC press release of 6 November 2025 (list of charges); decision ICC-02/04-01/05
 
 ## Source
 
-[View source document](https://www.icc-cpi.int/news/kony-case-icc-pre-trial-chamber-iii-confirms-charges-war-crimes-and-crimes-against-humanity)
+[View source document](https://www.legal-tools.org/doc/3f6o1fo9/pdf)
 
 ---
 
@@ -37,16 +37,18 @@ document_type: decision
 issuing_body: "International Criminal Court"
 date_issued: 2025-11-06
 status: current
-source_url: "https://www.icc-cpi.int/news/kony-case-icc-pre-trial-chamber-iii-confirms-charges-war-crimes-and-crimes-against-humanity"
+source_url: "https://www.legal-tools.org/doc/3f6o1fo9/pdf"
 access: public
 
 summary: >
-  Partly verified: based on the court's press release, because the decision itself could
-  not be opened. ICC judges confirmed 39 charges against the leader of the Lord's
-  Resistance Army, including enslavement, sexual slavery, forced marriage and using child
-  soldiers. He is still free, and there can be no trial until he is in court.
+  ICC judges confirmed 39 charges against the leader of the Lord's Resistance Army while
+  he was still on the run. They found enough evidence that thousands of children, women
+  and girls were abducted and enslaved in northern Uganda between 2002 and 2005, many of
+  them as forced 'wives', and the charges include enslavement, sexual slavery and forced
+  marriage. There can be no trial in his absence, so the case waits until he is in the
+  Court's custody.
 
-key_pinpoint: "ICC press release of 6 November 2025 (list of charges); decision ICC-02/04-01/05-633"
+key_pinpoint: "ICC-02/04-01/05-633, 103 pages: paras. 32-34 (why sexual slavery was not also charged as a crime against humanity), 202-220 (children), 221-241 (girls and women), 258 (no trial in absence), 260 and following (the charges: enslavement, counts 10, 15 and 30; forced marriage, 16 and 31; sexual slavery, 27 and 36)"
 
 tags:
   - element-purpose

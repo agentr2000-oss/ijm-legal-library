@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the Council of Europe website blocked automated access, so this is based on search extracts. Checks how Romania applied the Council of Europe trafficking convention from 2020 to 2024, with a focus on people at risk and on traffickers' use of technology. It is reported to find significant progress, but to ask for more to protect vulnerable groups, identify and help victims, and punish offenders.
+Partly verified: the Council of Europe website blocks automated access, so this is based on extracts of its own announcement. Checks how Romania applied the Council of Europe trafficking convention from 2020 to 2024, when 2,662 victims were identified, nearly half of them children, and 764 people were convicted. It welcomes the 2023 system for identifying and referring victims, but asks for better training, more labour inspectors, more help for groups at risk, and action on slow court cases.
 
 ## Key Provisions
 
-To be checked against the report (adopted 2 July 2025)
+To be checked against the report (adopted 2 July 2025, published 12 November 2025)
 
 ## Tags
 
@@ -41,13 +41,14 @@ source_url: "https://rm.coe.int/greta-2025-13-fgr-rom-en/488029496a"
 access: public
 
 summary: >
-  Partly verified: the Council of Europe website blocked automated access, so this is
-  based on search extracts. Checks how Romania applied the Council of Europe trafficking
-  convention from 2020 to 2024, with a focus on people at risk and on traffickers' use of
-  technology. It is reported to find significant progress, but to ask for more to protect
-  vulnerable groups, identify and help victims, and punish offenders.
+  Partly verified: the Council of Europe website blocks automated access, so this is based
+  on extracts of its own announcement. Checks how Romania applied the Council of Europe
+  trafficking convention from 2020 to 2024, when 2,662 victims were identified, nearly
+  half of them children, and 764 people were convicted. It welcomes the 2023 system for
+  identifying and referring victims, but asks for better training, more labour inspectors,
+  more help for groups at risk, and action on slow court cases.
 
-key_pinpoint: "To be checked against the report (adopted 2 July 2025)"
+key_pinpoint: "To be checked against the report (adopted 2 July 2025, published 12 November 2025)"
 
 tags:
   - country-assessment

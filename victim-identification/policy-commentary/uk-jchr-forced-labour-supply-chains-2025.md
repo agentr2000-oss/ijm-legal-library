@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the report's site could not be opened, so this is based on published summaries. A committee of both Houses found that UK law does not keep goods linked to forced labour off the UK market, and that company statements under the Modern Slavery Act do too little. It asked for required human rights checks by companies, an import ban and a right to sue companies that fail to prevent forced labour; the Government's reply was published on 16 October 2025.
+Partly verified: Parliament's publication sites block automated reading, so the date and numbers were checked in Parliament's own database and the content comes from published summaries. A committee of both Houses found that UK law does not keep goods linked to forced labour off the UK market, and that company statements under the Modern Slavery Act do too little. It asked for required human rights checks by companies, an import ban and a right to sue companies that fail to prevent forced labour; the Government's reply was published on 16 October 2025.
 
 ## Key Provisions
 
-Not checked against the report; see its conclusions and recommendations, and the Government response (publications/49742)
+Not checked against the report; web version: https://publications.parliament.uk/pa/jt5901/jtselect/jtrights/633/report.html; Government response: committees.parliament.uk/publications/49742
 
 ## Tags
 
@@ -41,14 +41,15 @@ source_url: "https://committees.parliament.uk/publications/49011/documents/25759
 access: public
 
 summary: >
-  Partly verified: the report's site could not be opened, so this is based on published
+  Partly verified: Parliament's publication sites block automated reading, so the date and
+  numbers were checked in Parliament's own database and the content comes from published
   summaries. A committee of both Houses found that UK law does not keep goods linked to
   forced labour off the UK market, and that company statements under the Modern Slavery
   Act do too little. It asked for required human rights checks by companies, an import ban
   and a right to sue companies that fail to prevent forced labour; the Government's reply
   was published on 16 October 2025.
 
-key_pinpoint: "Not checked against the report; see its conclusions and recommendations, and the Government response (publications/49742)"
+key_pinpoint: "Not checked against the report; web version: https://publications.parliament.uk/pa/jt5901/jtselect/jtrights/633/report.html; Government response: committees.parliament.uk/publications/49742"
 
 tags:
   - supply-chain-due-diligence

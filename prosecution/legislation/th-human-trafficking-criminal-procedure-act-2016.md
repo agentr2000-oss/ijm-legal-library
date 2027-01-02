@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the Thai judiciary's website, which lists an English text, refused our request, so this is based on search summaries of official reports and an article. Special court procedure for trafficking cases: judges take an active role in looking for the truth (section 8), evidence can be taken before trial and by video link, bail is stricter, and courts can order punitive damages for victims.
+Partly verified: the Thai judiciary's website, which lists an English text, refused our request, so this is based on summaries of official reports, an article and US State Department reports. Special court procedure for trafficking cases: judges take an active role in looking for the truth (section 8), evidence can be taken before trial and by video link, and bail is stricter. Courts can order offenders to compensate victims even if the victim did not ask for it.
 
 ## Key Provisions
 
-S. 8 (inquisitorial system); other section numbers to be checked against the official text
+S. 8 (inquisitorial system); other section numbers to be checked against the official text. On compensation and video evidence in practice, see the 2026 US report on Thailand: https://www.ecoi.net/en/document/2146980.html
 
 ## Tags
 
@@ -42,12 +42,13 @@ access: public
 
 summary: >
   Partly verified: the Thai judiciary's website, which lists an English text, refused our
-  request, so this is based on search summaries of official reports and an article.
-  Special court procedure for trafficking cases: judges take an active role in looking for
-  the truth (section 8), evidence can be taken before trial and by video link, bail is
-  stricter, and courts can order punitive damages for victims.
+  request, so this is based on summaries of official reports, an article and US State
+  Department reports. Special court procedure for trafficking cases: judges take an active
+  role in looking for the truth (section 8), evidence can be taken before trial and by
+  video link, and bail is stricter. Courts can order offenders to compensate victims even
+  if the victim did not ask for it.
 
-key_pinpoint: "S. 8 (inquisitorial system); other section numbers to be checked against the official text"
+key_pinpoint: "S. 8 (inquisitorial system); other section numbers to be checked against the official text. On compensation and video evidence in practice, see the 2026 US report on Thailand: https://www.ecoi.net/en/document/2146980.html"
 
 tags:
   - special-measures

@@ -1,6 +1,6 @@
 # Downloaded Documents Manifest
 
-*Last run: 2027-01-01 13:02:32*
+*Last run: 2027-01-02 06:30:56*
 
 | Entry | File | Size |
 |---|---|---|
@@ -296,6 +296,7 @@
 | `victim-identification/policy-commentary/un-sr-trafficking-proscribed-groups-terrorism-2021.pdf` | .pdf | 398 KB |
 | `victim-identification/policy-commentary/un-sr-trafficking-protection-at-sea-2024.pdf` | .pdf | 349 KB |
 | `victim-identification/policy-commentary/un-sr-worst-forms-child-labour-2025.pdf` | .pdf | 301 KB |
+| `victim-identification/policy-commentary/un-unhcr-guidelines-trafficking-refugees-2006.pdf` | .pdf | 131 KB |
 | `victim-identification/policy-commentary/unodc-global-report-tip-2026.pdf` | .pdf | 9555 KB |
 | `victim-identification/policy-commentary/unodc-issue-paper-vulnerability-2013.pdf` | .pdf | 1036 KB |
 | `victim-identification/policy-commentary/unodc-trafficking-marriage-2020.pdf` | .pdf | 5844 KB |

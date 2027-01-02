@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the court database blocks automated access, so this is based on search extracts of the judgment and of later cases. A woman was sentenced to life in prison for trafficking victims for sexual exploitation, under the trafficking rules in the 2007 sexual offences law that applied before the 2013 Act; the sentence is reported to have been upheld on appeal. Later South African trafficking sentences refer to it.
+Partly verified: the court database blocks automated access, so this is based on search extracts of the judgment and of an official case summary. A woman was convicted of three counts of trafficking for sexual exploitation and one of living off the sexual exploitation of a child, under rules that applied before the 2013 Act. She appealed only against her sentence of life in prison, which is reported to have been upheld, and later South African trafficking sentences refer to the case.
 
 ## Key Provisions
 
-To be checked against the judgment; s. 70 of Act 32 of 2007 (earlier trafficking offence)
+To be checked against the judgment (appeal A26/2014); s. 70 of Act 32 of 2007 (earlier trafficking offence)
 
 ## Tags
 
@@ -42,12 +42,13 @@ access: public
 
 summary: >
   Partly verified: the court database blocks automated access, so this is based on search
-  extracts of the judgment and of later cases. A woman was sentenced to life in prison for
-  trafficking victims for sexual exploitation, under the trafficking rules in the 2007
-  sexual offences law that applied before the 2013 Act; the sentence is reported to have
-  been upheld on appeal. Later South African trafficking sentences refer to it.
+  extracts of the judgment and of an official case summary. A woman was convicted of three
+  counts of trafficking for sexual exploitation and one of living off the sexual
+  exploitation of a child, under rules that applied before the 2013 Act. She appealed only
+  against her sentence of life in prison, which is reported to have been upheld, and later
+  South African trafficking sentences refer to the case.
 
-key_pinpoint: "To be checked against the judgment; s. 70 of Act 32 of 2007 (earlier trafficking offence)"
+key_pinpoint: "To be checked against the judgment (appeal A26/2014); s. 70 of Act 32 of 2007 (earlier trafficking offence)"
 
 tags:
   - sentencing-penalty

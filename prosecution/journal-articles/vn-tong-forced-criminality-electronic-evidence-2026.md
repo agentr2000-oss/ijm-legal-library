@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: the article is behind a paywall and no abstract was available, so this is based on its title and search extracts. It asks whether Vietnamese people trafficked into scam compounds are treated as victims or offenders, and looks at not punishing them and at the role of electronic evidence.
+Looks at how Vietnamese people trafficked into scam compounds should be treated when their devices show the fraud but not the force behind it. It argues that such records cannot by themselves prove that a person acted freely, and that being a victim does not automatically excuse every act, so evidence of coercion should be collected at the same time as evidence of the offence. Based on the published abstract.
 
 ## Key Provisions
 
-To be checked against the full article
+Pages 1-15 (online first); covers Vietnam's 2024 trafficking law, its electronic evidence rules and ASEAN's non-punishment guidance
 
 ## Tags
 
@@ -62,12 +62,13 @@ retrieval_notes: >
   Nam).
 
 summary: >
-  Partly verified: the article is behind a paywall and no abstract was available, so this
-  is based on its title and search extracts. It asks whether Vietnamese people trafficked
-  into scam compounds are treated as victims or offenders, and looks at not punishing them
-  and at the role of electronic evidence.
+  Looks at how Vietnamese people trafficked into scam compounds should be treated when
+  their devices show the fraud but not the force behind it. It argues that such records
+  cannot by themselves prove that a person acted freely, and that being a victim does not
+  automatically excuse every act, so evidence of coercion should be collected at the same
+  time as evidence of the offence. Based on the published abstract.
 
-key_pinpoint: "To be checked against the full article"
+key_pinpoint: "Pages 1-15 (online first); covers Vietnam's 2024 trafficking law, its electronic evidence rules and ASEAN's non-punishment guidance"
 
 tags:
   - non-punishment-link

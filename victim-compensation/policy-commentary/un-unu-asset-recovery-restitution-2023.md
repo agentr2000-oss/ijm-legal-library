@@ -16,7 +16,7 @@ Partly verified: based on the publisher's summary page, because the full report 
 
 ## Key Provisions
 
-Publisher summary; chapter and page numbers to be checked against the report
+Publisher summary; chapter and page numbers to be checked against the report (direct link: https://collections.unu.edu/eserv/UNU:9308/asset_recovery_and_restitution.pdf)
 
 ## Tags
 
@@ -48,7 +48,7 @@ summary: >
   money laundering charges, so that profits can be seized from people and companies that
   gain from it.
 
-key_pinpoint: "Publisher summary; chapter and page numbers to be checked against the report"
+key_pinpoint: "Publisher summary; chapter and page numbers to be checked against the report (direct link: https://collections.unu.edu/eserv/UNU:9308/asset_recovery_and_restitution.pdf)"
 
 tags:
   - confiscation-forfeiture

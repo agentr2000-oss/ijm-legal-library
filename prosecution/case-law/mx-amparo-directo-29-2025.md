@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on the Court's own monthly bulletin, not the full judgment. The Court upheld the offence of benefiting from another person's paid sexual exploitation in Mexico's trafficking law, which applies where there is coercion such as deception, abuse of vulnerability or threats about immigration status. It also held that a sentence cannot be increased because there were several victims when that is already part of the offence.
+By five votes to three, the Court upheld a conviction for benefiting from the sexual exploitation of others at nightclubs, where women were brought from abroad and threatened with being reported to immigration. It found the offence clear enough to be constitutional, but said the sentence cannot be raised for there being several victims when that is already part of the offence; dissenting judges said it was not shown that the convicted woman controlled or directly profited from the exploitation. Based on the Court's bulletin and the official record of the hearing, as the written judgment was not found.
 
 ## Key Provisions
 
-Bulletin for May 2026, page 1; Articles 13 and 42 of the General Law on Trafficking in Persons
+Bulletin for May 2026, page 1; record of the hearing of 6 May 2026, pp. 26-61 (https://www.scjn.gob.mx/sites/default/files/versiones-taquigraficas/documento/2026-05-06/6%20de%20mayo%20de%202026%20-%20Versi%C3%B3n%20definitiva.pdf); Articles 13 and 42 of the General Law on Trafficking in Persons
 
 ## Tags
 
@@ -41,14 +41,16 @@ source_url: "https://www.scjn.gob.mx/sites/default/files/boletin-mensual-resoluc
 access: public
 
 summary: >
-  Partly verified: based on the Court's own monthly bulletin, not the full judgment. The
-  Court upheld the offence of benefiting from another person's paid sexual exploitation in
-  Mexico's trafficking law, which applies where there is coercion such as deception, abuse
-  of vulnerability or threats about immigration status. It also held that a sentence
-  cannot be increased because there were several victims when that is already part of the
-  offence.
+  By five votes to three, the Court upheld a conviction for benefiting from the sexual
+  exploitation of others at nightclubs, where women were brought from abroad and
+  threatened with being reported to immigration. It found the offence clear enough to be
+  constitutional, but said the sentence cannot be raised for there being several victims
+  when that is already part of the offence; dissenting judges said it was not shown that
+  the convicted woman controlled or directly profited from the exploitation. Based on the
+  Court's bulletin and the official record of the hearing, as the written judgment was not
+  found.
 
-key_pinpoint: "Bulletin for May 2026, page 1; Articles 13 and 42 of the General Law on Trafficking in Persons"
+key_pinpoint: "Bulletin for May 2026, page 1; record of the hearing of 6 May 2026, pp. 26-61 (https://www.scjn.gob.mx/sites/default/files/versiones-taquigraficas/documento/2026-05-06/6%20de%20mayo%20de%202026%20-%20Versi%C3%B3n%20definitiva.pdf); Articles 13 and 42 of the General Law on Trafficking in Persons"
 
 tags:
   - element-means

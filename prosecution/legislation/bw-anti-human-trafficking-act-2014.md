@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: the original 2014 Act was read, but the 2024 amendments are behind a subscription. The Act defines trafficking in line with the UN Protocol, makes consent irrelevant where unlawful means are used, and protects victims from liability for offences that directly result from being trafficked. Penalties in the saved 2014 copy are out of date: the 2024 Act, in force since 12 February 2024, is reported to widen the definition, raise sentences and remove fines as an alternative to prison.
+Partly verified: the original 2014 Act was read, but the 2024 amendments are behind a subscription, so they are taken from US government reports. The Act defines trafficking in line with the UN Protocol, makes consent irrelevant where unlawful means are used, and protects victims from liability for offences that directly result from being trafficked. Penalties in the saved 2014 copy are out of date: the 2024 Act, in force since 12 February 2024, widened the definition and stopped fines being given instead of prison, and the penalty is now reported as 15 to 30 years in prison and a fine of 500,000 pula.
 
 ## Key Provisions
 
@@ -44,12 +44,14 @@ access: public
 local_file: "docs/prosecution/legislation/bw-anti-human-trafficking-act-2014.pdf"
 
 summary: >
-  Partly verified: the original 2014 Act was read, but the 2024 amendments are
-  behind a subscription. The Act defines trafficking in line with the UN Protocol, makes
-  consent irrelevant where unlawful means are used, and protects victims from liability
-  for offences that directly result from being trafficked. Penalties in the saved 2014
-  copy are out of date: the 2024 Act, in force since 12 February 2024, is reported to
-  widen the definition, raise sentences and remove fines as an alternative to prison.
+  Partly verified: the original 2014 Act was read, but the 2024 amendments are behind a
+  subscription, so they are taken from US government reports. The Act defines trafficking
+  in line with the UN Protocol, makes consent irrelevant where unlawful means are used,
+  and protects victims from liability for offences that directly result from being
+  trafficked. Penalties in the saved 2014 copy are out of date: the 2024 Act, in force
+  since 12 February 2024, widened the definition and stopped fines being given instead of
+  prison, and the penalty is now reported as 15 to 30 years in prison and a fine of
+  500,000 pula.
 
 key_pinpoint: "s. 9 (offence, consent and children), ss. 13-14 (duty to report), s. 15 (support and stay), s. 22 (restitution), s. 23 (non-punishment), s. 25 (confiscation), s. 27 (victims' fund), s. 31 (sentencing factors)"
 

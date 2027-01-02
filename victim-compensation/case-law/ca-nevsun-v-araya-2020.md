@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on the Court's own plain-language case brief, not the full judgment. Eritrean workers said they were forced to work at a mine owned through a Canadian company's subsidiary. A divided Court let their case go ahead: customary international law, including its bans on slavery and forced labour, is automatically part of Canadian law, so courts could in the right case hold a Canadian company responsible, but the Court did not decide whether Nevsun was.
+Partly verified: based on the Court's own plain-language case brief and a published case note, not the full judgment. Eritrean workers said they were forced to work at a mine owned through a Canadian company's subsidiary. A divided Court let their case go ahead: customary international law, including its bans on slavery and forced labour, is automatically part of Canadian law, so courts could in the right case hold a Canadian company responsible, but the Court did not decide whether Nevsun was.
 
 ## Key Provisions
 
-Paragraph numbers to be added from the full judgment
+As cited in the American Journal of International Law case note (https://www.cambridge.org/core/journals/american-journal-of-international-law/article/nevsun-resources-ltd-v-araya/0A46CA71DEF55F6C9ED0EBD743037837): paras. 28-44 (act of state), 86-90 (customary law is part of Canadian law), 113 (companies), 120 (need for a remedy), 128 (left to the trial court)
 
 ## Tags
 
@@ -41,14 +41,14 @@ source_url: "https://www.scc-csc.ca/judgments-jugements/cb/2020/37919/"
 access: public
 
 summary: >
-  Partly verified: based on the Court's own plain-language case brief, not the full
-  judgment. Eritrean workers said they were forced to work at a mine owned through a
-  Canadian company's subsidiary. A divided Court let their case go ahead: customary
-  international law, including its bans on slavery and forced labour, is automatically
-  part of Canadian law, so courts could in the right case hold a Canadian company
-  responsible, but the Court did not decide whether Nevsun was.
+  Partly verified: based on the Court's own plain-language case brief and a published case
+  note, not the full judgment. Eritrean workers said they were forced to work at a mine
+  owned through a Canadian company's subsidiary. A divided Court let their case go ahead:
+  customary international law, including its bans on slavery and forced labour, is
+  automatically part of Canadian law, so courts could in the right case hold a Canadian
+  company responsible, but the Court did not decide whether Nevsun was.
 
-key_pinpoint: "Paragraph numbers to be added from the full judgment"
+key_pinpoint: "As cited in the American Journal of International Law case note (https://www.cambridge.org/core/journals/american-journal-of-international-law/article/nevsun-resources-ltd-v-araya/0A46CA71DEF55F6C9ED0EBD743037837): paras. 28-44 (act of state), 86-90 (customary law is part of Canadian law), 113 (companies), 120 (need for a remedy), 128 (left to the trial court)"
 
 tags:
   - civil-remedy

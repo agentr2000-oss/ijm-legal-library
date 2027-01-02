@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: read in the original 2008 text (the saved copy), because the version with the changes made by Act No. 16 of 2022 could not be opened. The 2008 text punishes trafficking with 20 to 30 years in prison, and with 25 years to life where it is for sexual exploitation. A victim can be prosecuted for an offence resulting directly from being trafficked only with the written authority of the Director of Public Prosecutions, and courts can order offenders to pay victims compensation.
+Partly verified: read in the original 2008 text (the saved copy), with the 2022 changes taken from US government reports because the amended version could not be opened. The 2008 text sets 20 to 30 years in prison, 25 to 35 where the victim is a child, and 25 years to life for sexual exploitation; since the 2022 changes, force or threats no longer need to be proved for child victims, and the penalty in those cases is reported as 30 years to life. A victim can be prosecuted for an offence resulting directly from being trafficked only with the written authority of the Director of Public Prosecutions, and courts can order offenders to pay victims compensation.
 
 ## Key Provisions
 
-In the 2008 text: sections 3 (trafficking), 4 (debt bondage), 24 (prosecution of victims), 32-34 (deportation and temporary residence), 58 (compensation to victims)
+In the 2008 text: sections 3 (trafficking), 4 (debt bondage), 24 (prosecution of victims), 32-34 (deportation and temporary residence), 58 (compensation to victims). Act No. 16 of 2022 is reported to change sections 2, 5, 6, 7, 9, 19 and 22 and to add sections 3A, 22A and 94A
 
 ## Tags
 
@@ -44,14 +44,16 @@ access: public
 local_file: "docs/prosecution/legislation/zm-anti-human-trafficking-act-2008.pdf"
 
 summary: >
-  Partly verified: read in the original 2008 text (the saved copy), because the version
-  with the changes made by Act No. 16 of 2022 could not be opened. The 2008 text punishes
-  trafficking with 20 to 30 years in prison, and with 25 years to life where it is for
-  sexual exploitation. A victim can be prosecuted for an offence resulting directly from
+  Partly verified: read in the original 2008 text (the saved copy), with the 2022 changes
+  taken from US government reports because the amended version could not be opened. The
+  2008 text sets 20 to 30 years in prison, 25 to 35 where the victim is a child, and 25
+  years to life for sexual exploitation; since the 2022 changes, force or threats no
+  longer need to be proved for child victims, and the penalty in those cases is reported
+  as 30 years to life. A victim can be prosecuted for an offence resulting directly from
   being trafficked only with the written authority of the Director of Public Prosecutions,
   and courts can order offenders to pay victims compensation.
 
-key_pinpoint: "In the 2008 text: sections 3 (trafficking), 4 (debt bondage), 24 (prosecution of victims), 32-34 (deportation and temporary residence), 58 (compensation to victims)"
+key_pinpoint: "In the 2008 text: sections 3 (trafficking), 4 (debt bondage), 24 (prosecution of victims), 32-34 (deportation and temporary residence), 58 (compensation to victims). Act No. 16 of 2022 is reported to change sections 2, 5, 6, 7, 9, 19 and 22 and to add sections 3A, 22A and 94A"
 
 tags:
   - element-act

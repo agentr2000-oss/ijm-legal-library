@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: UNHCR's sites could not be opened, so this is based on published descriptions. Explains when a trafficking victim, or someone at risk of being trafficked, can be a refugee. Not every victim qualifies, but some do, for example when they face serious harm or rejection at home and their own country will not protect them.
+Explains when a trafficking victim, or someone at risk of being trafficked, can be a refugee. Not every victim qualifies, but a claim can succeed where the person fears being trafficked again, revenge by traffickers or serious rejection at home, and their own country cannot or will not protect them. It also says an asylum claim must never depend on whether the victim agrees to give evidence against the traffickers.
 
 ## Key Provisions
 
-Not checked against the document; it applies each part of the refugee definition (Article 1A(2) of the 1951 Convention) to trafficking
+Para. 6 (not all victims qualify); paras. 14-20 (fear of persecution, including children); paras. 21-24 (who the persecutor is); para. 39 (former victims as a social group); paras. 41-44 (statelessness); paras. 45-50 (procedure and giving evidence)
 
 ## Tags
 
@@ -24,7 +24,9 @@ Not checked against the document; it applies each part of the refugee definition
 
 ## Source
 
-[View source document](https://www.refworld.org/policy/legalguidance/unhcr/2006/38446)
+[View source document](https://data.unhcr.org/en/documents/details/71320)
+
+**Local copy:** `docs/victim-identification/policy-commentary/un-unhcr-guidelines-trafficking-refugees-2006.pdf`
 
 ---
 
@@ -37,16 +39,18 @@ document_type: guideline-sop
 issuing_body: "UN High Commissioner for Refugees (UNHCR)"
 date_issued: 2006-04-07
 status: current
-source_url: "https://www.refworld.org/policy/legalguidance/unhcr/2006/38446"
+source_url: "https://data.unhcr.org/en/documents/details/71320"
 access: public
+local_file: "docs/victim-identification/policy-commentary/un-unhcr-guidelines-trafficking-refugees-2006.pdf"
 
 summary: >
-  Partly verified: UNHCR's sites could not be opened, so this is based on published
-  descriptions. Explains when a trafficking victim, or someone at risk of being
-  trafficked, can be a refugee. Not every victim qualifies, but some do, for example when
-  they face serious harm or rejection at home and their own country will not protect them.
+  Explains when a trafficking victim, or someone at risk of being trafficked, can be a
+  refugee. Not every victim qualifies, but a claim can succeed where the person fears
+  being trafficked again, revenge by traffickers or serious rejection at home, and their
+  own country cannot or will not protect them. It also says an asylum claim must never
+  depend on whether the victim agrees to give evidence against the traffickers.
 
-key_pinpoint: "Not checked against the document; it applies each part of the refugee definition (Article 1A(2) of the 1951 Convention) to trafficking"
+key_pinpoint: "Para. 6 (not all victims qualify); paras. 14-20 (fear of persecution, including children); paras. 21-24 (who the persecutor is); para. 39 (former victims as a social group); paras. 41-44 (statelessness); paras. 45-50 (procedure and giving evidence)"
 
 tags:
   - detention-immigration-interface

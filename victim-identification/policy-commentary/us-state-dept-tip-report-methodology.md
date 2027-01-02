@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: checked against the State Department's official notices, not the report itself. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the action they take against the minimum standards in US law, not by the size of the problem.
+Partly verified: the State Department's website blocks automated reading, so this was checked against its official notices and the chapters on the United States, Ukraine and Thailand republished on ecoi.net. Yearly US assessment of what governments around the world do against trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the action they take against the minimum standards in US law, not by the size of the problem.
 
 ## Key Provisions
 
-Methodology; tier placement; minimum standards; country narratives
+Methodology; tier placement; minimum standards; country chapters (for example, United States, Tier 1: https://www.ecoi.net/en/document/2146993.html)
 
 ## Tags
 
@@ -41,13 +41,14 @@ source_url: "https://www.state.gov/reports/2026-trafficking-in-persons-report/"
 access: public
 
 summary: >
-  Partly verified: checked against the State Department's official notices, not the report
-  itself. Yearly US assessment of what governments around the world do against
-  trafficking, covering April 2025 to March 2026. Countries are ranked in tiers by the
-  action they take against the minimum standards in US law, not by the size of the
-  problem.
+  Partly verified: the State Department's website blocks automated reading, so this was
+  checked against its official notices and the chapters on the United States, Ukraine and
+  Thailand republished on ecoi.net. Yearly US assessment of what governments around the
+  world do against trafficking, covering April 2025 to March 2026. Countries are ranked in
+  tiers by the action they take against the minimum standards in US law, not by the size
+  of the problem.
 
-key_pinpoint: "Methodology; tier placement; minimum standards; country narratives"
+key_pinpoint: "Methodology; tier placement; minimum standards; country chapters (for example, United States, Tier 1: https://www.ecoi.net/en/document/2146993.html)"
 
 tags:
   - indicators-screening

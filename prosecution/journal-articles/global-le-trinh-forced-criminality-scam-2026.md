@@ -12,11 +12,11 @@
 
 ## Summary
 
-Partly verified: based on extracts shown in search results, because the journal's website could not be opened. It proposes an early screening method that places people in scam centres on a scale between victim and offender, and a test of whether the crime was caused by the trafficking. It draws on public testimony and published studies, so it explains how the problem works, not how common it is.
+Examines how people trafficked into online scam centres in Southeast Asia end up recorded as offenders, using public testimony and published studies, so it explains how the problem works, not how common it is. It proposes an early check that places each person on a scale between victim and offender, and a test of whether the trafficking caused the offence. Based on the published abstract.
 
 ## Key Provisions
 
-Free to read online (CC BY); page numbers not checked
+Free to read online (CC BY); see the victim-offender continuum and the trafficking-offence nexus test
 
 ## Tags
 
@@ -41,13 +41,13 @@ source_url: "https://doi.org/10.1080/23311886.2026.2776977"
 access: public
 
 summary: >
-  Partly verified: based on extracts shown in search results, because the journal's
-  website could not be opened. It proposes an early screening method that places people in
-  scam centres on a scale between victim and offender, and a test of whether the crime was
-  caused by the trafficking. It draws on public testimony and published studies, so it
-  explains how the problem works, not how common it is.
+  Examines how people trafficked into online scam centres in Southeast Asia end up
+  recorded as offenders, using public testimony and published studies, so it explains how
+  the problem works, not how common it is. It proposes an early check that places each
+  person on a scale between victim and offender, and a test of whether the trafficking
+  caused the offence. Based on the published abstract.
 
-key_pinpoint: "Free to read online (CC BY); page numbers not checked"
+key_pinpoint: "Free to read online (CC BY); see the victim-offender continuum and the trafficking-offence nexus test"
 
 tags:
   - non-punishment-link

@@ -6,17 +6,17 @@
 | **Bucket** | Policy & Commentary |
 | **Document Type** | Report |
 | **Issuing Body** | Australian Institute of Criminology |
-| **Date Issued** | 2025 |
+| **Date Issued** | 2025-12-09 |
 | **Status** | current |
 | **Access** | public |
 
 ## Summary
 
-Partly verified: checked against published extracts only. The Institute's regular statistics on modern slavery. The 2024-25 report (Statistical Report 56) counted 160 offences in 132 reports accepted for police investigation, most often exit trafficking (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues series (no. 640) found that 73 per cent of cases dropped out before prosecution was complete.
+Partly verified: the Institute's website did not respond, so this was checked against published extracts only. Its 2024-25 statistics (Statistical Report 56) counted 160 offences in 132 reports accepted for police investigation, most often exit trafficking (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues series (no. 640) found that 73 per cent of cases dropped out before prosecution was complete.
 
 ## Key Provisions
 
-Statistical Report 56 (2024-25); Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)
+Bricknell and McDonald, Statistical Report 56 (2024-25), https://doi.org/10.52922/sr78205; Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)
 
 ## Tags
 
@@ -35,20 +35,20 @@ jurisdiction: AU
 bucket: policy-commentary
 document_type: report
 issuing_body: "Australian Institute of Criminology"
-date_issued: 2025
+date_issued: 2025-12-09
 status: current
 source_url: "https://www.aic.gov.au/publications/sr/sr56"
 access: public
 
 summary: >
-  Partly verified: checked against published extracts only. The Institute's regular
-  statistics on modern slavery. The 2024-25 report (Statistical Report 56) counted 160
+  Partly verified: the Institute's website did not respond, so this was checked against
+  published extracts only. Its 2024-25 statistics (Statistical Report 56) counted 160
   offences in 132 reports accepted for police investigation, most often exit trafficking
   (32 per cent) and forced marriage (29 per cent). A 2021 study in its Trends and Issues
   series (no. 640) found that 73 per cent of cases dropped out before prosecution was
   complete.
 
-key_pinpoint: "Statistical Report 56 (2024-25); Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)"
+key_pinpoint: "Bricknell and McDonald, Statistical Report 56 (2024-25), https://doi.org/10.52922/sr78205; Statistical Report 48 (2022 pilot data); Trends & Issues no. 640 (attrition)"
 
 tags:
   - labour-exploitation-indicators

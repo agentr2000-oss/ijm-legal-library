@@ -12,7 +12,7 @@
 
 ## Summary
 
-Partly verified: no full English text was found, so this relies on extracts in ASEAN's 2025 non-punishment guideline. The law replaced Myanmar's 2005 trafficking law. It protects victims from action over the trafficking itself, illegal entry or stay and fraudulent documents, and requires approval from the Central Body before action is taken over other crimes linked to trafficking.
+Partly verified: no full English text was found, so this relies on extracts in ASEAN's 2025 non-punishment guideline and on US government reports. The law replaced Myanmar's 2005 trafficking law; penalties are reported as 5 to 10 years in prison where the victim is a man and 10 years to life where the victim is a woman or child, and force does not need to be proved for child victims. It protects victims from action over the trafficking itself, illegal entry or stay and false documents, and requires approval from the Central Body before action is taken over other crimes linked to trafficking.
 
 ## Key Provisions
 
@@ -42,10 +42,12 @@ access: public
 
 summary: >
   Partly verified: no full English text was found, so this relies on extracts in ASEAN's
-  2025 non-punishment guideline. The law replaced Myanmar's 2005 trafficking law. It
-  protects victims from action over the trafficking itself, illegal entry or stay and
-  fraudulent documents, and requires approval from the Central Body before action is taken
-  over other crimes linked to trafficking.
+  2025 non-punishment guideline and on US government reports. The law replaced Myanmar's
+  2005 trafficking law; penalties are reported as 5 to 10 years in prison where the victim
+  is a man and 10 years to life where the victim is a woman or child, and force does not
+  need to be proved for child victims. It protects victims from action over the
+  trafficking itself, illegal entry or stay and false documents, and requires approval
+  from the Central Body before action is taken over other crimes linked to trafficking.
 
 key_pinpoint: "ss.16-17, as quoted in Annex 1 of the ASEAN guideline"
 
